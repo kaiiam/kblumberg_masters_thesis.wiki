@@ -1,1 +1,3 @@
-lab book
+Virtual lab book 
+
+# Table of contents:
