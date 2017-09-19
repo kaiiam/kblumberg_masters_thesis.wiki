@@ -2,7 +2,7 @@
 
 Notes from 18.09.17 meeting with Pier:
 
-I need to create a citable statements wiki page //TODO
+I need to create a citable statements wiki page [done here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/citable-statements)
 
 [CMECS:](https://iocm.noaa.gov/cmecs/index.html) a NOAA project: Coastal and Marine Ecological Classification Standard (CMECS) Document which will colaborate with Miriam linking marine protected areas to SDGIO and ENVO 
 
