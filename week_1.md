@@ -10,10 +10,11 @@ Ruth Duerr: Research Scholar at Ronin Institute works on NSIDC can coordinate wi
 
 [YAMZ](http://www.yamz.net/about) metadictionary holding terms and definitions which is currently being upgraded, we should try to get awi people to submit basic definitions and citations, so that it can easier harvested into ENVO. 
 
-[PACES 2](https://www.awi.de/en/science/research-program.html) awi research framework 
+[PACES 2](https://www.awi.de/en/science/research-program.html) awi research framework. 5 year initiative to observe analyse model and predict impacts to earth system to be used as a basis for address the social and economic impacts of climate change. I want this to be a major them of my research so I need to narrow this down. 
+I could do something along the lines of centering a test semantic web around a specific or some specific ENVO process, and see if there is any data sampled during such a process which can be linked to. Perhaps for the test case we don't necessarily have enough FAIR style data uploaded to a repository concerning such Arctic related processes, in order to use a semantic knowledge graph to find something as an interesting test case. 
 
-## Need to come up with thesis hypothesis
-to do so we need to establish some **competency questions** such as the following: 
+## Working to come up with my thesis hypothesis
+We need to establish some **competency questions** such as the following: 
 
 > What metabolic functions can be assigned with environment X?
 
@@ -28,7 +29,6 @@ to do so we need to establish some **competency questions** such as the followin
 > What ecosystem services are  provided by the deep sea?
 
 > Can we demonstrate a test case for the use of semantic research (implemented around UN sustainable development goal 14) can be used to answer unasked questions? 
-
 
 The Goal to find some examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
 
