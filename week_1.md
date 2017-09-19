@@ -42,7 +42,7 @@ Thus the Goal is to find some specific examples of data and semantics which coul
 Investigating Josephine Rapp's [research projects](https://mpi-bremen.de/en/deep-sea-staff/Research-Projects-69.html) she has been RV Po­larstern cruises: PS99.2 PS93.2 PS85. following the 2016 crusie on awi ePIC leads me [PS99 Expedition Porgramme](http://epic.awi.de/40943/)
 
 ## 2016 cruise
-From the PS99 report: Where there are many potential options. Josie Eddie and Pierre Offre and Morten Iversen were all aboard. Josie and Eddie participating in section 9. Assessment of archaeal and bacterial life and matter cycling in the arctic water column and deep-sea surface sediments 
+From the [PS99 report:](http://epic.awi.de/40943/) Where there are many potential options. Josie Eddie and Pierre Offre and Morten Iversen were all aboard. Josie and Eddie participating in section 9. Assessment of archaeal and bacterial life and matter cycling in the arctic water column and deep-sea surface sediments 
 
 sections 4 and 10 are about marine litter which could possibly tie into some of the marine plastics entries added recently to ENVO. 4's data should be uploaded to PANGAEA with unrestricted access, so perhaps if there is some genomic material coincides with stations plastic was sampled in it could be a possibility.  
 
@@ -63,9 +63,7 @@ mixing 1.3 with 1.4 Biogeochemistry of deep sea benthic communities could also b
 
 mixing 1.3 with AWI ARCTIC NET COLLABORATION ON ARCTIC MARINE OBSERVATORIES could perhaps also work as they have a variety of different types of sensor data from a deployed McLane Moored Profiler. I suppose with all of these I'd need to check if the data is there which reminds me that the point of this is to use the semantics to query for unknown data, but I just need to have enough of a clear test case (going in to a test example already knowing that there are 2 data types which can be linked)
 
-Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN PEBCAO GROUP and 1.7 SEA ICE STUDIES ECOLOGICAL CONSEQUENCES OF CLIMATE CHANGE IN THE FRAM STRAIT, A KEY REGION OF THE TRANSPOLAR DRIFT (PEBCAO GROUP)
-
-also has a variety of biogeochemical parameters. 1.6 being water column and 1.7 being sea ice, (the other potential ecosystem for the question)
+Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN PEBCAO GROUP and 1.7 SEA ICE STUDIES ECOLOGICAL CONSEQUENCES OF CLIMATE CHANGE IN THE FRAM STRAIT, A KEY REGION OF THE TRANSPOLAR DRIFT (PEBCAO GROUP) also have a variety of biogeochemical parameters. 1.6 being water column and 1.7 being sea ice, (the other potential ecosystem for the question)
 
 
 
