@@ -11,7 +11,7 @@ Ruth Duerr: Research Scholar at Ronin Institute works on NSIDC can coordinate wi
 YAMZ metadictionary holding terms and definitions which is currently being upgraded, we should try to get awi people to submit basic definitions and citations, so that it can easier harvested into ENVO. 
 
 ## Need to come up with thesis hypothesis
-to do so we need to establish some *competency questions* such as:
+to do so we need to establish some **competency questions** such as:
 
 > What metabolic functions can be assigned with environment X?
  
