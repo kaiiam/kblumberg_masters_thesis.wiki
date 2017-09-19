@@ -1,3 +1,7 @@
+## Log entries:
+
+[19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/week_1#190917)
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
