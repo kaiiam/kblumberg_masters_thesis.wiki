@@ -35,4 +35,5 @@ We need to establish some **competency questions** such as the following:
 
 Thus the Goal is to find some specific examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. This could potentially be any ecosystem which is being researched by the Habitat group or AWI such as sea ice or deep sea environments which ever serves as the better test case. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
 
+Investigating Josephine Rapp's [research projects](https://mpi-bremen.de/en/deep-sea-staff/Research-Projects-69.html) she has been RV Po­larstern cruises: PS99.2 PS93.2 PS85. following the 2016 crusie on awi ePIC leads me [PS99 Expedition Porgramme](http://epic.awi.de/40943/)
 
