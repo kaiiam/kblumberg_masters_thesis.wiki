@@ -13,5 +13,5 @@ YAMZ metadictionary holding terms and definitions which is currently being upgra
 ## Need to come up with thesis hypothesis
 to do so we need to establish some competency questions:
 
-```what metabolic functions can be assigned with environment X
-``` 
+``what metabolic functions can be assigned with environment X
+`` 
