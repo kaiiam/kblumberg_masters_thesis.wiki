@@ -13,6 +13,9 @@ Ruth Duerr: Research Scholar at Ronin Institute works on NSIDC can coordinate wi
 [PACES 2](https://www.awi.de/en/science/research-program.html) awi research framework. 5 year initiative to observe analyse model and predict impacts to earth system to be used as a basis for address the social and economic impacts of climate change. I want this to be a major them of my research so I need to narrow this down. 
 I could do something along the lines of centering a test semantic web around a specific or some specific ENVO process, and see if there is any data sampled during such a process which can be linked to. Perhaps for the test case we don't necessarily have enough FAIR style data uploaded to a repository concerning such Arctic related processes, in order to use a semantic knowledge graph to find something as an interesting test case. 
 
+This ties into another of my goals which is to interweave such a project with [UN Sustainable development](http://www.un.org/sustainabledevelopment/sustainable-development-goals/) [goal 14](http://www.un.org/sustainabledevelopment/oceans/) concerning ocean sustainability 
+
+
 ## Working to come up with my thesis hypothesis
 We need to establish some **competency questions** such as the following: 
 
@@ -30,7 +33,6 @@ We need to establish some **competency questions** such as the following:
 
 > Can we demonstrate a test case for the use of semantic research (implemented around UN sustainable development goal 14), using AWI data on a specific type of environment to assess the natural capital of such environment as well as answer unasked questions concerning such environment. 
 
-The Goal to find some examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
+Thus the Goal is to find some specific examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. This could potentially be any ecosystem which is being researched by the Habitat group or AWI such as sea ice or deep sea environments which ever serves as the better test case. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
 
-We also want to interweave such a project with [UN Sustainable development](http://www.un.org/sustainabledevelopment/sustainable-development-goals/) [goal 14](http://www.un.org/sustainabledevelopment/oceans/) concerning ocean sustainability 
 
