@@ -37,7 +37,35 @@ We need to establish some **competency questions** such as the following:
 
 > Can we demonstrate a test case for the use of semantic research (implemented around UN sustainable development goal 14), using AWI data on a specific type of environment to assess the natural capital of such environment as well as answer unasked questions concerning such environment. 
 
-Thus the Goal is to find some specific examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. This could potentially be any ecosystem which is being researched by the Habitat group or AWI such as sea ice or deep sea environments which ever serves as the better test case. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
+Thus the Goal is to find some specific examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. This could potentially be any ecosystem which is being researched by the Habitat group or AWI such as sea ice, marine plastic polluted environments or deep sea environments which ever serves as the better test case. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
 
 Investigating Josephine Rapp's [research projects](https://mpi-bremen.de/en/deep-sea-staff/Research-Projects-69.html) she has been RV Po­larstern cruises: PS99.2 PS93.2 PS85. following the 2016 crusie on awi ePIC leads me [PS99 Expedition Porgramme](http://epic.awi.de/40943/)
+
+## 2016 cruise
+From the PS99 report: Where there are many potential options. Josie Eddie and Pierre Offre and Morten Iversen were all aboard. Josie and Eddie participating in section 9. Assessment of archaeal and bacterial life and matter cycling in the arctic water column and deep-sea surface sediments 
+
+sections 4 and 10 are about marine litter which could possibly tie into some of the marine plastics entries added recently to ENVO. 4's data should be uploaded to PANGAEA with unrestricted access, so perhaps if there is some genomic material coincides with stations plastic was sampled in it could be a possibility.  
+
+section 5 HAUSGARTEN: IMPACT OF CLIMATE CHANGE ON ARCTIC MARINE ECOSYSTEMS, has a lot of cool and relevant linkable data but accessing it sounds semi political it may not be super FAIR data. 
+
+Section 6 pairing satelite ice data with the under ice observational data of the Autonomous Underwater Vehicle (AUV) “PAUL” could be cool but the data may not be accessible and the links here are perhaps already under investigation. 
+
+section 7 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARTCIC OCEAN (PEBCAO GROUP), has alot of biogeochem data which may correlate with section 9 but may not be available to Pangaea till they publish. 
+
+
+## 2015
+[PS93 report:](http://epic.awi.de/37881/) I don't see any of the MPI associated people and the research themes don't seem to be as relevant perhaps I will narrow down to either 2014 or 2016
+
+## 2014 cruise
+Using older data from the [PS85 the 2014 cruise](http://epic.awi.de/35658/1/PS_EX93_ARKXXVIII_1_4.pdf) may also be wise as people will have had more time to upload their data to PANGAEA possibly facilitating the exercise. According to the record she was on the SP84 cruise section 1.3 BENTHIC MICROBIOLOGY. 1.3 is assessing links between the pelagic and benthic environments in terms of  bacterial diversity perhaps try pairing this with section 1.2  IMPACT OF CLIMATE CHANGE ON ARCTIC MARINE ECOSYSTEMS where their measurements quantify the export of organic matter from the sea surface to the deep sea, and trace changes in these fluxes over time. 
+
+mixing 1.3 with 1.4 Biogeochemistry of deep sea benthic communities could also be interesting as it measures benthic oxygen fluxes. Potentially a knowledge graph with some basics about carbon cycling oxygen respiration the connection to orgC remineralization could be used to link this O2 profile data to 1.3's genomic data (if the sampled stations overlap I need to check this). 
+
+mixing 1.3 with AWI ARCTIC NET COLLABORATION ON ARCTIC MARINE OBSERVATORIES could perhaps also work as they have a variety of different types of sensor data from a deployed McLane Moored Profiler. I suppose with all of these I'd need to check if the data is there which reminds me that the point of this is to use the semantics to query for unknown data, but I just need to have enough of a clear test case (going in to a test example already knowing that there are 2 data types which can be linked)
+
+Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN PEBCAO GROUP and 1.7 SEA ICE STUDIES ECOLOGICAL CONSEQUENCES OF CLIMATE CHANGE IN THE FRAM STRAIT, A KEY REGION OF THE TRANSPOLAR DRIFT (PEBCAO GROUP)
+
+also has a variety of biogeochemical parameters. 1.6 being water column and 1.7 being sea ice, (the other potential ecosystem for the question)
+
+
 
