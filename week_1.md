@@ -28,7 +28,7 @@ We need to establish some **competency questions** such as the following:
 
 > What ecosystem services are  provided by the deep sea?
 
-> Can we demonstrate a test case for the use of semantic research (implemented around UN sustainable development goal 14) can be used to answer unasked questions? 
+> Can we demonstrate a test case for the use of semantic research (implemented around UN sustainable development goal 14), using AWI data on a specific type of environment to assess the natural capital of such environment as well as answer unasked questions concerning such environment. 
 
 The Goal to find some examples of data and semantics which could serve as a test case either with real data (perhaps from some Habitat group members Josie or Eddie) or with dummy data. Perhaps the cruise Josie's data comes from perhaps there are other type of scientific data such as sea ice physicists who also collected information at that time. 
 
