@@ -142,16 +142,18 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 ## a shorter concise list with example links (to begin with):
 
-[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416)
+[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 22 parameters 
 
-[Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678)
+[Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678) **less important perhaps drop this** 
 
-[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000)
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000) 10 parameters relevant for ocean biogeochem
 
-[Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
+[Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochem
 
-[Physical oceanography raw data from moorings](https://doi.pangaea.de/10.1594/PANGAEA.870737) **OR** [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860)
+[Physical oceanography raw data from moorings](https://doi.pangaea.de/10.1594/PANGAEA.870737) requires a login so perhaps not this? **OR** [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
 
-[Sea-bed photographs](https://doi.pangaea.de/10.1594/PANGAEA.878014) **AND OR** [Sea-bottom video](https://doi.pangaea.de/10.1594/PANGAEA.878031)
+[Sea-bed photographs](https://doi.pangaea.de/10.1594/PANGAEA.878014) looks a little tricky to me lacking a way of identifying anything relevant from the photo without some sort of image detection **AND OR** [Sea-bottom video](https://doi.pangaea.de/10.1594/PANGAEA.878031) perhaps a similar problem to the photos this only contains raw video files which may be difficult to infer meaning out of unless of course you asked a question like do I have any video from of such a sample, perhaps I will deal with these two more later on. 
 
-[Sea ice drift](https://doi.pangaea.de/10.1594/PANGAEA.875335) or one of the other Sea ice sets types (coverage, thickness, height)
+[Sea ice drift](https://doi.pangaea.de/10.1594/PANGAEA.875335) this data is only the time + lat long of I infer drifting ice or the position of the boey placed upon first year ice (so perhaps not super interesting to add)
+
+or one of the other Sea ice sets types (coverage, thickness, height)
