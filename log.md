@@ -146,7 +146,7 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 [Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678)
 
-[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR ** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000)
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000)
 
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
