@@ -1,6 +1,7 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
 [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
+
 1 Event label 
 2 Latitude of event 
 3 Longitude of event 
@@ -25,6 +26,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 22 Accession number, genetics 
 
 [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
+
 1 DEPTH, water 
 2 DATE/TIME 
 3 Date/time end 
