@@ -87,4 +87,6 @@ Hence I could perhaps refine my question to:
 
 > Can semantic research be used to support the FRAM scientific and societal goals as well as the UN sustainable development goal 14 concerning ocean sustainability by connecting and mobilize various FRAM data to assess natural capital and answer unasked questions?
 
+[useful reference](https://eos.org/editors-vox/do-you-expect-me-to-just-give-away-my-data?utm_source=eos&utm_medium=email&utm_campaign=EosBuzz091517)
 
+also [pangaea data tools] (https://pangaea.de/tools/)
