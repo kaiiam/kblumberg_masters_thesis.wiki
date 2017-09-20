@@ -87,7 +87,7 @@ Hence I could perhaps refine my question to:
 
 > Can semantic research be used to support the FRAM scientific and societal goals as well as the UN sustainable development goal 14 concerning ocean sustainability by connecting and mobilize various FRAM data to assess natural capital and answer unasked questions?
 
-> can the space of community developed standards and community projects syn standards to be useful to a braoder to a wider community, building sustainable infrastructure
+> can the space of community developed standards and community projects syn standards to be useful to a broader to a wider community, building sustainable infrastructure
 
 [useful reference](https://eos.org/editors-vox/do-you-expect-me-to-just-give-away-my-data?utm_source=eos&utm_medium=email&utm_campaign=EosBuzz091517)
 
@@ -100,7 +100,7 @@ If I can't find these things all together in a real example I could pull togethe
 
 ### common data set titles: 
 
-Bacterial sequence information for surface sediments of HAUSGARTEN during Polarstern cruise ARKXXIV/2 **should include one even though there are only 5 of these**
+Bacterial sequence information for surface sediments of HAUSGARTEN during Polarstern **should include one even though there are only 5 of these**
 
 Biochemical investigation of multicorer sediment profile 
 
@@ -138,3 +138,18 @@ Snow thickness measurements at sea ice station
 
 Snow height on sea ice and sea ice drift from autonomous measurements 
 
+## a shorter concise list with example links (to begin with):
+
+[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416)
+
+[Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678)
+
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR ** Diversity of benthic megafaunal communities
+
+[Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
+
+[Physical oceanography raw data from moorings](https://doi.pangaea.de/10.1594/PANGAEA.870737) **OR** [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860)
+
+[Sea-bed photographs](https://doi.pangaea.de/10.1594/PANGAEA.878014) **AND OR** [Sea-bottom video](https://doi.pangaea.de/10.1594/PANGAEA.878031)
+
+[Sea ice drift](https://doi.pangaea.de/10.1594/PANGAEA.875335) or one of the other Sea ice sets types (coverage, thickness, height)
