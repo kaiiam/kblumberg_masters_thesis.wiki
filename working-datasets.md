@@ -70,6 +70,30 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
 
+1 DATE/TIME 
+2 Gear identification number 
+3 DEPTH, water 
+4 Pressure, water 
+5 Temperature, water 
+6 Salinity 
+7 Current velocity, horizontal 
+8 Current direction 
+9 Current velocity, east-west 
+10 Current velocity, north-south 
+11 Oxygen 
+
 
 
 [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
+1 DATE/TIME 
+2 LATITUDE 
+3 LONGITUDE 
+4 Snow height 
+5 Snow height 
+6 Snow height 
+7 Snow height 
+8 Snow height 
+9 Pressure, atmospheric 
+10 Temperature, air 
+11 Temperature, technical 
+
