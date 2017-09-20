@@ -77,9 +77,14 @@ Current goals are to find some AWI data sets relevant to the paces 2 framework, 
 
 [LTER Observatory HAUSGARTEN](https://www.awi.de/en/science/special-groups/deep-sea-research/observatories/lter-observatory-hausgarten.html) 21 permananent research station in the Fram Strait in the transition zone between the northern North Atlantic and the central Arctic Ocean since 1999
 
-[FRAM](https://www.awi.de/en/expedition/observatories/ocean-fram.html) the [FRontiers in Arctic marine Monitoring](https://www.awi.de/en/science/special-groups/deep-sea-research/observatories/fram-ocean-observing-system.html) which also a [fixo3 observatory](http://www.fixo3.eu/observatory/fram/) includes the HAUSGARTEN stations plus additional stations such as the mooring in the West Spitsbergen Current. [fram brochure](https://www.awi.de/fileadmin/user_upload/AWI/Expedition/Observatorien/Bild/FRAM/FRAM0170420_brochure_online_dS.pdf)
+[FRAM](https://www.awi.de/en/expedition/observatories/ocean-fram.html) the [FRontiers in Arctic marine Monitoring](https://www.awi.de/en/science/special-groups/deep-sea-research/observatories/fram-ocean-observing-system.html) which also a [fixo3 observatory](http://www.fixo3.eu/observatory/fram/) includes the HAUSGARTEN stations plus additional stations such as the mooring in the West Spitsbergen Current. More information in the [fram brochure](https://www.awi.de/fileadmin/user_upload/AWI/Expedition/Observatorien/Bild/FRAM/FRAM0170420_brochure_online_dS.pdf) and [fram interactive page](https://spark.adobe.com/page/2nlOneIL5OWgV/)
 
+Hopefully my work can expand on FRAM's efforts to:
 
+> FRAM enhances sustainable knowledge for science, society and maritime economy as it enables truly year round observations from surface to depth in the remote and harsh arctic sea.
 
+Hence I could perhaps refine my question to:
+
+> Can semantic research be used to support the FRAM scientific and societal goals by connecting and mobilize various FRAM data to assess natural capital and answer unasked questions, while simultaneously addressing UN sustainable development goal 14 concerning ocean sustainability?
 
 
