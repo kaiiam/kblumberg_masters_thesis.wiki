@@ -75,10 +75,9 @@ Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN P
 
 Current goals are to find some AWI data sets relevant to the paces 2 framework, hosted on [PANGAEA](https://pangaea.de/) which can be used as the test case for the semantic research 
 
+[LTER Observatory HAUSGARTEN](https://www.awi.de/en/science/special-groups/deep-sea-research/observatories/lter-observatory-hausgarten.html) 21 permananent research station in the Fram Strait in the transition zone between the northern North Atlantic and the central Arctic Ocean since 1999
 
-
-
-
+[FRAM](https://www.awi.de/en/expedition/observatories/ocean-fram.html) the [FRontiers in Arctic marine Monitoring](https://www.awi.de/en/science/special-groups/deep-sea-research/observatories/fram-ocean-observing-system.html) which also a [fixo3 observatory](http://www.fixo3.eu/observatory/fram/) includes the HAUSGARTEN stations plus additional stations such as the mooring in the West Spitsbergen Current. [fram brochure](https://www.awi.de/fileadmin/user_upload/AWI/Expedition/Observatorien/Bild/FRAM/FRAM0170420_brochure_online_dS.pdf)
 
 
 
