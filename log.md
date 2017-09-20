@@ -1,5 +1,5 @@
 # Table of contents 
-[19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/week_1#190917)
+[19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190917)
 [20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917)
 
 
@@ -72,7 +72,7 @@ Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN P
 
 # 20.09.17
 
-Current goals are to find some awi data sets relevant to the 
+Current goals are to find some AWI data sets relevant to the paces 2 framework, hosted on [PANGAEA](https://pangaea.de/) which can be used as the test case for the semantic research 
 
 
 
