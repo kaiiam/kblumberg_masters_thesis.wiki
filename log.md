@@ -1,6 +1,6 @@
-## Log entries:
-
+# Table of contents 
 [19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/week_1#190917)
+[20.09.17]()
 
 # 19.09.17
 
@@ -65,5 +65,5 @@ mixing 1.3 with AWI ARCTIC NET COLLABORATION ON ARCTIC MARINE OBSERVATORIES coul
 
 Sections 1.6 PLANKTON ECOLOGY AND BIOGEOCHEMISTRY IN THE CHANGING ARCTIC OCEAN PEBCAO GROUP and 1.7 SEA ICE STUDIES ECOLOGICAL CONSEQUENCES OF CLIMATE CHANGE IN THE FRAM STRAIT, A KEY REGION OF THE TRANSPOLAR DRIFT (PEBCAO GROUP) also have a variety of biogeochemical parameters. 1.6 being water column and 1.7 being sea ice, (the other potential ecosystem for the question)
 
-
+# 20.09.17
 
