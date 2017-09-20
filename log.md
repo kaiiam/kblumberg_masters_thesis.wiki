@@ -100,5 +100,41 @@ If I can't find these things all together in a real example I could pull togethe
 
 ### common data set titles: 
 
+Bacterial sequence information for surface sediments of HAUSGARTEN during Polarstern cruise ARKXXIV/2 **should include one even though there are only 5 of these**
 
+Biochemical investigation of multicorer sediment profile 
+
+Biogenic particle flux at AWI HAUSGARTEN from mooring 
+
+Diversity of benthic megafaunal communities 
+
+Dominant pelagic amphipods collected as swimmers from mooring time-series staion 
+
+High resolution movies along OFOS profile 
+
+Inorganic nutrients measured on water bottle samples at AWI HAUSGARTEN during POLARSTERN cruise 
+
+Oxygen profiles from in situ measurements below the carcasses **less common but interesting**
+
+Pteropod sedimentation at AWI HAUSGARTEN northern station
+
+Physical oceanography and current meter data 
+
+Physical oceanography raw data from moorings recovered during POLARSTERN cruise **check if different than previous**
+
+Radiosonde PS85/36045 during POLARSTERN cruise PS85 
+
+Sea-bed photographs 
+
+Sea-bottom video taken along TVMUC deployment PS101/219-1 during POLARSTERN cruise 
+
+Sea ice drift from autonomous measurements from buoy 2016P37, deployed during POLARSTERN cruise PS101
+
+Sea ice drift, surface temperature, and barometric pressure from autonomous measurements 
+
+Sea ice coverage at HAUSGARTEN station 
+
+Snow thickness measurements at sea ice station 
+
+Snow height on sea ice and sea ice drift from autonomous measurements 
 
