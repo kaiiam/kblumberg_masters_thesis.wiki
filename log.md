@@ -162,3 +162,22 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 [Sea ice coverage](Sea ice coverage at HAUSGARTEN station N3) only 2 parameters Date/Time and ice coverage
 
 [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
+
+
+
+
+
+
+## working list
+
+[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 22 parameters definitely relevant 
+
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
+
+[Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000) 10 parameters relevant for ocean biogeochemistry
+
+[Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
+
+[Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
+
+[Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
