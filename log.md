@@ -102,6 +102,8 @@ If I can't find these things all together in a real example I could pull togethe
 
 Bacterial sequence information for surface sediments of HAUSGARTEN during Polarstern **should include one even though there are only 5 of these**
 
+Benthic megafaunal composition
+
 Biochemical investigation of multicorer sediment profile 
 
 Biogenic particle flux at AWI HAUSGARTEN from mooring 
@@ -144,7 +146,7 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 [Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678)
 
-[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR ** Diversity of benthic megafaunal communities
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR ** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000)
 
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
