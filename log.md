@@ -87,6 +87,18 @@ Hence I could perhaps refine my question to:
 
 > Can semantic research be used to support the FRAM scientific and societal goals as well as the UN sustainable development goal 14 concerning ocean sustainability by connecting and mobilize various FRAM data to assess natural capital and answer unasked questions?
 
+> can the space of community developed standards and community projects syn standards to be useful to a braoder to a wider community, building sustainable infrastructure
+
 [useful reference](https://eos.org/editors-vox/do-you-expect-me-to-just-give-away-my-data?utm_source=eos&utm_medium=email&utm_campaign=EosBuzz091517)
 
-also [pangaea data tools] (https://pangaea.de/tools/)
+## to get a some datasets
+[pangaea data tools] (https://pangaea.de/tools/)
+
+in the search bar search for FRAM, check the Hausegarten and FRAM Projects -> this yields 262 results I can use the similar datasets tab to get additional datasets relevant to that of interest. I can also search by geographically using the coordinates. So I can try by starting with the molecular data from Katja Metfies Josephine Rapp, Mari­anne Jacob, then search for other types of data which coincide with it. I should try to find something like physical oceanography data, biogeochem data, molecular data and something like Benthic megafaunal composition at the Arctic deep-sea observatory HAUSGARTEN, the count data from which could be ontologized. 
+
+If I can't find these things all together in a real example I could pull together ones from different spatiotemporal locations. So from 262 FRAM and HAUSGARTEN data sets I'll look through the most common ones make a list here and see narrow down which ones could be ontologized into a knowledge graph. 
+
+### common data set titles: 
+
+
+
