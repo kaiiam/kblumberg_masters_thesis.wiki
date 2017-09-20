@@ -37,6 +37,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 10 Silicon, particulate flux 
 
 [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
+
 1 Event label 
 2 Date/Time of event 
 3 Latitude of event 
@@ -54,6 +55,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 15 Number of species 
 
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
+
 1 Event label 
 2 Optional event label 
 3 Date/Time of event 
@@ -85,6 +87,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 
 [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
+
 1 DATE/TIME 
 2 LATITUDE 
 3 LONGITUDE 
