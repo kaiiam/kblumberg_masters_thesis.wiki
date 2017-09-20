@@ -142,11 +142,13 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 ## a shorter concise list with example links (to begin with):
 
-[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 22 parameters 
+[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 22 parameters definitely relevant 
 
 [Biochemical investigation of multicorer sediment profile](https://doi.pangaea.de/10.1594/PANGAEA.744678) **less important perhaps drop this** 
 
-[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) **OR** [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000) 10 parameters relevant for ocean biogeochem
+[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
+
+[Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000) 10 parameters relevant for ocean biogeochemistry
 
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochem
 
@@ -155,5 +157,8 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 [Sea-bed photographs](https://doi.pangaea.de/10.1594/PANGAEA.878014) looks a little tricky to me lacking a way of identifying anything relevant from the photo without some sort of image detection **AND OR** [Sea-bottom video](https://doi.pangaea.de/10.1594/PANGAEA.878031) perhaps a similar problem to the photos this only contains raw video files which may be difficult to infer meaning out of unless of course you asked a question like do I have any video from of such a sample, perhaps I will deal with these two more later on. 
 
 [Sea ice drift](https://doi.pangaea.de/10.1594/PANGAEA.875335) this data is only the time + lat long of I infer drifting ice or the position of the boey placed upon first year ice (so perhaps not super interesting to add)
+[Snow thickness measurements](https://doi.pangaea.de/10.1594/PANGAEA.8355000) only lat/long and thickness
+[Sea ice drift, surface temperature, and barometric pressure from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.875318) similar to sea ice drift but with a few more parameters 
+[Sea ice coverage](Sea ice coverage at HAUSGARTEN station N3) only 2 parameters Date/Time and ice coverage
 
-or one of the other Sea ice sets types (coverage, thickness, height)
+[Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
