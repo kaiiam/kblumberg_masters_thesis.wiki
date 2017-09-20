@@ -1,36 +1,75 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
 [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
-22 parameters: Event label 
-Latitude of event 
-Longitude of event 
-Elevation of event 
-DEPTH, sediment/rock 
-Depth, top/min 
-Depth, bottom/max 
-File name 
-Sample code/label 
-Sample comment 
-Domain, biology 
-Region, genetic 
-Instrument 
-Laboratory 
-Comment 
-Method comment 
-Primers 
-Barcode, genetic 
-Run 
-Date 
-Comment 
-Accession number, genetics 
- 
+1 Event label 
+2 Latitude of event 
+3 Longitude of event 
+4 Elevation of event 
+5 DEPTH, sediment/rock 
+6 Depth, top/min 
+7 Depth, bottom/max 
+8 File name 
+9 Sample code/label 
+10 Sample comment 
+11 Domain, biology 
+12 Region, genetic 
+13 Instrument 
+14 Laboratory 
+15 Comment 
+16 Method comment 
+17 Primers 
+18 Barcode, genetic 
+19 Run 
+20 Date 
+21 Comment 
+22 Accession number, genetics 
 
 [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
+1 DEPTH, water 
+2 DATE/TIME 
+3 Date/time end 
+4 Duration, number of days 
+5 Sample code/label 
+6 Seston flux 
+7 Calcium carbonate flux 
+8 Carbon, organic, particulate flux per day 
+9 Nitrogen, organic, particulate flux per day 
+10 Silicon, particulate flux 
 
-[Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.873000) 10 parameters relevant for ocean biogeochemistry
+[Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
+1 Event label 
+2 Date/Time of event 
+3 Latitude of event 
+4 Longitude of event 
+5 Elevation of event 
+6 DEPTH, sediment/rock 
+7 File name 
+8 Shannon index of diversity 
+9 Pielou evenness index 
+10 Alpha diversity 
+11 Gamma diversity 
+12 Beta diversity 
+13 Area 
+14 Number of species 
+15 Number of species 
 
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
+1 Event label 
+2 Optional event label 
+3 Date/Time of event 
+4 Latitude of event 
+5 Longitude of event 
+6 Elevation of event 
+7 DEPTH, water 
+8 Nitrate 
+9 Nitrite 
+10 Silicate 
+11 Phosphate 
+12 Ammonium 
+
 
 [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
+
+
 
 [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
