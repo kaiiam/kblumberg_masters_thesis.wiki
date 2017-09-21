@@ -196,3 +196,8 @@ I think this thesis can help with the UN SDGIO 14 target goal:
 
 > Increase scientific knowledge, develop research capacity and transfer marine technology, taking into account the Intergovernmental Oceanographic Commission Criteria and Guidelines on the Transfer of Marine Technology, in order to improve ocean health and to enhance the contribution of marine biodiversity to the development of developing countries, in particular small island developing States and least developed countries
 
+following the [eskp litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) link for database itself [here](http://litterbase.awi.de/) perhaps it would be interesting to ontologize the various types of marine litter see their phot with caption Global composition of marine litter (Photo: Litterbase-AWI). It could be cool to assign some PATO qualities to the different types of pollutants i.e. resin pellets are denser than water so they sink to the seafloor vs styrofoam is less dense thus dominate microplastics at sea surface. 
+
+[litterbase paper here](http://www.sciencedirect.com/science/article/pii/B9780128122716001046)
+
+This plus nutrient pollution are perhaps ways I can integrate SDG target 14 goals, which I could possibly integrate with the Inorganic nutrient data as it deals with Nitrogen and phosphate species where are cycles dangerously out of balance, according to the [Planetary Boundaries: Exploring the Safe Operating Space for Humanity paper](https://www.ecologyandsociety.org/vol14/iss2/art32/)
