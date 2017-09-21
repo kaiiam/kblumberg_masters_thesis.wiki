@@ -2,7 +2,7 @@
 **week 1:**
 [19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190917), 
 [20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917), 
-
+[21.09.17]()
 
 
 
@@ -181,3 +181,9 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
 
 [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
+
+
+
+# 21.09.17
+
+
