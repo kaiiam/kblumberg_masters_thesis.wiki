@@ -189,3 +189,7 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 Made a new page for the [working datasets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
 
 Playing with the 6 datasets and their parameters to begin to see the possibilities for a semantic model. I will start with my knowledge from my database classes to create data base tables and see what can link up that way. 
+
+I wrote up a quick white board schematic showing ontology semantic connections to try and link up data between different datasets. I'm on the right track with this, so I should try to integrate the SDGIOs and microplastics. Create a digital version of such a diagram (in vue) which could serve as a supplement for the thesis, which I can use to present to some experts such as the AWI physicists and marine litter researchers to get them to validate the semantic model. All this is to create the semantic infrastructure to allow a user to perform a sparql query in the form of select ?x in which they don't need to know the semantic linkages but the model does and can help to link together the information contained within various AWI databases. 
+
+
