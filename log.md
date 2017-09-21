@@ -186,4 +186,6 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 # 21.09.17
 
+Made a new page for the [working datasets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
+
 Playing with the 6 datasets and their parameters to begin to see the possibilities for a semantic model. I will start with my knowledge from my database classes to create data base tables and see what can link up that way. 
