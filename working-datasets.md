@@ -71,6 +71,24 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 11 Phosphate 
 12 Ammonium 
 
+[Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
+
+1 Event label 
+2 Latitude of event 
+3 Longitude of event 
+4 DATE/TIME 
+5 Method comment 
+6 Sediment type 
+7 Method comment 
+8 Area 
+9 Marine litter, plastic 
+10 Marine litter, plastic 
+11 Marine litter, fabric 
+12 Marine litter, metal 
+13 Marine litter, glass 
+14 Marine litter, biotic 
+15 Marine litter, total 
+
 
 [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
 
