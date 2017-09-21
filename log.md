@@ -2,7 +2,7 @@
 **week 1:**
 [19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190917), 
 [20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917), 
-[21.09.17]()
+[21.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210917)
 
 
 
@@ -186,4 +186,4 @@ Snow height on sea ice and sea ice drift from autonomous measurements
 
 # 21.09.17
 
-
+Playing with the 6 datasets and their parameters to begin to see the possibilities for a semantic model. I will start with my knowledge from my database classes to create data base tables and see what can link up that way. 
