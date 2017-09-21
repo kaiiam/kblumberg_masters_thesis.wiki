@@ -192,4 +192,7 @@ Playing with the 6 datasets and their parameters to begin to see the possibiliti
 
 I wrote up a quick white board schematic showing ontology semantic connections to try and link up data between different datasets. I'm on the right track with this, so I should try to integrate the SDGIOs and microplastics. Create a digital version of such a diagram (in vue) which could serve as a supplement for the thesis, which I can use to present to some experts such as the AWI physicists and marine litter researchers to get them to validate the semantic model. All this is to create the semantic infrastructure to allow a user to perform a sparql query in the form of select ?x in which they don't need to know the semantic linkages but the model does and can help to link together the information contained within various AWI databases. 
 
+I think this thesis can help with the UN SDGIO 14 target goal: 
+
+> Increase scientific knowledge, develop research capacity and transfer marine technology, taking into account the Intergovernmental Oceanographic Commission Criteria and Guidelines on the Transfer of Marine Technology, in order to improve ocean health and to enhance the contribution of marine biodiversity to the development of developing countries, in particular small island developing States and least developed countries
 
