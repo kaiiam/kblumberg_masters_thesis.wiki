@@ -3,7 +3,7 @@
 [19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190917), 
 [20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917), 
 [21.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210917)
-
+[22.09.17]()
 
 
 # 19.09.17
@@ -201,3 +201,5 @@ following the [eskp litter database page](http://www.eskp.de/en/launch-of-new-li
 [litterbase paper here](http://www.sciencedirect.com/science/article/pii/B9780128122716001046)
 
 This plus nutrient pollution are perhaps ways I can integrate SDG target 14 goals, which I could possibly integrate with the Inorganic nutrient data as it deals with Nitrogen and phosphate species where are cycles dangerously out of balance, according to the [Planetary Boundaries: Exploring the Safe Operating Space for Humanity paper](https://www.ecologyandsociety.org/vol14/iss2/art32/)
+
+# 22.09.17
