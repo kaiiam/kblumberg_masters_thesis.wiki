@@ -206,4 +206,21 @@ This plus nutrient pollution are perhaps ways I can integrate SDG target 14 goal
 
 Created a [page for potential references](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Potential-refferences)
 
+[DOOS report](http://deepoceanobserving.org/reports/consultative-report/) deep ocean observing strategy which
+
+> Provides the science and societal justification for physical, biogeochemical, and biological observations of the deep-sea.
+
+in their [terms of reference section](http://deepoceanobserving.org/about/doos-terms-of-reference/) there are a couple of their goals which we could help with 
+
+> 3 Coordinate observations to: Utilize existing platforms for new sensors or integration of physical, biogeochemical and biological sensors in order to improve observing efficiency. Document the state of deep-ocean observin. Identify standards and best practices for observing the deep sea.
+
+My masters will be attempting to address the former, MESO potentially the latter. 
+
+> 6 Foster availability, discoverability, and usability of deep ocean data. Promote fit –for-purpose data
+
+Which (beside availability) I'm trying to work on.
+
+Dr. Felix Janssen from AWI is a DOOP member, so I guess that means we could potentially give some input?
+
+DOOS is withing the framework developed by GOOS, which I should probably also check out [Global Ocean Observing System (GOOS)](https://www.ncdc.noaa.gov/gosic/global-ocean-observing-system-goos)
 
