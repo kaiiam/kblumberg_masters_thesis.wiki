@@ -15,4 +15,5 @@ for depth import pato depth make water depth: a water body which bears quality d
 ideas from [DOOS](http://deepoceanobserving.org/deep-ocean-society/) talking about the oceans absorbing the heat accumulated in the climate, terms like:
 
 thermal expansion (in water)
+
 Carbon sequestration 
