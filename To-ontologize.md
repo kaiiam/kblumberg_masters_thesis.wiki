@@ -17,3 +17,5 @@ ideas from [DOOS](http://deepoceanobserving.org/deep-ocean-society/) talking abo
 thermal expansion (in water)
 
 Carbon sequestration 
+
+### [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
