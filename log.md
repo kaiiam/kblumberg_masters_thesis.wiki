@@ -1,8 +1,10 @@
 # Table of contents 
 **week 1:**
 [19.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190917), 
-[20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917), 
+[20.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#200917),
+ 
 [21.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210917)
+
 [22.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220917)
 
 
