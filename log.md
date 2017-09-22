@@ -224,3 +224,22 @@ Dr. Felix Janssen from AWI is a DOOP member, so I guess that means we could pote
 
 DOOS is withing the framework developed by GOOS, which I should probably also check out [Global Ocean Observing System (GOOS)](https://www.ncdc.noaa.gov/gosic/global-ocean-observing-system-goos)
 
+from the [DOOS questions](http://deepoceanobserving.org/observations/key-science-questions/) page
+
+> How does deep pelagic ecology respond to natural variation and multiple climate change stressors, including warming, deoxygenation, acidification, changes in biological production, as well as industrial activities?
+
+Maybe we could try to answer part of this by interlinking the AWI data? At least the industrial activities part via the marine plastics story.
+
+> What drives variations in seafloor fluxes of heat, nutrients, tracers, oxygen and carbon? How are these quantities connected to greater ocean dynamics? This includes the longer-term links between seafloor fluxes and greater oceanic physical and biogeochemical properties.
+
+> How might natural and anthropogenic change influence the functional importance of animals and microbes in the deep sea and at the seafloor? What environmental variations do they experience in space and time? This includes consideration of benthic storms and currents, turbidity, T, pH, O2, and POC flux. This will inform spatial planning and impact assessment for seabed mining, bottom trawling and oil and gas extraction.
+
+Maybe during this work I think think about answering subsets of such questions. 
+
+I should also check out the [Framework for Ocean Observing final document](http://www.oceanobs09.net/foo/)
+
+They keep mentioning EOV which stands for [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114). This page could potentially serve as a rich source of terms to harvest. 
+
+Related is the world meteorological organization (WMO) with a similar [Global Climate Observing System](https://public.wmo.int/en/programmes/global-climate-observing-system) initiative.
+
+
