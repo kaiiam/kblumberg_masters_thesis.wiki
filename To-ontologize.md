@@ -18,4 +18,6 @@ thermal expansion (in water)
 
 Carbon sequestration 
 
-### [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
+### Essential Ocean Variables
+[Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
+terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. 
