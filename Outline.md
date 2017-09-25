@@ -36,7 +36,7 @@ Ontology, a human and machine readable semantic representation of domain knowled
 
 In order to leverage growing data and knowledge representation semantic infrastructure we test if a semantic knowledge web represented by an ontologies can be used in combination with AWI data to address competency questions such as:
 
-> What metabolic functions can be assigned with environment X?
+> What metabolic functions can be assigned with an environment such as a polar ice sheet?
 
 > What data do we have that can access the the natural capital of sea ice? 
 
