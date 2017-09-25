@@ -6,15 +6,23 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 ## Rapid effects of climate change on Polar systems
 
-## Ontologies and the OBO Foundary
-Ontology, a human and machine readable semantic representation of domain knowledge ...
-
-## Ocean observatories and marine monitoring programs
+## Polar ocean observatories and marine monitoring programs
 
 ## UN sustainability development goals in response to climate change 
 The effects of climate change are hardest felt by indigenous people and the global precariat subsiding via land and ocean subsistence farming and fishing. 
 
-## Linking earth science data initiatives such ESIP Open knowlwedge network to the UN SDGIO's
+## Linking earth science data initiatives such ESIP Open knowledge network to the UN SDGIO's
+
+There exist a variety of earth and life science initiatives attempting to capture and represent the knoledge associated with environmental data. ... 
+
+The knowledge required to interface the concepts needed for the Sustainable development goals are represented in a machine operable form via the SDGIO sustainable development goals interface ontology.
+
+## Ontologies and the OBO Foundry
+Ontology, a human and machine readable semantic representation of domain knowledge ...
+
+### SDGIO is an OBO compliant ontology
+
+### ENVO for representing environmental semantics. 
 
 ## competency questions: 
 
