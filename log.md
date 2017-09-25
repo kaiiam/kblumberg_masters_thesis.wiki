@@ -5,7 +5,7 @@
 [21.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210917),
 [22.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220917)
 
-**week 1:**
+**week 2:**
 [25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917)
 
 # 19.09.17
