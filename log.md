@@ -5,6 +5,8 @@
 [21.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210917),
 [22.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220917),
 
+**week 1:**
+[25.09.17]()
 
 # 19.09.17
 
@@ -243,3 +245,4 @@ They keep mentioning EOV which stands for [Essential Ocean Variables](http://www
 Related is the world meteorological organization (WMO) with a similar [Global Climate Observing System](https://public.wmo.int/en/programmes/global-climate-observing-system) initiative.
 
 
+# 25.09.17
