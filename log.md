@@ -261,3 +261,4 @@ Also from ruth [workshop for an Open Knowledge Network](http://ichs.ucsf.edu/ope
 
 specifically I like the quote from the white paper:
 > The current situation with knowledge networks is reminiscent of the mid-1980’s in computer networking—at that time many proprietary, disconnected islands of networking technology were in existence (e.g., AOL, Prodigy, CompuServe, IBM, DEC, etc). The subsequent advent of the Internet and the Web, with their open protocols, generated an explosion in innovation across all aspects of networking. This enabled “permission-less innovation, ” with anyone able to create and publish a website and  thus become a part of the web. 
+
