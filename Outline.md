@@ -6,11 +6,14 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 ## Rapid effects of climate change on Polar systems
 
-## UN sustainability development goals effects of climate change hardest felt by indigenous people and land subsistence global precariat. 
+## UN sustainability development goals effects of climate change 
+hardest felt by indigenous people and land subsistence global precariat. 
+
+## Linking earth science data initiatives such ESIP Open knowlwedge network to the UN SDGIO's
 
 ## competency questions: 
 
-such as:
+In order to leverage growing data and knowledge representation semantic infrastructure we test if a semantic knowledge web represented by an ontologies can be used in combination with AWI data to address competency questions such as:
 
 > What metabolic functions can be assigned with environment X?
 
