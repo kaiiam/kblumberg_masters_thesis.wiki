@@ -16,7 +16,7 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 > What can be bioprospected for in the deep sea?
 
-> What ecosystem services may be affected by marine litter? 
+> What Polar ecosystem services may be affected by marine litter? 
 
 ## Ontologies and the OBO Foundary
 
