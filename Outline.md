@@ -21,7 +21,7 @@ The UN framework for SDG's have setup targets for improvements to many global is
 
 ## Linking earth science data initiatives such ESIP Open knowledge network to the UN SDGIO's
 
-There exist a variety of earth and life science initiatives attempting to capture and represent the knoledge associated with environmental data. ... 
+There exist a variety of earth and life science initiatives attempting to capture and represent the knowledge associated with environmental data. ... 
 
 The knowledge required to interface the concepts needed for the Sustainable development goals are represented in a machine operable form via the SDGIO sustainable development goals interface ontology.
 
