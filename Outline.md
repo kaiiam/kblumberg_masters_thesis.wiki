@@ -4,7 +4,13 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 # Introduction
 
-## competency questions: such as:
+## Rapid effects of climate change on Polar systems
+
+## UN sustainability development goals effects of climate change hardest felt by indigenous people and land subsistence global precariat. 
+
+## competency questions: 
+
+such as:
 
 > What metabolic functions can be assigned with environment X?
 
