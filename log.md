@@ -264,4 +264,9 @@ specifically I like the quote from the white paper:
 
 They also state the need for 
 > maintaining provenance (the history of where a concept or relationship came from)
+
 Perhaps this sort of information is best suited by the use of a blockchain technology.  
+
+Also from ruth, she invited us to participate in the [Arctic data committee working group](https://arcticdc.org/activities/core-projects/vocabularies-and-semantics-wg) (ADC-IARPC Vocabularies and Semantics WG)
+
+Perhaps I should import the info from Ruth's [sea ice ontology](https://github.com/rduerr/ssiii/tree/master/ontology) into ENVO? I'll ask Pier about this. 
