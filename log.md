@@ -246,3 +246,13 @@ Related is the world meteorological organization (WMO) with a similar [Global Cl
 
 
 # 25.09.17
+
+notes from Friday's meeting with Ruth Duerr
+
+[esip telecon calander](http://esipfed.org/get-involved/telecon-calendar)
+
+[esip-semanticweb portal](http://lists.esipfed.org/mailman/listinfo/esip-semanticweb) which I signed up to.
+
+[Earth Science Information Partners (ESIP)](http://esipfed.org/) a NASA consultants collaborative project now focused on managing environmental science data. The [esip strategic vision](http://wiki.esipfed.org/index.php/Strategic_Vision) and [2015-2020 Strategic Plan](http://wiki.esipfed.org/index.php/2015-2020_Strategic_Plan) which is neat and I think my masters work could serve as an example of using an OBO ontology and semantics to link together earth science data. They like the idea of a graph so my coming semantic connection graph to connect awi datasets could be cool for them. I also need to look deeper into web semantics 
+
+esip collaborates with the [SWEET ontology](https://github.com/ESIPFed/sweet)
