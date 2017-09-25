@@ -6,10 +6,18 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 ## Rapid effects of climate change on Polar systems
 
+Anthropogenic green house gas emissions are leading to increased climate change and weather extremes.
+
+At the forefront of climate change affected environments are polar habitats. 
+
 ## Polar ocean observatories and marine monitoring programs
 
+Polar marine monitoring initiatives such as FRAM ... are working to gauge the effects of climate change on such rapidly changing environments. 
+
 ## UN sustainability development goals in response to climate change 
-The effects of climate change are hardest felt by indigenous people and the global precariat subsiding via land and ocean subsistence farming and fishing. 
+The effects of increased climate change and extreme weather events are hardest felt by indigenous people and the global precariat subsiding via land and ocean subsistence farming and fishing. 
+
+The UN framework for SDG's have setup targets for improvements to many global issues such as UN SDG 14 for ocean health. 
 
 ## Linking earth science data initiatives such ESIP Open knowledge network to the UN SDGIO's
 
