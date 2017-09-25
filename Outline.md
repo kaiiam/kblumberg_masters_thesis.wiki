@@ -11,8 +11,8 @@ Ontology, a human and machine readable semantic representation of domain knowled
 
 ## Ocean observatories and marine monitoring programs
 
-## UN sustainability development goals effects of climate change 
-hardest felt by indigenous people and the global precariat subsiding via land and ocean subsitance farming and fishing. 
+## UN sustainability development goals in response to climate change 
+The effects of climate change are hardest felt by indigenous people and the global precariat subsiding via land and ocean subsistence farming and fishing. 
 
 ## Linking earth science data initiatives such ESIP Open knowlwedge network to the UN SDGIO's
 
