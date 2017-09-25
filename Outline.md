@@ -6,8 +6,13 @@ Interconnecting Arctic observatory data through machine-actionable knowledge rep
 
 ## Rapid effects of climate change on Polar systems
 
+## Ontologies and the OBO Foundary
+Ontology, a human and machine readable semantic representation of domain knowledge ...
+
+## Ocean observatories and marine monitoring programs
+
 ## UN sustainability development goals effects of climate change 
-hardest felt by indigenous people and land subsistence global precariat. 
+hardest felt by indigenous people and the global precariat subsiding via land and ocean subsitance farming and fishing. 
 
 ## Linking earth science data initiatives such ESIP Open knowlwedge network to the UN SDGIO's
 
@@ -26,13 +31,6 @@ In order to leverage growing data and knowledge representation semantic infrastr
 > What can be bioprospected for in the deep sea?
 
 > What Polar ecosystem services may be affected by marine litter? 
-
-## Ontologies and the OBO Foundary
-
-In order to address such competency questions we make use of an ontology, a human and machine readable semantic representation of domain knowledge ...
-
-
-## Ocean observatories and marine monitoring programs
 
 ## experiments to test knowledge model against competency questions. 
 
