@@ -270,3 +270,9 @@ Perhaps this sort of information is best suited by the use of a blockchain techn
 Also from ruth, she invited us to participate in the [Arctic data committee working group](https://arcticdc.org/activities/core-projects/vocabularies-and-semantics-wg) (ADC-IARPC Vocabularies and Semantics WG)
 
 Perhaps I should import the info from Ruth's [sea ice ontology](https://github.com/rduerr/ssiii/tree/master/ontology) into ENVO? I'll ask Pier about this. 
+
+Created working [outline page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Outline) and with Pier's help came up with thesis title:
+
+> Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose? 
+
+which can lead to competency questions then to experiments to test against such questions, which will help guide the development of this project. 
