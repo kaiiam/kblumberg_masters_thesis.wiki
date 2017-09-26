@@ -286,4 +286,6 @@ Data Mart: smaller repository of atributes of interest extracted from raw data. 
 
 Data warehouse is an integrated central repository for data of different sources. Such data is arranged into hierarchal groups dimensions. 
 
-What makes for typical seawater typical and what should we call this (having it be a subclass of seawater) 
+I began making the awi_dataset connections graph
+
+What makes for typical seawater typical and what should we call this? (having it be a subclass of seawater) 
