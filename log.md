@@ -6,7 +6,8 @@
 [22.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220917)
 
 **week 2:**
-[25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917)
+[25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917),
+[26.09.17]()
 
 # 19.09.17
 
@@ -276,3 +277,5 @@ Created working [outline page](https://github.com/kaiiam/kblumberg_masters_thesi
 > Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose? 
 
 which can lead to competency questions then to experiments to test against such questions, which will help guide the development of this project. 
+
+# 26.09.17
