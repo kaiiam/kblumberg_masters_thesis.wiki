@@ -7,7 +7,7 @@
 
 **week 2:**
 [25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917),
-[26.09.17]()
+[26.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#260917)
 
 # 19.09.17
 
@@ -279,3 +279,11 @@ Created working [outline page](https://github.com/kaiiam/kblumberg_masters_thesi
 which can lead to competency questions then to experiments to test against such questions, which will help guide the development of this project. 
 
 # 26.09.17
+
+data lake a system or repository which stores data in it's natural format being all stored together. All the data for an enterprise including structured data (formated for relational databases) semi structured like csv files and unstructured pdf emails etc. You call it a data swamp if the lake deteriorates to being useless to users. 
+
+Data Mart: smaller repository of atributes of interest extracted from raw data. Subset of a data warehouse like for a single department of an enterprise. 
+
+Data warehouse is an integrated central repository for data of different sources. Such data is arranged into hierarchal groups dimensions. 
+
+What makes for typical seawater typical and what should we call this (having it be a subclass of seawater) 
