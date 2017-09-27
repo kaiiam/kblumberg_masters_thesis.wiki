@@ -21,3 +21,18 @@ Carbon sequestration
 ### Essential Ocean Variables
 [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
 terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. links to GOOS version of physical ones [here](http://deepoceanobserving.org/observations/physics-climate/) Also expressed on the [International Ocean Carbon Coordination Project](http://www.ioccp.org/index.php) page
+
+
+# AWI datasets connection working
+
+proposed PATO classes:
+
+northward direction
+
+southward direction
+
+eastward direction 
+
+westward direction
+
+All subclasses of PATO:direction  
