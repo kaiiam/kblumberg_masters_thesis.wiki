@@ -298,5 +298,5 @@ My vue has an annoying bug where it won't open an old vue file unless there are 
 
 awi_dataset connections graph figure added in commit #860e9b2bc556b88de5c76115591e634022329c3d accessible from [here](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/awi_dataset_connections.vue)
 
-Working on the awi_dataset connections graph.
+Working on the awi_dataset connections graph [notes here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets).
 
