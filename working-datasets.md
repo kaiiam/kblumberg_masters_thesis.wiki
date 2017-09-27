@@ -59,16 +59,27 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
 
 1 Event label 
+
 2 Optional event label 
+
 3 Date/Time of event 
+
 4 Latitude of event 
+
 5 Longitude of event 
+
 6 Elevation of event 
+
 7 DEPTH, water 
+
 8 Nitrate 
+
 9 Nitrite 
-10 Silicate 
-11 Phosphate 
+
+10 Silicate //the chemical formula is Si(OH)4 which links to the chebi [silicic acid](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=26675)
+
+11 Phosphate //the proper link for CHEBI phosphate seems to be [phosphate(3−) ](http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18367) with ID = CHEBI:18367 for the phosphate 3- anion PO4 3-
+
 12 Ammonium 
 
 [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
