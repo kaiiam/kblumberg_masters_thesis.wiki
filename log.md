@@ -297,3 +297,6 @@ What makes for typical seawater typical and what should we call this? (having it
 My vue has an annoying bug where it won't open an old vue file unless there are multiple maps open as tabs. In order to re open one I just need to press file new, then for whatever reason the old one will open. 
 
 awi_dataset connections graph figure added in commit #860e9b2bc556b88de5c76115591e634022329c3d accessible from [here](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/awi_dataset_connections.vue)
+
+Working on the awi_dataset connections graph.
+
