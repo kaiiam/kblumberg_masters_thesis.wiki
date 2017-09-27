@@ -1,5 +1,18 @@
 material ideas and information to be harvested into ENVO or another one of the ontologies we are working on. 
 
+# Table of contents:
+
+## Idea sources
+
+## Terms to ontologize
+
+[pato]()
+
+[ENVO]()
+
+
+## Idea sources
+
 ### Marine Litter
 
 from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
@@ -22,8 +35,9 @@ Carbon sequestration
 [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
 terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. links to GOOS version of physical ones [here](http://deepoceanobserving.org/observations/physics-climate/) Also expressed on the [International Ocean Carbon Coordination Project](http://www.ioccp.org/index.php) page
 
+# Terms to ontologize
 
-# AWI datasets connection working
+sourced from my work connecting the AWI datasets
 
 ## proposed PATO classes:
 
