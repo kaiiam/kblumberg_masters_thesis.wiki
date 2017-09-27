@@ -2,7 +2,7 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 # Table of contents:
 
-## [Idea sources]()
+## [Idea sources](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#idea-sources-1)
 
 ## [Terms to ontologize](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#terms-to-ontologize-1)
 
