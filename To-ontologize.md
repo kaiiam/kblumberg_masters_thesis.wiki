@@ -50,7 +50,6 @@ A marine current flow is a continuous, directed movement of marine water generat
 ```
 
 axioms: 
-
 ``
 is a water flow process
 ``
@@ -58,7 +57,6 @@ is a water flow process
 3) make a new continuant:
 
 marine current: 
-
 
 def:
 ```
