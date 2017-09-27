@@ -7,7 +7,9 @@
 
 **week 2:**
 [25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917),
-[26.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#260917)
+[26.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#260917),
+[27.09.17]()
+
 
 # 19.09.17
 
@@ -289,3 +291,9 @@ Data warehouse is an integrated central repository for data of different sources
 I began making the awi_dataset connections graph
 
 What makes for typical seawater typical and what should we call this? (having it be a subclass of seawater) 
+
+# 27.09.17
+
+My vue has an annoying bug where it won't open an old vue file unless there are multiple maps open as tabs. In order to re open one I just need to press file new, then for whatever reason the old one will open. 
+
+awi_dataset connections graph figure commited [here](860e9b2bc556b88de5c76115591e634022329c3d)
