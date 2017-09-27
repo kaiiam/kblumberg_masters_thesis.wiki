@@ -72,15 +72,17 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 7 DEPTH, water 
 
-8 Nitrate 
+8 Nitrate //nitrate [CHEBI:17632](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17632)
 
-9 Nitrite 
+9 Nitrite //nitrite [CHEBI:16301](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16301)
 
 10 Silicate //the chemical formula is Si(OH)4 which links to the chebi [silicic acid](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=26675)
 
 11 Phosphate //the proper link for CHEBI phosphate seems to be [phosphate(3−) ](http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18367) with ID = CHEBI:18367 for the phosphate 3- anion PO4 3-
 
-12 Ammonium 
+12 Ammonium //CHEBI:28938 [ammonium](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28938)
+
+
 
 [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
 
