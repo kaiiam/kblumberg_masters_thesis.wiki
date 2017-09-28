@@ -15,7 +15,7 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 2) phytoplankton community
 
-
+3) zooplankton community
 
 # proposed PATO classes:
 
@@ -36,10 +36,13 @@ axiom
 is a osmolarity ?
 ``
 
+6) **planktonic**
+
+
 
 # proposed ENVO classes:
 
-1) something along the lines of ENVO: typical or measurable sea water. A potential new ENVO class to be created representing the fact that the average or typical seawater has a variety of constituent parts to it nutrients, temperature salinity etc. 
+1) something along the lines of ENVO: **typical or measurable sea water**. A potential new ENVO class to be created representing the fact that the average or typical seawater has a variety of constituent parts to it nutrients, temperature salinity etc. 
 
 2) change [marine current](http://purl.obolibrary.org/obo/ENVO_01000067) to a process: **marine current flow** def:
 ``` 
@@ -61,14 +64,36 @@ axioms:
 overlaps a marine current flow process 
 ``
 
-
-4) phytoplankton bloom
+4) **plankton bloom**
 ```
-A hydrographic feature which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
+A hydrographic feature which arises from a rapid increase or accumulation in the population of plankton followed by a population crash. 
+```
+axioms:
+``is a hydrographic feature``
+``has quality planktonic``
+``has part PCO:plankton`` 
+
+
+5) **phytoplankton bloom**
+```
+A plankton bloom which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
 ```
 
 axioms:
-``has quality planktonic`` also we can probably move algal bloom to be a subclass of phytoplankton bloom
-``participates in some ECOCORE:photoautotrophy``
-``has part PCO:phytoplankton`` 
 
+``is a plankton bloom``
+``participates in some ECOCORE:photoautotrophy``
+``has part PCO:phytoplankton community`` 
+
+NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplankton bloom**
+
+6) **zooplankton bloom**
+```
+A plankton bloom which arises from a rapid increase or accumulation in the population of zooplankton, followed by a population crash. 
+```
+
+axioms:
+
+``is a plankton bloom``
+``has part PCO:zooplankton community``
+``participates in some ECOCORE:heterotrophy``
