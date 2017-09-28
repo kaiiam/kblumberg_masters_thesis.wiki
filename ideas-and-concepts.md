@@ -1,14 +1,14 @@
 Table of contents:
 
-[Marine Litter]()
+[Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#marine-litter)
 
-[spaciotemporal locators]()
+[spaciotemporal locators](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#spaciotemporal-locators)
 
-[Global warming associated information]()
+[Global warming associated information](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#global-warming-associated-information)
 
-[Essential Ocean Variables]()
+[Essential Ocean Variables](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#essential-ocean-variables)
 
-[plankton blooms]()
+[plankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#plankton-blooms)
 
 
 # Idea sources
