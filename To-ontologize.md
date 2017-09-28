@@ -91,9 +91,38 @@ NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplan
 ```
 A plankton bloom which arises from a rapid increase or accumulation in the population of zooplankton, followed by a population crash. 
 ```
-
 axioms:
-
 ``is a plankton bloom``
 ``has part PCO:zooplankton community``
 ``participates in some ECOCORE:heterotrophy``
+
+7) **plankton bloom process**
+```
+A process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+axioms:
+``is a environmental system process``
+``has participant phytoplankton bloom``
+
+
+8) **plankton bloom initiation**
+```
+A process during which the growth and reproduction rate of a plankton population exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
+```
+
+axioms
+``causally upstream of or within a plankton bloom process``
+
+
+9) **plankton bloom collapse**
+```
+A process during which the rapid growth of a plankton population that result in an plankton bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+```
+
+``ends a plankton bloom process``
+
+
+10 **plankton bloom saturation process**
+
+a definition expressing how the population has reached a density to degree that they can't grow any more, where the process of growth and remineralization stagnant etc. 
+
