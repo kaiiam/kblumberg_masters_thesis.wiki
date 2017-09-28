@@ -63,11 +63,12 @@ overlaps a marine current flow process
 
 
 4) phytoplankton bloom
-
+```
 A hydrographic feature which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
+```
 
 axioms:
-``has quality planktonic``  also we can probably move algal bloom to be a subclass of phytoplankton bloom
-
+``has quality planktonic`` also we can probably move algal bloom to be a subclass of phytoplankton bloom
 ``participates in some ECOCORE:photoautotrophy``
-``has part phytoplankton`` 
+``has part PCO:phytoplankton`` 
+
