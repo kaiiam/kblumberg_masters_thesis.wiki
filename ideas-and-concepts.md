@@ -44,3 +44,5 @@ Add sea ice controlled bloom as a subclass of algal bloom
 [Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
 
 make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
+
+The Janout et al 2016 paper is on sea ice retreat so hopefully ideas and terms from this can be connected to sea ice, and phytoplankton. 
