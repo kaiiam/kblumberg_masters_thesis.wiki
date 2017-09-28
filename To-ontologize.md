@@ -14,6 +14,8 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 ## [Terms to ontologize](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#terms-to-ontologize-1)
 
+[PCO]()
+
 [PATO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-pato-classes)
 
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-envo-classes)
@@ -45,7 +47,13 @@ terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wantin
 
 # Terms to ontologize
 
-sourced from my work connecting the AWI datasets
+## proposed PCO classes:
+
+1) plankton community
+
+2) phytoplankton community
+
+
 
 ## proposed PATO classes:
 
@@ -90,3 +98,14 @@ axioms:
 ``
 overlaps a marine current flow process 
 ``
+
+
+4) phytoplankton bloom
+
+A hydrographic feature which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
+
+axioms:
+``has quality planktonic``  also we can probably move algal bloom to be a subclass of phytoplankton bloom
+
+``participates in some ECOCORE:photoautotrophy``
+``has part phytoplankton`` 
