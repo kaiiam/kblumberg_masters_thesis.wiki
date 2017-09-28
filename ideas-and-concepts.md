@@ -41,6 +41,6 @@ terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wantin
 ### plankton blooms
 
 Add sea ice controlled bloom as a subclass of algal bloom 
-Janout et al 2016 paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
+[Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
 
 make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
