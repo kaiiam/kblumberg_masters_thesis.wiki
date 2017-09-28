@@ -83,6 +83,7 @@ axioms:
 ``is a plankton bloom``
 ``participates in some ECOCORE:photoautotrophy``
 ``has part PCO:phytoplankton community`` 
+``has part ENVO:chlorophyll a``
 
 NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplankton bloom**
 
