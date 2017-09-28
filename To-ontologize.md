@@ -2,18 +2,6 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 # Table of contents:
 
-## [Idea sources](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#idea-sources-1)
-
-[Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#marine-litter)
-
-[spaciotemporal locators](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#spaciotemporal-locators)
-
-[Global warming associated information](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#global-warming-associated-information)
-
-[Essential Ocean Variables](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#essential-ocean-variables)
-
-## [Terms to ontologize](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#terms-to-ontologize-1)
-
 [PCO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-pco-classes)
 
 [PATO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-pato-classes)
@@ -21,9 +9,7 @@ material ideas and information to be harvested into ENVO or another one of the o
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-envo-classes)
 
 
-# Terms to ontologize
-
-## proposed PCO classes:
+# proposed PCO classes:
 
 1) plankton community
 
@@ -31,7 +17,7 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 
 
-## proposed PATO classes:
+# proposed PATO classes:
 
 1) **northward direction**
 
@@ -51,7 +37,7 @@ is a osmolarity ?
 ``
 
 
-## proposed ENVO classes:
+# proposed ENVO classes:
 
 1) something along the lines of ENVO: typical or measurable sea water. A potential new ENVO class to be created representing the fact that the average or typical seawater has a variety of constituent parts to it nutrients, temperature salinity etc. 
 
