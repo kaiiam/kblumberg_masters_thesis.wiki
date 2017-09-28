@@ -60,9 +60,8 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 ```
 
 axioms: 
-``
-overlaps a marine current flow process 
-``
+``overlaps a marine current flow process``
+``is a hydroform``
 
 4) **plankton bloom**
 ```
