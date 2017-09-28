@@ -46,3 +46,5 @@ Add sea ice controlled bloom as a subclass of algal bloom
 make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
 
 The Janout et al 2016 paper is on sea ice retreat so hopefully ideas and terms from this can be connected to sea ice, and phytoplankton. 
+
+from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-relationship-between-phytoplankton-biovolume) Chlorophyll a is common to all photosynthetic organisms. Furthermore, it is the most abundant photosynthetic pigment and it is relatively easy and rapid to quantify.
