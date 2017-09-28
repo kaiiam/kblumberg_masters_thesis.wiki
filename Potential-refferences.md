@@ -6,6 +6,6 @@
 
 [Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) From Pier about Ocean policy. 
 
-[Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) Ideas presented by Christina at the 28.09.17 lab meeting, concerning sea ice retreat and algal arctic bloom processes. 
+[Sea-ice retreat controls timing of summer plankton blooms in the Eastern Arctic Ocean](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) Ideas presented by Christina at the 28.09.17 lab meeting, concerning sea ice retreat and algal arctic bloom processes. 
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with the Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
