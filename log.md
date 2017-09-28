@@ -9,7 +9,7 @@
 [25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917),
 [26.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#260917),
 [27.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#270917)
-
+[28.09.17]()
 
 # 19.09.17
 
@@ -327,3 +327,11 @@ Marine current
 by it's definition it could have qualities like direction and fluid flow rate. 
 
 Ask the librarian to order me some books on OWL SPARQL, and semantic web
+
+# 28.09.17
+
+Notes from Pier:
+> Add sea ice controlled bloom as a subclass of algal bloom 
+Janout et al 2016 paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
+
+make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
