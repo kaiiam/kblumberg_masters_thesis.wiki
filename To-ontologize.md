@@ -14,7 +14,7 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 ## [Terms to ontologize](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#terms-to-ontologize-1)
 
-[PCO]()
+[PCO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-pco-classes)
 
 [PATO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-pato-classes)
 
