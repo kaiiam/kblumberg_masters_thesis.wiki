@@ -21,30 +21,6 @@ material ideas and information to be harvested into ENVO or another one of the o
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/To-ontologize#proposed-envo-classes)
 
 
-## Idea sources
-
-### Marine Litter
-
-from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
-
-additionally this work has various sediment types as data, so expanding ENVO sediment types to fit this and cleaning that up is in order. 
-
-### spaciotemporal locators 
-to help locate the data lat long depth
-
-for depth import pato depth make water depth: a water body which bears quality depth ...
-
-### Global warming associated information
-ideas from [DOOS](http://deepoceanobserving.org/deep-ocean-society/) talking about the oceans absorbing the heat accumulated in the climate, terms like:
-
-thermal expansion (in water)
-
-Carbon sequestration 
-
-### Essential Ocean Variables
-[Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
-terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. links to GOOS version of physical ones [here](http://deepoceanobserving.org/observations/physics-climate/) Also expressed on the [International Ocean Carbon Coordination Project](http://www.ioccp.org/index.php) page
-
 # Terms to ontologize
 
 ## proposed PCO classes:
