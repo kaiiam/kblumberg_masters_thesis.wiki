@@ -9,7 +9,7 @@
 [25.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250917),
 [26.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#260917),
 [27.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#270917)
-[28.09.17]()
+[28.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
 
 # 19.09.17
 
