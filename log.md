@@ -11,6 +11,10 @@
 [27.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#270917)
 [28.09.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
 
+**week 3:**
+[03.10.17]()
+
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
@@ -335,3 +339,8 @@ Notes from Pier:
 Janout et al 2016 paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
 
 make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
+
+
+# 03.10.17
+
+I am wondering about encoding the ideas of endangered species somewhere. My room mate (a bird focused ecologist) was talking about spending his day looking over endangederd species lists and having to do lots of manual research to get the info about the different species he'll be encountering in certain locations in the amazon, and I was wondering if encoding endangered species or similar concepts could be paired with some literature searching to mobilize data which could be useful to generate policy reports. Pier thinks it could go into PCO. 
