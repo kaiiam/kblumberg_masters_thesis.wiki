@@ -11,11 +11,14 @@ material ideas and information to be harvested into ENVO or another one of the o
 
 # proposed PCO classes:
 
-1) plankton community
+1) **plankton community**
 
-2) phytoplankton community
+2) **phytoplankton community**
 
-3) zooplankton community
+3) **zooplankton community**
+
+4) **endangered species**
+
 
 # proposed PATO classes:
 
