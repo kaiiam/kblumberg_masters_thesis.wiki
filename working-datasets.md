@@ -155,6 +155,9 @@ Looking through similar data publications we have the [useful abstract](https://
 
 ### [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
 
+[EOS news article about the data](https://eos.org/articles/arctic-sea-ice-extent-may-shrink-below-2012-record-low)
+AWI webpage about sea ice physics [energy budgets](https://www.awi.de/en/science/climate-sciences/sea-ice-physics/main-research-foci/engergy-budgets.html) which could be a good source of terms to ontologize 
+
 1 DATE/TIME 
 2 LATITUDE 
 3 LONGITUDE 
