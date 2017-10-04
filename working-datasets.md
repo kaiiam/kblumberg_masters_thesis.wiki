@@ -47,7 +47,9 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
 
-[publication](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
+Associated publication: [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
+
+This paper may also help later to make the connection between surface plankton and particle flux [Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077)
 
 1 DEPTH, water 
 2 DATE/TIME 
@@ -62,7 +64,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
 
-[publication](http://www.sciencedirect.com/science/article/pii/S0967063716302485)
+Associated publication [Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485)
 
 1 Event label 
 2 Date/Time of event 
