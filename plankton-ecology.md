@@ -3,3 +3,14 @@ A project to represent the knowledge about plankton ecology bloom processes etc,
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with  Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
 instructions from pier [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
+
+[Eduard Bauerfeind](https://www.researchgate.net/profile/Eduard_Bauerfeind) is a good source of publications on the subject. 
+
+Add sea ice controlled bloom as a subclass of algal bloom 
+[Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
+
+make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
+
+The Janout et al 2016 paper is on sea ice retreat so hopefully ideas and terms from this can be connected to sea ice, and phytoplankton. 
+
+from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-relationship-between-phytoplankton-biovolume) Chlorophyll a is common to all photosynthetic organisms. Furthermore, it is the most abundant photosynthetic pigment and it is relatively easy and rapid to quantify.
