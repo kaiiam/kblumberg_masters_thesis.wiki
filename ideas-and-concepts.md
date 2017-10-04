@@ -12,6 +12,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [plankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
+[sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#sea-ice)
 
 ### Marine Litter
 
