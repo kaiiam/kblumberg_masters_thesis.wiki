@@ -20,6 +20,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
 
+[publication](https://doi.org/10.1371/journal.pone.0072779)
+
 1 Event label 
 2 Latitude of event 
 3 Longitude of event 
@@ -45,6 +47,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
 
+[publication](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
+
 1 DEPTH, water 
 2 DATE/TIME 
 3 Date/time end 
@@ -57,6 +61,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 10 Silicon, particulate flux 
 
 ### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
+
+[publication](http://www.sciencedirect.com/science/article/pii/S0967063716302485)
 
 1 Event label 
 2 Date/Time of event 
@@ -75,6 +81,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 15 Number of species 
 
 ### [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
+
+No accompanying publication. 
 
 1 Event label 
 
@@ -104,6 +112,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
 
+[publication](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub)
+
 1 Event label 
 2 Latitude of event 
 3 Longitude of event 
@@ -122,6 +132,10 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 
 ### [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
+
+GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099). 
+
+Looking through similar data publications we have the [useful abstract](https://doi.pangaea.de/10.1594/PANGAEA.845938) and [data publication](https://doi.pangaea.de/10.1594/PANGAEA.150006) which has the link to this paper [Exchange of warming deep waters across Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715001077) which seems to be a relevant use of the plethora of physical oceanography and current meter data 
 
 1 DATE/TIME 
 2 Gear identification number 
