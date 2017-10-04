@@ -13,7 +13,7 @@
 
 **week 3:**
 [03.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031017)
-
+[04.10.17]()
 
 # 19.09.17
 
@@ -344,3 +344,7 @@ make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to ch
 # 03.10.17
 
 I am wondering about encoding the ideas of endangered species somewhere. My room mate (a bird focused ecologist) was talking about spending his day looking over endangederd species lists and having to do lots of manual research to get the info about the different species he'll be encountering in certain locations in the amazon, and I was wondering if encoding endangered species or similar concepts could be paired with some literature searching to mobilize data which could be useful to generate policy reports. Pier thinks it could go into PCO. 
+
+# 04.10.17
+
+Re-organized the to ontologize page into seperate pages for ENVO, PATO, PCO and put the links on the main page. For the AWI datasets physical oceanography and current meter data, checking for papers using such data. 
