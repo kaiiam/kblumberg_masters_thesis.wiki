@@ -8,7 +8,7 @@ Table of contents:
 
 [Essential Ocean Variables](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#essential-ocean-variables)
 
-[plankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#plankton-blooms)
+[plankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
 
 # Idea sources
@@ -36,15 +36,3 @@ Carbon sequestration
 ### Essential Ocean Variables
 [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
 terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. links to GOOS version of physical ones [here](http://deepoceanobserving.org/observations/physics-climate/) Also expressed on the [International Ocean Carbon Coordination Project](http://www.ioccp.org/index.php) page
-
-
-### plankton blooms
-
-Add sea ice controlled bloom as a subclass of algal bloom 
-[Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
-
-make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
-
-The Janout et al 2016 paper is on sea ice retreat so hopefully ideas and terms from this can be connected to sea ice, and phytoplankton. 
-
-from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-relationship-between-phytoplankton-biovolume) Chlorophyll a is common to all photosynthetic organisms. Furthermore, it is the most abundant photosynthetic pigment and it is relatively easy and rapid to quantify.
