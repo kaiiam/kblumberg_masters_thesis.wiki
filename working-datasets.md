@@ -1,7 +1,22 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
 # Table of Contents:
+[Bacterial sequence information](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#bacterial-sequence-information)
 
+[Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
+
+[Diversity of benthic megafaunal communities](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diversity-of-benthic-megafaunal-communities-10-parameters-relevant-for-ocean-biogeochemistry)
+
+[Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
+
+[Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#marine-litter-quantities-on-six-beaches-of-northern-svalbard-in-2016-determined-by-citizen-scientists-15-parameters-plus-links-to-various-sediment-types-work-can-be-done-to-harvest-these-terms-into-envo-plus-an-expansion-of-sediment-classes)
+
+[Physical oceanography and currents](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#physical-oceanography-and-current-meter-data-11-parameters-seems-quite-relevant)
+
+[Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure)
+
+
+# AWI data sets:
 
 ### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
 
