@@ -347,13 +347,10 @@ I am wondering about encoding the ideas of endangered species somewhere. My room
 
 # 04.10.17
 
-Re-organized the to ontologize page into seperate pages for ENVO, PATO, PCO and put the links on the main page. For the AWI datasets physical oceanography and current meter data, checking for papers using such data. 
+Re-organized the to ontologize page into seperate pages for ENVO, PATO, PCO and put the links on the main page. Also make a main tab for projects: AWI datasets interlinking and plankton ecology
 
-GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099) He publishes a lot, try to find a paper which actually uses the right data set. 
+For the AWI datasets physical oceanography and current meter data, checking for papers using such data. 
 
-https://doi.org/10.1002/2017JC012974 nope
-http://onlinelibrary.wiley.com/doi/10.1002/2016JC012462/abstract nope
-http://dx.doi.org/10.1002/2016JC012228 nope
-http://dx.doi.org/10.1002/2016JC012121 no
+GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099) publishes a lot, try to find a paper which actually uses the right data set. https://doi.org/10.1002/2017JC012974 no http://onlinelibrary.wiley.com/doi/10.1002/2016JC012462/abstract no http://dx.doi.org/10.1002/2016JC012228 no, http://dx.doi.org/10.1002/2016JC012121 no
 
 [Eduard_Bauerfeind's publications](https://www.researchgate.net/profile/Eduard_Bauerfeind) are also a potentially useful source of info. 
