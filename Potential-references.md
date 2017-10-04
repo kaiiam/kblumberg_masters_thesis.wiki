@@ -32,13 +32,13 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) **DOI: 10.1016/B978-0-12-812271-6.00104-6** Publication to go with AWI litter base data, if I work on ontologizing marine litter.
 
-[Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) paper associated with marine litter data set. 
+[Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) **https://doi.org/10.1016/j.marpolbul.2017.09.055** (doi not properly resolved) paper associated with marine litter data set. 
 
-[Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
+[Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) **DOI: 10.1016/j.ecolind.2015.10.001** AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
 
-[Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779) paper for the FRAM Bacterial sequence information. 
+[Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779) **DOI: 10.1371/journal.pone.0072779** paper for the FRAM Bacterial sequence information by Marianne Jacob from our group.  
 
-[Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) Biogenic particle flux paper associated with the data set. 
+[Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) **DOI: 10.1016/j.dsr.2009.04.011** Biogenic particle flux paper associated with the data set. 
 
 [Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077) This paper may also help later to make the connection between surface plankton and particle flux 
 
