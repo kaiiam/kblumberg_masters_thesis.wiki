@@ -8,6 +8,6 @@
 
 [Sea-ice retreat controls timing of summer plankton blooms in the Eastern Arctic Ocean](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) Ideas presented by Christina at the 28.09.17 lab meeting, concerning sea ice retreat and algal arctic bloom processes. 
 
-[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with the Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
+[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with the plankton ecology project using Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
 [Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
