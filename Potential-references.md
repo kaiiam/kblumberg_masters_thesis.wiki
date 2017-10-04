@@ -12,7 +12,24 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) Publication to go with AWI litter base data, if I work on ontologizing marine litter.
 
+[Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) paper associated with marine litter data set. 
+
 [Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
+
+[Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779) paper for the FRAM Bacterial sequence information. 
+
+[Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) Biogenic particle flux paper associated with the data set. 
+
+[Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077) This paper may also help later to make the connection between surface plankton and particle flux 
+
+[Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485) paper with Diversity of benthic megafaunal communities data set. 
+
+[Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370) cites the Inorganic nutrients data and could possibly serve as some interesting links. 
+
+[Exchange of warming deep waters across Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715001077) which seems to be a relevant use of the AWI physical oceanography and current meter data 
+
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) associated with AWI ice data. 
+
 
 ## plankton ecology
 
