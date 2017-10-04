@@ -34,3 +34,8 @@ Carbon sequestration
 ### Essential Ocean Variables
 [Essential Ocean Variables](http://www.goosocean.org/index.php?option=com_content&view=article&id=14&Itemid=114).
 terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wanting to make more connectable. Thus it could be cool to add this. links to GOOS version of physical ones [here](http://deepoceanobserving.org/observations/physics-climate/) Also expressed on the [International Ocean Carbon Coordination Project](http://www.ioccp.org/index.php) page
+
+
+### sea ice
+
+Perhaps in addition to ontologizing information around the awi dataset: [Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure), I could address some of the sea ice related issues in this [eskp article](http://www.eskp.de/en/sea-ice-and-atmospheric-circulation-changes/)
