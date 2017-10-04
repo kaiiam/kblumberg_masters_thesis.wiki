@@ -10,7 +10,7 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) **DOI: 10.1371/journal.pbio.1000531** From Pier about Ocean policy. 
 
-[DOOS Consultative Draft](http://deepoceanobserving.org/wp-content/uploads/2017/07/DOOS-Consultative-Draft-V5-1-2017-06-19.pdf)
+[DOOS Consultative Draft](http://deepoceanobserving.org/wp-content/uploads/2017/07/DOOS-Consultative-Draft-V5-1-2017-06-19.pdf) **no DOI** for insight into functions that can be understood as ecosystem services of the deep, and thus linked to natural capital.
 
 ### Ontology
 
