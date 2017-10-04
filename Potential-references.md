@@ -32,7 +32,7 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) **DOI: 10.1016/B978-0-12-812271-6.00104-6** Publication to go with AWI litter base data, if I work on ontologizing marine litter.
 
-[Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) **https://doi.org/10.1016/j.marpolbul.2017.09.055** (doi not properly resolved) paper associated with marine litter data set. 
+[Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) **DOI: 10.1016/j.marpolbul.2017.09.055** paper associated with marine litter data set. 
 
 [Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) **DOI: 10.1016/j.ecolind.2015.10.001** AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
 
@@ -40,20 +40,20 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) **DOI: 10.1016/j.dsr.2009.04.011** Biogenic particle flux paper associated with the data set. 
 
-[Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077) This paper may also help later to make the connection between surface plankton and particle flux 
+[Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077) **DOI: 10.1016/j.dsr.2016.04.014** This paper may also help later to make the connection between surface plankton and particle flux 
 
-[Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485) paper with Diversity of benthic megafaunal communities data set. 
+[Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485) **DOI: 10.1016/j.dsr.2017.02.008** paper with Diversity of benthic megafaunal communities data set. 
 
-[Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370) cites the Inorganic nutrients data and could possibly serve as some interesting links. 
+[Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370) **DOI:10.1016/j.dsr.2016.07.001** cites the Inorganic nutrients data and could possibly serve as some interesting links. 
 
-[Exchange of warming deep waters across Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715001077) which seems to be a relevant use of the AWI physical oceanography and current meter data 
+[Exchange of warming deep waters across Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715001077) **DOI:10.1016/j.dsr.2015.06.003** which seems to be a relevant use of the AWI physical oceanography and current meter data 
 
-[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) associated with AWI ice data. 
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) **DOI:10.1002/2016JC012325** associated with AWI ice data. 
 
 
 ## plankton ecology
 
-[Sea-ice retreat controls timing of summer plankton blooms in the Eastern Arctic Ocean](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) Ideas presented by Christina at the 28.09.17 lab meeting, concerning sea ice retreat and algal arctic bloom processes. 
+[Sea-ice retreat controls timing of summer plankton blooms in the Eastern Arctic Ocean](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) **DOI:10.1002/2016GL071232** Ideas presented by Christina at the 28.09.17 lab meeting, concerning sea ice retreat and algal arctic bloom processes. 
 
-[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with the plankton ecology project using Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
+[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) **DOI:10.3390/rs8050420** Associated with the plankton ecology project using Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
