@@ -12,6 +12,9 @@ UN publication on [TRANSFORMING OUR WORLD: THE 2030 AGENDA FOR SUSTAINABLE DEVEL
 **14.1**
 > By 2025, prevent and significantly reduce marine pollution of all kinds, in particular from land-based activities, including marine debris and nutrient pollution
 
+I will work to address both these issues by creating the semantic framework for the AWI marine plastics data, along with the AWI inorganic nutrients in sea water from which I will work link the nitrogen phosphorus data to the concept of those cycle being out of balance as doccumented in the [Planetary Boundaries: Exploring the Safe Operating Space for Humanity](https://www.ecologyandsociety.org/vol14/iss2/art32/) paper. 
+
+
 **14.2**
 > By 2020, sustainably manage and protect marine and coastal ecosystems to avoid significant adverse impacts, including by strengthening their resilience, and take action for their restoration in order to achieve healthy and productive oceans
 
