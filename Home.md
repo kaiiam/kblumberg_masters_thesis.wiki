@@ -14,6 +14,8 @@ In this work I am researching Arctic and related oceanographic and biological se
 
 [plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
+[UN-SDGIO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/UN-SDGIO)
+
 ## Ontology Contributions
 
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO)
