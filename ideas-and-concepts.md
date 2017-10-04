@@ -1,4 +1,6 @@
-Table of contents:
+Ideas source material relevant to the work to be sources of material to ontologize.  
+
+# Table of contents:
 
 [Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#marine-litter)
 
@@ -10,10 +12,6 @@ Table of contents:
 
 [plankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
-
-# Idea sources
-
-Ideas source material relevant to the work to be sources of material to ontologize.  
 
 ### Marine Litter
 
