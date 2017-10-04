@@ -1,4 +1,6 @@
-## Title: Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose?
+Welcome to Kai Blumberg's masters thesis entitled:
+
+## Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose?
 
 Follow my progress via my digital [logbook](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log)
 
