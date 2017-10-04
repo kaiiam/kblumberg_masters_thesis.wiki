@@ -2,15 +2,15 @@ Links to references which may be useful for my thesis and subsequent work.
 
 # Introduction
 
-[Planetary Boundaries: Exploring the Safe Operating Space for Humanity paper](https://www.ecologyandsociety.org/vol14/iss2/art32/) One of my favorite papers about the thresholds of boundaries for sustainable existence on earth.
+[Planetary Boundaries: Exploring the Safe Operating Space for Humanity paper](https://www.ecologyandsociety.org/vol14/iss2/art32/) **DOI: 10.5751/ES-03180-140232** One of my favorite papers about the thresholds of boundaries for sustainable existence on earth.
 
 [The FAIR Guiding Principles for scientific data management and stewardship](https://dash.harvard.edu/handle/1/26860037) **doi:10.1038/sdata.2016.18**
 
 ### Policy and SDGIOs
 
-[Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) From Pier about Ocean policy. 
+[Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) **DOI: 10.1371/journal.pbio.1000531** From Pier about Ocean policy. 
 
-### ontology
+### Ontology
 
 [The OBO Foundry: coordinated evolution of ontologies to support biomedical data
 integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:10.1038/nbt1346**
@@ -21,7 +21,7 @@ integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:
 
 [Gene Ontology: tool for the unification of biology](https://www.nature.com/ng/journal/v25/n1/full/ng0500_25.html) **doi:10.1038/75556**
 
-#### FRAM & HAUSGARTEN
+### FRAM & HAUSGARTEN
 
 [HAUSGARTEN: Multidisciplinary investigations at a deep-sea, long-term observatory in the Arctic Ocean](https://www.researchgate.net/publication/232031794_HAUSGARTEN_Multidisciplinary_investigations_at_a_deep-sea_long-term_observatory_in_the_Arctic_Ocean) **DOI: 10.5670/oceanog.2005.24** HAUSGARTEN introduction. 
 
@@ -30,7 +30,7 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 ## AWI data sets
 
-[litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) Publication to go with AWI litter base data, if I work on ontologizing marine litter.
+[litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) **DOI: 10.1016/B978-0-12-812271-6.00104-6** Publication to go with AWI litter base data, if I work on ontologizing marine litter.
 
 [Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) paper associated with marine litter data set. 
 
