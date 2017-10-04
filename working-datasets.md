@@ -28,7 +28,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 21 Comment 
 22 Accession number, genetics 
 
-[Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
+### [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
 
 1 DEPTH, water 
 2 DATE/TIME 
@@ -41,7 +41,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 9 Nitrogen, organic, particulate flux per day 
 10 Silicon, particulate flux 
 
-[Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
+### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
 
 1 Event label 
 2 Date/Time of event 
@@ -59,7 +59,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 14 Number of species 
 15 Number of species 
 
-[Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
+### [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
 
 1 Event label 
 
@@ -87,7 +87,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 
 
-[Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
+### [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
 
 1 Event label 
 2 Latitude of event 
@@ -106,7 +106,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 15 Marine litter, total 
 
 
-[Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
+### [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
 
 1 DATE/TIME 
 2 Gear identification number 
@@ -122,7 +122,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 
 
-[Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
+### [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
 
 1 DATE/TIME 
 2 LATITUDE 
