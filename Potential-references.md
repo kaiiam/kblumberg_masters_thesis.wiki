@@ -6,11 +6,11 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [The FAIR Guiding Principles for scientific data management and stewardship](https://dash.harvard.edu/handle/1/26860037) **doi:10.1038/sdata.2016.18**
 
-#### Policy and SDGIOs
+### Policy and SDGIOs
 
 [Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) From Pier about Ocean policy. 
 
-#### ontology
+### ontology
 
 [The OBO Foundry: coordinated evolution of ontologies to support biomedical data
 integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:10.1038/nbt1346**
