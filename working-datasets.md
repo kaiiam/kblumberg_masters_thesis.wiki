@@ -82,7 +82,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
 
-No accompanying publication. 
+No obvious accompanying publication. This [paper](http://www.sciencedirect.com/science/article/pii/S0967063715301370) cites the data and could possibly serve as some interesting links. 
 
 1 Event label 
 
