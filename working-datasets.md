@@ -1,6 +1,9 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
-[Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
+# Table of Contents:
+
+
+### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
 
 1 Event label 
 2 Latitude of event 
