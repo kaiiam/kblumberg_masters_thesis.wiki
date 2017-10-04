@@ -20,7 +20,7 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 ### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
 
-[publication](https://doi.org/10.1371/journal.pone.0072779)
+Associated publication: [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779)
 
 1 Event label 
 2 Latitude of event 
@@ -114,7 +114,7 @@ No obvious accompanying publication. This [paper](http://www.sciencedirect.com/s
 
 ### [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
 
-[publication](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub)
+Associated publication [Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub)
 
 1 Event label 
 2 Latitude of event 
