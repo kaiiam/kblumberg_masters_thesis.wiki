@@ -12,6 +12,8 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [DOOS Consultative Draft](http://deepoceanobserving.org/wp-content/uploads/2017/07/DOOS-Consultative-Draft-V5-1-2017-06-19.pdf) **no DOI** for insight into functions that can be understood as ecosystem services of the deep, and thus linked to natural capital.
 
+[UN publication: TRANSFORMING OUR WORLD: THE 2030 AGENDA FOR SUSTAINABLE DEVELOPMENT](https://sustainabledevelopment.un.org/content/documents/21252030%20Agenda%20for%20Sustainable%20Development%20web.pdf) **no DOI** reference for the sustainable development goals and targets. 
+
 ### Ontology
 
 [The OBO Foundry: coordinated evolution of ontologies to support biomedical data
