@@ -1,8 +1,10 @@
 Links to references which may be useful for my thesis and subsequent work.
 
-## Introduction
+# Introduction
 
 [Planetary Boundaries: Exploring the Safe Operating Space for Humanity paper](https://www.ecologyandsociety.org/vol14/iss2/art32/) One of my favorite papers about the thresholds of boundaries for sustainable existence on earth.
+
+[The FAIR Guiding Principles for scientific data management and stewardship](https://dash.harvard.edu/handle/1/26860037) **doi:10.1038/sdata.2016.18**
 
 #### Policy and SDGIOs
 
@@ -10,10 +12,21 @@ Links to references which may be useful for my thesis and subsequent work.
 
 #### ontology
 
+[The OBO Foundry: coordinated evolution of ontologies to support biomedical data
+integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:10.1038/nbt1346**
+
+[The environment ontology: contextualising biological and biomedical entities](https://jbiomedsem.biomedcentral.com/articles/10.1186/2041-1480-4-43) **doi:10.1186/2041-1480-4-43**
+
+[The environment ontology in 2016: bridging domains with increased scope, semantic density, and interoperation](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-016-0097-6) **DOI 10.1186/s13326-016-0097-6**
+
+[Gene Ontology: tool for the unification of biology](https://www.nature.com/ng/journal/v25/n1/full/ng0500_25.html) **doi:10.1038/75556**
 
 #### FRAM & HAUSGARTEN
 
-[HAUSGARTEN: Multidisciplinary investigations at a deep-sea, long-term observatory in the Arctic Ocean](https://www.researchgate.net/publication/232031794_HAUSGARTEN_Multidisciplinary_investigations_at_a_deep-sea_long-term_observatory_in_the_Arctic_Ocean) **DOI: 10.5670/oceanog.2005.24 **
+[HAUSGARTEN: Multidisciplinary investigations at a deep-sea, long-term observatory in the Arctic Ocean](https://www.researchgate.net/publication/232031794_HAUSGARTEN_Multidisciplinary_investigations_at_a_deep-sea_long-term_observatory_in_the_Arctic_Ocean) **DOI: 10.5670/oceanog.2005.24** HAUSGARTEN introduction. 
+
+[FRAM-FRontiers in Arctic marine Monitoring Visions for permanent observations in a
+gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_FRAM_-_FRontiers_in_Arctic_marine_Monitoring_Visions_for_permanent_observations_in_a_gateway_to_the_Arctic_Ocean) **DOI: 10.1109/OCEANS-Bergen.2013.6608008**
 
 ## AWI data sets
 
