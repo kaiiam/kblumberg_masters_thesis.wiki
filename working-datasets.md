@@ -155,9 +155,6 @@ Looking through similar data publications we have the [useful abstract](https://
 
 ### [Snow height on sea ice and sea ice drift from autonomous measurements](https://doi.pangaea.de/10.1594/PANGAEA.846861) 11 parameters height repeated from multiple sensors but also some other data which could be interesting to link up air temp and pressure. 
 
-[EOS news article about the data](https://eos.org/articles/arctic-sea-ice-extent-may-shrink-below-2012-record-low)
-AWI webpage about sea ice physics [energy budgets](https://www.awi.de/en/science/climate-sciences/sea-ice-physics/main-research-foci/engergy-budgets.html) which could be a good source of terms to ontologize 
-
 1 DATE/TIME 
 2 LATITUDE 
 3 LONGITUDE 
@@ -170,3 +167,15 @@ AWI webpage about sea ice physics [energy budgets](https://www.awi.de/en/science
 10 Temperature, air 
 11 Temperature, technical 
 
+[EOS news article about the data](https://eos.org/articles/arctic-sea-ice-extent-may-shrink-below-2012-record-low)
+AWI webpage about sea ice physics [energy budgets](https://www.awi.de/en/science/climate-sciences/sea-ice-physics/main-research-foci/engergy-budgets.html) which could be a good source of terms to ontologize 
+
+Alternatively I could focus on this dataset [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706) [example dataset here](https://doi.pangaea.de/10.1594/PANGAEA.870689) is linked to this publication by Nicolaus Marcel's group [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) with parameters:
+
+1 DATE/TIME 
+2 LATITUDE 
+3 LONGITUDE 
+4 Distance, relative, X 
+5 Distance, relative, Y 
+6 Sea ice thickness 
+7 Signal strength 
