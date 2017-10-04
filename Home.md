@@ -8,6 +8,8 @@ Follow my progress via my digital [logbook](https://github.com/kaiiam/kblumberg_
 
 [interlinking AWI data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
 
+[plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
+
 ### Ontology Contributions
 
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO)
