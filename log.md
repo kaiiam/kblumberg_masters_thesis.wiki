@@ -364,14 +364,21 @@ Adding appropriate classes to ontologize as part of the [plankton ecology projec
 
 PCO already has some basic terms for me to work off. 
 quality of a population: 
+
   population birth rate 
+
   population death rate
+
   population growth rate
+
   carrying capacity
 
 population process
+
   population growth
+
     exponential population growth
+
     logistic population 
 
 Perhaps I can link these to be able to describe the dynamics of a bloom. 
