@@ -14,7 +14,7 @@
 **week 3:**
 [03.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031017)
 [04.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041017)
-[05.10.17]()
+[05.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
 
 # 19.09.17
 
@@ -360,4 +360,4 @@ GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099) publishes
 
 Reading Chapter 3 of *A Biologist's Guide to Mathmatical Modeling in Ecology and Evolution*
 
-Adding appropriate classes to ontologize.  
+Adding appropriate classes to ontologize as part of the [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology) 
