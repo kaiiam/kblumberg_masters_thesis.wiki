@@ -1,8 +1,9 @@
 # proposed PATO classes:
 
-1) **northward direction**
+### northward direction
 
-2) **southward direction**
+### southward direction
+
 
 3) **eastward direction**
 
