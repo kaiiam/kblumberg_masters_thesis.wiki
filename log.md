@@ -361,3 +361,17 @@ GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099) publishes
 Reading Chapter 3 of *A Biologist's Guide to Mathmatical Modeling in Ecology and Evolution*
 
 Adding appropriate classes to ontologize as part of the [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology) 
+
+PCO already has some basic terms for me to work off. 
+quality of a population: 
+  population birth rate 
+  population death rate
+  population growth rate
+  carrying capacity
+
+population process
+  population growth
+    exponential population growth
+    logistic population 
+
+Perhaps I can link these to be able to describe the dynamics of a bloom. 
