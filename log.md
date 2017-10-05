@@ -384,7 +384,12 @@ PCO already has some basic terms for me to work off.
 
     * logistic population 
 
+
 Perhaps I can link these to be able to describe the dynamics of a bloom. 
 
+Kai:
+> Perhaps I could even try to define all of lag phase, log phase/exponential phase, stationary phase, and death phase using the terms from the logistic growth equation in the definition.
 
+Pier:
+> we would have "lagged pop growth", "exp pop growth", etc where we can get lagged and exponential rates into PATO
 
