@@ -382,7 +382,7 @@ PCO already has some basic terms for me to work off.
 
     * exponential population growth
 
-    * logistic population 
+    * logistic population growth
 
 
 Perhaps I can link these to be able to describe the dynamics of a bloom. 
@@ -393,3 +393,4 @@ Kai:
 Pier:
 > we would have "lagged pop growth", "exp pop growth", etc where we can get lagged and exponential rates into PATO
 
+work temporarily stored [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#ontologizing-population-blooms)
