@@ -1,4 +1,6 @@
 # proposed PCO classes:
+Material ideas and information to be harvested into PCO.
+
 
 ## [interlinking AWI data sets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
