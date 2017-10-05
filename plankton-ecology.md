@@ -43,6 +43,8 @@ A population growth process during which the size of a population does not chang
 ``causally upstream of PCO:exponential population growth``
 ``has quality PATO:lagged population growth rate``
 
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
 ### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
 //existing PCO term with definition:
 
