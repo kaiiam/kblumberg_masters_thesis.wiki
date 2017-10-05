@@ -1,9 +1,15 @@
 # proposed PCO classes:
 
-1) **plankton community**
+## [interlinking AWI data sets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
-2) **phytoplankton community**
+## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
-3) **zooplankton community**
+### plankton community
 
-4) **endangered species**
+### phytoplankton community
+
+###zooplankton community
+
+## [Other ideas and concepts](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts)
+
+### endangered species
