@@ -348,6 +348,8 @@ I am wondering about encoding the ideas of endangered species somewhere. My room
 
 # 04.10.17
 
+From Pier: https://github.com/ktym/d3sparql http://crubier.github.io/Hexastore
+
 Re-organized the to ontologize page into seperate pages for ENVO, PATO, PCO and put the links on the main page. Also make a main tab for projects: AWI datasets interlinking and plankton ecology
 
 For the AWI datasets physical oceanography and current meter data, checking for papers using such data. 
@@ -383,3 +385,6 @@ PCO already has some basic terms for me to work off.
     * logistic population 
 
 Perhaps I can link these to be able to describe the dynamics of a bloom. 
+
+
+
