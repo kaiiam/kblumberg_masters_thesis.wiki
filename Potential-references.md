@@ -61,3 +61,4 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) **DOI:10.3390/rs8050420** Associated with the plankton ecology project using Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
+[*A Biologist's Guide to Mathmatical Modeling in Ecology and Evolution*](https://books.google.de/books/about/A_Biologist_s_Guide_to_Mathematical_Mode.html?id=vnNhcE9UwYcC&redir_esc=y)  **ISBN-13: 978-0691123448**
