@@ -19,3 +19,74 @@ from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-re
 
 I will read chapter 3 of the modeling book to get some incites into how modelers deal with population and community growth and death dynamics, and I would like to generalize this to encoding some basic ecological population dynamics concepts into PCO. Perhaps I could make the population community growth events like plankton bloom have a more general superclass along the lines of a population bloom in PCO. Which may also fit in with concepts about overfishing and population collapse to get at the idea of fish stock collapse and restoration. 
 
+# Ontologizing population blooms
+
+background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
+
+
+lag phase 
+log phase/exponential phase
+stationary phase
+death phase 
+
+using the terms from the logistic growth equation in the definition.
+
+PCO:
+
+### lagged population growth 
+
+```
+A population growth process during which the size of a population does not change (increase or decrease) as the population adapts to environmental conditions such that they may begin to grow. 
+```
+
+``is a population growth``
+``causally upstream of PCO:exponential population growth``
+``has quality PATO:lagged population growth rate``
+
+### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
+//existing PCO term with definition:
+
+> A population process that leads to an increase in the numbers of individuals in a population following a logistic (S-shaped) curve. Generally occurs when the population has a carrying capacity in a particular habitat.
+
+new definition:
+```
+A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. The model assumes that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
+```
+
+``has quality PCO:carrying capacity``
+``has quality PCO:population growth rate``
+//should the quality of a population hierarchy be ported to PATO?
+
+### [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
+//existing PCO term with definition:
+
+> A population growth process that leads to an exponential increase in the number of individuals in a population.
+
+new definition:
+```
+A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. The model assumes the amount of resources available to to each individual is constant regardless of the population size. 
+```
+``has broad synonym logarithmic population growth`` //?? or perhaps not. 
+
+``has quality PCO:population growth rate``
+
+``has quality PATO:exponential population growth rate`` // not sure about this yet. 
+
+### stationary population growth
+
+``has quality PATO:stationary population growth rate``
+
+### declining population growth
+
+``has quality PATO:declining population growth rate``
+
+
+PATO
+
+### lagged population growth rate
+
+### exponential population growth rate
+
+### stationary population growth rate
+
+### declining population growth rate
