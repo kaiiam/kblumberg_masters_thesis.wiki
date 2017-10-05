@@ -1,6 +1,6 @@
 # proposed PATO classes:
 
-## interlinking AWI data sets
+## [interlinking AWI data sets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
 ### northward direction
 
@@ -30,7 +30,7 @@ axiom
 is a osmolarity ?
 ``
 
-## plankton ecology project
+## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
 ### planktonic 
 
