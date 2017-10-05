@@ -1,24 +1,38 @@
 # proposed PATO classes:
 
+## interlinking AWI data sets
+
 ### northward direction
+
+// note: use astronomy article on how north is defined 
+
+axiom
+``is a PATO:direction``
 
 ### southward direction
 
+axiom
+``is a PATO:direction``
 
-3) **eastward direction**
+### eastward direction
 
-4) **westward direction**
+axiom
+``is a PATO:direction``
+### westward direction
 
-All subclasses of PATO:direction  astronomy article on how north is defined 
+axiom
+``is a PATO:direction``
 
-5) **salinity**
+### salinity
 
 axiom 
 ``
 is a osmolarity ?
 ``
 
-6) **planktonic**
+## plankton ecology project
+
+### planktonic 
 
 
 
