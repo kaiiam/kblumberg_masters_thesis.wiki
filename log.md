@@ -14,6 +14,7 @@
 **week 3:**
 [03.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031017)
 [04.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041017)
+[05.10.17]()
 
 # 19.09.17
 
@@ -354,3 +355,9 @@ For the AWI datasets physical oceanography and current meter data, checking for 
 GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099) publishes a lot, try to find a paper which actually uses the right data set. https://doi.org/10.1002/2017JC012974 no http://onlinelibrary.wiley.com/doi/10.1002/2016JC012462/abstract no http://dx.doi.org/10.1002/2016JC012228 no, http://dx.doi.org/10.1002/2016JC012121 no
 
 [Eduard_Bauerfeind's publications](https://www.researchgate.net/profile/Eduard_Bauerfeind) are also a potentially useful source of info. 
+
+# 05.10.17
+
+Reading Chapter 3 of *A Biologist's Guide to Mathmatical Modeling in Ecology and Evolution*
+
+Adding appropriate classes to ontologize.  
