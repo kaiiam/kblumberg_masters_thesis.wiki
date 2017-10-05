@@ -8,7 +8,7 @@
 
 ### phytoplankton community
 
-###zooplankton community
+### zooplankton community
 
 ## [Other ideas and concepts](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts)
 
