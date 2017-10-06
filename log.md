@@ -15,6 +15,7 @@
 [03.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031017),
 [04.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041017),
 [05.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
+[06.10.17]()
 
 # 19.09.17
 
@@ -394,3 +395,7 @@ Pier:
 > we would have "lagged pop growth", "exp pop growth", etc where we can get lagged and exponential rates into PATO
 
 work temporarily stored [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#ontologizing-population-blooms)
+
+# 06.10.17
+
+we can think of phases as temporal regions during which certain processes are unfolding
