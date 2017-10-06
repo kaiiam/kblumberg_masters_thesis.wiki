@@ -40,13 +40,27 @@ using the terms from the logistic growth equation in the definition.
 
 **PCO:**
 
-### lagged population growth 
+### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
+//existing PCO term with definition:
+> A population process that leads to an increase in the numbers of individuals in a population following a logistic (S-shaped) curve. Generally occurs when the population has a carrying capacity in a particular habitat.
 
+new definition:
+```
+A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
+```
+``is a PCO:population growth``
+``has quality PCO:carrying capacity``
+``has quality PCO:population growth rate``
+``occurs in NCBITaxon:cellular organisms``
+//should the quality of a population hierarchy be ported to PATO?
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+### lagged population growth 
 ```
 A population growth process during which the size of a population does not change (increase or decrease) as the population adapts to environmental conditions such that they may begin to grow. 
 ```
-
-``is a population growth``
+``is a PCO:population growth``
 ``causally upstream of PCO:exponential population growth``
 ``has quality PATO:lagged population growth rate``
 ``BFO:occupies spatiotemporal region lagged population growth phase``
@@ -56,65 +70,51 @@ A population growth process during which the size of a population does not chang
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
-//existing PCO term with definition:
-
-> A population process that leads to an increase in the numbers of individuals in a population following a logistic (S-shaped) curve. Generally occurs when the population has a carrying capacity in a particular habitat.
-
-new definition:
-```
-A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
-```
-``is a population growth``
-``has quality PCO:carrying capacity``
-``has quality PCO:population growth rate``
-//should the quality of a population hierarchy be ported to PATO?
-
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
-
 ### [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
 //existing PCO term with definition:
-
 > A population growth process that leads to an exponential increase in the number of individuals in a population.
 
 new definition:
 ```
 A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. Models of such growth process generally assume the amount of resources available to to each individual is constant regardless of the population size. 
 ```
-``has broad synonym logarithmic population growth`` //Sometimes logarithmic and exponential growth get used interchangeably however this current definition of logarithmic refers to the entire S curve model and not just the logarithmic phase. 
-
-``is a population growth``
+``is a PCO:population growth``
+``has synonym logarithmic population growth`` 
 ``has quality PCO:population growth rate``
 ``has quality PATO:exponential population growth rate``
 ``BFO:occupies spatiotemporal region exponential population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
 
+Comment:
+> Sometimes the terms logarithmic and exponential growth are used interchangeably. This class only represents a concept of a logarithmic growth process and should not be confused with logistic population growth which refers to the entire S curve model and not just the logarithmic phase. 
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### stationary population growth
-
 ```
-
+A population growth process during which the size of a population does not change (increase or decrease) due to the population's growth rate being equal to the population's death rate. This occurs when a population has reached the carrying capacity for its environment.
 ```
-
-``is a population growth``
+``is a PCO:population growth``
+``has quality PCO:population growth rate``
+``has quality PCO:carrying capacity``
+``has quality PCO:population death rate``
 ``has quality PATO:stationary population growth rate``
 ``BFO:occupies spatiotemporal region stationary population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
 
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
 ### declining population growth
-
 ```
-
+A population growth process during which the size of a population decreases due to the population's growth rate being lower than the population's death rate. This typically occurs when a population has over consumed an essential growth substrate or is subject to unfavorable growth conditions. 
 ```
-
-
-``is a population growth``
-``has quality PATO:declining population growth rate``
+``is a PCO:population growth``
+``has quality PCO:population death rate``
 ``has quality PATO:declining population growth rate``
 ``BFO:occupies spatiotemporal region declining population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 **phases** 
 
