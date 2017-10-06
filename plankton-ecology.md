@@ -1,5 +1,12 @@
 A project to represent the knowledge about plankton ecology bloom processes etc, to be paired with AWI chlorophyll A satellite data compiled by Dr. Tillman, which Pier will analyze. 
 
+# Index
+[background]()
+
+[Ontology]()
+
+# background
+
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with  Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
 instructions from pier [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
@@ -19,7 +26,8 @@ from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-re
 
 I will read chapter 3 of the modeling book to get some incites into how modelers deal with population and community growth and death dynamics, and I would like to generalize this to encoding some basic ecological population dynamics concepts into PCO. Perhaps I could make the population community growth events like plankton bloom have a more general superclass along the lines of a population bloom in PCO. Which may also fit in with concepts about overfishing and population collapse to get at the idea of fish stock collapse and restoration. 
 
-# Ontologizing population blooms
+# Ontology 
+Ontologizing population blooms
 
 background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
 
