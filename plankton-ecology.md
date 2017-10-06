@@ -1,9 +1,9 @@
 A project to represent the knowledge about plankton ecology bloom processes etc, to be paired with AWI chlorophyll A satellite data compiled by Dr. Tillman, which Pier will analyze. 
 
 # Index
-[background]()
+[background](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#background)
 
-[Ontology]()
+[Ontology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#ontology)
 
 # background
 
