@@ -14,8 +14,8 @@
 **week 3:**
 [03.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031017),
 [04.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041017),
-[05.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
-[06.10.17]()
+[05.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017),
+[06.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061017)
 
 # 19.09.17
 
@@ -398,4 +398,15 @@ work temporarily stored [here](https://github.com/kaiiam/kblumberg_masters_thesi
 
 # 06.10.17
 
-we can think of phases as temporal regions during which certain processes are unfolding
+Pier: 
+> we can think of phases as temporal regions during which certain processes are unfolding
+
+So I'll look into adding terms like lag population growth phase, exponential population growth phase, stationary population growth phase, and death population growth phase as temporal regions linking to their accompnying PATO processes. 
+
+I now have the basic population growth clases organized where each of the x population growth processes (lagged, exponential stationary, death/decline) would go to PCO (as subclass of PCO:population growth), In PATO there would be the accompanying x population growth rate (as PATO:growth quality of occurrent), and in ENVO the x population growth phase (as spatiotemporal region).
+
+To axiomatize the x population growth phases as temporal regions, I'd use the occurent part of relation to link it to the appropriate x population growth process. 
+
+Alternatively if we make the phases be spaciotemporal regions, we could use the RO:contains process relation between the x population growth process, a material entity (a population) and spaciotemporal region (the phase class). We'll go with this one. 
+
+ 
