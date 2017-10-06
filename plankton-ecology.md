@@ -31,7 +31,6 @@ Ontologizing population blooms
 
 background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
 
-
 lag phase 
 log phase/exponential phase
 stationary phase
@@ -90,15 +89,23 @@ A population growth process during which the size of a population increases expo
 
 ``has quality PATO:exponential population growth rate`` // not sure about this yet. 
 
+``BFO:occupies spatiotemporal region exponential population growth phase``
+``occurs in NCBITaxon:cellular organisms``
+
+
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### stationary population growth
 
 ``has quality PATO:stationary population growth rate``
+``BFO:occupies spatiotemporal region stationary population growth phase``
+``occurs in NCBITaxon:cellular organisms``
 
 ### declining population growth
 
 ``has quality PATO:declining population growth rate``
+``BFO:occupies spatiotemporal region declining population growth phase``
+``occurs in NCBITaxon:cellular organisms``
 
 
 **PATO:**
@@ -133,6 +140,9 @@ A spatiotemporal region during which a lagged population growth process occurs i
 
 ### stationary population growth phase 
 
-### death population growth phase 
+### declining population growth phase 
+
+``has synonym population death phase``
+``has synonym population collapse phase``
 
 as temporal regions linking to their accompnying PATO processes. 
