@@ -227,20 +227,29 @@ An exponential population growth process during which the populations in a commu
 
 ### plankton bloom initiation
 ```
-A process during which the growth and reproduction rate of a plankton population exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
+A population growth process during which the growth and reproduction rate of a plankton population exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
 ```
+``is a PCO:lagged to exponential population growth transition``
+``starts a plankton bloom process``
 ``causally upstream of or within a plankton bloom process``
 
 
 ### plankton bloom collapse
 ```
-A process during which the rapid growth of a plankton population that result in an plankton bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A population growth process during which the rapid growth of a plankton population that result in an plankton bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
+``is a PCO:stationary to declining population growth transition``
 ``ends a plankton bloom process``
-
+``causally downstream of or within a plankton bloom process``
 
 ### plankton bloom saturation process
+```
+A population growth process during which the size of a plankton population transitions from increasing exponentially to a non changing (neither increasing nor decreasing) population size. This occurs when a plankton population is nearing the maximum size dictated by the carrying capacity of its environment due to decreasing nutrient concentrations. Physical processes such as an increasing mixed layer depth reducing light availability could also affect a plankton population's environment, decreasing the carrying capacity. 
+```
+``is a PCO:exponential to stationary population growth transition``
 
-// Needs a definition expressing how the population has reached a density to degree that they can't grow any more, where the process of growth and remineralization stagnant etc. 
+[xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
+
+// To do next:create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 
 
