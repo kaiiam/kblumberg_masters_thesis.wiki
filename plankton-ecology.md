@@ -9,18 +9,15 @@ A project to represent the knowledge about plankton ecology bloom processes etc,
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with  Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
-instructions from pier [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
+Instructions from pier [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
 
 [Eduard Bauerfeind](https://www.researchgate.net/profile/Eduard_Bauerfeind) is a good source of publications on the subject. 
 
-Add sea ice controlled bloom as a subclass of algal bloom 
-[Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE 
-
-make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data 
+Add sea ice controlled bloom as a subclass of algal bloom [Janout et al 2016](http://epic.awi.de/42466/1/Janout_et_al-2016-Geophysical_Research_Letters.pdf) paper for reference Include zooplankton bloom as causally downstream of a phytoplankton bloom also make a note to add ice associated communities Add sea ice primary production Needs coordination with ECOCORE. So I need to make terms for zooplankton and phytoplankton blooms, link to ECOCORE, link to chlorophyll A data. 
 
 The Janout et al 2016 paper is on sea ice retreat so hopefully ideas and terms from this can be connected to sea ice, and phytoplankton. 
 
-from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-relationship-between-phytoplankton-biovolume) Chlorophyll a is common to all photosynthetic organisms. Furthermore, it is the most abundant photosynthetic pigment and it is relatively easy and rapid to quantify.
+From [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-relationship-between-phytoplankton-biovolume) Chlorophyll a is common to all photosynthetic organisms. Furthermore, it is the most abundant photosynthetic pigment and it is relatively easy and rapid to quantify.
 
 [Influence of the physical environment on polar phytoplankton blooms: A case study in the Fram St](http://www.sciencedirect.com/science/article/pii/S0924796313002649) publication from Mariana Soppa about phytoplankton time series and phenology sent by Tilman. 
 
@@ -109,7 +106,33 @@ A population growth process during which the size of a population decreases due 
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-**phases** 
+**Transitions** 
+
+//based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
+
+### lagged to exponential population growth transition
+```
+A population growth process during which the size of a population transitions from not changing in population size to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth.  
+```
+``causally downstream of or within a lagged population growth``
+``causally upstream of or within an exponential population growth``
+
+### exponential to stationary population growth transition
+```
+A population growth process during which the size of a population transitions from an exponentially increasing population size to a non changing (neither increasing nor decreasing) population size. This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
+```
+``causally downstream of or within an exponential population growth``
+``causally upstream of or within a stationary population growth``
+
+### stationary to declining population growth transition
+```
+A population growth process during which the size of a population transitions from not changing in population size to decreasing in population size. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, increasing the rate of population decrease.
+```
+``causally downstream of or within a stationary population growth``
+``causally upstream of or within a declining population growth``
+
+
+**Phases** 
 
 ### lagged population growth phase
 ```
