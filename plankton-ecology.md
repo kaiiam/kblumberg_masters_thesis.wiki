@@ -280,7 +280,7 @@ A population growth process during which the size of a plankton population trans
 
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
-// To do next:create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
+// To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 // create ENVO: plankton, phytoplankton, zooplankton
 // create PCO: plankton community, phytoplankton community, zooplankton community
 
