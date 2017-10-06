@@ -112,21 +112,21 @@ A population growth process during which the size of a population decreases due 
 
 ### lagged to exponential population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing in population size to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth, increasing the rate of population increase to above zero.   
+A population growth process during which the size of a population transitions from not changing to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth, increasing the rate of population increase above zero.   
 ```
 ``causally downstream of or within a lagged population growth``
 ``causally upstream of or within an exponential population growth``
 
 ### exponential to stationary population growth transition
 ```
-A population growth process during which the size of a population transitions from an exponentially increasing population size to a non changing (neither increasing nor decreasing) population size. This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
+A population growth process during which the size of a population transitions from increasing exponentially to a not changing (neither increasing nor decreasing). This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
 ```
 ``causally downstream of or within an exponential population growth``
 ``causally upstream of or within a stationary population growth``
 
 ### stationary to declining population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing in population size to decreasing in population size. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, decreasing the rate of population increase to below zero.
+A population growth process during which the size of a population transitions from not changing to decreasing. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, decreasing the rate of population increase to below zero.
 ```
 ``causally downstream of or within a stationary population growth``
 ``causally upstream of or within a declining population growth``
@@ -164,25 +164,25 @@ A spatiotemporal region in which declining population growth process occurs.
 
 ### lagged population growth rate
 ```
-A growth quality of a process which describes the lagged growth rate of a population of organisms.
+A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population undergoing adaptation to environmental conditions such that they may begin to grow.
 ```
 ``is a PATO:growth quality of occurrent``
 
 ### exponential population growth rate
 ```
-A growth quality of a process which describes the exponential growth rate of a population of organisms.
+A quality of a single process inhering in a population of organisms by virtue of the populations's exponential rate of growth.
 ```
 ``is a PATO:growth quality of occurrent``
 
 ### stationary population growth rate
 ```
-A growth quality of a process which describes the stationary growth rate of a population of organisms.
+A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population having reached the carrying capacity of a given environment. 
 ```
 ``is a PATO:growth quality of occurrent``
 
 ### declining population growth rate
 ```
-A growth quality of a process which describes the declining growth rate of a population of organisms.
+A quality of a single process inhering in a population of organisms by virtue of the populations's decreasing rate of growth. Generally due to the population's growth rate being lower than the population's death rate.
 ```
 ``is a PATO:growth quality of occurrent``
 
@@ -195,8 +195,8 @@ A hydrographic feature which arises from a rapid increase or accumulation in the
 ```
 ``is a hydrographic feature``
 ``has quality planktonic``
-``has part PCO:plankton`` 
-
+``has part PCO:plankton community`` //To create
+``has part ENVO:plankton`` //To create
 
 ### phytoplankton bloom
 ```
@@ -204,8 +204,10 @@ A plankton bloom which arises from a rapid increase or accumulation in the popul
 ```
 ``is a plankton bloom``
 ``participates in some ECOCORE:photoautotrophy``
-``has part PCO:phytoplankton community`` 
-``has part ENVO:chlorophyll a``
+``has part CHEBI:chlorophyll a``
+``has part PCO:phytoplankton community`` //To create
+``has part ENVO:phytoplankton`` //To create
+
 
 //NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplankton bloom**
 
@@ -215,15 +217,44 @@ A plankton bloom which arises from a rapid increase or accumulation in the popul
 ```
 axioms:
 ``is a plankton bloom``
-``has part PCO:zooplankton community``
 ``participates in some ECOCORE:heterotrophy``
+``has part PCO:zooplankton community`` //To create
+``has part ENVO:zooplankton`` //To create
+
 
 ### plankton bloom process
 ```
 An exponential population growth process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a PCO:exponential population growth``
+``has participant plankton bloom``
+``occurs in some aquatic environment``
+``has participant some PCO:plankton community`` //To create
+``has participant some ENVO:plankton`` //To create
+
+### phytoplankton bloom process
+```
+An exponential population growth process during which the populations in a community of phytoplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a PCO:plankton bloom process``
 ``has participant phytoplankton bloom``
+``occurs in some aquatic environment``
+``has participant some PCO:phytoplankton community`` //To create
+``has participant some ENVO:phytoplankton`` //To create
+
+
+//NOTE:  also we can probably move **algal bloom process** to be a subclass of **phytoplankton bloom process**
+
+### zooplankton bloom process
+```
+An exponential population growth process during which the populations in a community of zooplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a PCO:plankton bloom process``
+``has participant zooplankton bloom``
+``occurs in some aquatic environment``
+``has participant some PCO:zooplankton community`` //To create
+``has participant some ENVO:zooplankton`` //To create
+
 
 ### plankton bloom initiation
 ```
@@ -232,7 +263,6 @@ A population growth process during which the growth and reproduction rate of a p
 ``is a PCO:lagged to exponential population growth transition``
 ``starts a plankton bloom process``
 ``causally upstream of or within a plankton bloom process``
-
 
 ### plankton bloom collapse
 ```
@@ -251,5 +281,6 @@ A population growth process during which the size of a plankton population trans
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 // To do next:create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
-
+// create ENVO: plankton, phytoplankton, zooplankton
+// create PCO: plankton community, phytoplankton community, zooplankton community
 
