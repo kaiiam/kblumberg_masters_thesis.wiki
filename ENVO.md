@@ -60,9 +60,9 @@ axioms:
 
 ### plankton bloom process
 ```
-A process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+An exponential population growth process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
-``is a environmental system process``
+``is a PCO:exponential population growth``
 ``has participant phytoplankton bloom``
 
 ### plankton bloom initiation
