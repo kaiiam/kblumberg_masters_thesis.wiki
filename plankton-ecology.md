@@ -83,11 +83,11 @@ new definition:
 ```
 A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. Models of such growth process generally assume the amount of resources available to to each individual is constant regardless of the population size. 
 ```
-``has broad synonym logarithmic population growth`` //?? or perhaps not. 
+``has broad synonym logarithmic population growth`` //Sometimes logarithmic and exponential growth get used interchangeably however this current definition of logarithmic refers to the entire S curve model and not just the logarithmic phase. 
 
 ``has quality PCO:population growth rate``
 
-``has quality PATO:exponential population growth rate`` // not sure about this yet. 
+``has quality PATO:exponential population growth rate``
 
 ``BFO:occupies spatiotemporal region exponential population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
