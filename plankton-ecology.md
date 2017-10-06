@@ -112,7 +112,7 @@ A population growth process during which the size of a population decreases due 
 
 ### lagged to exponential population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing in population size to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth.  
+A population growth process during which the size of a population transitions from not changing in population size to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth, increasing the rate of population increase to above zero.   
 ```
 ``causally downstream of or within a lagged population growth``
 ``causally upstream of or within an exponential population growth``
@@ -126,7 +126,7 @@ A population growth process during which the size of a population transitions fr
 
 ### stationary to declining population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing in population size to decreasing in population size. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, increasing the rate of population decrease.
+A population growth process during which the size of a population transitions from not changing in population size to decreasing in population size. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, decreasing the rate of population increase to below zero.
 ```
 ``causally downstream of or within a stationary population growth``
 ``causally upstream of or within a declining population growth``
