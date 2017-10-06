@@ -27,16 +27,7 @@ from [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-re
 I will read chapter 3 of the modeling book to get some incites into how modelers deal with population and community growth and death dynamics, and I would like to generalize this to encoding some basic ecological population dynamics concepts into PCO. Perhaps I could make the population community growth events like plankton bloom have a more general superclass along the lines of a population bloom in PCO. Which may also fit in with concepts about overfishing and population collapse to get at the idea of fish stock collapse and restoration. 
 
 # Ontology 
-Ontologizing population blooms
-
-background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017)
-
-lag phase 
-log phase/exponential phase
-stationary phase
-death phase 
-
-using the terms from the logistic growth equation in the definition.
+Ontologizing population blooms. Background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017) Describing lag phase, log phase/exponential phase, stationary phase, death phase, using the terms from the logistic growth equation in the definition.
 
 **PCO:**
 
@@ -80,6 +71,7 @@ A population growth process during which the size of a population increases expo
 ```
 ``is a PCO:population growth``
 ``has synonym logarithmic population growth`` 
+``causally upstream of PCO:stationary population growth``
 ``has quality PCO:population growth rate``
 ``has quality PATO:exponential population growth rate``
 ``BFO:occupies spatiotemporal region exponential population growth phase``
@@ -95,6 +87,7 @@ Comment:
 A population growth process during which the size of a population does not change (increase or decrease) due to the population's growth rate being equal to the population's death rate. This occurs when a population has reached the carrying capacity for its environment.
 ```
 ``is a PCO:population growth``
+``causally upstream of PCO:declining population growth``
 ``has quality PCO:population growth rate``
 ``has quality PCO:carrying capacity``
 ``has quality PCO:population death rate``
