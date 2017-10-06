@@ -54,8 +54,6 @@ A population growth process during which the size of a population does not chang
 
 //RO:contains process relation between the x population growth process, a material entity (NCBITaxon:cellular organisms) and spaciotemporal region (the phase class)
 
-
-
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
@@ -67,7 +65,7 @@ new definition:
 ```
 A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
 ```
-
+``is a population growth``
 ``has quality PCO:carrying capacity``
 ``has quality PCO:population growth rate``
 //should the quality of a population hierarchy be ported to PATO?
@@ -85,10 +83,9 @@ A population growth process during which the size of a population increases expo
 ```
 ``has broad synonym logarithmic population growth`` //Sometimes logarithmic and exponential growth get used interchangeably however this current definition of logarithmic refers to the entire S curve model and not just the logarithmic phase. 
 
+``is a population growth``
 ``has quality PCO:population growth rate``
-
 ``has quality PATO:exponential population growth rate``
-
 ``BFO:occupies spatiotemporal region exponential population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
 
@@ -97,6 +94,8 @@ A population growth process during which the size of a population increases expo
 
 ### stationary population growth
 
+
+``is a population growth``
 ``has quality PATO:stationary population growth rate``
 ``BFO:occupies spatiotemporal region stationary population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
@@ -129,20 +128,20 @@ A spatiotemporal region during which a lagged population growth process occurs i
 
 `` is a BFO:spatiotemporal region``
 
-// perhaps we could find a way to use the RO:contains process relation between a process, material entity and spatiotemporal region, if we make these phases be spaciotemporal regions. 
-
-
+// perhaps we could find a way to use the RO:contains process relation between a process, material entity and spatiotemporal region, 
 
 
 
 
 ### exponential population growth phase
 
+`` is a BFO:spatiotemporal region``
 ### stationary population growth phase 
 
+`` is a BFO:spatiotemporal region``
 ### declining population growth phase 
 
+`` is a BFO:spatiotemporal region``
 ``has synonym population death phase``
 ``has synonym population collapse phase``
 
-as temporal regions linking to their accompnying PATO processes. 
