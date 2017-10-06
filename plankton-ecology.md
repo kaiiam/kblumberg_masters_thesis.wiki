@@ -224,7 +224,7 @@ axioms:
 
 ### plankton bloom process
 ```
-An exponential population growth process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A population growth process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a PCO:exponential population growth``
 ``has participant plankton bloom``
@@ -234,7 +234,7 @@ An exponential population growth process during which the populations in a commu
 
 ### phytoplankton bloom process
 ```
-An exponential population growth process during which the populations in a community of phytoplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A population growth process during which the populations in a community of phytoplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a PCO:plankton bloom process``
 ``has participant phytoplankton bloom``
@@ -247,7 +247,7 @@ An exponential population growth process during which the populations in a commu
 
 ### zooplankton bloom process
 ```
-An exponential population growth process during which the populations in a community of zooplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+An population growth process during which the populations in a community of zooplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a PCO:plankton bloom process``
 ``has participant zooplankton bloom``
@@ -281,6 +281,7 @@ A population growth process during which the size of a plankton population trans
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
-// create ENVO: plankton, phytoplankton, zooplankton
-// create PCO: plankton community, phytoplankton community, zooplankton community
+// create ENVO: **plankton**, **phytoplankton**, **zooplankton**
+
+// create PCO: **plankton community**, **phytoplankton community**, **zooplankton community**
 
