@@ -31,7 +31,7 @@ death phase
 
 using the terms from the logistic growth equation in the definition.
 
-PCO:
+**PCO:**
 
 ### lagged population growth 
 
@@ -52,7 +52,7 @@ A population growth process during which the size of a population does not chang
 
 new definition:
 ```
-A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. The model assumes that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
+A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
 ```
 
 ``has quality PCO:carrying capacity``
@@ -68,7 +68,7 @@ A population growth process during which the size of a population increases, fol
 
 new definition:
 ```
-A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. The model assumes the amount of resources available to to each individual is constant regardless of the population size. 
+A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. Models of such growth process generally assume the amount of resources available to to each individual is constant regardless of the population size. 
 ```
 ``has broad synonym logarithmic population growth`` //?? or perhaps not. 
 
@@ -87,7 +87,7 @@ A population growth process during which the size of a population increases expo
 ``has quality PATO:declining population growth rate``
 
 
-PATO
+**PATO:**
 
 ### lagged population growth rate
 
@@ -96,3 +96,25 @@ PATO
 ### stationary population growth rate
 
 ### declining population growth rate
+
+
+**ENVO:**
+
+### lagged population growth phase
+
+```
+A temporal region during which a lagged population growth process occurs in an environment. 
+```
+
+`` is a BFO:temporal region``
+``occurent part of lagged population growth`` //I think this is the right relation here as occurent part of is a part of relation that applies only between occurents. process and temporal region both being occurents
+
+// perhaps we could find a way to use the RO:contains process relation between a process, material entity and spaciotemporal region, if we make these phases be spaciotemporal regions. 
+
+### exponential population growth phase
+
+### stationary population growth phase 
+
+### death population growth phase 
+
+as temporal regions linking to their accompnying PATO processes. 
