@@ -94,6 +94,9 @@ A population growth process during which the size of a population increases expo
 
 ### stationary population growth
 
+```
+
+```
 
 ``is a population growth``
 ``has quality PATO:stationary population growth rate``
@@ -102,6 +105,10 @@ A population growth process during which the size of a population increases expo
 
 ### declining population growth
 
+```
+
+```
+
 
 ``is a population growth``
 ``has quality PATO:declining population growth rate``
@@ -109,73 +116,60 @@ A population growth process during which the size of a population increases expo
 ``BFO:occupies spatiotemporal region declining population growth phase``
 ``occurs in NCBITaxon:cellular organisms``
 
-
-**PATO:**
-
-### lagged population growth rate
-
-```
-A growth quality of a process which describes the lagged growth rate of a population of organisms.
-```
-
-``is a PATO:growth quality of occurrent``
-
-### exponential population growth rate
-
-```
-A growth quality of a process which describes the exponential growth rate of a population of organisms.
-```
-
-``is a PATO:growth quality of occurrent``
-
-### stationary population growth rate
-
-```
-A growth quality of a process which describes the stationary growth rate of a population of organisms.
-```
-
-
-``is a PATO:growth quality of occurrent``
-
-### declining population growth rate
-
-```
-A growth quality of a process which describes the declining growth rate of a population of organisms.
-```
-
-``is a PATO:growth quality of occurrent``
-
-
-**ENVO:**
+**phases** 
 
 ### lagged population growth phase
-
 ```
-A spatiotemporal region during which a lagged population growth process occurs in an environment. 
+A spatiotemporal region in which lagged population growth process occurs. 
 ```
-
 `` is a BFO:spatiotemporal region``
 
-
 ### exponential population growth phase
-
 ```
-A spatiotemporal region during which an exponential population growth process occurs in an environment. 
+A spatiotemporal region in which exponential population growth process occurs. 
 ```
-
 `` is a BFO:spatiotemporal region``
 
 ### stationary population growth phase 
 ```
-A spatiotemporal region during which a stationary population growth process occurs in an environment. 
+A spatiotemporal region in which stationary population growth process occurs. 
 ```
 `` is a BFO:spatiotemporal region``
 
 ### declining population growth phase 
 ```
-A spatiotemporal region during which a declining population growth process occurs in an environment. 
+A spatiotemporal region in which declining population growth process occurs. 
 ```
 `` is a BFO:spatiotemporal region``
 ``has synonym population death phase``
 ``has synonym population collapse phase``
+
+**PATO:**
+
+### lagged population growth rate
+```
+A growth quality of a process which describes the lagged growth rate of a population of organisms.
+```
+``is a PATO:growth quality of occurrent``
+
+### exponential population growth rate
+```
+A growth quality of a process which describes the exponential growth rate of a population of organisms.
+```
+``is a PATO:growth quality of occurrent``
+
+### stationary population growth rate
+```
+A growth quality of a process which describes the stationary growth rate of a population of organisms.
+```
+``is a PATO:growth quality of occurrent``
+
+### declining population growth rate
+```
+A growth quality of a process which describes the declining growth rate of a population of organisms.
+```
+``is a PATO:growth quality of occurrent``
+
+
+**ENVO:**
 
