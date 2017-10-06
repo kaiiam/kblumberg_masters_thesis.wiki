@@ -277,6 +277,7 @@ A population growth process during which the rapid growth of a plankton populati
 A population growth process during which the size of a plankton population transitions from increasing exponentially to a non changing (neither increasing nor decreasing) population size. This occurs when a plankton population is nearing the maximum size dictated by the carrying capacity of its environment due to decreasing nutrient concentrations. Physical processes such as an increasing mixed layer depth reducing light availability could also affect a plankton population's environment, decreasing the carrying capacity. 
 ```
 ``is a PCO:exponential to stationary population growth transition``
+``causally downstream of or within a plankton bloom process``
 
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
