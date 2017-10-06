@@ -42,6 +42,8 @@ A population growth process during which the size of a population does not chang
 ``is a population growth``
 ``causally upstream of PCO:exponential population growth``
 ``has quality PATO:lagged population growth rate``
+``BFO:occupies spatiotemporal region lagged population growth phase``
+
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
@@ -103,13 +105,18 @@ A population growth process during which the size of a population increases expo
 ### lagged population growth phase
 
 ```
-A temporal region during which a lagged population growth process occurs in an environment. 
+A spatiotemporal region during which a lagged population growth process occurs in an environment. 
 ```
 
-`` is a BFO:temporal region``
-``occurent part of lagged population growth`` //I think this is the right relation here as occurent part of is a part of relation that applies only between occurents. process and temporal region both being occurents
+`` is a BFO:spatiotemporal region``
 
-// perhaps we could find a way to use the RO:contains process relation between a process, material entity and spaciotemporal region, if we make these phases be spaciotemporal regions. 
+// perhaps we could find a way to use the RO:contains process relation between a process, material entity and spatiotemporal region, if we make these phases be spaciotemporal regions. 
+
+
+//RO:contains process relation between the x population growth process, a material entity (NCBITaxon:cellular organisms) and spaciotemporal region (the phase class)
+
+
+
 
 ### exponential population growth phase
 
