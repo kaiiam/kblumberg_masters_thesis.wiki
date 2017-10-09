@@ -443,3 +443,7 @@ Most important task find phenomena out of the AWI paper and get some of the most
 I think I could use the data from the [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) paper for my thesis as part of a dummy data set with chlorophyll sea ice coverage and sequence data. 
 
 check out the [Hexastore](http://crubier.github.io/Hexastore) data reasoning link pier sent me on skype, and the [d3sparql](https://github.com/ktym/d3sparql)
+
+[Diapycnal diffusion](https://www.sciencedirect.com/science/article/pii/S146350031100182X)
+
+added [ontology terms raw workup.xlsx](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/ontology%20terms%20raw%20workup.xlsx)
