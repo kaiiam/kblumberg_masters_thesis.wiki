@@ -441,3 +441,5 @@ ask katia metfis about metadata about microbial observatory in Pangaea.
 Most important task find phenomena out of the AWI paper and get some of the most important ones ontologized in order of importance. Try to get a sufficient bulk of this done this week, so we can push this to the ontologies and move on to mobilizing data. Either the existing data or if necessary.
 
 I think I could use the data from the [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) paper for my thesis as part of a dummy data set with chlorophyll sea ice coverage and sequence data. 
+
+check out the [Hexastore](http://crubier.github.io/Hexastore) data reasoning link pier sent me on skype, and the [d3sparql](https://github.com/ktym/d3sparql)
