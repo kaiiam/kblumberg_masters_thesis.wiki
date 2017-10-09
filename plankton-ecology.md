@@ -286,3 +286,13 @@ A population growth process during which the size of a plankton population trans
 
 // create PCO: **plankton community**, **phytoplankton community**, **zooplankton community**
 
+// PCO:phytoplankton org which can't swim against currents in waterbody and photosynthesize. 
+//general population or community
+
+//pco phytoplankton community; assemblage of >1 species which are phytoplankton. 
+
+currents etc prioritize in terms of key phenomena. 
+
+data: ice cover and chlorophyll 
+
+make links to the phenomena surrounding this. 
