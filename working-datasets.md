@@ -22,13 +22,6 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 Associated publication: [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779)
 
-Also associate is Pier's paper [Biogeographic patterns of bacterial microdiversity in Arctic deep-sea sediments (HAUSGARTEN, Fram Strait)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283448/).
-
-[Dr. Katja Metfies](https://www.awi.de/en/about-us/organisation/staff/katja-metfies.html) about metadata about microbial observatory in Pangaea. Her paper [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) Paper from Dr. Katja Metfies has data about physical oceanography data and nutrient data measurements of ARKXXVII1-3 (in PANGAEA), Sea ice concentration (website Meereisportal) and genetic sequences European Nucleotide Archive (ENA) under Accession PRJEB1449. could serve as the data set I'll work with for the thesis. Christian wolf one of her scientists may have the data published under his name. 
-
-
-
-
 1 Event label 
 2 Latitude of event 
 3 Longitude of event 
@@ -51,6 +44,12 @@ Also associate is Pier's paper [Biogeographic patterns of bacterial microdiversi
 20 Date 
 21 Comment 
 22 Accession number, genetics 
+
+Also associate is Pier's paper [Biogeographic patterns of bacterial microdiversity in Arctic deep-sea sediments (HAUSGARTEN, Fram Strait)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283448/).
+
+#### [Dr. Katja Metfies](https://www.awi.de/en/about-us/organisation/staff/katja-metfies.html)
+Her paper [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) Paper from Dr. Katja Metfies has data about physical oceanography data and nutrient data measurements of ARKXXVII1-3 (in PANGAEA), Sea ice concentration (website Meereisportal) and genetic sequences European Nucleotide Archive (ENA) under Accession PRJEB1449. could serve as the data set I'll work with for the thesis. If I can't assembly anything useful from this I could also ask her for metadata about microbial observatory. Christian wolf one of her scientists may have the data published under his name. 
+
 
 ### [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
 
