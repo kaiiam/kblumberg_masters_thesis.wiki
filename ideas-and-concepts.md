@@ -14,6 +14,8 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#sea-ice)
 
+[Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012]()
+
 ### Marine Litter
 
 from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
