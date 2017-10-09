@@ -22,6 +22,10 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 Associated publication: [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779)
 
+Also associate is Pier's paper [Biogeographic patterns of bacterial microdiversity in Arctic deep-sea sediments (HAUSGARTEN, Fram Strait)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283448/).
+
+ask katia metfis about metadata about microbial observatory in Pangaea. Did he mean Katy Hoff­mann?
+
 1 Event label 
 2 Latitude of event 
 3 Longitude of event 
