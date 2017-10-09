@@ -16,6 +16,8 @@ In this work I am researching Arctic and related oceanographic and biological se
 
 [UN-SDGIO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/UN-SDGIO)
 
+[cryptocurrency ontology connection](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryptocurrency-ontology-connection)
+
 ## Ontology Contributions
 
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO)
