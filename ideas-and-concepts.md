@@ -14,7 +14,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#sea-ice)
 
-[Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012]()
+[Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#biogeography-and-photosynthetic-biomass-of-arctic-marine-pico-eukaroytes-during-summer-of-the-record-sea-ice-minimum-2012-paper-from-dr-katja-metfies)
 
 ### Marine Litter
 
