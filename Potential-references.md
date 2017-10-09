@@ -42,6 +42,8 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779) **DOI: 10.1371/journal.pone.0072779** paper for the FRAM Bacterial sequence information by Marianne Jacob from our group.  
 
+[Biogeographic patterns of bacterial microdiversity in Arctic deep-sea sediments (HAUSGARTEN, Fram Strait)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283448/). Pier's paper about Hausegarten Bacterial sequence information same data as the Biogeography of Deep-Sea Benthic Bacteria at Regional Scale paper by Marianne Jacob from our group but a different analysis. doi:10.3389/fmicb.2014.00660
+
 [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) **DOI: 10.1016/j.dsr.2009.04.011** Biogenic particle flux paper associated with the data set. 
 
 [Lateral supply and downward export of particulate matter from upper waters to the seafloor in the deep eastern Fram Strait](http://www.sciencedirect.com/science/article/pii/S0967063715302077) **DOI: 10.1016/j.dsr.2016.04.014** This paper may also help later to make the connection between surface plankton and particle flux 
