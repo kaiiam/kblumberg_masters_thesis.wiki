@@ -431,3 +431,11 @@ should I create ENVO: plankton, phytoplankton, zooplankton classes?
 Would it make sense to create terms for processes like remineralisation of organic matter, nutrient depletion, water stagnation?
 
 is [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf), (associated with  Tillman satellite chlorophyll data) the types of classes we want to create for the plankton ecology project. 
+
+Report on ocean health indicators for SDG's linking phytoplankton ecology use geo for food webs briefly link to phenomena about primary productivity -> fisheries economies, perhaps report on a common arctic fish of some economic importance. 
+
+illustrate that these representations pulled together are of direct relevance to associate this scientific research and the SDGs. 
+
+ask katia metfis about metadata about microbial observatory in Pangaea.  
+
+Most important task find phenomena out of the AWI paper and get some of the most important ones ontologized in order of importance. Try to get a sufficient bulk of this done this week, so we can push this to the ontologies and move on to mobilizing data. Either the existing data or if necessary.
