@@ -17,6 +17,9 @@
 [05.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017),
 [06.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061017)
 
+**week 4:**
+[09.10.17]()
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
@@ -409,4 +412,4 @@ To axiomatize the x population growth phases as temporal regions, I'd use the oc
 
 Alternatively if we make the phases be spaciotemporal regions, we could use the RO:contains process relation between the x population growth process, a material entity (a population) and spaciotemporal region (the phase class). We'll go with this one. 
 
- 
+# 09.10.17
