@@ -18,7 +18,7 @@
 [06.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061017)
 
 **week 4:**
-[09.10.17]()
+[09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017)
 
 # 19.09.17
 
@@ -413,3 +413,21 @@ To axiomatize the x population growth phases as temporal regions, I'd use the oc
 Alternatively if we make the phases be spaciotemporal regions, we could use the RO:contains process relation between the x population growth process, a material entity (a population) and spaciotemporal region (the phase class). We'll go with this one. 
 
 # 09.10.17
+
+review of work and questions:
+
+### work thus far: 
+
+[plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
+[outline](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Outline)
+[awi datasets]() and [vue figure](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/awi_dataset_connections.vue)
+
+[side project crypto](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryptocurrency-ontology-connection)
+
+### Questions:
+
+should I create ENVO: plankton, phytoplankton, zooplankton classes? 
+
+Would it make sense to create terms for processes like remineralisation of organic matter, nutrient depletion, water stagnation?
+
+is [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf), (associated with  Tillman satellite chlorophyll data) the types of classes we want to create for the plankton ecology project. 
