@@ -114,3 +114,6 @@ euphotic zone
 sea ice retreat
 
 nutrient limited ice covered regions
+
+
+### [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf)
