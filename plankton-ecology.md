@@ -284,8 +284,7 @@ A population growth process during which the size of a plankton population trans
 
 ### [alga](http://purl.obolibrary.org/obo/ENVO_02500019) 
 
-// class should be moved to PCO and given a definition
-
+// class should be moved to PCO and given a definition see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
 
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 // create ENVO: **plankton**, **phytoplankton**, **zooplankton**
