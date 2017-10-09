@@ -40,9 +40,14 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Natural variability or anthropogenically-induced variation?](https://www.researchgate.net/publication/283714279_Natural_variability_or_anthropogenically-induced_variation_Insights_from_15_years_of_multidisciplinary_observations_at_the_arctic_marine_LTER_site_HAUSGARTEN) **DOI: 10.1016/j.ecolind.2015.10.001** AWI publication looking at interdisciplinary data, could work well with the awi dataset linking endevor. 
 
+### microbial observatory data
+
 [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)](https://doi.org/10.1371/journal.pone.0072779) **DOI: 10.1371/journal.pone.0072779** paper for the FRAM Bacterial sequence information by Marianne Jacob from our group.  
 
 [Biogeographic patterns of bacterial microdiversity in Arctic deep-sea sediments (HAUSGARTEN, Fram Strait)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283448/). Pier's paper about Hausegarten Bacterial sequence information same data as the Biogeography of Deep-Sea Benthic Bacteria at Regional Scale paper by Marianne Jacob from our group but a different analysis. doi:10.3389/fmicb.2014.00660
+
+[Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) Paper from Dr. Katja Metfies has data about physical oceanography data and nutrient data measurements of ARKXXVII1-3 (in PANGAEA), Sea ice concentration (website Meereisportal) and genetic sequences European Nucleotide Archive (ENA) under Accession PRJEB1449.
+
 
 [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) **DOI: 10.1016/j.dsr.2009.04.011** Biogenic particle flux paper associated with the data set. 
 
