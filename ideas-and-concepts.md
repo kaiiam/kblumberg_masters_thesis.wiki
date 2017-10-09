@@ -16,6 +16,12 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#biogeography-and-photosynthetic-biomass-of-arctic-marine-pico-eukaroytes-during-summer-of-the-record-sea-ice-minimum-2012-paper-from-dr-katja-metfies)
 
+
+[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#diatom-phenology-in-the-southern-ocean-mean-patterns-trends-and-the-role-of-climate-oscillations)
+
+
+
+
 ### Marine Litter
 
 from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
