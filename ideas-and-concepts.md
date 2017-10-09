@@ -123,3 +123,101 @@ nutrient limited ice covered regions
 
 
 ### [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf)
+
+> Changes in the phytoplankton phenology are therefore sensitive indicators of environmental change [ref](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf#cite.racault2012)
+
+ideas to ontologize: 
+
+diatom bloom (subclass of phytoplankton bloom)
+
+Southern Antarctic Circumpolar Current Front 
+
+maximum sea ice extent (maximum sea ice cover) 
+
+ENSO El Niño-Southern Oscillation
+
+Southern Annular Mode (SAM) 
+
+spring bloom a plankton bloom event which occurs in spring
+
+surface mixed layer depth
+
+sea ice cover 
+
+sea ice temperature 
+
+plankton blooms having biomass, timing, magnitude and duration
+
+carbon pump
+
+iron-limited water (subclass of nutrient limited waters) 
+
+Circumpolar Deep Water (not at this level of detail). 
+
+light penetration depth
+
+subsurface plankton blooms (deeper than light penetration depth)
+
+high solar zenith angle
+
+Maximum Sea Ice Extent
+
+some potential qualities: cloudiness, sea surface temperature, sea-level pressure, surface air temperature and the zonal and meridional components of the surface wind
+
+ocean colour (to investigate phytoplankton phenology)
+
+diatom associated chlorophyll a 
+
+seasonal ice zone
+
+> melting of ice increases the stratification of the water column which favors to maintain the phytoplankton in the euphotic zone
+
+mixed layer depth 
+
+> The end of the bloom occurs when the mixed layer deepens due to wind forcing, which dilutes the phytoplankton in the water column [12] and can bring them to lower light levels.
+
+sea ice advection
+
+sea ice temperature increase 
+
+sea ice melting 
+
+solar radiation
+
+water column stability 
+
+water column mixed layer
+
+water column mixed layer deepening process
+
+diapycnal diffusion 
+
+surface waters
+
+pelagic nutrient recycling
+
+grazing pressure 
+
+algal viruses 
+
+upwelling 
+
+Ekman transport
+
+polar aerosols
+
+sea ice cover*
+
+sea surface temperature 
+
+plankton biomass 
+
+integrate algal material (which Pier is adding to ENVO)
+
+mixed layer depth
+
+wind speed and direction 
+
+diatom biomass
+
+environmental anomalies
