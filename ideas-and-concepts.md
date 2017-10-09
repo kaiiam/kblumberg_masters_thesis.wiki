@@ -40,3 +40,75 @@ terms from PHYSICS, BIOGEOCHEMISTRY, BIOLOGY AND ECOSYSTEMS which GOOS is wantin
 ### sea ice
 
 Perhaps in addition to ontologizing information around the awi dataset: [Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure), I could address some of the sea ice related issues in this [eskp article](http://www.eskp.de/en/sea-ice-and-atmospheric-circulation-changes/)
+
+### [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) Paper from Dr. Katja Metfies
+
+ideas to ontologize from her paper:
+
+> Light penetration through first-year ice is significantly higher than through multi-year ice
+
+I've already created these sea ice classes in my rotation so I could reuse those classes to help ontologize light penetration in sea ice. 
+
+> if the sea ice volume decline continues, a point may be reached in the future
+when not enough sea ice is advected into the Nansen Basin for halocline formation to occur
+and a regime shift to deep convection would occur (B. Rudels, personal communication
+2015).
+
+> Compared to the Central Arctic, the stratification was relatively low in eastern Fram Strait
+with a density difference between 10 and 50 m This is conducive to mixing of the water in the euphotic zone with the waters below and therefore nutrients can be resupplied to the euphotic zone during the growth period. 
+
+>  Distribution of Chl a biomass and biogeographic patterns of pico-eukaryote communities were best understood in relation to ambient water mass characteristics and sea ice coverage.
+
+Ideas for classes:
+
+sea ice advection
+
+halocline*
+
+halocline formation process*
+
+halocline formation region* (perhaps spatiotemporal location?)
+
+primary productivity
+
+marine water masses* (of different salinity, temperature, stratification and nutrient concentration.) 
+
+marine water masses mixing process* (can lead to nutrient resupply of deep nutrient rich waters to nutrient replete photic zone waters). 
+
+passive lateral advection (in the water column)
+
+vertical mixing (in the water column)
+
+cyclonic boundary current
+
+salinity stratification (density difference with depth)
+
+freezing line of sea water ("Arctic halocline")
+
+isopycnals
+
+nutrient replete waters (nutrient poor waters, perhaps a quality of water mass?) 
+
+continental runoff
+
+riverine discharge
+
+Chl a maximum 
+
+phytoplankton biomass
+
+nutrient supply in marine water mass
+
+sea ice coverage (spatiotemporal location where sea ice covers water) * this could be super useful for the Tilman satelite data we are going to work with. 
+
+light availability 
+
+marginal ice zone (MIZ)
+
+Transpolar Drift 
+
+euphotic zone
+
+sea ice retreat
+
+nutrient limited ice covered regions
