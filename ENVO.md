@@ -48,3 +48,21 @@ A marine water body which is distinguishable from its surrounding waters, bearin
 ### thermohaline circulation
 
 // leads to a marine water mass formation process. 
+
+
+### halocline 
+
+### halocline formation process
+
+### sea ice advection
+
+
+### sea ice cover* 
+```
+Quality of a marine water body which inheres in a water body by virtue of the interface of that water body and the atmosphere being interrupted by sea ice.  
+```
+``has exact synonym sea ice coverage``
+
+### sea ice melting 
+
+``is a ENVO:seasonal melting process``
