@@ -1,6 +1,11 @@
 # proposed ENVO classes:
 Material ideas and information to be harvested into ENVO.
 
+## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
+
+temporarily moved [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
+
+
 ## [interlinking AWI data sets](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 
 ### typical or measurable sea water
@@ -26,7 +31,11 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 ``overlaps a marine current flow process``
 ``is a hydroform``
 
+### [marine water mass](http://purl.obolibrary.org/obo/ENVO_01000686)
+//existing envo term def:
+> A mass of marine water.
 
-## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
-
-temporarily moved [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
+new def:
+```
+A mass of marine water
+```
