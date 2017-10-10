@@ -452,3 +452,5 @@ check out the [Hexastore](http://crubier.github.io/Hexastore) data reasoning lin
 added [ontology terms raw workup.xlsx](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/ontology%20terms%20raw%20workup.xlsx)
 
 # 10.10.17
+
+Work on concepts from Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations and Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012 papers, making a vue graph to piece together the puzzle around marine water masses and, there mixing processes, stratification and the halocline the light penertration depth and nutrient requilbration through mixing of water masses. The latter leads to the resupply of nutrients for phytoplankton but having a class like nutrient resupply would be super anthropogenic or planktopogenic perhaps it could be a synonym for a marine water mass re-equilibration process. we'll see how this turns out. 
