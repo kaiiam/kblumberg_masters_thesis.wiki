@@ -455,4 +455,7 @@ added [ontology terms raw workup.xlsx](https://github.com/kaiiam/kblumberg_maste
 
 Work on concepts from Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations and Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012 papers. Attempting to piece together the puzzle around marine water masses and, their mixing processes, stratification and the halocline the light penertration depth and nutrient requilbration through mixing of water masses. The latter leads to the resupply of nutrients for phytoplankton but having a class like nutrient resupply would be super anthropogenic or planktopogenic perhaps it could be a synonym for a marine water mass re-equilibration process. we'll see how this turns out. 
 
-**marine water mass** is currently a **marine pelagic feature** perhaps it could be moved to **water body** as the dbxref [definition](https://en.wikipedia.org/wiki/Water_mass) of water mass identifies it as a body of water
+Example from today's work **marine water mass** is currently a **marine pelagic feature** perhaps it could be moved to **water body** as the dbxref [definition](https://en.wikipedia.org/wiki/Water_mass) of water mass identifies it as a body of water
+
+Work to define these classes temporarily being stored [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO#interlinking-awi-data-sets)
+
