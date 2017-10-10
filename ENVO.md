@@ -37,27 +37,64 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 
 new def:
 ```
-A marine water body which is distinguishable from its surrounding waters, bearing distinctive physical properties such as temperature, salinity, and chemical isotopic ratios inhered during its formation process.
-
-  due to the 
+A marine water body which is distinguishable from its surrounding waters, bearing distinctive physical properties such as temperature, salinity, and chemical isotopic ratios inhered during its formation process. 
 ```
 
 ### marine water mass formation
-// a process during which overturned water ... froms a marine water body. 
+// a process during which overturned water ... forms a marine water body. 
 
 ### thermohaline circulation
 
 // leads to a marine water mass formation process. 
 
+### stratified water body
+
+### water body stratification
+//process
 
 ### halocline 
 
 ### halocline formation process
 
+### halocline collapse
+
+### themocline
+//make as layer
+
+### themocline formation process
+
+### themocline collapse
+
+### [marine wind mixed layer](http://purl.obolibrary.org/obo/ENVO_01000061)
+// existing term to fit into puzzle. 
+
+### marine wind mixed layer deepening 
+//process for deepening of marine wind mixed layer
+//causally downstream of a process shrinking the ENVO:marine photic zone
+``synonym ``water column mixed layer deepening``
+
+### marine wind mixed layer shallowing 
+//process
+
+### marine carbon export process
+//for the carbon pump
+// is a material transport process
+//plankton bloom causually upstream of this
+
+### marine snow
+//marine particles
+
+### marine snow formation
+//particle aggregation process
+
+### marine snow sinking
+// marine particle sinking process
+
+**ice cover:**
+
 ### sea ice advection
 
-
-### sea ice cover* 
+### sea ice cover
 ```
 Quality of a marine water body which inheres in a water body by virtue of the interface of that water body and the atmosphere being interrupted by sea ice.  
 ```
@@ -66,3 +103,14 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 ### sea ice melting 
 
 ``is a ENVO:seasonal melting process``
+
+### solar radiation
+
+### light penetration depth of marine water body
+
+### primary productivity
+
+### marine primary productivity
+
+### terrestrial primary productivity
+
