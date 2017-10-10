@@ -19,6 +19,9 @@
 
 **week 4:**
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017)
+[10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017)
+
+
 
 # 19.09.17
 
