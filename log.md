@@ -18,7 +18,7 @@
 [06.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061017)
 
 **week 4:**
-[09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017)
+[09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017)
 
 
@@ -450,3 +450,5 @@ check out the [Hexastore](http://crubier.github.io/Hexastore) data reasoning lin
 [Diapycnal diffusion](https://www.sciencedirect.com/science/article/pii/S146350031100182X)
 
 added [ontology terms raw workup.xlsx](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/working/ontology%20terms%20raw%20workup.xlsx)
+
+# 10.10.17
