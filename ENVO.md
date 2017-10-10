@@ -37,5 +37,14 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 
 new def:
 ```
-A mass of marine water
+A marine water body which is distinguishable from its surrounding waters, bearing distinctive physical properties such as temperature, salinity, and chemical isotopic ratios inhered during its formation process.
+
+  due to the 
 ```
+
+### marine water mass formation
+// a process during which overturned water ... froms a marine water body. 
+
+### thermohaline circulation
+
+// leads to a marine water mass formation process. 
