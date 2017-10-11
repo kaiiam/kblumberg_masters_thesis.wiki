@@ -43,18 +43,29 @@ A marine water body which is distinguishable from its surrounding waters, bearin
 ### marine water mass formation
 // a process during which overturned water ... forms a marine water body. 
 
+```
+A material accumulation process during which water bearing the chemical properties of a distinct spatiotemporal region, namely temperature and salinity aggregates, forming a distinct marine water mass.
+```
+``material accumulation process``
+
+[xref](https://en.wikipedia.org/wiki/Water_mass)
+
 ### thermohaline circulation
 
 // leads to a marine water mass formation process. 
 
 ### stratified water body
 ```
-A water body which is characterized by distinct layers of water masses with
+A water body which is characterized by distinct layers of water masses of different densities which result from chemical properties of the water such as salinity, temperature and oxygenation. 
 ```
-
+``is a water body``
+``'has part' some 'cline'``
+``'has part' some 'marine water body'`` //how do I say has min 2 marine water body?
+comment
+> A stratified water mass can serve as a barrier to vertical water mixing processes, potentially hindering the mixing of nutrients and oxygen between water layers, leading to anoxia and or oligotrophic surface waters. 
 
 ### water body stratification
-//process
+``'has synonym` stratification``
 
 ### halocline 
 ```
@@ -69,6 +80,7 @@ A layer within a fluid where the salinity composition changes rapidly with depth
 A halocline caused by a strong, vertical salinity gradient within a body of marine water. 
 ```
 ``is a 'halocline'
+
 comment:
 > Because salinity affects the density of seawater, a halocline can increase vertical stratification in a water body.
 [xref](https://en.wikipedia.org/wiki/Halocline)
