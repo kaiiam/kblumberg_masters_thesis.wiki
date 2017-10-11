@@ -48,11 +48,31 @@ A marine water body which is distinguishable from its surrounding waters, bearin
 // leads to a marine water mass formation process. 
 
 ### stratified water body
+```
+A water body which is characterized by distinct layers of water masses with
+```
+
 
 ### water body stratification
 //process
 
 ### halocline 
+```
+A layer within a fluid where the salinity composition changes rapidly with depth.
+```
+``is a 'chemocline'
+
+[xref](https://en.wikipedia.org/wiki/Halocline)
+
+### marine halocline 
+```
+A halocline caused by a strong, vertical salinity gradient within a body of marine water. 
+```
+``is a 'halocline'
+comment:
+> Because salinity affects the density of seawater, a halocline can increase vertical stratification in a water body.
+[xref](https://en.wikipedia.org/wiki/Halocline)
+
 
 ### halocline formation process
 
