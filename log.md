@@ -19,7 +19,7 @@
 
 **week 4:**
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
-[10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017)
+[10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017),
 [11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017)
 
 
@@ -472,7 +472,5 @@ I am researching how ontologies and semantics can be used to better connect vari
 rewrite 2:
 I am researching how the representation of expert knowledge about marine and polar environments, within an ontology, can help to interconnect polar observatory data. Leveraging FRAM and HAUSGARTEN projects such as microbial observatories, physical oceanography and drift from ice moorings, and satellite chlorophyll sensors, I will attempt to demonstrate the feasibility of using an ontology to answer novel questions such as: "What changes in polar ecosystem services will result from decreasing sea ice coverage?".
 
-
-
-
- "what metabolic functions are associated with plankton communities living in regions of decreased ice coverage?".
+rewrite 3:
+I am researching how the representation of expert knowledge about marine and polar environments, within an ontology, can help to interconnect polar observatory data. Leveraging FRAM and HAUSGARTEN projects such as microbial observatories and physical oceanography from ice moorings, I will attempt to demonstrate the feasibility of using an ontology to answer novel questions such as: "What changes in polar ecosystem services will result from decreasing sea ice coverage?".
