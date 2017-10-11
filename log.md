@@ -20,7 +20,7 @@
 **week 4:**
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017)
-
+[11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017)
 
 
 # 19.09.17
@@ -459,3 +459,20 @@ Example from today's work **marine water mass** is currently a **marine pelagic 
 
 Work to define these classes temporarily being stored [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO#interlinking-awi-data-sets)
 
+# 11.10.17
+
+old version:
+
+I am researching polar, microbial and oceanographic semantics, in order to interconnect disparate FRAM and HAUSGARTEN AWI data, through a machine-actionable knowledge representation of the underlying processes and phenomena captured within the data.
+
+rewrite:
+
+I am researching how ontologies and semantics can be used to better connect various different types of FRAM and HAUSGARTEN data such as molecular observatories, physical oceanography, inorganic nutrients and sea ice coverage data. Through the semantic representation of such phenomena I will attempt to ask and answer novel questions of the existing data such as: "what metabolic functions are associated with plankton communities living in regions of decreased ice coverage?".
+
+rewrite 2:
+I am researching how the representation of expert knowledge about marine and polar environments, within an ontology, can help to interconnect polar observatory data. Leveraging FRAM and HAUSGARTEN projects such as microbial observatories, physical oceanography and drift from ice moorings, and satellite chlorophyll sensors, I will attempt to demonstrate the feasibility of using an ontology to answer novel questions such as: "What changes in polar ecosystem services will result from decreasing sea ice coverage?".
+
+
+
+
+ "what metabolic functions are associated with plankton communities living in regions of decreased ice coverage?".
