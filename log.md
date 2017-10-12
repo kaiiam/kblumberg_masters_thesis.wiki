@@ -491,3 +491,5 @@ Here is an idea which may help me to get to a competency question. Could we use 
 Chris Mungall is trying to drum up funding for a project Alliance for Microbial Ontology Curation (AMOC).
 
 [link to his google doc](https://docs.google.com/document/d/1r93Xu42ckIxHrnyWnzr_aKbqTBRJ94y9bbqjJCe6BAA/edit?usp=sharing) he also cites: [BERAC-Grand-Challenges-Draft-Report](https://science.energy.gov/~/media/ber/berac/pdf/Reports/BERAC-Grand-Challenges-Draft-Report.pdf) on the need for a greater ontology presence to represent microbes. Sounds like interesting and relevant work for me to contribute to however I'm concerned it would potentially distract from what should be my main focus, linking AWI arctic data. 
+
+reading [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) worked a bit on classes for it [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
