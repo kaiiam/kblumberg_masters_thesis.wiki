@@ -19,7 +19,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#diatom-phenology-in-the-southern-ocean-mean-patterns-trends-and-the-role-of-climate-oscillations)
 
-
+[Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
 
 
 ### Marine Litter
@@ -221,3 +221,6 @@ wind speed and direction
 diatom biomass
 
 environmental anomalies
+
+
+# [Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
