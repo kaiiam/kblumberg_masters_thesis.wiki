@@ -20,7 +20,7 @@
 **week 4:**
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017),
-[11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017)
+[11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017),
 [12.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017)
 
 
