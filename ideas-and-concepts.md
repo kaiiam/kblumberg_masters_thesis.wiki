@@ -232,11 +232,23 @@ warm Atlantic water. The latter provides heat, which is necessary to melt ice, f
 
 //so we need to represent the ideas that the spatiotemporal location of the ice edge, which Pier says to represent as an edge.  
 
+> elevated fluxes during winter were attributed to sedimentation of ice-rafted detritus from the Svalbard region,
+released by melting of ice caused by the warm Atlantic surface waters in the area
+
+// so warm surface water causually upstream of ice melting. 
+// ice-rafted detritus gets sedimented. 
+
+> The presence or absence of ice also fosters pelagic production, through influencing light penetration and stabilizing of the near surface water layer by melt water formation.
+
+// stratification, vertical mixing govern nutrient supply and biomass formation in the euphotic zone (make sure we have these)
+
 // They discuss a bit about  how sea ice melt (affected by winds currents and the mixing of water masses)  seems to affect plankton communities and sedimentation of matter, there is a bloom following sea ice as it melts
 
-**ideas for classes**
+**ideas for classes:**
 
-### sea ice edge 
+### mesoscale eddies?
+
+### biomass formation?
 
 ### material flux
 ``material transport process``
@@ -245,3 +257,13 @@ marine vertical particle flux
 ``is a material flux``
 ``'has synonym' 'vertical particle flux'``
 
+// primary production is cauasually upstream of sedimentation of biogenic components
+
+### sea ice edge 
+//has a bloom associate with the edge as it retreats. 
+
+//they again mention ice cover, I definitely need to add a class for this something like **sea ice coverage** which I was working on. 
+
+### ice drift
+
+### sea ice drift
