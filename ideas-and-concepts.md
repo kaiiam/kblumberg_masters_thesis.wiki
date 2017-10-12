@@ -19,7 +19,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#diatom-phenology-in-the-southern-ocean-mean-patterns-trends-and-the-role-of-climate-oscillations)
 
-[Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
+[Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
 
 
 ### Marine Litter
