@@ -224,3 +224,24 @@ environmental anomalies
 
 
 ## [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
+
+quotes from paper:
+
+> The location of the ice edge in the eastern Fram Strait is strongly controlled by wind and the advection of the
+warm Atlantic water. The latter provides heat, which is necessary to melt ice, from the south.
+
+//so we need to represent the ideas that the spatiotemporal location of the ice edge, which Pier says to represent as an edge.  
+
+// They discuss a bit about  how sea ice melt (affected by winds currents and the mixing of water masses)  seems to affect plankton communities and sedimentation of matter, there is a bloom following sea ice as it melts
+
+**ideas for classes**
+
+### sea ice edge 
+
+### material flux
+``material transport process``
+
+marine vertical particle flux
+``is a material flux``
+``'has synonym' 'vertical particle flux'``
+
