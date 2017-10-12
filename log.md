@@ -21,6 +21,8 @@
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017),
 [11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017)
+[12.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017)
+
 
 
 # 19.09.17
@@ -484,3 +486,8 @@ But I managed to re-write a couple of the lost classes.
 
 Here is an idea which may help me to get to a competency question. Could we use the physical oceanography data about salinity and temperature depth profiles, to infer if the water body is stratified? Using the knowledge that a stratified water body has layers of distinct water masses with characteristic temperature and salinity, which together affect the water's density. Do you think it would be possible to query such data to look for potential density stratified patters? We also know that density stratification hinders vertical mixing processes of marine water masses, and therefore could hinder primary productivity. Do you think semantic linkages along these lines could be used to help infer primary productivity based physical oceanography data? Or do you think this is unfeasible.
 
+# 12.10.17
+
+Chris Mungall is trying to drum up funding for a project Alliance for Microbial Ontology Curation (AMOC).
+
+[link to his google doc](https://docs.google.com/document/d/1r93Xu42ckIxHrnyWnzr_aKbqTBRJ94y9bbqjJCe6BAA/edit?usp=sharing) he also cites: [BERAC-Grand-Challenges-Draft-Report](https://science.energy.gov/~/media/ber/berac/pdf/Reports/BERAC-Grand-Challenges-Draft-Report.pdf) on the need for a greater ontology presence to represent microbes. Sounds like interesting and relevant work for me to contribute to however I'm concerned it would potentially distract from what should be my main focus, linking AWI arctic data. 
