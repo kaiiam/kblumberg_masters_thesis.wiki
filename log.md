@@ -502,3 +502,7 @@ Focusing the work around plankton blooms and HABs help give me direction in what
 finishing up work [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005). Moving ideas from there into the [ENVO page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO#currents-and-water-masses) to consolidate classes. 
 
 link to [ECOCORE](https://github.com/EcologicalSemantics/ecocore)
+
+In terms of water masses, Pier says I should make subclasses of water mass for water masses of distinct properties such as 'saline water mass', 'cold water mass', 'warm water mass' then use these classes to create a union class: 'cold salty water mass' as annotate that to be used as in gaz for a specific instance of a water mass for example: the coldest saltiest one would be 'antarctic bottom water'. Figure out the details of these water masses to come up with the diferentia (temp, salinity). I'm not sure if these classes should be subclasses of 'marine water mass' or of the  'marine cold/warm-water sphere' classes, (it's an easy fix either way). 
+
+Pier would also like me to focus on SPARQL and finish the [tutorial](https://github.com/kaiiam/kblumberg_masters_thesis/issues/4) which I'll do this weekend. 
