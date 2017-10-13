@@ -242,7 +242,27 @@ released by melting of ice caused by the warm Atlantic surface waters in the are
 
 // stratification, vertical mixing govern nutrient supply and biomass formation in the euphotic zone (make sure we have these)
 
+> The presence or absence of ice also fosters pelagic production, through influencing light penetration and stabilizing of the near surface water layer by melt water formation.
+
+//todo get terms and relations from this
+
 // They discuss a bit about  how sea ice melt (affected by winds currents and the mixing of water masses)  seems to affect plankton communities and sedimentation of matter, there is a bloom following sea ice as it melts
+
+// regions of ice cover, sea ice is transported by marine currents 
+
+// ice releases lithogenic matter
+
+// the ice edge increases sedimentation
+
+> species assemblages that indicate the influence of the warm Atlantic water masses: pteropod Limacina retroversa, the coccolithophore Emiliania huxleyi and diatoms of the Rhizosolenia/Proboscia group.
+
+> species that indicate the influence of cold water masses pennate diatoms, Fragilariopsis spp.
+(mainly Fragilariopsis cylindrus) accompanied by species of the genus Navicula and Nitzschia. These species are regarded as cold-water and ice-associated organisms (von Quillfeldt, 2000, 2004)
+
+// This is neat how people have identified plankton (seems like mainly diatom) species associated with cold and warm water masses. Could this serve as an ocean indicator? How would this be represented, would it have to be on an instance level because these species serve as indicators for specific water masses however if we know that physiologically certain species are cold or hot water adapted it should serve as universal.  
+
+> Variations in the surface currents and ice regime seemingly trigger changes in patterns and composition of sedimenting matter and plankton communities in the eastern Fram Strait.
+
 
 **ideas for classes:**
 
@@ -268,4 +288,3 @@ marine vertical particle flux
 
 ### sea ice drift
 
-//reprend avec 5.3 p1482
