@@ -499,4 +499,4 @@ Focusing the work around plankton blooms and HABs help give me direction in what
 
 # 13.10.17
 
-finishing up work [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
+finishing up work [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005). Moving ideas from there into the [ENVO page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO#currents-and-water-masses) to consolidate classes. 
