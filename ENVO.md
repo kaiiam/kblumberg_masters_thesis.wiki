@@ -67,6 +67,9 @@ A material accumulation process during which water bearing the chemical properti
 ### marine wind mixed layer shallowing 
 //process
 
+### ENVO:marine warm-water sphere
+
+### ENVO:marine cold-water sphere
 
 
 
@@ -120,6 +123,14 @@ comment:
 // is a material transport process
 //plankton bloom causually upstream of this
 
+
+### material flux
+``material transport process``
+
+marine vertical particle flux
+``is a material flux``
+``'has synonym' 'vertical particle flux'``
+
 ### marine snow
 //marine particles
 
@@ -128,6 +139,8 @@ comment:
 
 ### marine snow sinking
 // marine particle sinking process
+
+
 
 ## sea ice related classes:
 
@@ -143,6 +156,13 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ``is a ENVO:seasonal melting process``
 
+### sea ice edge 
+//has a bloom associate with the edge as it retreats. 
+
+### ice drift
+
+### sea ice drift
+
 
 ## solar radiation & photosynthesis classes:
 
@@ -153,9 +173,29 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ### light penetration depth of marine water body
 
-### primary productivity
 
-### marine primary productivity
 
-### terrestrial primary productivity
+### autotrophic biomass formation
+```
+A process during which an organism produces biomass from abiotic components using an autotrophic growth process.
+```
+``is a 'environmental system process'``
+``'formed as result of' some ECOCORE:'autotrophy'``
+``'has synonym' 'primary productivity'`` // or should that be a continuant which is contributed by this process?
+
+### photoautotrophic biomass formation
+```
+A process during which an organism produces biomass from abiotic components during photosynthesis.
+```
+``is a 'autotrophic biomass formation'``
+``'formed as result of' some ECOCORE:'photoautotrophy'``
+``'has synonym' 'surface primary productivity'``
+``'has synonym' 'photosynthetic biomass formation'``
+
+### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
+//move to be subclass of photoautotrophic biomass formation
+``is a 'photoautotrophic biomass formation'``
+
+
+
 
