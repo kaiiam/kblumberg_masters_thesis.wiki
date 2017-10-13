@@ -222,6 +222,10 @@ diatom biomass
 
 environmental anomalies
 
+### potential envo classes for later
+
+### thermohaline circulation
+// leads to a marine water mass formation process. 
 
 ## [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922)
 
@@ -277,7 +281,7 @@ marine vertical particle flux
 ``is a material flux``
 ``'has synonym' 'vertical particle flux'``
 
-// primary production is cauasually upstream of sedimentation of biogenic components
+// primary production is casually upstream of sedimentation of biogenic components
 
 ### sea ice edge 
 //has a bloom associate with the edge as it retreats. 
@@ -288,3 +292,9 @@ marine vertical particle flux
 
 ### sea ice drift
 
+
+## water masses:
+
+### ENVO:marine warm-water sphere
+
+### ENVO:marine cold-water sphere
