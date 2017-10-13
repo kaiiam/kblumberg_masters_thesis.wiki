@@ -281,6 +281,17 @@ A population growth process during which the size of a plankton population trans
 
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
+## algae 
+
+### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
+// move to be subclass of phytoplankton bloom process
+
+### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
+// move to be subclass of plankton bloom collapse
+
+### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
+// move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
+
 
 ### [alga](http://purl.obolibrary.org/obo/ENVO_02500019) 
 
