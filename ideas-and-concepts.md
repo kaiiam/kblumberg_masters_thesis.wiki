@@ -267,34 +267,17 @@ released by melting of ice caused by the warm Atlantic surface waters in the are
 
 > Variations in the surface currents and ice regime seemingly trigger changes in patterns and composition of sedimenting matter and plankton communities in the eastern Fram Strait.
 
-
-**ideas for classes:**
+**ideas for classes unmoved to envo page:**
 
 ### mesoscale eddies?
 
-### biomass formation?
-
-### material flux
-``material transport process``
-
-marine vertical particle flux
-``is a material flux``
-``'has synonym' 'vertical particle flux'``
-
 // primary production is casually upstream of sedimentation of biogenic components
 
-### sea ice edge 
-//has a bloom associate with the edge as it retreats. 
+### primary productivity
 
-//they again mention ice cover, I definitely need to add a class for this something like **sea ice coverage** which I was working on. 
+### marine primary productivity
 
-### ice drift
-
-### sea ice drift
+### terrestrial primary productivity
 
 
-## water masses:
 
-### ENVO:marine warm-water sphere
-
-### ENVO:marine cold-water sphere
