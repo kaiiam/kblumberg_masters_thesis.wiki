@@ -21,7 +21,8 @@
 [09.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091017),
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017),
 [11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017),
-[12.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017)
+[12.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017),
+[13.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131017)
 
 
 
@@ -495,3 +496,7 @@ Chris Mungall is trying to drum up funding for a project Alliance for Microbial 
 reading [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](http://www.sciencedirect.com/science/article/pii/S0967063709000922) worked a bit on classes for it [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
 
 Focusing the work around plankton blooms and HABs help give me direction in what kinds of classes I should harvest being those connected to a plankton bloom. Connecting sea ice and water mass data in relation to how they can affect plankton. Connecting  sea ice melting and photo availabilty to blooms, to the carbon pump, physical forces shaping water mass mixing which affect nutrient concentrations which affect blooms. I will have plankton bloom as the central theme which should help for the other elements to come into place. 
+
+# 13.10.17
+
+finishing up work [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
