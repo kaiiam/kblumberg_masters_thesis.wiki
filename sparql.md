@@ -19,4 +19,5 @@ what rdf data looks like ![](http://medbiq.org:8090/medbiq/download/attachments/
 example from the foaf tutorial [foaf:name](http://xmlns.com/foaf/spec/#term_name)
 
 
-[Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) cool guy invented the www. Has some interesting seeming ted talks and essays. 
+[Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) cool guy invented the world wide web. Has some interesting seeming ted talks and essays. his friend [john seely brown](http://www.johnseelybrown.com/) also has a cool site with some interesting videos. 
+
