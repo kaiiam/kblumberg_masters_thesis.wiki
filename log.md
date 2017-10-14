@@ -510,3 +510,5 @@ Pier would also like me to focus on SPARQL and finish the [tutorial](https://git
 # 14.10.17
 
 going through sparql tutorial notes [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql)
+
+from pier: [good reading from a somewhat different perspective](http://www.mkbergman.com/936/brown-bag-lunch-an-intrepid-guide-to-ontologies/#onto13)
