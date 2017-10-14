@@ -7,7 +7,6 @@ what rdf data looks like ![](http://medbiq.org:8090/medbiq/download/attachments/
 [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/)
 
 
-
 ## spqarl web search engines:
 
 [OpenJena's ARQ](http://sparql.org/sparql.html) doesn't see to work
@@ -18,3 +17,6 @@ what rdf data looks like ![](http://medbiq.org:8090/medbiq/download/attachments/
 
 
 example from the foaf tutorial [foaf:name](http://xmlns.com/foaf/spec/#term_name)
+
+
+[Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) cool guy invented the www. Has some interesting seeming ted talks and essays. 
