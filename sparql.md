@@ -1,4 +1,4 @@
-[sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
+# [sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
 
 Associated with the tutorial are the [discussion forum](http://supportcenter.cambridgesemantics.com/forums/-/message_boards/category/22034) and [SPARQL Cheat Sheet](https://www.slideshare.net/LeeFeigenbaum/sparql-cheat-sheet)
 
@@ -8,11 +8,11 @@ what rdf data looks like ![](http://medbiq.org:8090/medbiq/download/attachments/
 
 
 
-# spqarl web search engines:
+## spqarl web search engines:
 
 [OpenJena's ARQ](http://sparql.org/sparql.html) doesn't see to work
 
-[OpenLink's Virtuoso](http://demo.openlinksw.com/sparql) works
+[OpenLink's Virtuoso](http://demo.openlinksw.com/sparql) works use this one
 
 [Redland's Rasqal](http://librdf.org/query/)
 
