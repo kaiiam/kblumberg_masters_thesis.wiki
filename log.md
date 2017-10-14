@@ -22,8 +22,8 @@
 [10.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101017),
 [11.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111017),
 [12.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017),
-[13.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131017)
-
+[13.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131017),
+[14.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141017)
 
 
 # 19.09.17
@@ -506,3 +506,7 @@ link to [ECOCORE](https://github.com/EcologicalSemantics/ecocore)
 In terms of water masses, Pier says I should make subclasses of water mass for water masses of distinct properties such as 'saline water mass', 'cold water mass', 'warm water mass' then use these classes to create a union class: 'cold salty water mass' as annotate that to be used as in gaz for a specific instance of a water mass for example: the coldest saltiest one would be 'antarctic bottom water'. Figure out the details of these water masses to come up with the diferentia (temp, salinity). I'm not sure if these classes should be subclasses of 'marine water mass' or of the  'marine cold/warm-water sphere' classes, (it's an easy fix either way). 
 
 Pier would also like me to focus on SPARQL and finish the [tutorial](https://github.com/kaiiam/kblumberg_masters_thesis/issues/4) which I'll do this weekend. 
+
+# 14.10.17
+
+going through sparql tutorial notes [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql)
