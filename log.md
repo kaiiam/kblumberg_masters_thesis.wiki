@@ -26,7 +26,7 @@
 [14.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141017)
 
 **week 5:**
-[15.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161017)
+[16.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161017)
 
 
 # 19.09.17
@@ -516,7 +516,7 @@ going through sparql tutorial notes [here](https://github.com/kaiiam/kblumberg_m
 
 from pier: [good reading from a somewhat different perspective](http://www.mkbergman.com/936/brown-bag-lunch-an-intrepid-guide-to-ontologies/#onto13)
 
-# 15.10.17
+# 16.10.17
 
 closed some issues [4](https://github.com/kaiiam/kblumberg_masters_thesis/issues/4), [5](https://github.com/kaiiam/kblumberg_masters_thesis/issues/5).
 
