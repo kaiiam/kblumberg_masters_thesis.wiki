@@ -518,6 +518,8 @@ from pier: [good reading from a somewhat different perspective](http://www.mkber
 
 # 16.10.17
 
+Today and tomorrow have to attend the Marmic soft skills presentation course. 
+
 closed some issues [4](https://github.com/kaiiam/kblumberg_masters_thesis/issues/4), [5](https://github.com/kaiiam/kblumberg_masters_thesis/issues/5).
 
 Checked out the Hexastore data reasoning link pier sent me on skype, and the d3sparql see [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#sparql-use-examples)
