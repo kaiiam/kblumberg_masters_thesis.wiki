@@ -21,3 +21,9 @@ example from the foaf tutorial [foaf:name](http://xmlns.com/foaf/spec/#term_name
 
 [Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) cool guy invented the world wide web. Has some interesting seeming ted talks and essays. his friend [john seely brown](http://www.johnseelybrown.com/) also has a cool site with some interesting videos. 
 
+
+## sparql use examples:
+
+[Hexastore](http://crubier.github.io/Hexastore) the code seems to be depricated and I couldn't figure out how to get it to run. 
+
+[d3sparql](https://github.com/ktym/d3sparql) like a sophisticated sparql endpoint has some cool example tutorials where it queries data from a variety of places and creates visualizations such as charts and graphs. 
