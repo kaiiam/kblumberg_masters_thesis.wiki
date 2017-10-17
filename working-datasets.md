@@ -7,6 +7,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 [Bacterial sequence information](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#bacterial-sequence-information)
 
+[Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#dr-katja-metfies)
+
 [Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
 
 [Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
