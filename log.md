@@ -530,3 +530,12 @@ Checked out the Hexastore data reasoning link pier sent me on skype, and the d3s
 Pier would like me to wrap up the first ontology pull request this week / early next week so I can move on to querying and working with the data. He suggested I pull all the data together, make some sparql queries to access the data making use of the bloom related envo terms, then write a python script to pull together the results of the query into my own data space. For this I should use hashes (the data structure) to have primary keys for the columns where they came from etc. 
 
 To do: finish the remaining papers/concepts for this first round. 
+
+[Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)]
+
+[Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV]
+
+From: [Exchange of warming deep waters across Fram Strait] all that really matters is a process about **water mass mixing**
+
+and maybe the marine litter paper: [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists]
+
