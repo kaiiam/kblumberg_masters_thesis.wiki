@@ -142,6 +142,20 @@ marine vertical particle flux
 // marine particle sinking process
 
 
+**from particle flux paper:**
+
+### Seston flux 
+// this has to do with plankton remains very relevant could keep only this and organic carbon flux if necessary
+
+### Calcium carbonate flux
+
+### particulate organic carbon flux
+
+### particulate organic nitrogen flux
+
+### particulate silicon flux
+
+
 
 ## sea ice related classes:
 
