@@ -1,22 +1,30 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
 # Table of Contents:
+**Used Data sets**
+
+[Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations]()
+
 [Bacterial sequence information](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#bacterial-sequence-information)
 
 [Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
 
-[Diversity of benthic megafaunal communities](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diversity-of-benthic-megafaunal-communities-10-parameters-relevant-for-ocean-biogeochemistry)
-
 [Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
-
-[Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#marine-litter-quantities-on-six-beaches-of-northern-svalbard-in-2016-determined-by-citizen-scientists-15-parameters-plus-links-to-various-sediment-types-work-can-be-done-to-harvest-these-terms-into-envo-plus-an-expansion-of-sediment-classes)
 
 [Physical oceanography and currents](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#physical-oceanography-and-current-meter-data-11-parameters-seems-quite-relevant)
 
 [Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure)
 
+**Unused Data sets**
+
+[Diversity of benthic megafaunal communities](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diversity-of-benthic-megafaunal-communities-10-parameters-relevant-for-ocean-biogeochemistry)
+
+[Marine Litter](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#marine-litter-quantities-on-six-beaches-of-northern-svalbard-in-2016-determined-by-citizen-scientists-15-parameters-plus-links-to-various-sediment-types-work-can-be-done-to-harvest-these-terms-into-envo-plus-an-expansion-of-sediment-classes)
+
 
 # AWI data sets:
+
+Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations [paper](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf). Data to get from Pier. 
 
 ### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
 
@@ -68,25 +76,6 @@ This paper may also help later to make the connection between surface plankton a
 9 Nitrogen, organic, particulate flux per day 
 10 Silicon, particulate flux 
 
-### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
-
-Associated publication [Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485)
-
-1 Event label 
-2 Date/Time of event 
-3 Latitude of event 
-4 Longitude of event 
-5 Elevation of event 
-6 DEPTH, sediment/rock 
-7 File name 
-8 Shannon index of diversity 
-9 Pielou evenness index 
-10 Alpha diversity 
-11 Gamma diversity 
-12 Beta diversity 
-13 Area 
-14 Number of species 
-15 Number of species 
 
 ### [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
 
@@ -116,27 +105,6 @@ No obvious accompanying publication. This paper [Physical and ecological process
 
 12 Ammonium //CHEBI:28938 [ammonium](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28938)
 
-
-
-### [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
-
-Associated publication [Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub)
-
-1 Event label 
-2 Latitude of event 
-3 Longitude of event 
-4 DATE/TIME 
-5 Method comment 
-6 Sediment type 
-7 Method comment 
-8 Area 
-9 Marine litter, plastic 
-10 Marine litter, plastic 
-11 Marine litter, fabric 
-12 Marine litter, metal 
-13 Marine litter, glass 
-14 Marine litter, biotic 
-15 Marine litter, total 
 
 
 ### [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
@@ -185,3 +153,54 @@ Alternatively I could focus on this dataset [Influence of snow depth and surface
 5 Distance, relative, Y 
 6 Sea ice thickness 
 7 Signal strength 
+
+
+# Unused Data sets
+These data sets would be cool and interesting to do but I have chosen to omit them for now (at least for the first round of my masters thesis time trajectory) to focus on data more relevant to plankton blooms. Perhaps during the refinement stages I could come back to these and try to integrate them back into the project. But for now I don't have time to attempt to incorporate them. 
+
+
+
+
+
+
+### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
+
+Associated publication [Dynamic benthic megafaunal communities: Assessing temporal variations in structure, composition and diversity at the Arctic deep-sea observatory HAUSGARTEN between 2004 and 2015](http://www.sciencedirect.com/science/article/pii/S0967063716302485)
+
+1 Event label 
+2 Date/Time of event 
+3 Latitude of event 
+4 Longitude of event 
+5 Elevation of event 
+6 DEPTH, sediment/rock 
+7 File name 
+8 Shannon index of diversity 
+9 Pielou evenness index 
+10 Alpha diversity 
+11 Gamma diversity 
+12 Beta diversity 
+13 Area 
+14 Number of species 
+15 Number of species 
+
+### [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists](https://doi.pangaea.de/10.1594/PANGAEA.880814) 15 parameters plus links to various sediment types. Work can be done to harvest these terms into ENVO plus an expansion of sediment classes. 
+
+Associated publication [Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub)
+
+1 Event label 
+2 Latitude of event 
+3 Longitude of event 
+4 DATE/TIME 
+5 Method comment 
+6 Sediment type 
+7 Method comment 
+8 Area 
+9 Marine litter, plastic 
+10 Marine litter, plastic 
+11 Marine litter, fabric 
+12 Marine litter, metal 
+13 Marine litter, glass 
+14 Marine litter, biotic 
+15 Marine litter, total 
+
+
