@@ -27,6 +27,7 @@
 
 **week 5:**
 [16.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161017)
+[17.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171017)
 
 
 # 19.09.17
@@ -523,3 +524,9 @@ Today and tomorrow have to attend the Marmic soft skills presentation course.
 closed some issues [4](https://github.com/kaiiam/kblumberg_masters_thesis/issues/4), [5](https://github.com/kaiiam/kblumberg_masters_thesis/issues/5).
 
 Checked out the Hexastore data reasoning link pier sent me on skype, and the d3sparql see [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#sparql-use-examples)
+
+# 17.10.17
+
+Pier would like me to wrap up the first ontology pull request this week / early next week so I can move on to querying and working with the data. He suggested I pull all the data together, make some sparql queries to access the data making use of the bloom related envo terms, then write a python script to pull together the results of the query into my own data space. For this I should use hashes (the data structure) to have primary keys for the columns where they came from etc. 
+
+To do: finish the remaining papers/concepts for this first round. 
