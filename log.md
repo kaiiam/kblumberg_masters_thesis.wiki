@@ -537,5 +537,5 @@ To do: finish the remaining papers/concepts for this first round.
 
 From: [Exchange of warming deep waters across Fram Strait] all that really matters is a process about **water mass mixing**
 
-and maybe the marine litter paper: [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists]
+and maybe the marine litter paper: [Marine Litter quantities on six Beaches of northern Svalbard in 2016 determined by citizen scientists] I don't think this is necessary for the first release according to Pier's timeframe. They mention a bit about "Fisheries-related debris" that could come in handy later if I manage to make a connection to the UN sustainability development goals by addressing the economic dimension of fishing in connection to plankton blooms being the food for fish catches, but for now it's a bit of a stretch so I'll leave it out. 
 
