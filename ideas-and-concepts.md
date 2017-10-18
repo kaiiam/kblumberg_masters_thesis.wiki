@@ -281,4 +281,32 @@ released by melting of ice caused by the warm Atlantic surface waters in the are
 ### terrestrial primary productivity
 
 
-### [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370)
+## [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370)
+
+### moving ice edge
+// has an associated bloom I think I have this idea already 
+
+phytoplankton biomass // possible envo term?
+
+(chlorophyll a) and nutrients // have this. 
+
+> Atmospheric forcing and the presence of the melt water front are assumed to be mainly responsible for the complexity of the water column.
+
+// figure out what they mean by atmospheric forcing and make a link between sea ice melting creating meltwater meltwater mixing the water column, encouraging mixing
+
+>  wind driven frontogenesis likely contributed to vertical water movements
+
+// figure out what is wind driven frontogenesis
+
+**proposed classes:**
+
+### marginal ice zone
+```
+An environmental zone in which ...
+```
+``is a 'environmental zone'``
+``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
+``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
+//promotes promotes phytoplankton blooms and enhanced biological productivity
+
+
