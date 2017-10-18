@@ -52,7 +52,7 @@ A material accumulation process during which water bearing the chemical properti
 
 ### water mass nutrient depletion
 ```
-A process during which nutrients within a water mass decrease to zero or near zero concentrations, resulting from the nutrient consumption of biotic growth processes. 
+A process during which nutrients within a water mass decrease a range below a threshold beneath which biological processes, resulting from the nutrient consumption of biotic growth processes. 
 ```
 ``is a 'material decumulation process'``
 ``'results in formation of' some 'oligotrophic water'``
@@ -134,7 +134,7 @@ A halocline caused by a strong, vertical salinity gradient within a body of mari
 ```
 ``is a 'halocline'
 
-``'causally upstream of, positive effect' some 'water body stratification'``
+``'causally downstream of, positive effect' some 'water body stratification'``
 
 comment:
 > Because salinity affects the density of seawater, a halocline can increase vertical stratification in a water body.
