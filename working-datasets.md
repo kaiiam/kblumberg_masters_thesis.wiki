@@ -17,6 +17,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 [Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure)
 
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data]()
+
 **Unused Data sets**
 
 [Diversity of benthic megafaunal communities](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diversity-of-benthic-megafaunal-communities-10-parameters-relevant-for-ocean-biogeochemistry)
@@ -148,7 +150,10 @@ Looking through similar data publications we have the [useful abstract](https://
 [EOS news article about the data](https://eos.org/articles/arctic-sea-ice-extent-may-shrink-below-2012-record-low)
 AWI webpage about sea ice physics [energy budgets](https://www.awi.de/en/science/climate-sciences/sea-ice-physics/main-research-foci/engergy-budgets.html) which could be a good source of terms to ontologize 
 
-Alternatively I could focus on this dataset [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706) [example dataset here](https://doi.pangaea.de/10.1594/PANGAEA.870689) is linked to this publication by Nicolaus Marcel's group [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) with parameters:
+### [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706) 
+//Additional data set on snow height and surface light affecting blooms. 
+
+[example dataset here](https://doi.pangaea.de/10.1594/PANGAEA.870689) is linked to this publication by Nicolaus Marcel's group [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract) with parameters:
 
 1 DATE/TIME 
 2 LATITUDE 
@@ -161,11 +166,6 @@ Alternatively I could focus on this dataset [Influence of snow depth and surface
 
 # Unused Data sets
 These data sets would be cool and interesting to do but I have chosen to omit them for now (at least for the first round of my masters thesis time trajectory) to focus on data more relevant to plankton blooms. Perhaps during the refinement stages I could come back to these and try to integrate them back into the project. But for now I don't have time to attempt to incorporate them. 
-
-
-
-
-
 
 ### [Diversity of benthic megafaunal communities](https://doi.pangaea.de/10.1594/PANGAEA.872986) 10 parameters relevant for ocean biogeochemistry
 
