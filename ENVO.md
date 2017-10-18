@@ -53,7 +53,10 @@ A material accumulation process during which water bearing the chemical properti
 ### marine water mass mixing
 // process
 
-
+### vertical water mass mixing 
+//processes
+``'has synonym` 'vertical water mixing'``
+// is this the same or distinct from vertical water movements? 
 
 
 
@@ -88,6 +91,9 @@ comment
 
 ### water body stratification
 ``'has synonym` stratification``
+
+``causally downstream of or within' some 'sea ice melting'``
+//caused by fresh water from melting sea ice 
 
 ### halocline 
 ```
@@ -169,7 +175,9 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ### sea ice melting 
 
-``is a ENVO:seasonal melting process``
+``is a ENVO:seasonal melting process`` AND OR ``is a 'ice melt'``
+``'has output' some 'fresh water'`` // this is deliberated upon in an editors note in 'ice melt'
+
 
 ### sea ice edge 
 //has a bloom associate with the edge as it retreats. 
