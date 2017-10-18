@@ -95,6 +95,9 @@ comment
 ``causally downstream of or within' some 'sea ice melting'``
 //caused by fresh water from melting sea ice 
 
+``'causally upstream of, negative effect' some 'vertical water mass mixing'``
+//prevents deep water mixing
+
 ### halocline 
 ```
 A layer within a fluid where the salinity composition changes rapidly with depth.
