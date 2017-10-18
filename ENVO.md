@@ -55,6 +55,8 @@ A material accumulation process during which water bearing the chemical properti
 A process during which nutrients within a water mass decrease to zero or near zero concentrations, resulting from the nutrient consumption of biotic growth processes. 
 ```
 ``is a 'material decumulation process'``
+``'results in formation of' some 'oligotrophic water'``
+
 ``'causally downstream of' some PCO:'plankton bloom process'``
 // phytoplankton blooms can be terminated by nutrient depletion
 
@@ -99,10 +101,11 @@ comment
 > A stratified water mass can serve as a barrier to vertical water mixing processes, potentially hindering the mixing of nutrients and oxygen between water layers, leading to anoxia and or oligotrophic surface waters. 
 
 ### water body stratification
+// process
+// results in stratified water body
+
 ``'has synonym` stratification``
 
-``causally downstream of or within' some 'sea ice melting'``
-//caused by fresh water from melting sea ice 
 
 ``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 //prevents deep water mixing
@@ -188,11 +191,16 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 ### sea ice melting 
 
 ``is a 'ice melt'``
-``'has output' some 'fresh water'`` // this is deliberated upon in an editors note in 'ice melt'
+``'has output' some 'meltwater'`` // the output being 'fresh water' is deliberated upon in an editors note in 'ice melt' but 'meltwater' is better
+
+``'causally upstream of, positive effect' some 'water body stratification'``
+//melting sea ice causes water body stratification 
+
 
 
 ### sea ice edge 
 //has a bloom associate with the edge as it retreats. 
+// how is this related to the Marginal Ice Zone?
 
 ### ice drift
 
