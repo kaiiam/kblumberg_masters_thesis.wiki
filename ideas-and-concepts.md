@@ -122,8 +122,14 @@ sea ice retreat
 
 nutrient limited ice covered regions
 
+**Postponed ENVO terms:**
 
-### [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf)
+### halocline formation process
+### halocline collapse
+### themocline formation process
+### themocline collapse
+
+## [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf)
 
 > Changes in the phytoplankton phenology are therefore sensitive indicators of environmental change [ref](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf#cite.racault2012)
 
@@ -275,11 +281,12 @@ released by melting of ice caused by the warm Atlantic surface waters in the are
 // primary production is casually upstream of sedimentation of biogenic components
 
 ### primary productivity
-
 ### marine primary productivity
-
 ### terrestrial primary productivity
+// these three being dealt with by autotrophic biomass formation
 
+### marine snow
+//marine particles //already exists in ENVO. 
 
 ## [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370)
 
@@ -292,7 +299,9 @@ phytoplankton biomass // possible envo term?
 
 > Atmospheric forcing and the presence of the melt water front are assumed to be mainly responsible for the complexity of the water column.
 
-// figure out what they mean by atmospheric forcing and make a link between sea ice melting creating meltwater meltwater mixing the water column, encouraging mixing
+// figure out what they mean by atmospheric forcing and 
+
+// make a link between sea ice melting creating meltwater meltwater mixing the water column, encouraging mixing
 
 >  wind driven frontogenesis likely contributed to vertical water movements
 
