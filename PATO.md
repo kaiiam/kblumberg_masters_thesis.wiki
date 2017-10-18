@@ -33,6 +33,7 @@ is a osmolarity ?
 
 ### water temperature
 ### water depth
+### water pressure
 // need classes for these perhaps a union class within envo instead of in PATO check if pato has temperature and depth (which I think they do)
 
 
