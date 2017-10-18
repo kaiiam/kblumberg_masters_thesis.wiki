@@ -50,6 +50,15 @@ A material accumulation process during which water bearing the chemical properti
 
 [xref](https://en.wikipedia.org/wiki/Water_mass)
 
+### water mass nutrient depletion
+```
+A process during which nutrients within a water mass decrease to zero or near zero concentrations, resulting from the nutrient consumption of biotic growth processes. 
+```
+``is a 'material decumulation process'``
+``'causally downstream of' some PCO:'plankton bloom process'``
+// phytoplankton blooms can be terminated by nutrient depletion
+
+
 ### marine water mass mixing
 // process
 
@@ -58,7 +67,7 @@ A material accumulation process during which water bearing the chemical properti
 ``'has synonym` 'vertical water mixing'``
 // is this the same or distinct from vertical water movements? 
 
-
+``'causally upstream of, negative effect' some 'phytoplankton bloom'``
 
 ### [marine wind mixed layer](http://purl.obolibrary.org/obo/ENVO_01000061)
 // existing term to fit into puzzle. 
@@ -97,6 +106,9 @@ comment
 
 ``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 //prevents deep water mixing
+
+``'causally upstream of, positive effect' some 'water mass nutrient depletion'``
+
 
 ### halocline 
 ```
