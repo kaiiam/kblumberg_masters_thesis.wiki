@@ -188,6 +188,8 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ### light penetration depth of marine water body
 
+### euphotic zone
+// we have envo:'neritic epipelagic zone biome' which encompasses the euphotic zone should help with definiton/axioms. 
 
 
 ### autotrophic biomass formation
