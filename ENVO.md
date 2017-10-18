@@ -153,9 +153,6 @@ marine vertical particle flux
 ``is a material flux``
 ``'has synonym' 'vertical particle flux'``
 
-### marine snow
-//marine particles
-
 ### marine snow formation
 //particle aggregation process
 
