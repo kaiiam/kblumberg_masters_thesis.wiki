@@ -26,6 +26,8 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 # AWI data sets:
 
+### Diatom Phenology
+
 Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations [paper](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf). Data to get from Pier. 
 
 ### [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) 
