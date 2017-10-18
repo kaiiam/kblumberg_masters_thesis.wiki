@@ -21,6 +21,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
 
+[Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV]()
 
 ### Marine Litter
 
@@ -280,4 +281,4 @@ released by melting of ice caused by the warm Atlantic surface waters in the are
 ### terrestrial primary productivity
 
 
-
+### [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370)
