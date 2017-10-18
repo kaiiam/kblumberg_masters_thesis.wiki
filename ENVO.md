@@ -106,6 +106,7 @@ comment
 
 ``'has synonym` stratification``
 
+``'results in formation of' some 'stratified water body'``
 
 ``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 //prevents deep water mixing
@@ -127,19 +128,11 @@ A halocline caused by a strong, vertical salinity gradient within a body of mari
 ```
 ``is a 'halocline'
 
+``'causally upstream of, positive effect' some 'water body stratification'``
+
 comment:
 > Because salinity affects the density of seawater, a halocline can increase vertical stratification in a water body.
 [xref](https://en.wikipedia.org/wiki/Halocline)
-
-
-### halocline formation process
-
-### halocline collapse
-
-### themocline formation process
-
-### themocline collapse
-
 
 ## Biogenic particle flux & carbon pump classes:
 
@@ -147,7 +140,6 @@ comment:
 //for the carbon pump
 // is a material transport process
 //plankton bloom causually upstream of this
-
 
 ### material flux
 ``material transport process``
