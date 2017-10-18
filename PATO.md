@@ -31,10 +31,21 @@ axiom
 is a osmolarity ?
 ``
 
+
+// For the following classes, perhaps a union class within envo instead of in PATO 
 ### water temperature
+// pato has temperature
+
 ### water depth
+// pato has depth
+
 ### water pressure
-// need classes for these perhaps a union class within envo instead of in PATO check if pato has temperature and depth (which I think they do)
+// pato has pressure
+
+### snow height
+// pato has thickness and height for snow height
+
+
 
 
 ## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
