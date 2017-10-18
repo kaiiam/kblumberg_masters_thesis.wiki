@@ -80,6 +80,10 @@ Comment:
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### stationary population growth
+// should be something like **carrying capacity saturation by a population**
+
+//synonyms: population stationary phase. 
+//is a population maintenance process. //would create this. 
 ```
 A population growth process during which the size of a population does not change (increase or decrease) due to the population's growth rate being equal to the population's death rate. This occurs when a population has reached the carrying capacity for its environment.
 ```
@@ -95,10 +99,12 @@ A population growth process during which the size of a population does not chang
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### declining population growth
+// population decline 
+
 ```
 A population growth process during which the size of a population decreases due to the population's growth rate being lower than the population's death rate. This typically occurs when a population has over consumed an essential growth substrate or is subject to unfavorable growth conditions. 
 ```
-``is a PCO:population growth``
+``is a PCO:population process``
 ``has quality PCO:population death rate``
 ``has quality PATO:declining population growth rate``
 ``BFO:occupies spatiotemporal region declining population growth phase``
