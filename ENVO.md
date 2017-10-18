@@ -190,7 +190,7 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ### sea ice melting 
 
-``is a ENVO:seasonal melting process`` AND OR ``is a 'ice melt'``
+``is a 'ice melt'``
 ``'has output' some 'fresh water'`` // this is deliberated upon in an editors note in 'ice melt'
 
 
