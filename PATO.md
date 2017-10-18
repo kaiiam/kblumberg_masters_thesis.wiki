@@ -43,9 +43,14 @@ is a osmolarity ?
 // pato has pressure
 
 ### snow height
-// pato has thickness and height for snow height
+// pato has height 
 
+### sea ice thickness
+// pato has thickness
 
+### [atmospheric pressure](http://purl.obolibrary.org/obo/EO_0007178)
+// less important for ice data (perhaps don't need to include in first round)
+// exists in plant environment ontology, perhaps this should be moved or we create one in envo atmosphere and has quality pressure?
 
 
 ## [plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
