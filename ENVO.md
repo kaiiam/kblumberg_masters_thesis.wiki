@@ -56,13 +56,19 @@ A process during which nutrients within a water mass decrease to zero or near ze
 ```
 ``is a 'material decumulation process'``
 ``'results in formation of' some 'oligotrophic water'``
-
+``'occurs in' some 'marine water mass'``
+``'has participant' some 'cellular organisms'`` 
+//[cellular organisms](http://purl.obolibrary.org/obo/NCBITaxon_131567)
 ``'causally downstream of' some PCO:'plankton bloom process'``
 // phytoplankton blooms can be terminated by nutrient depletion
 
 
 ### marine water mass mixing
-// process
+```
+A process during which water inherent within separate marine water masses are mixed and exchanged due to physical forces ...
+```
+``is a 'environmental system process'``
+
 
 ### vertical water mass mixing 
 //processes
