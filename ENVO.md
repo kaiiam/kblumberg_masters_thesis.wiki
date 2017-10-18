@@ -65,7 +65,7 @@ A process during which nutrients within a water mass decrease to zero or near ze
 
 ### marine water mass mixing
 ```
-A process during which water inherent within separate marine water masses are mixed and exchanged due to physical forces ...
+A process during which water inherent within separate marine water masses are mixed and exchanged due to physical forces such as wind mixing. 
 ```
 ``is a 'environmental system process'``
 
