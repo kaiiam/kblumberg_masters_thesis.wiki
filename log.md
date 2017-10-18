@@ -28,6 +28,8 @@
 **week 5:**
 [16.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161017)
 [17.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171017)
+[18.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181017)
+
 
 
 # 19.09.17
@@ -538,3 +540,15 @@ To do: finish the remaining papers/concepts for this first round.
 From: [Exchange of warming deep waters across Fram Strait] all that really matters is a process about **water mass mixing**
 
 and maybe the marine litter paper: [Citizen scientists reveal: Marine litter pollutes Arctic beaches and affects wild life](http://www.sciencedirect.com/science/article/pii/S0025326X17307919?via%3Dihub) I don't think this is necessary for the first release according to Pier's timeframe. They mention a bit about "Fisheries-related debris" that could come in handy later if I manage to make a connection to the UN sustainability development goals by addressing the economic dimension of fishing in connection to plankton blooms being the food for fish catches, but for now it's a bit of a stretch so I'll leave it out. For later this could be interesting as they have some citations about increasing fishing activities near Svalbard. Perhaps I can later use that knowledge to find out about whats fished and by whom, perhaps there is an indegionous people's fishing connection, or perhaps not to be found here.
+
+# 18.10.17
+
+to do remaining read/ find concepts from:
+
+## [Biogeography of Deep-Sea Benthic Bacteria at Regional Scale (LTER HAUSGARTEN, Fram Strait, Arctic)]
+
+## [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV]
+
+check if I have harvested sufficient ontology terms for the rest of the other datasets:
+
+
