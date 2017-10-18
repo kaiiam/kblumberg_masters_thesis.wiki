@@ -549,6 +549,31 @@ to do remaining read/ find concepts from:
 
 ## [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV]
 
+##  [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice]
+read paper and check if signal strength has to do with light transmission. 
+
 check if I have harvested sufficient ontology terms for the rest of the other datasets:
 
 
+**Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations**
+satellite chlorophyll 
+ice cover
+
+**Biogenic particle flux**
+Selected data fields to be represented added to be harvested in ENVO.
+
+**Inorganic nutrients**
+Ions exist in CHEBI, but I may need to deal with:
+
+Date/Time of event
+Latitude
+Longitude
+Elevation
+
+**Physical oceanography and current meter data**
+Selected data fields to be represented added to be harvested in ENVO.
+
+**Snow height on sea ice and sea ice drift from autonomous measurements**
+[temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) exists in envo,
+Other selected data fields to be represented added to be harvested in ENVO.
+ 
