@@ -54,10 +54,6 @@ A population process during which a population of organisms, which have reached 
 ``'occurs in' some CARO:'organism or virus or viroid'``
 ``'has participant' some ENVO:'environmental system'``
 ``'has broad synonym' 'stationary phase'``
-``'has broad synonym' 'stationary population growth'``
-
-``has quality PCO:population growth rate``
-``has quality PCO:population death rate``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
@@ -75,7 +71,7 @@ A process during which a population of organisms are introduced into a new envir
 
 ### population decline 
 ```
-A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate, typically experienced if a population has previously surpassed the carrying capacity for their environment.  
+A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate, typically experienced after a population has surpassed the carrying capacity for their environment.  
 ```
 ``is a 'supercritical population process'``
 ``'occurs in' some CARO:'organism or virus or viroid'``
@@ -91,6 +87,7 @@ A population process during which a population's growth rate is above the carryi
 ```
 ``is a 'population process'``
 ``'occurs in' some CARO:'organism or virus or viroid'``
+
 [dbxref](https://doi.org/10.1007/s00285-015-0903-2)
 
 ### multiplicative population growth
