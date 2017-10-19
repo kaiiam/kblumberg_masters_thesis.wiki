@@ -50,7 +50,15 @@ A material accumulation process during which water bearing the chemical properti
 
 [xref](https://en.wikipedia.org/wiki/Water_mass)
 
-### water mass nutrient depletion
+### enrichment process
+//mirror depletion
+
+### depletion process
+//reduction in the concentration of something 
+
+### nutrient transition to non biologically available form
+
+### nutrient depletion in marine water mass
 ```
 A process during which nutrients within a water mass decrease a range below a threshold beneath which biological processes, resulting from the nutrient consumption of biotic growth processes. 
 ```
@@ -80,20 +88,9 @@ A process during which water inherent within separate marine water masses are mi
 ### [marine wind mixed layer](http://purl.obolibrary.org/obo/ENVO_01000061)
 // existing term to fit into puzzle. 
 
-### marine wind mixed layer deepening 
-//process for deepening of marine wind mixed layer
-//causally downstream of a process shrinking the ENVO:marine photic zone
-``synonym ``water column mixed layer deepening``
-
-### marine wind mixed layer shallowing 
-//process
-
 ### ENVO:marine warm-water sphere
 
 ### ENVO:marine cold-water sphere
-
-
-
 
 
 ### stratified water body
@@ -142,43 +139,34 @@ comment:
 
 ## Biogenic particle flux & carbon pump classes:
 
-### marine carbon export process
+### [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
+//add axioms for has parts some CHEBI carbohydrates, lipids proteins. 
+
+### seston
+// perhaps make this
+//all particulate matter organic and inorganic which is suspended in a water body. 
+//http://www.wordnik.com/words/seston
+
+
+### marine particle aggregation process
+// synonym marine snow formation ?
+
+### sinking of suspended particles in a aquatic water body
+``is a 'material transport process'``
+``'has synonym' 'vertical particle flux'``
+
+### marine particle sinking process
+//synonym: marine snow sinking 
+
+### benthic export process
+//has part some marine snow
+//marine carbon export process
 //for the carbon pump
 // is a material transport process
 //plankton bloom causually upstream of this
 
-### material flux
-``material transport process``
-
-marine vertical particle flux
-``is a material flux``
-``'has synonym' 'vertical particle flux'``
-
-### marine snow formation
-//particle aggregation process
-
-### marine snow sinking
-// marine particle sinking process
-
-
-**from particle flux paper:**
-
-### Seston flux 
-// this has to do with plankton remains very relevant could keep only this and organic carbon flux if necessary
-
-### Calcium carbonate flux
-
-### particulate organic carbon flux
-
-### particulate organic nitrogen flux
-
-### particulate silicon flux
-
-
-
 ## sea ice related classes:
 
-### sea ice advection
 
 ### sea ice cover
 ```
@@ -187,11 +175,10 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 ``has exact synonym sea ice coverage``
 
 ### sea ice melting 
-
 ``is a 'ice melt'``
 ``'has output' some 'meltwater'`` // the output being 'fresh water' is deliberated upon in an editors note in 'ice melt' but 'meltwater' is better
 
-``'causally upstream of, positive effect' some 'water body stratification'``
+``'causally upstream of' some 'water body stratification'``
 //melting sea ice causes water body stratification 
 
 
@@ -200,9 +187,13 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 //has a bloom associate with the edge as it retreats. 
 // how is this related to the Marginal Ice Zone?
 
+
 ### ice drift
 
 ### sea ice drift
+
+### sea ice advection
+
 
 
 ## solar radiation & photosynthesis classes:
@@ -214,9 +205,9 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ### light penetration depth of marine water body
 
-### euphotic zone
+### [marine photic zone](http://purl.obolibrary.org/obo/ENVO_00000209)
+// add synonym: euphotic zone
 // we have envo:'neritic epipelagic zone biome' which encompasses the euphotic zone should help with definiton/axioms. 
-
 
 ### autotrophic biomass formation
 ```
@@ -232,12 +223,18 @@ A process during which an organism produces biomass from abiotic components duri
 ```
 ``is a 'autotrophic biomass formation'``
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
-``'has synonym' 'surface primary productivity'``
 ``'has synonym' 'photosynthetic biomass formation'``
 
-### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
-//move to be subclass of photoautotrophic biomass formation
+### surface photoautotrophic biomass formation
+```
+A process during which surface organisms produces biomass from abiotic components during photosynthesis.
+```
 ``is a 'photoautotrophic biomass formation'``
+``'formed as result of' some ECOCORE:'photoautotrophy'``
+``'has synonym' 'surface primary productivity'``
+
+### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
+``is a 'surface photoautotrophic biomass formation'``
 
 
 
