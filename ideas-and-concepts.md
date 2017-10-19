@@ -23,7 +23,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#physical-and-ecological-processes-at-a-moving-ice-edge-in-the-fram-strait-as-observed-with-an-auv)
 
-[cleaning up ontology material]()
+[cleaning up ontology material](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#cleaning-up-ontology-material)
 
 ### Marine Litter
 
