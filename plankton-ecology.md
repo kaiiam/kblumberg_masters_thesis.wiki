@@ -136,33 +136,10 @@ A population growth process during which the size of a population transitions fr
 ``causally downstream of or within a stationary population growth``
 ``causally upstream of or within a declining population growth``
 
-
 **PATO:**
-//I think I need to get rid of these population growth rate classes, replacing them with simpler PATO qualities, like **exponential rate** **linear rate**. 
-
-### lagged population growth rate
-```
-A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population undergoing adaptation to environmental conditions such that they may begin to grow.
-```
-``is a PATO:growth quality of occurrent``
-
-### exponential population growth rate
-```
-A quality of a single process inhering in a population of organisms by virtue of the populations's exponential rate of growth.
-```
-``is a PATO:growth quality of occurrent``
-
-### stationary population growth rate
-```
-A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population having reached the carrying capacity of a given environment. 
-```
-``is a PATO:growth quality of occurrent``
-
-### declining population growth rate
-```
-A quality of a single process inhering in a population of organisms by virtue of the populations's decreasing rate of growth. Generally due to the population's growth rate being lower than the population's death rate.
-```
-``is a PATO:growth quality of occurrent``
+### exponential rate
+### linear rate
+// both as: ``is a PATO:growth quality of occurrent``
 
 **ECOCORE:**
 
@@ -193,7 +170,6 @@ A plankton bloom which arises from a rapid increase or accumulation in the popul
 ``has part CHEBI:chlorophyll a``
 ``has part PCO:phytoplankton community`` //To create
 ``has part ENVO:phytoplankton`` //To create
-
 
 //NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplankton bloom**
 
