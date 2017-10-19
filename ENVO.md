@@ -187,6 +187,15 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 //has a bloom associate with the edge as it retreats. 
 // how is this related to the Marginal Ice Zone?
 
+### marginal ice zone
+```
+An environmental zone in which ...
+```
+``is a 'environmental zone'``
+``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
+``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
+//promotes promotes phytoplankton blooms and enhanced biological productivity
+
 
 ### ice drift
 
