@@ -109,16 +109,12 @@ comment
 ### water body stratification
 // process
 // results in stratified water body
-
-
+//Stratification can also limit nutrient supply from deeper layers and thus constrain phytoplankton growth.
 
 ``'has synonym` stratification``
-
 ``'results in formation of' some 'stratified water body'``
-
 ``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 //prevents deep water mixing
-
 ``'causally upstream of, positive effect' some 'water mass nutrient depletion'``
 
 
@@ -178,6 +174,7 @@ comment:
 Quality of a marine water body which inheres in a water body by virtue of the interface of that water body and the atmosphere being interrupted by sea ice.  
 ```
 ``has exact synonym sea ice coverage``
+//sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration //into the water column, which negatively affects the growth of algae in and under the sea ice
 
 ### sea ice melting 
 ``is a 'ice melt'``
@@ -185,8 +182,13 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ``'causally upstream of' some 'water body stratification'``
 //melting sea ice causes water body stratification 
+//during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. 
+//This process can accelerate the spring bloom 
 
-
+//melting of sea-ice increases the upper ocean stability since freshwater is released into the upper ocean layer
+//This can either promote blooms by keeping plankton closer to the surface where light levels are favorable
+//or suppress them by increasing grazing pressure from zooplankton
+[xref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
 
 ### sea ice edge 
 //has a bloom associate with the edge as it retreats. 
@@ -200,9 +202,6 @@ An environmental zone in which ...
 ``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
 ``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
 //promotes promotes phytoplankton blooms and enhanced biological productivity
-
-
-### ice drift
 
 ### sea ice drift
 
