@@ -52,26 +52,26 @@ A population process during which a population of organisms, which have reached 
 
 ``is a 'supercritical population process'``
 ``'occurs in' some CARO:'organism or virus or viroid'``
-``'has participant' some ENVO:'environmental system'``
-``'has broad synonym' 'stationary phase'``
+``'has participant' some ENVO:'ecosystem'``
+``'has related synonym' 'stationary phase'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### population establishment process
 ```
-A process during which a population of organisms are introduced into a new environment, or are subject to different environmental conditions, and in which individuals of the population must undergo physiological transformations to be able to reproduce within their environment.
+A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their environment.
 ```
 ``is a 'supercritical population process'``
 ``'occurs in' some CARO:'organism or virus or viroid'``
 ``'has part' some 'population persistence process'``
-``'has participant' some ENVO:'environmental system'``
-``'has broad synonym' 'lag phase'``
+``'has participant' some ENVO:'ecosystem'``
+``'has related synonym' 'lag phase'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### population decline 
 ```
-A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate, typically experienced after a population has surpassed the carrying capacity for their environment.  
+A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate.
 ```
 ``is a 'supercritical population process'``
 ``'occurs in' some CARO:'organism or virus or viroid'``
@@ -227,6 +227,7 @@ A population growth process during which the growth and reproduction rate of a p
 ``causally upstream of or within a plankton bloom process``
 
 ### plankton bloom collapse
+// add link to like has part PCO:declining population class
 ```
 A population growth process during which the rapid growth of a plankton population that result in an plankton bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
