@@ -350,4 +350,69 @@ A process during which a population of organisms within an unfavorable environme
 Editors note:
 > To be used for bacterial persisters, or bacteria engaged in a sporulation process. 
 
+**PATO:**
+//I think I need to get rid of these population growth rate classes, replacing them with simpler PATO qualities, like **exponential rate** **linear rate**. 
+
+### lagged population growth rate
+```
+A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population undergoing adaptation to environmental conditions such that they may begin to grow.
+```
+``is a PATO:growth quality of occurrent``
+
+### exponential population growth rate
+```
+A quality of a single process inhering in a population of organisms by virtue of the populations's exponential rate of growth.
+```
+``is a PATO:growth quality of occurrent``
+
+### stationary population growth rate
+```
+A quality of a single process inhering in a population of organisms by virtue of the populations's non changing rate of growth. Generally due to the population having reached the carrying capacity of a given environment. 
+```
+``is a PATO:growth quality of occurrent``
+
+### declining population growth rate
+```
+A quality of a single process inhering in a population of organisms by virtue of the populations's decreasing rate of growth. Generally due to the population's growth rate being lower than the population's death rate.
+```
+``is a PATO:growth quality of occurrent``
+
+**ENVO:**
+
+### marine wind mixed layer deepening 
+//process for deepening of marine wind mixed layer
+//causally downstream of a process shrinking the ENVO:marine photic zone
+``synonym ``water column mixed layer deepening``
+
+### marine wind mixed layer shallowing 
+//process
+
+
+### material flux
+``'material transport process'``
+
+marine vertical particle flux
+``is a material flux``
+``'has synonym' 'vertical particle flux'``
+
+
+### marine snow formation
+//particle aggregation process
+
+### marine snow sinking
+// marine particle sinking process
+
+**from particle flux paper:**
+
+### Seston flux 
+// this has to do with plankton remains very relevant could keep only this and organic carbon flux if necessary
+
+### Calcium carbonate flux
+
+### particulate organic carbon flux
+
+### particulate organic nitrogen flux
+
+### particulate silicon flux
+
 
