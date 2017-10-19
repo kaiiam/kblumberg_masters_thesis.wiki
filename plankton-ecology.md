@@ -28,89 +28,91 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **PCO:**
 
-### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
-//existing PCO term with definition:
-> A population process that leads to an increase in the numbers of individuals in a population following a logistic (S-shaped) curve. Generally occurs when the population has a carrying capacity in a particular habitat.
+### supercritical population process
+```
+A population process during which a population's growth rate is beneath the carrying capacity supported by their environment.
+```
+``is a 'population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
 
-new definition:
+[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
+
+### population persistence process
 ```
-A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
+A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
 ```
-``is a PCO:population growth``
-``has quality PCO:carrying capacity``
+``is a 'supercritical population process'``
+``'has exact synonym' 'population maintenance process'``
+
+### carrying capacity saturation by a population
+```
+A population process during which a population of organisms, which have reached the carrying capacity of their environment, maintain a constant population size. 
+```
+> The population's growth rate is equal to the population's death rate
+
+``is a 'supercritical population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+``'has participant' some ENVO:'environmental system'``
+``'has broad synonym' 'stationary phase'``
+``'has broad synonym' 'stationary population growth'``
+
 ``has quality PCO:population growth rate``
-``occurs in NCBITaxon:cellular organisms``
-//should the quality of a population hierarchy be ported to PATO?
+``has quality PCO:population death rate``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### lagged population growth 
+### population establishment process
 ```
-A population growth process during which the size of a population does not change (increase or decrease) as the population adapts to environmental conditions such that they may begin to grow. 
+A process during which a population of organisms are introduced into a new environment, or are subject to different environmental conditions, and in which individuals of the population must undergo physiological transformations to be able to reproduce within their environment.
 ```
-``is a PCO:population growth``
-``causally upstream of PCO:exponential population growth``
-``has quality PATO:lagged population growth rate``
-``BFO:occupies spatiotemporal region lagged population growth phase``
-``occurs in NCBITaxon:cellular organisms``
-
-//RO:contains process relation between the x population growth process, a material entity (NCBITaxon:cellular organisms) and spaciotemporal region (the phase class)
+``is a 'supercritical population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+``'has part' some 'population persistence process'``
+``'has participant' some ENVO:'environmental system'``
+``'has broad synonym' 'lag phase'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
-//existing PCO term with definition:
+### population decline 
+```
+A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate, typically experienced if a population has previously surpassed the carrying capacity for their environment.  
+```
+``is a 'supercritical population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+
+### subcritical population process
+//should it be subcritical population growth process
+//or would this be assuming that they have to be increasing to be growing. 
+```
+A population process during which a population's growth rate is above the carrying capacity supported by their environment.
+```
+``is a 'population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
+
+### multiplicative population growth
+//existing PCO term: [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
 > A population growth process that leads to an exponential increase in the number of individuals in a population.
 
 new definition:
 ```
-A population growth process during which the size of a population increases exponentially, controlled by the population's growth rate. Models of such growth process generally assume the amount of resources available to to each individual is constant regardless of the population size. 
+A population process during which a population of organisms grows at the rate of a factor multiplicative of the size of the population. 
 ```
-``is a PCO:population growth``
-``has synonym logarithmic population growth`` 
-``causally upstream of PCO:stationary population growth``
-``has quality PCO:population growth rate``
-``has quality PATO:exponential population growth rate``
-``BFO:occupies spatiotemporal region exponential population growth phase``
-``occurs in NCBITaxon:cellular organisms``
-
-Comment:
-> Sometimes the terms logarithmic and exponential growth are used interchangeably. This class only represents a concept of a logarithmic growth process and should not be confused with logistic population growth which refers to the entire S curve model and not just the logarithmic phase. 
+``is a 'subcritical population process'``
+``'has broad synonym' 'logarithmic population growth'``
+``'has broad synonym' 'exponential population growth'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### stationary population growth
-// should be something like **carrying capacity saturation by a population**
+### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
+``has quality PCO:carrying capacity`` // or ECOCORE: carrying capacity
+``'occurs in' some CARO'organism or virus or viroid'``
 
-//synonyms: population stationary phase. 
-//is a population maintenance process. //would create this. 
-```
-A population growth process during which the size of a population does not change (increase or decrease) due to the population's growth rate being equal to the population's death rate. This occurs when a population has reached the carrying capacity for its environment.
-```
-``is a PCO:population growth``
-``causally upstream of PCO:declining population growth``
-``has quality PCO:population growth rate``
-``has quality PCO:carrying capacity``
-``has quality PCO:population death rate``
-``has quality PATO:stationary population growth rate``
-``BFO:occupies spatiotemporal region stationary population growth phase``
-``occurs in NCBITaxon:cellular organisms``
 
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### declining population growth
-// population decline 
-
-```
-A population growth process during which the size of a population decreases due to the population's growth rate being lower than the population's death rate. This typically occurs when a population has over consumed an essential growth substrate or is subject to unfavorable growth conditions. 
-```
-``is a PCO:population process``
-``has quality PCO:population death rate``
-``has quality PATO:declining population growth rate``
-``BFO:occupies spatiotemporal region declining population growth phase``
-``occurs in NCBITaxon:cellular organisms``
-
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 **Transitions** 
 
@@ -138,35 +140,8 @@ A population growth process during which the size of a population transitions fr
 ``causally upstream of or within a declining population growth``
 
 
-**Phases** 
-
-### lagged population growth phase
-```
-A spatiotemporal region in which lagged population growth process occurs. 
-```
-`` is a BFO:spatiotemporal region``
-
-### exponential population growth phase
-```
-A spatiotemporal region in which exponential population growth process occurs. 
-```
-`` is a BFO:spatiotemporal region``
-
-### stationary population growth phase 
-```
-A spatiotemporal region in which stationary population growth process occurs. 
-```
-`` is a BFO:spatiotemporal region``
-
-### declining population growth phase 
-```
-A spatiotemporal region in which declining population growth process occurs. 
-```
-`` is a BFO:spatiotemporal region``
-``has synonym population death phase``
-``has synonym population collapse phase``
-
 **PATO:**
+//I think I need to get rid of these population growth rate classes, replacing them with simpler PATO qualities, like **exponential rate** **linear rate**. 
 
 ### lagged population growth rate
 ```
@@ -192,6 +167,14 @@ A quality of a single process inhering in a population of organisms by virtue of
 ```
 ``is a PATO:growth quality of occurrent``
 
+**ECOCORE:**
+
+### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
+//re-frame as quality of an ecosystem 
+// make an issue on the PCO issue tracker, to transfer PCO:carrying capacity to ECOCORE. 
+
+### limiting nutrient
+// make and add to ECOCORE issue tracker. 
 
 **ENVO:**
 
