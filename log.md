@@ -29,6 +29,7 @@
 [16.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161017)
 [17.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171017)
 [18.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181017)
+[19.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191017)
 
 
 
@@ -577,3 +578,7 @@ Selected data fields to be represented added to be harvested in ENVO.
 [temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) exists in envo,
 Other selected data fields to be represented added to be harvested in ENVO.
  
+
+# 19.10.17
+
+made many changes to terms in both ENVO and plankton ecology pages.
