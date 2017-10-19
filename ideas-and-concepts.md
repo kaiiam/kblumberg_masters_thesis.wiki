@@ -348,7 +348,7 @@ A population growth process during which the size of a population increases, fol
 //for organisms in a state such as sporalation or other 'persistor' bacteria
 ```
 A process during which a population of organisms within an unfavorable environment, divert the majority of their energy and resources to survive the stresses inherent within their environment. 
-``
+```
 Editors note:
 > To be used for bacterial persisters, or bacteria engaged in a sporulation process. 
 
