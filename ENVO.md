@@ -103,9 +103,14 @@ A water body which is characterized by distinct layers of water masses of differ
 comment
 > A stratified water mass can serve as a barrier to vertical water mixing processes, potentially hindering the mixing of nutrients and oxygen between water layers, leading to anoxia and or oligotrophic surface waters. 
 
+### stratification process
+// process affecting the quality of some parts of a mass differentiation them into layers which sit atop one another due to their densities 
+
 ### water body stratification
 // process
 // results in stratified water body
+
+
 
 ``'has synonym` stratification``
 
@@ -240,7 +245,7 @@ A process during which surface organisms produces biomass from abiotic component
 ```
 ``is a 'photoautotrophic biomass formation'``
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
-``'has synonym' 'surface primary productivity'``
+``'has exact synonym' 'surface primary productivity'``
 
 ### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
 ``is a 'surface photoautotrophic biomass formation'``
