@@ -23,6 +23,8 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#physical-and-ecological-processes-at-a-moving-ice-edge-in-the-fram-strait-as-observed-with-an-auv)
 
+[cleaning up ontology material]()
+
 ### Marine Litter
 
 from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
@@ -317,5 +319,35 @@ An environmental zone in which ...
 ``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
 ``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
 //promotes promotes phytoplankton blooms and enhanced biological productivity
+
+
+
+## cleaning up ontology material
+
+### from Plankton ecology page
+
+### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
+//existing PCO term with definition:
+> A population process that leads to an increase in the numbers of individuals in a population following a logistic (S-shaped) curve. Generally occurs when the population has a carrying capacity in a particular habitat.
+
+new definition:
+```
+A population growth process during which the size of a population increases, following a logistic (S-shaped) curve controlled by both the population's growth rate and carrying capacity in a particular habitat. Models of such growth process generally assume that the population growth rate declines with increasing population as fewer resources are available to each individual within the population as the population size increases. 
+```
+``is a PCO:population growth``
+``has quality PCO:carrying capacity``
+``has quality PCO:population growth rate``
+``occurs in NCBITaxon:cellular organisms``
+//should the quality of a population hierarchy be ported to PATO?
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+### population persistence process
+//for organisms in a state such as sporalation or other 'persistor' bacteria
+```
+A process during which a population of organisms within an unfavorable environment, divert the majority of their energy and resources to survive the stresses inherent within their environment. 
+``
+Editors note:
+> To be used for bacterial persisters, or bacteria engaged in a sporulation process. 
 
 
