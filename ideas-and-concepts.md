@@ -25,6 +25,8 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [cleaning up ontology material](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#cleaning-up-ontology-material)
 
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice]()
+
 ### Marine Litter
 
 from the eskp linked [litter database page](http://www.eskp.de/en/launch-of-new-litterbase-distribution-and-biological-effects-of-marine-litter/) there is a nice info graphic showing the global composition of marine litter. thus to add to envo to support the marine plastics dataset I am working with [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
@@ -415,4 +417,14 @@ marine vertical particle flux
 
 ### particulate silicon flux
 
+
+## [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract)
+
+> Generally, sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice (Rysgaard et al., 1999; Smetacek and Nicol, 2005).
+
+> Secondly, during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. This process can accelerate the spring bloom (Schandelmeier and Alexander, 1981; Smetacek and Nicol, 2005). 
+
+
+
+Furthermore, melting of sea-ice increases the upper ocean stability since freshwater is released into the upper ocean layer. This can either promote blooms by keeping plankton closer to the surface where light levels are favorable (Doney, 2006; Gradinger and Baumann, 1991; Lancelot et al., 1993; Smith et al., 1987), or suppress them by increasing grazing pressure from zooplankton (Banse, 1992; Behrenfeld, 2010). Stratification can also limit nutrient supply from deeper layers and thus constrain phytoplankton growth.
 
