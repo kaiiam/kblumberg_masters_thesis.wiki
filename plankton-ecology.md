@@ -259,6 +259,9 @@ A population growth process during which the size of a plankton population trans
 
 // class should be moved to PCO and given a definition see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
 
+### microphytobenthos community
+// add to PCO
+
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 // create ENVO: **plankton**, **phytoplankton**, **zooplankton**
 
