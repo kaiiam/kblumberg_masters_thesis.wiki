@@ -70,7 +70,7 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [*A Biologist's Guide to Mathmatical Modeling in Ecology and Evolution*](https://books.google.de/books/about/A_Biologist_s_Guide_to_Mathematical_Mode.html?id=vnNhcE9UwYcC&redir_esc=y)  **ISBN-13: 978-0691123448**
 
-[Influence of the physical environment on polar phytoplankton blooms: A case study in the Fram St](http://www.sciencedirect.com/science/article/pii/S0924796313002649) **DOI:10.1016/j.jmarsys.2013.11.008**
+[Influence of the physical environment on polar phytoplankton blooms: A case study in the Fram St](http://www.sciencedirect.com/science/article/pii/S0924796313002649) **DOI:10.1016/j.jmarsys.2013.11.008** publication from Mariana Soppa about phytoplankton time series and phenology sent by Tilman. 
 
 ### population processes
 
