@@ -16,7 +16,6 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#biogeography-and-photosynthetic-biomass-of-arctic-marine-pico-eukaroytes-during-summer-of-the-record-sea-ice-minimum-2012-paper-from-dr-katja-metfies)
 
-
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#diatom-phenology-in-the-southern-ocean-mean-patterns-trends-and-the-role-of-climate-oscillations)
 
 [Particle sedimentation patterns in the eastern Fram Strait during 2000–2005](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#particle-sedimentation-patterns-in-the-eastern-fram-strait-during-20002005)
@@ -25,7 +24,7 @@ Ideas source material relevant to the work to be sources of material to ontologi
 
 [cleaning up ontology material](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#cleaning-up-ontology-material)
 
-[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice]()
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ideas-and-concepts#influence-of-snow-depth-and-surface-flooding-on-light-transmission-through-antarctic-pack-ice)
 
 ### Marine Litter
 
