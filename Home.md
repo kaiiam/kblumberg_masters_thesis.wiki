@@ -18,6 +18,8 @@ In this work I am researching Arctic and related oceanographic and biological se
 
 [cryptocurrency ontology connection](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryptocurrency-ontology-connection)
 
+[Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Lookup-author-of-ontology-term)
+
 ## Ontology Contributions
 
 [ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO)
