@@ -777,3 +777,6 @@ https://pub.sandbox.orcid.org/v2.0/0000-0002-3410-4655/record
 ```
 
 This work is summarized [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Lookup-author-of-ontology-term).
+
+
+Finish up [Ontobee sparql tutorial](http://www.ontobee.org/sparql) [and here](http://www.ontobee.org/tutorial/sparql) check out queries 7 and 8. 
