@@ -17,4 +17,26 @@ Using the returned token I ran the following email retrieving query to get the e
 ```
 curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/email'
 ```
-returning ``<email:email>s.garcia@orcid.org</email:email>``
+returning 
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<email:emails path="/0000-0002-9227-8514/email" xmlns:internal="http://www.orcid.org/ns/internal" xmlns:funding="http://www.orcid.org/ns/funding" xmlns:preferences="http://www.orcid.org/ns/preferences" xmlns:address="http://www.orcid.org/ns/address" xmlns:education="http://www.orcid.org/ns/education" xmlns:work="http://www.orcid.org/ns/work" xmlns:deprecated="http://www.orcid.org/ns/deprecated" xmlns:other-name="http://www.orcid.org/ns/other-name" xmlns:history="http://www.orcid.org/ns/history" xmlns:employment="http://www.orcid.org/ns/employment" xmlns:error="http://www.orcid.org/ns/error" xmlns:common="http://www.orcid.org/ns/common" xmlns:person="http://www.orcid.org/ns/person" xmlns:activities="http://www.orcid.org/ns/activities" xmlns:record="http://www.orcid.org/ns/record" xmlns:researcher-url="http://www.orcid.org/ns/researcher-url" xmlns:peer-review="http://www.orcid.org/ns/peer-review" xmlns:personal-details="http://www.orcid.org/ns/personal-details" xmlns:bulk="http://www.orcid.org/ns/bulk" xmlns:keyword="http://www.orcid.org/ns/keyword" xmlns:email="http://www.orcid.org/ns/email" xmlns:external-identifier="http://www.orcid.org/ns/external-identifier">
+    <common:last-modified-date>2016-10-26T17:03:35.739Z</common:last-modified-date>
+    <email:email visibility="public" verified="true" primary="false">
+        <common:created-date>2016-10-26T17:03:05.707Z</common:created-date>
+        <common:last-modified-date>2016-10-26T17:03:35.739Z</common:last-modified-date>
+        <common:source>
+            <common:source-orcid>
+                <common:uri>http://sandbox.orcid.org/0000-0002-9227-8514</common:uri>
+                <common:path>0000-0002-9227-8514</common:path>
+                <common:host>sandbox.orcid.org</common:host>
+            </common:source-orcid>
+            <common:source-name>Sofia Maria Hernandez Garcia</common:source-name>
+        </common:source>
+        <email:email>s.garcia@orcid.org</email:email>
+    </email:email>
+</email:emails>
+```
+From which we can grep out: ``<email:email>s.garcia@orcid.org</email:email>``
+
+Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) 
