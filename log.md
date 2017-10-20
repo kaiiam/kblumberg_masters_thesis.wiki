@@ -30,6 +30,7 @@
 [17.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171017)
 [18.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181017)
 [19.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191017)
+[20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
 
 
 
@@ -582,3 +583,7 @@ Other selected data fields to be represented added to be harvested in ENVO.
 # 19.10.17
 
 made many changes to terms in both ENVO and plankton ecology pages.
+
+# 20.10.17
+
+[ontobee sparql tutorial](http://www.ontobee.org/tutorial/sparql)
