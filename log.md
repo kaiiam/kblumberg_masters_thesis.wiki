@@ -674,13 +674,13 @@ which is what the tutorial said I should get. This token can now be  [perform mu
 
 that brings me back to the tutorial to [read orcid records](https://members.orcid.org/api/tutorial/read-orcid-records) and [here](https://members.orcid.org/api/tutorial/search-orcid-registry)
 
-``
+```
  Method:  GET
   Content-type: application/vnd.orcid+xml
   Authorization type: Bearer
   Access token: [Your access token]
   URL: https://pub.sandbox.orcid.org/v2.0/search/?q=orcid
-``
+```
 
 from the orcid api git hub [example calls] (https://github.com/ORCID/ORCID-Source/blob/master/orcid-model/src/main/resources/record_2.0/README.md#read-sections) there is this code for Emails /read-limited or /read-public
 
@@ -696,7 +696,7 @@ curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b
 
 gives me the result:
 
-``
+```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <email:emails path="/0000-0002-9227-8514/email" xmlns:internal="http://www.orcid.org/ns/internal" xmlns:funding="http://www.orcid.org/ns/funding" xmlns:preferences="http://www.orcid.org/ns/preferences" xmlns:address="http://www.orcid.org/ns/address" xmlns:education="http://www.orcid.org/ns/education" xmlns:work="http://www.orcid.org/ns/work" xmlns:deprecated="http://www.orcid.org/ns/deprecated" xmlns:other-name="http://www.orcid.org/ns/other-name" xmlns:history="http://www.orcid.org/ns/history" xmlns:employment="http://www.orcid.org/ns/employment" xmlns:error="http://www.orcid.org/ns/error" xmlns:common="http://www.orcid.org/ns/common" xmlns:person="http://www.orcid.org/ns/person" xmlns:activities="http://www.orcid.org/ns/activities" xmlns:record="http://www.orcid.org/ns/record" xmlns:researcher-url="http://www.orcid.org/ns/researcher-url" xmlns:peer-review="http://www.orcid.org/ns/peer-review" xmlns:personal-details="http://www.orcid.org/ns/personal-details" xmlns:bulk="http://www.orcid.org/ns/bulk" xmlns:keyword="http://www.orcid.org/ns/keyword" xmlns:email="http://www.orcid.org/ns/email" xmlns:external-identifier="http://www.orcid.org/ns/external-identifier">
     <common:last-modified-date>2016-10-26T17:03:35.739Z</common:last-modified-date>
@@ -714,6 +714,6 @@ gives me the result:
         <email:email>s.garcia@orcid.org</email:email>
     </email:email>
 </email:emails>
-``
+```
 
 which contains ``<email:email>s.garcia@orcid.org</email:email>`` the email of the person associated with that orcid using the token I asked for in the previous step. 
