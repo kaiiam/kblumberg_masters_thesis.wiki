@@ -587,3 +587,60 @@ made many changes to terms in both ENVO and plankton ecology pages.
 # 20.10.17
 
 [ontobee sparql tutorial](http://www.ontobee.org/tutorial/sparql)
+
+example of how to run a sparql query: To find all subclasses of an ontology term
+
+PREFIX obo-term: <http://purl.obolibrary.org/obo/>
+SELECT DISTINCT ?x ?label
+from <http://purl.obolibrary.org/obo/merged/ENVO>
+WHERE
+{
+?x rdfs:subClassOf obo-term:ENVO_00002200.
+?x rdfs:label  ?label.
+}
+
+I could try to do something where I query for the the created by relation and get the orcid page, then see if I can get their contact info, perhaps using a wrapper python script could be a potential use case to demonstrate the utility of semantic querying for AWI. 
+
+I want to try and find a link to a list of the owl relations so I use them for queries. Answer it's kindof all over the place some are rdfs some owl, some RO some IAO, I can use protoge to look at the annotation properties and get the purl so that I know what to set as the prefix to search for something.
+
+for example 'term editor' is http://purl.obolibrary.org/obo/IAO_0000117
+
+I want to make a query get me all term editors of classes which are subclasses of ENVO:sea ice. 
+
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT DISTINCT ?x ?label ?author
+from <http://purl.obolibrary.org/obo/merged/ENVO>
+WHERE
+{
+?x rdfs:subClassOf obo:ENVO_00002200.
+?x rdfs:label  ?label.
+?x obo:IAO_0000117 ?author .
+}
+
+This worked pier wants me to do a simple example task where I answer the question:
+
+"Can we find the author of an ontology term and if so give me their contact information"
+
+To do this I'll need to look at the ORCID API (Application Programming Interface) and figure out how to send them a request perhaps wraping it in a python or bash script. 
+
+[ORCID API](https://orcid.org/organizations/integrators/API)
+
+could do it with the api 
+
+or a bash script
+wget what's needed
+grep for the important part
+sed to clean it up
+// unfortunately this won't work as the vital data is encrypted instead I'll use the ORCID API
+
+Signing up for the developer tools (I think I have to do this to be able to use the sandbox) 
+Name of application: Ontology class author search
+
+Description of your application: An application for querying ontology classes and searching for the author information affiliated with the term editor. I sent them an email if I could perfom simple queries without having my own website. 
+
+So I'll try to do it in bash
+
+to start with just with the result of one wget 
+
+The orcid people responded, it's possible see this [tutorial on reading data from an orcid record](https://members.orcid.org/api/tutorial/read-orcid-records)
+
