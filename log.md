@@ -647,6 +647,73 @@ The orcid people responded, it's possible see this [tutorial on reading data fro
 You can submit a [two-legged OAuth authorization request](https://members.orcid.org/api/oauth/2legged-oauth) to the ORCID api to get a /read-public access token to be able to access to an ORCID record. 
 
 curl example: 
+
+``
+  https://sandbox.orcid.org/oauth/token 
+  HEADER: accept:application/json
+  DATA: 
+    client_id=[Your client ID]
+    client_secret=[Your client secret]
+    grant_type=client_credentials
+    scope=/read-public
+``
+turns into:
+
 ```
 ﻿curl -i -L -H "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
 ```
+got it to run as:
+
+```
+﻿curl "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+```
+returned was:
+> curl: (6) Could not resolve host: Accept {"access_token":"2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25","token_type":"bearer","refresh_token":"5d1ddab9-4bc3-48d8-8a41-97b1c4151ada","expires_in":631138518,"scope":"/read-public","orcid":null}
+
+which is what the tutorial said I should get. This token can now be  [perform multiple searches](https://members.orcid.org/api/tutorial/search-orcid-registry) or [read multiple ORCID records.](https://members.orcid.org/api/tutorial/read-orcid-records)
+
+that brings me back to the tutorial to [read orcid records](https://members.orcid.org/api/tutorial/read-orcid-records) and [here](https://members.orcid.org/api/tutorial/search-orcid-registry)
+
+``
+ Method:  GET
+  Content-type: application/vnd.orcid+xml
+  Authorization type: Bearer
+  Access token: [Your access token]
+  URL: https://pub.sandbox.orcid.org/v2.0/search/?q=orcid
+``
+
+from the orcid api git hub [example calls] (https://github.com/ORCID/ORCID-Source/blob/master/orcid-model/src/main/resources/record_2.0/README.md#read-sections) there is this code for Emails /read-limited or /read-public
+
+```
+curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer dd91868d-d29a-475e-9acb-bd3fdf2f43f4' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/email'
+```
+
+try it with 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25 token
+
+```
+curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/email'
+```
+
+gives me the result:
+
+``
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<email:emails path="/0000-0002-9227-8514/email" xmlns:internal="http://www.orcid.org/ns/internal" xmlns:funding="http://www.orcid.org/ns/funding" xmlns:preferences="http://www.orcid.org/ns/preferences" xmlns:address="http://www.orcid.org/ns/address" xmlns:education="http://www.orcid.org/ns/education" xmlns:work="http://www.orcid.org/ns/work" xmlns:deprecated="http://www.orcid.org/ns/deprecated" xmlns:other-name="http://www.orcid.org/ns/other-name" xmlns:history="http://www.orcid.org/ns/history" xmlns:employment="http://www.orcid.org/ns/employment" xmlns:error="http://www.orcid.org/ns/error" xmlns:common="http://www.orcid.org/ns/common" xmlns:person="http://www.orcid.org/ns/person" xmlns:activities="http://www.orcid.org/ns/activities" xmlns:record="http://www.orcid.org/ns/record" xmlns:researcher-url="http://www.orcid.org/ns/researcher-url" xmlns:peer-review="http://www.orcid.org/ns/peer-review" xmlns:personal-details="http://www.orcid.org/ns/personal-details" xmlns:bulk="http://www.orcid.org/ns/bulk" xmlns:keyword="http://www.orcid.org/ns/keyword" xmlns:email="http://www.orcid.org/ns/email" xmlns:external-identifier="http://www.orcid.org/ns/external-identifier">
+    <common:last-modified-date>2016-10-26T17:03:35.739Z</common:last-modified-date>
+    <email:email visibility="public" verified="true" primary="false">
+        <common:created-date>2016-10-26T17:03:05.707Z</common:created-date>
+        <common:last-modified-date>2016-10-26T17:03:35.739Z</common:last-modified-date>
+        <common:source>
+            <common:source-orcid>
+                <common:uri>http://sandbox.orcid.org/0000-0002-9227-8514</common:uri>
+                <common:path>0000-0002-9227-8514</common:path>
+                <common:host>sandbox.orcid.org</common:host>
+            </common:source-orcid>
+            <common:source-name>Sofia Maria Hernandez Garcia</common:source-name>
+        </common:source>
+        <email:email>s.garcia@orcid.org</email:email>
+    </email:email>
+</email:emails>
+``
+
+which contains ``<email:email>s.garcia@orcid.org</email:email>`` the email of the person associated with that orcid using the token I asked for in the previous step. 
