@@ -5,7 +5,7 @@ To answer a competancy question such as:
 > "Can we find the author of an ontology term and if so give me their contact information"
 
 Beginning with a sparql query such as:
-
+```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT DISTINCT ?x ?label ?author
 from <http://purl.obolibrary.org/obo/merged/ENVO>
@@ -15,7 +15,7 @@ WHERE
 ?x rdfs:label  ?label.
 ?x obo:IAO_0000117 ?author .
 }
-
+```
 Which gets the term editors of people who contributed to terms which are a subclasses of 'sea ice' ENVO_00002200.
 This returns a list of links to ORCIDs. 
 
@@ -27,7 +27,7 @@ Using a [two-legged OAuth authorization request](https://members.orcid.org/api/o
 ﻿curl "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
 ```
 
-Using the returned token **2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25** I ran the following email retrieving query to get the email address associated with the example ORCID. 
+Using the returned token **2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25** I ran the following email retrieving query to get the email address associated with the example ORCID. Code sourced from [here](https://github.com/ORCID/ORCID-Source/blob/master/orcid-model/src/main/resources/record_2.0/README.md#examples).
 
 ```
 curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/email'
