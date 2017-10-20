@@ -717,3 +717,33 @@ gives me the result:
 ```
 
 which contains ``<email:email>s.garcia@orcid.org</email:email>`` the email of the person associated with that orcid using the token I asked for in the previous step. 
+
+now can I try to hack Pier's email out of [his orcid page](http://orcid.org/0000-0002-4366-3088) using my Bearer token. 
+
+```
+curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-4366-3088/email'
+```
+ok it didn't work I probably need to ask for a new token the right way, or do the token request again as I think I've already used the previous token. 
+
+```
+curl ﻿-i "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+```
+
+gave me the output:
+> {"access_token":"f11d91aa-903b-46e9-afad-0bfe8699e27f","token_type":"bearer","refresh_token":"3f805bac-4af2-4282-af50-d412f3ece17b","expires_in":631138518,"scope":"/read-public","orcid":null}
+
+with new token: f11d91aa-903b-46e9-afad-0bfe8699e27f
+
+Use this to try and hack Pier's contact info:
+
+```
+curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer f11d91aa-903b-46e9-afad-0bfe8699e27f' 'https://api.sandbox.orcid.org/v2.0/0000-0002-4366-3088/email'
+```
+error 404 again send me to [troubleshooting link](https://members.orcid.org/api/resources/troubleshooting)
+
+try a different request for 0000-0002-9227-8514's data again using the first maybe it's the first step that I would need to figure out how to get the right info for. 
+
+```
+curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/educations'
+```
+This returns Maria's info, so I guess I need to try and request token access to Pier? 
