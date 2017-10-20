@@ -4,7 +4,22 @@ To answer a competancy question such as:
 
 > "Can we find the author of an ontology term and if so give me their contact information"
 
-Using the [ORCID API tutorial](https://members.orcid.org/api/tutorial)
+Beginning with a sparql query such as:
+
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT DISTINCT ?x ?label ?author
+from <http://purl.obolibrary.org/obo/merged/ENVO>
+WHERE
+{
+?x rdfs:subClassOf obo:ENVO_00002200.
+?x rdfs:label  ?label.
+?x obo:IAO_0000117 ?author .
+}
+
+Which gets the term editors of people who contributed to terms which are a subclasses of 'sea ice' ENVO_00002200.
+This returns a list of links to ORCIDs. 
+
+Then to get the contact information from these ORCIDs, we can use the ORCID API [tutorial here](https://members.orcid.org/api/tutorial), to query for the associated emails.  
 
 Using a [two-legged OAuth authorization request](https://members.orcid.org/api/oauth/2legged-oauth) to send a token request to be able to query orcid pages:
 
@@ -12,7 +27,7 @@ Using a [two-legged OAuth authorization request](https://members.orcid.org/api/o
 ﻿curl "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
 ```
 
-Using the returned token I ran the following email retrieving query to get the email address associated with the example ORCID. 
+Using the returned token **2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25** I ran the following email retrieving query to get the email address associated with the example ORCID. 
 
 ```
 curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/email'
@@ -39,4 +54,4 @@ returning
 ```
 From which we can grep out: ``<email:email>s.garcia@orcid.org</email:email>``
 
-Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) perhaps continue [here](https://members.orcid.org/api/getting-started)
+Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) perhaps continue [here](https://members.orcid.org/api/getting-started). I emailed the ORCID support with these questions to see if they can help answer this question. For now this is proof of concept for a way to answer the competency question. 
