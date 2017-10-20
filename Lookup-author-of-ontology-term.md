@@ -39,4 +39,4 @@ returning
 ```
 From which we can grep out: ``<email:email>s.garcia@orcid.org</email:email>``
 
-Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) 
+Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) perhaps continue [here](https://members.orcid.org/api/getting-started)
