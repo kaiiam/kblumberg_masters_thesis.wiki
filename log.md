@@ -747,3 +747,31 @@ try a different request for 0000-0002-9227-8514's data again using the first may
 curl -i -H "Accept: application/vnd.orcid+xml" -H 'Authorization: Bearer 2bd6d6b7-9438-4a5a-8f87-7e43d6eaac25' 'https://api.sandbox.orcid.org/v2.0/0000-0002-9227-8514/educations'
 ```
 This returns Maria's info, so I guess I need to try and request token access to Pier? 
+
+The token request was: 
+```
+﻿curl "Accept: application/json" -d "client_id=APP-NPXKK6HFN6TJ4YYI" -d "client_secret=060c36f2-cce2-4f74-bde0-a17d8bb30a97" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+```
+
+From their [github documentation](https://github.com/ORCID/ORCID-Source/blob/master/orcid-model/src/main/resources/record_2.0/README.md#read-sections)
+
+I'm going to try and Read the entire record https://[HOST]/v2.0/[ORCID]/record
+
+with [HOST] being pub.sandbox.orcid.org for the Public API on the ORCID Sandbox (/read-public scope only)
+```
+https://pub.sandbox.orcid.org/v2.0/0000-0002-4366-3088/record
+```
+
+gives me the same error 404 no access issue. From the [error codes](https://members.orcid.org/api/resources/error-codes) error 404 is ORCID ... not found
+
+when I try the same thing with Maria:
+
+```
+https://pub.sandbox.orcid.org/v2.0/0000-0002-9227-8514/record
+```
+it works without a token request. 
+
+try with mine (I just made my email public)
+```
+https://pub.sandbox.orcid.org/v2.0/0000-0002-3410-4655/record
+```
