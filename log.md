@@ -775,3 +775,5 @@ try with mine (I just made my email public)
 ```
 https://pub.sandbox.orcid.org/v2.0/0000-0002-3410-4655/record
 ```
+
+This work is summarized [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Lookup-author-of-ontology-term).
