@@ -31,6 +31,7 @@
 [18.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181017),
 [19.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191017),
 [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
+[21.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211017)
 
 
 
@@ -780,3 +781,38 @@ This work is summarized [here](https://github.com/kaiiam/kblumberg_masters_thesi
 
 
 Finish up [Ontobee sparql tutorial](http://www.ontobee.org/sparql) [and here](http://www.ontobee.org/tutorial/sparql) check out queries 7 and 8. 
+
+
+# 21.10.17
+
+By no uncertain terms would anyone possibly be considering a [Research Fellow position](https://jobs.york.ac.uk/wd/plsql/wd_portal.show_job?p_web_site_id=3885&p_web_page_id=327264) at the University of York [Environment Department](https://www.york.ac.uk/environment/). Of the currently available [PHD vacancies](https://www.york.ac.uk/environment/postgraduate/nercdtp/projects-available/), would there be something of interest to me. 
+
+#### Effects of habitat management on the mating system and reproductive success of European nightjar populations (PhD in Environmental Science)
+Lots of birds and Field work... Maybe I should tell my room mate about this, he may enjoy it, but certainly not for me. 
+
+#### Modelling exposure and effects of mycotoxins in fish (PhD in Environmental Science)
+Poisoning fish ... mmm I don't think this is good for my Karma. 
+
+#### Influence of sea-level rise on carbon sequestration in US salt marshes (PhD in Environmental Geography) 
+Field work in Mississippi mmm honey git my shotgun ... (This is why this repo is private)
+
+## Environmental impacts of tidal energy generation on tidal environments and shorebirds (PhD in Environmental Geography)
+A bit of field work (seems optional) and modeling looking for either a modeler interested in ecology, or an ecologist interested in modeling. I could see myself being a potential candidate for this. Seeing as the lead supervisor [Dr Jon Hill](https://jonxhill.wordpress.com/) builds software to solve/investigate environmental problems and he is interested in integrating phylogenetic information with environmental data. Perhaps he could be interested in a project using ENVO to link data, maybe with this project or another? Good lead to further explore. I'll check out the co-supervisors: [Kathryn Arnold](https://www.york.ac.uk/environment/our-staff/kathryn-arnold/) and [Angus Garbutt](https://www.ceh.ac.uk/staff/angus-garbutt).
+
+### Assessing the Impact of Microplastics on Terrestrial Ecosystem Services (PhD in Environmental Science)
+I love the topic but this is more an analytic chemistry laboratory project, not the methods I want to pursue. 
+
+#### Links between the marine cycles of nitrogen and iodine (PhD in Environmental Science)
+Mostly laboratory-based study, sounds like biogeochemistry style work. 
+
+#### Peering into the hidden world: Photosynthetic microbes as functionally-significant indicators of peatland degradation and restoration. (PhD in Environmental Geography) 
+Very MolEcol and Biogeo style work cool but not what I want. 
+
+### The quantification of changes in supraglacial conditions on the Greenland Ice Sheet and implications for surface drainage development (PhD in Environmental Geography)
+Goes nicely with the sea ice related ENVO contributions from my rotation with Pier. Using satelite imagery and some field-based techniques to explore ice drainage. I think there are possibilities for this to overlap with ENVO contributions. 
+
+#### Microbes and Microplastics: Assessing the influence of ingesting microbially colonised plastics on the physiology of fish. (PhD in Environmental Science)
+Very MolEcol style work not for me. 
+
+#### Unravelling methane capture in forests (PhD in Environmental Science)
+Field and lab work stable isotopes measuring fluxes ... perhaps in a previous life
