@@ -785,7 +785,26 @@ Finish up [Ontobee sparql tutorial](http://www.ontobee.org/sparql) [and here](ht
 
 # 21.10.17
 
-By no uncertain terms would anyone possibly be considering a [Research Fellow position](https://jobs.york.ac.uk/wd/plsql/wd_portal.show_job?p_web_site_id=3885&p_web_page_id=327264) at the University of York [Environment Department](https://www.york.ac.uk/environment/). Of the currently available [PHD vacancies](https://www.york.ac.uk/environment/postgraduate/nercdtp/projects-available/), would there be something of interest to me. 
+By no uncertain terms would anyone possibly be considering a [Research Fellow position](https://jobs.york.ac.uk/wd/plsql/wd_portal.show_job?p_web_site_id=3885&p_web_page_id=327264) at the University of York [Environment Department](https://www.york.ac.uk/environment/). 
+
+Stated in the Research Fellow job description, the candidate:
+
+> [Has a main roles] to participate actively in the planning and management
+of research projects, including supervising the work of
+others and providing expert advice and guidance
+
+I assume my master's thesis would play a part in proof to such an extent. 
+
+> To supervise postgraduate research students and
+mentor colleagues with less experience. Advising on
+their personal development and supporting them in
+developing their research techniques
+
+As well as to look for grants. 
+
+The fully-funded PhD programme in Adapting to the Challenges of a Changing Environment (ACCE) has PHD offerings. Available is the [ACCE NERC DTP Studentships](https://www.york.ac.uk/environment/postgraduate/nercdtp/) including 10 [PHD vacancies](https://www.york.ac.uk/environment/postgraduate/nercdtp/projects-available/) along with one possible self created allocation. 
+
+My notes on the 10 PHD availabilities:
 
 #### Effects of habitat management on the mating system and reproductive success of European nightjar populations (PhD in Environmental Science)
 Lots of birds and Field work... Maybe I should tell my room mate about this, he may enjoy it, but certainly not for me. 
@@ -797,7 +816,10 @@ Poisoning fish ... mmm I don't think this is good for my Karma.
 Field work in Mississippi mmm honey git my shotgun ... (This is why this repo is private)
 
 ## Environmental impacts of tidal energy generation on tidal environments and shorebirds (PhD in Environmental Geography)
-A bit of field work (seems optional) and modeling looking for either a modeler interested in ecology, or an ecologist interested in modeling. I could see myself being a potential candidate for this. Seeing as the lead supervisor [Dr Jon Hill](https://jonxhill.wordpress.com/) builds software to solve/investigate environmental problems and he is interested in integrating phylogenetic information with environmental data. Perhaps he could be interested in a project using ENVO to link data, maybe with this project or another? Good lead to further explore. I'll check out the co-supervisors: [Kathryn Arnold](https://www.york.ac.uk/environment/our-staff/kathryn-arnold/) and [Angus Garbutt](https://www.ceh.ac.uk/staff/angus-garbutt).
+A bit of field work (seems optional) and modeling looking for either a modeler interested in ecology, or an ecologist interested in modeling. I could see myself being a potential candidate for this. Seeing as the lead supervisor [Dr Jon Hill](https://jonxhill.wordpress.com/) builds software to solve/investigate environmental problems and he is interested in integrating phylogenetic information with environmental data. Perhaps he could be interested in a project using ENVO to link data, maybe with this project or another? Good lead to further explore. 
+[Jon's paper on global cooling affecting species diversification in response to climate change](http://www.readcube.com/articles/10.1038/ncomms13003) is interesting. 
+
+I'll check out the co-supervisors: [Kathryn Arnold](https://www.york.ac.uk/environment/our-staff/kathryn-arnold/) and [Angus Garbutt](https://www.ceh.ac.uk/staff/angus-garbutt). Angus studies restoration management and processes of intertidal habitats, sounds like a solid foundation ecologist. Kathryn Arnold is the senior lecturer in ecology and she studies biodiversity and ecosystem services. She also sounds quite competent.
 
 #### Assessing the Impact of Microplastics on Terrestrial Ecosystem Services (PhD in Environmental Science)
 I love the topic but this is more an analytic chemistry laboratory project, not the methods I want to pursue. 
@@ -816,3 +838,17 @@ Very MolEcol style work not for me.
 
 #### Unravelling methane capture in forests (PhD in Environmental Science)
 Field and lab work stable isotopes measuring fluxes ... perhaps in a previous life
+
+
+# self created York studentship
+
+Also stated on the [ACCE NERC DTP Studentships](https://www.york.ac.uk/environment/postgraduate/nercdtp/) site
+is that:
+
+> One of the York studentships each year can be allocated to well qualified students who have devised their own research project, together with a York ACCE supervisor. The project must fall broadly within one of the ACCE themes. If you are interested in this route, please contact a potential supervisor in the departments of Biology, Environment, Archaeology or Chemistry to discuss your idea and help develop your project outline.
+
+Perhaps I can work with Pier to write a proposal for a project which is integrated as a part of the work he would be doing at a Research Fellow, assuming such position qualifies as eligible York ACCE supervisor.
+
+The application for all these positions is: Sunday 7th January 2018 at 23h59min.
+
+Alternatively we could also look into writing a grant from a funding agency such as the UK's [National Environment Research Council](http://www.nerc.ac.uk/funding/application/eligibility/).
