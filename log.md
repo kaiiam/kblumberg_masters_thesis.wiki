@@ -799,7 +799,7 @@ Field work in Mississippi mmm honey git my shotgun ... (This is why this repo is
 ## Environmental impacts of tidal energy generation on tidal environments and shorebirds (PhD in Environmental Geography)
 A bit of field work (seems optional) and modeling looking for either a modeler interested in ecology, or an ecologist interested in modeling. I could see myself being a potential candidate for this. Seeing as the lead supervisor [Dr Jon Hill](https://jonxhill.wordpress.com/) builds software to solve/investigate environmental problems and he is interested in integrating phylogenetic information with environmental data. Perhaps he could be interested in a project using ENVO to link data, maybe with this project or another? Good lead to further explore. I'll check out the co-supervisors: [Kathryn Arnold](https://www.york.ac.uk/environment/our-staff/kathryn-arnold/) and [Angus Garbutt](https://www.ceh.ac.uk/staff/angus-garbutt).
 
-### Assessing the Impact of Microplastics on Terrestrial Ecosystem Services (PhD in Environmental Science)
+#### Assessing the Impact of Microplastics on Terrestrial Ecosystem Services (PhD in Environmental Science)
 I love the topic but this is more an analytic chemistry laboratory project, not the methods I want to pursue. 
 
 #### Links between the marine cycles of nitrogen and iodine (PhD in Environmental Science)
