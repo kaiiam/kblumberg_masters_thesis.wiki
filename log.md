@@ -854,3 +854,6 @@ The application for all these positions is: Sunday 7th January 2018 at 23h59min.
 Alternatively we could also look into writing a grant from a funding agency such as the UK's [National Environment Research Council](http://www.nerc.ac.uk/funding/application/eligibility/).
 
 Unfortunately it looks like as an international student I am not [eligible](http://www.nerc.ac.uk/funding/application/howtoapply/forms/dtg-faq-students/) for these ACCE NERC DTP Studentships. :( 
+
+> Q: I am an international student and I would like to study in the UK. Am I eligible for NERC funding? 
+A: In order to be eligible for NERC funding, you must be able to prove settled status in the UK as per the Immigration Act 1971.  You must also be able to prove that you have a relevant connection to the UK, which requires that you have been ordinarily resident in the UK throughout the 3 year period preceding the date of the award. NERC does not currently fund international students outside of these criteria.
