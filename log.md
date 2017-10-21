@@ -852,3 +852,5 @@ Perhaps I can work with Pier to write a proposal for a project which is integrat
 The application for all these positions is: Sunday 7th January 2018 at 23h59min.
 
 Alternatively we could also look into writing a grant from a funding agency such as the UK's [National Environment Research Council](http://www.nerc.ac.uk/funding/application/eligibility/).
+
+Unfortunately it looks like as an international student I am not [eligible](http://www.nerc.ac.uk/funding/application/howtoapply/forms/dtg-faq-students/) for these ACCE NERC DTP Studentships. :( 
