@@ -28,31 +28,25 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **PCO:**
 
-### supercritical population process
-```
-A population process during which a population's growth rate is beneath the carrying capacity supported by their environment.
-```
-``is a 'population process'``
-``'occurs in' some CARO:'organism or virus or viroid'``
-
-[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
 
 ### population persistence process
 ```
 A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
 ```
-``is a 'supercritical population process'``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
 ``'has exact synonym' 'population maintenance process'``
 
 ### carrying capacity saturation by a population
 ```
-A population process during which a population of organisms, which have reached the carrying capacity of their environment, maintain a constant population size. 
+A process during which a population, having reached the carrying capacity of their environment, maintains a constant population size. 
 ```
-> The population's growth rate is equal to the population's death rate
+> The population's growth rate is equal to the population's death rate.
 
-``is a 'supercritical population process'``
-``'occurs in' some CARO:'organism or virus or viroid'``
-``'has participant' some ENVO:'ecosystem'``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
 ``'has related synonym' 'stationary phase'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
@@ -61,34 +55,23 @@ A population process during which a population of organisms, which have reached 
 ```
 A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their environment.
 ```
-``is a 'supercritical population process'``
-``'occurs in' some CARO:'organism or virus or viroid'``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
 ``'has part' some 'population persistence process'``
-``'has participant' some ENVO:'ecosystem'``
 ``'has related synonym' 'lag phase'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### population decline 
+### population decline
 ```
 A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate.
 ```
-``is a 'supercritical population process'``
-``'occurs in' some CARO:'organism or virus or viroid'``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
-
-
-### subcritical population process
-//should it be subcritical population growth process
-//or would this be assuming that they have to be increasing to be growing. 
-```
-A population process during which a population's growth rate is above the carrying capacity supported by their environment.
-```
-``is a 'population process'``
-``'occurs in' some CARO:'organism or virus or viroid'``
-
-[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
 
 ### multiplicative population growth
 //existing PCO term: [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
@@ -96,45 +79,57 @@ A population process during which a population's growth rate is above the carryi
 
 new definition:
 ```
-A population process during which a population of organisms grows at the rate of a factor multiplicative of the size of the population. 
+A population growth process during which the size of a population increases at a rate which is of a factor multiplicative of the size of the population. 
 ```
-``is a 'subcritical population process'``
-``'has broad synonym' 'logarithmic population growth'``
-``'has broad synonym' 'exponential population growth'``
+``is a 'population growth'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
+``'has related synonym' 'logarithmic population growth'``
+``'has related synonym' 'exponential population growth'``
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
-``has quality PCO:carrying capacity`` // or ECOCORE: carrying capacity
-``'occurs in' some CARO'organism or virus or viroid'``
-
-
-
+//existing PCO class
+``'has quality' some ECOCORE:'carrying capacity'``
+``'occurs in' some ENVO:'ecosystem'``
+``'has participant' some 'population of organisms'``
 
 **Transitions** 
-
 //based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
 
 ### lagged to exponential population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing to increasing exponentially. This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth, increasing the rate of population increase above zero.   
+A population process during which the rate of growth of a population transitions from not changing to increasing exponentially.   
 ```
-``causally downstream of or within a lagged population growth``
-``causally upstream of or within an exponential population growth``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
+``'causally downstream of or within' some 'population establishment process'``
+``'causally upstream of or within' some 'multiplicative population growth'``
 
 ### exponential to stationary population growth transition
 ```
-A population growth process during which the size of a population transitions from increasing exponentially to a not changing (neither increasing nor decreasing). This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
+A population process during which the growth rate of a population transitions from increasing exponentially to a not changing (neither increasing nor decreasing). 
 ```
-``causally downstream of or within an exponential population growth``
-``causally upstream of or within a stationary population growth``
+comment:
+> This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
+
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
+``'causally downstream of or within' some 'multiplicative population growth'``
+``'causally upstream of or within' some 'carrying capacity saturation by a population'``
 
 ### stationary to declining population growth transition
 ```
-A population growth process during which the size of a population transitions from not changing to decreasing. This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, decreasing the rate of population increase to below zero.
+A population process during which the growth rate of a population transitions from not changing to decreasing.
 ```
-``causally downstream of or within a stationary population growth``
-``causally upstream of or within a declining population growth``
+``is a 'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
+``'causally downstream of or within' some 'carrying capacity saturation by a population'``
+``'causally upstream of or within' some 'population decline'``
 
 **PATO:**
 ### exponential rate
