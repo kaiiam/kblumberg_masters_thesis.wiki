@@ -30,11 +30,11 @@
 [17.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171017),
 [18.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181017),
 [19.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191017),
-[20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
+[20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017),
 [21.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211017)
 
 **week 6:**
-[23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017)
+[23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017),
 
 
 # 19.09.17
@@ -912,3 +912,16 @@ This and curl are giving me problems, maybe I stop at this for now and just leav
 
 moving on I created a page for [Competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions)
 
+To sync my envo fork follow directions [first here](https://help.github.com/articles/configuring-a-remote-for-a-fork/), and [here](https://help.github.com/articles/syncing-a-fork/), get it up to date so I can try to import classes from NPO. 
+
+To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
+
+I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
+
+To import from NPO I need to run the makefile in envo/src, to do that I need to have a working environment. Which requires Robot (which I have) and possibly owltools. I belive what Pier said was that this will create the mirror files which go and mirror other ontologies, so that I can specify the NPO IRI's, what is called the ID in bioportal the URI's like http://purl.bioontology.org/ontology/npo# ... which I can then get the _import.owl _terms.txt or similar files. 
+
+When I run ``make`` it runs the command:
+```
+owltools http://purl.obolibrary.org/obo/pato.owl --remove-annotation-assertions -l -s -d --remove-axiom-annotations --remove-dangling-annotations --make-subset-by-properties -f BFO:0000050 BFO:0000051 RO:0002202 immediate_transformation_of RO:0002176 IAO:0000136 --set-ontology-id http://purl.obolibrary.org/obo/pato.owl -o mirror/pato.owl
+```
+which doesn't work because I don't have owltools. [owltools build instructions](https://github.com/owlcollab/owltools#owltools-build-instructions). I have mvn so I can try to build it. Take it from [here](https://github.com/owlcollab/owltools#building-owltools)
