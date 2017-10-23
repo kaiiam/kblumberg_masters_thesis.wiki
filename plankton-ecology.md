@@ -136,6 +136,8 @@ A population process during which the growth rate of a population transitions fr
 ### exponential rate
 ### linear rate
 // both as: ``is a PATO:growth quality of occurrent``
+// there also exists the class PATO:[growth rate](http://purl.obolibrary.org/obo/PATO_0001492) which is to be obsoleted. 
+
 
 **ECOCORE:**
 
@@ -143,8 +145,39 @@ A population process during which the growth rate of a population transitions fr
 //re-frame as quality of an ecosystem 
 // make an issue on the PCO issue tracker, to transfer PCO:carrying capacity to ECOCORE. 
 
-### limiting nutrient
+current PCO definition:
+> The maximum number of individuals that can be supported in a population that is growing according to logistic growth.
+new definition:
+```
+A quality inherent in an an ecosystem, in which a population residing within and depending upon such ecosystem, is restricted to a maximum sustainable population size.
+```
+[dbxref](https://en.wikipedia.org/wiki/Carrying_capacity)
+
+### limiting factor
+```
+A material or non material entity essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+```
+[dbxref](https://en.wikipedia.org/wiki/Limiting_factor)
 // make and add to ECOCORE issue tracker. 
+
+### limiting nutrient
+```
+A limiting factor which consists of a nutrient essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+```
+// make and add to ECOCORE issue tracker. 
+``'has part' some CHEBI:'[nutrient](http://purl.obolibrary.org/obo/CHEBI_33284)'`` 
+
+
+### light limitation
+```
+A limiting factor which consists of a ... essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+```
+
+To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
+
+I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
+
+
 
 **ENVO:**
 
