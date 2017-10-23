@@ -914,7 +914,7 @@ moving on I created a page for [Competency questions](https://github.com/kaiiam/
 
 To sync my envo fork follow directions [first here](https://help.github.com/articles/configuring-a-remote-for-a-fork/), and [here](https://help.github.com/articles/syncing-a-fork/), get it up to date so I can try to import classes from NPO. 
 
-To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
+To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO). [NPO homepage here](http://www.nano-ontology.org/)
 
 I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
 
