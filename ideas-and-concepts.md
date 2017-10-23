@@ -416,6 +416,37 @@ marine vertical particle flux
 
 ### particulate silicon flux
 
+### supercritical population process
+```
+A population process during which a population's growth rate is beneath the carrying capacity supported by their environment.
+```
+``is a 'population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+
+[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
+
+### subcritical population process
+//should it be subcritical population growth process
+//or would this be assuming that they have to be increasing to be growing. 
+```
+A population process during which a population's growth rate is above the carrying capacity supported by their environment.
+```
+``is a 'population process'``
+``'occurs in' some CARO:'organism or virus or viroid'``
+
+[dbxref](https://doi.org/10.1007/s00285-015-0903-2)
+
+### lagged to exponential population growth transition
+//removed: This generally occurs as a population previously undergoing lagged growth has sufficiently adapted to their environmental conditions and begins to undergo exponential growth, increasing the rate of population increase above zero. 
+
+### stationary to declining population growth transition
+//removed: This generally occurs when a population is nearing over consumption of an essential growth substrate or is being subject to increasingly unfavorable growth conditions, decreasing the rate of population increase to below zero.
+
+### exponential to stationary population growth transition
+comment:
+> This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
+
+
 
 ## [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract)
 
