@@ -53,7 +53,7 @@ A process during which a population, having reached the carrying capacity of the
 
 ### population establishment process
 ```
-A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their environment.
+A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their new environment.
 ```
 ``is a 'population process'``
 ``'occurs in' some ENVO:ecosystem'``
@@ -90,7 +90,7 @@ A population growth process during which the size of a population increases at a
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
-//existing PCO class
+//existing PCO class add axioms:
 ``'has quality' some ECOCORE:'carrying capacity'``
 ``'occurs in' some ENVO:'ecosystem'``
 ``'has participant' some 'population of organisms'``
