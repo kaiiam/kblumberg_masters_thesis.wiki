@@ -33,6 +33,8 @@
 [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
 [21.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211017)
 
+**week 5:**
+[23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017)
 
 
 # 19.09.17
@@ -857,3 +859,22 @@ Unfortunately it looks like as an international student I am not [eligible](http
 A: In order to be eligible for NERC funding, you must be able to prove settled status in the UK as per the Immigration Act 1971.  You must also be able to prove that you have a relevant connection to the UK, which requires that you have been ordinarily resident in the UK throughout the 3 year period preceding the date of the award. NERC does not currently fund international students outside of these criteria.
 
 Alternatively we could look into writing a grant for the Research Fellow from a funding agency such as the UK's [National Environment Research Council](http://www.nerc.ac.uk/funding/application/eligibility/).
+
+
+# 23.10.17
+
+Alainna from the ORCID team responded back she has a [tutorial](https://github.com/alainna/vala2016) on using their API. 
+
+Attempting to [register for a public API](https://orcid.org/developer-tools) so I can get access to a client ID and client secret [documented here](https://support.orcid.org/knowledgebase/articles/343182)
+
+**Name of application:** Ontology class author search
+
+**website** https://thelonggameforum.wordpress.com/
+//try with a random website of mine see if they give me access then I just don't use the website. 
+
+**Description of your application:** An application for querying ontology classes and searching for the author information affiliated with the term editor. I sent them an email if I could perfom simple queries without having my own website. 
+
+**Redirect URIs**
+just use one of the examples provided like the google code.
+
+
