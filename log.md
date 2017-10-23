@@ -878,3 +878,16 @@ Attempting to [register for a public API](https://orcid.org/developer-tools) so 
 just use one of the examples provided like the google code.
 https://developers.google.com/oauthplayground
 
+Success!! They gave me the required fields. 
+
+**Client ID:** APP-GCONHGFI79VLYEYW
+**Client secret:** 40fa8efb-1fa6-4415-99eb-6126f440866b
+
+
+Using a [two-legged OAuth authorization request](https://members.orcid.org/api/oauth/2legged-oauth) to send a token request to be able to query orcid pages:
+
+```
+﻿curl ﻿-i -H "Accept: application/json" -d "client_id=APP-GCONHGFI79VLYEYW" -d "client_secret=40fa8efb-1fa6-4415-99eb-6126f440866b" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+```
+
+
