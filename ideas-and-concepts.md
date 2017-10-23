@@ -448,6 +448,8 @@ comment:
 
 
 
+
+
 ## [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract)
 
 > Generally, sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice (Rysgaard et al., 1999; Smetacek and Nicol, 2005).
