@@ -9,6 +9,15 @@ Competency questions:
 
 > "Are there any processes involving sea ice which may have an effect on phytoplankton blooms?"
 
+> "By what process is a phytoplankton bloom connected to a 'marine benthic feature'?"
+
+> "What classes are associated with nitrate in a marine water body?"
+
+> "what genes are involved in 'accumulation of toxins from algal bloom process'?"
+
+// Similar to the [ontobee sparql tutorial](http://www.ontobee.org/sparql) example query #7
+
+> "What processes are involved in the 'degradation of toxins from algal bloom process'?
 
 # old ideas
 > What metabolic functions can be assigned with an environment such as a polar ice sheet?
