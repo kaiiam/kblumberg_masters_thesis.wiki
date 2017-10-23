@@ -98,38 +98,39 @@ A population growth process during which the size of a population increases at a
 **Transitions** 
 //based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
 
-### lagged to exponential population growth transition
+### population establishment to multiplicative population growth transition
 ```
-A population process during which the rate of growth of a population transitions from not changing to increasing exponentially.   
+A population process during which the rate of growth of a population, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the population.
 ```
 ``is a 'population process'``
 ``'occurs in' some ENVO:ecosystem'``
 ``'has participant' some 'population of organisms'``
 ``'causally downstream of or within' some 'population establishment process'``
 ``'causally upstream of or within' some 'multiplicative population growth'``
+``'has related synonym' 'lagged to exponential population growth transition'``
 
-### exponential to stationary population growth transition
+### multiplicative population growth to carrying capacity saturation transition
 ```
-A population process during which the growth rate of a population transitions from increasing exponentially to a not changing (neither increasing nor decreasing). 
+A population process during which the growth rate of a population transitions from a rate which is of a factor multiplicative of the size of the population, to an fixed population growth rate, constrained by the carrying capacity of the environment.
 ```
-comment:
-> This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
-
 ``is a 'population process'``
 ``'occurs in' some ENVO:ecosystem'``
 ``'has participant' some 'population of organisms'``
 ``'causally downstream of or within' some 'multiplicative population growth'``
 ``'causally upstream of or within' some 'carrying capacity saturation by a population'``
+``'has related synonym' 'exponential to stationary population growth transition'``
 
-### stationary to declining population growth transition
+### carrying capacity saturation to population decline transition
 ```
-A population process during which the growth rate of a population transitions from not changing to decreasing.
+A population process during which the growth rate of a population transitions from being constrained by the carrying capacity of their environment to a decreasing growth rate.
 ```
 ``is a 'population process'``
 ``'occurs in' some ENVO:ecosystem'``
 ``'has participant' some 'population of organisms'``
 ``'causally downstream of or within' some 'carrying capacity saturation by a population'``
 ``'causally upstream of or within' some 'population decline'``
+``'has related synonym' 'stationary to declining population growth transition'``
+
 
 **PATO:**
 ### exponential rate
