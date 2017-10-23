@@ -13,7 +13,7 @@ Competency questions:
 
 > "What classes are associated with nitrate in a marine water body?"
 
-> "what genes are involved in 'accumulation of toxins from algal bloom process'?"
+> "What genes are involved in 'accumulation of toxins from algal bloom process'?"
 
 // Similar to the [ontobee sparql tutorial](http://www.ontobee.org/sparql) example query #7
 
