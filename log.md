@@ -886,8 +886,29 @@ Success!! They gave me the required fields.
 
 Using a [two-legged OAuth authorization request](https://members.orcid.org/api/oauth/2legged-oauth) to send a token request to be able to query orcid pages:
 
+
 ```
-﻿curl ﻿-i -H "Accept: application/json" -d "client_id=APP-GCONHGFI79VLYEYW" -d "client_secret=40fa8efb-1fa6-4415-99eb-6126f440866b" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+curl -i -L -H "Accept: application/json" -d "client_id=APP-GCONHGFI79VLYEYW" -d "client_secret=40fa8efb-1fa6-4415-99eb-6126f440866b" -d "scope=/read-public" -d "grant_type=client_credentials" "https://sandbox.orcid.org/oauth/token"
+```
+gave error:
+
+```
+HTTP/1.1 401 Unauthorized
+Date: Mon, 23 Oct 2017 12:29:18 GMT
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: __cfduid=d8923de8daa4d1ef9fa7f14248967b5621508761757; expires=Tue, 23-Oct-18 12:29:17 GMT; path=/; domain=.orcid.org; HttpOnly
+Cache-Control: no-store
+Pragma: no-cache
+WWW-Authenticate: Bearer realm="orcid", error="invalid_client", error_description="Client not found: APP-GCONHGFI79VLYEYW"
+Server: cloudflare-nginx
+CF-RAY: 3b24b37b78570c2f-AMS
+
+{"error":"invalid_client","error_description":"Client not found: APP-GCONHGFI79VLYEYW"}
 ```
 
+This and curl are giving me problems, maybe I stop at this for now and just leave that first competency questions as solved stating that the work needing to be done further is to query the API which is outside the scope of this project. 
+
+moving on I created a page for [Competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions)
 
