@@ -989,3 +989,16 @@ to my ~/.bashrc I added ``export PATH=$PATH:~/Desktop/grad_school/marmic/master_
 
 now I could run make in the ~/Desktop/grad_school/marmic/master_thesis/code/kai_envo_fork/envo/src/envo
 
+unfortunately the make didn't work, error output message:
+
+```
+OpenJDK 64-Bit Server VM warning: INFO: os::commit_memory(0x000000055c900000, 1041760256, 0) failed; error='Cannot allocate memory' (errno=12)
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 1041760256 bytes for committing reserved memory.
+# An error report file with more information is saved as:
+# /home/kai/Desktop/grad_school/marmic/master_thesis/code/kai_envo_fork/envo/src/envo/hs_err_pid8793.log
+Makefile:260: recipe for target 'mirror/ncbitaxon.owl' failed
+make: *** [mirror/ncbitaxon.owl] Error 1
+rm imports/pco_combined_seed.tsv imports/uberon_combined_seed.tsv
+```
