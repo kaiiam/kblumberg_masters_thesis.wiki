@@ -925,3 +925,67 @@ When I run ``make`` it runs the command:
 owltools http://purl.obolibrary.org/obo/pato.owl --remove-annotation-assertions -l -s -d --remove-axiom-annotations --remove-dangling-annotations --make-subset-by-properties -f BFO:0000050 BFO:0000051 RO:0002202 immediate_transformation_of RO:0002176 IAO:0000136 --set-ontology-id http://purl.obolibrary.org/obo/pato.owl -o mirror/pato.owl
 ```
 which doesn't work because I don't have owltools. [owltools build instructions](https://github.com/owlcollab/owltools#owltools-build-instructions). I have mvn so I can try to build it. Take it from [here](https://github.com/owlcollab/owltools#building-owltools)
+
+``mvn clean install``
+
+errors:
+```
+Results :
+
+Failed tests: 
+  BasicChecksRuleTest.testOutdatedIEAs:39 expected:<1> but was:<2>
+
+Tests run: 45, Failures: 1, Errors: 0, Skipped: 2
+
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] OWLTools-Parent .................................... SUCCESS [  4.170 s]
+[INFO] OWLTools-Core ...................................... SUCCESS [03:52 min]
+[INFO] OWLTools-Annotation ................................ FAILURE [13:00 min]
+[INFO] OWLTools-Oort ...................................... SKIPPED
+[INFO] OWLTools-Sim ....................................... SKIPPED
+[INFO] OWLTools-Web ....................................... SKIPPED
+[INFO] Lego ............................................... SKIPPED
+[INFO] OWLTools-Solr ...................................... SKIPPED
+[INFO] OWLTools-Runner .................................... SKIPPED
+[INFO] OWLTools-NCBI ...................................... SKIPPED
+[INFO] Golr-Client ........................................ SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 16:58 min
+[INFO] Finished at: 2017-10-23T21:35:14+02:00
+[INFO] Final Memory: 39M/505M
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.18.1:test (default-test) on project OWLTools-Annotation: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/kai/Desktop/grad_school/marmic/master_thesis/code/owltools/OWLTools-Annotation/target/surefire-reports for the individual test results.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <goals> -rf :OWLTools-Annotation
+```
+
+An error message on the [owltools github](https://github.com/owlcollab/owltools/issues/107) suggests 
+
+> Thanks -- I had to delete owltools and do a fresh svn checkout (svn update didn't do the trick), and then the build succeeded.
+
+``svn checkout https://github.com/owlcollab/owltools.git``
+
+that was getting the all the branches, 
+
+
+try from [here](https://github.com/owlcollab/owltools#downloading-owltools)
+
+
+to my ~/.bashrc I added ``export PATH=$PATH:~/Desktop/grad_school/marmic/master_thesis/code/owltools``
+
+now I could run make in the ~/Desktop/grad_school/marmic/master_thesis/code/kai_envo_fork/envo/src/envo
+
