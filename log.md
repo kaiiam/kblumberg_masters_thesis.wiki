@@ -33,7 +33,7 @@
 [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
 [21.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211017)
 
-**week 5:**
+**week 6:**
 [23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017)
 
 
@@ -876,5 +876,5 @@ Attempting to [register for a public API](https://orcid.org/developer-tools) so 
 
 **Redirect URIs**
 just use one of the examples provided like the google code.
-
+https://developers.google.com/oauthplayground
 
