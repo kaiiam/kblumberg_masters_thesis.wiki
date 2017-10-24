@@ -1056,3 +1056,4 @@ Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceede
 Makefile:161: recipe for target 'imports/ncbitaxon_import.owl' failed
 make: *** [imports/ncbitaxon_import.owl] Error 1
 ```
+tried again with 8G
