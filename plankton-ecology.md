@@ -309,18 +309,18 @@ A plankton community which consists of photosynthetic organisms.
 ``is a 'plankton community'``
 ``'has exact synonym' 'phytoplankton'``
 ``'participates in' some 'photoautotrophic biomass formation'
-
-
+``'has part' some CHEBI:'chlorophyll a'``
+``'causal agent in' some ECOCORE:'photoautotrophy'``
 [dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
 
 
 ### zooplankton community
 ```
-
+A plankton community which consists of heterotrophic organisms
 ```
 ``is a 'plankton community'``
 ``'has exact synonym' 'zooplankton'``
- 
+// add link to heterotrophy or carnivorism ``'causal agent in' some ECOCORE:'heterotrophy'`` 
 
 ### algae
 // previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
