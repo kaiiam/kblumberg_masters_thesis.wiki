@@ -240,7 +240,7 @@ A process during which an organism produces biomass from abiotic components duri
 
 ### surface photoautotrophic biomass formation
 ```
-A process during which surface organisms produces biomass from abiotic components during photosynthesis.
+A process during which organisms, at the surface of a planetary photic zone, produce biomass from abiotic components during photosynthesis.
 ```
 ``is a 'photoautotrophic biomass formation'``
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
