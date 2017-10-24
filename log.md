@@ -35,6 +35,7 @@
 
 **week 6:**
 [23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017),
+[24.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241017),
 
 
 # 19.09.17
@@ -1002,3 +1003,14 @@ Makefile:260: recipe for target 'mirror/ncbitaxon.owl' failed
 make: *** [mirror/ncbitaxon.owl] Error 1
 rm imports/pco_combined_seed.tsv imports/uberon_combined_seed.tsv
 ```
+
+# 24.10.17
+
+Brandon's PHD defense was quite good, good incites into how the process works. 
+
+when I run make, the Makefile call the following: ``OWLTOOLS_MEMORY=12G owltools ncbitaxon.obo --remove-annotation-assertions -l -s -d --remove-axiom-annotations --remove-dangling-annotations  --set-ontology-id http://purl.obolibrary.org/obo/ncbitaxon.owl -o mirror/ncbitaxon.owl``
+
+specifically OWLTOOLS_MEMORY=12G, which may explain the ``error='Cannot allocate memory' (errno=12)`` issue. 
+
+[From here](https://www.linuxquestions.org/questions/linux-newbie-8/how-do-i-find-out-how-much-ram-my-box-has-202689/) ``cat /proc/meminfo`` shows that I have ``MemTotal: 8066808 kB`` which is how much ram I have, which is ~8G, so that explains why my little computer can't handle it. I guess I could try editing this line ``OWLTOOLS_MEMORY=12G`` in the Makefile to something like ``OWLTOOLS_MEMORY=7G`` and see if that works. I'll try this later (when I have my charger I forgot it at the moment).
+
