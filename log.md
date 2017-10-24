@@ -1014,7 +1014,45 @@ specifically OWLTOOLS_MEMORY=12G, which may explain the ``error='Cannot allocate
 
 [From here](https://www.linuxquestions.org/questions/linux-newbie-8/how-do-i-find-out-how-much-ram-my-box-has-202689/) ``cat /proc/meminfo`` shows that I have ``MemTotal: 8066808 kB`` which is how much ram I have, which is ~8G, so that explains why my little computer can't handle it. I guess I could try editing this line ``OWLTOOLS_MEMORY=12G`` in the Makefile to something like ``OWLTOOLS_MEMORY=7G`` and see if that works. I'll try this later (when I have my charger I forgot it at the moment).
 
-trying now, with 7G see if it builds. 
-
 working on [plankton ecology classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 link to [ECOCORE ontology](https://github.com/EcologicalSemantics/ecocore)
+
+
+trying owltools again, with 7G see if it builds. 
+```
+Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at org.semanticweb.owlapi.model.parameters.ConfigurationOptions.getValue(ConfigurationOptions.java:178)
+	at org.semanticweb.owlapi.model.OWLOntologyLoaderConfiguration.isStrict(OWLOntologyLoaderConfiguration.java:234)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.OWLRDFConsumer.addType(OWLRDFConsumer.java:837)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.OWLRDFConsumer.addClassExpression(OWLRDFConsumer.java:732)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.TripleHandlers$TypeClassHandler.handleTriple(TripleHandlers.java:2504)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.TripleHandlers$HandlerAccessor.handleStreaming(TripleHandlers.java:177)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.OWLRDFConsumer.statementWithResourceValue(OWLRDFConsumer.java:1501)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.RDFParser.statementWithResourceValue(RDFParser.java:365)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.NodeElement.startElement(StartRDF.java:311)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.NodeElementList.startElement(StartRDF.java:374)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.RDFParser.startElement(RDFParser.java:196)
+	at org.apache.xerces.parsers.AbstractSAXParser.startElement(Unknown Source)
+	at org.apache.xerces.impl.XMLNSDocumentScannerImpl.scanStartElement(Unknown Source)
+	at org.apache.xerces.impl.XMLDocumentFragmentScannerImpl$FragmentContentDispatcher.dispatch(Unknown Source)
+	at org.apache.xerces.impl.XMLDocumentFragmentScannerImpl.scanDocument(Unknown Source)
+	at org.apache.xerces.parsers.XML11Configuration.parse(Unknown Source)
+	at org.apache.xerces.parsers.XML11Configuration.parse(Unknown Source)
+	at org.apache.xerces.parsers.XMLParser.parse(Unknown Source)
+	at org.apache.xerces.parsers.AbstractSAXParser.parse(Unknown Source)
+	at org.apache.xerces.jaxp.SAXParserImpl$JAXPSAXParser.parse(Unknown Source)
+	at org.apache.xerces.jaxp.SAXParserImpl.parse(Unknown Source)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.RDFParser.parse(RDFParser.java:140)
+	at org.semanticweb.owlapi.rdf.rdfxml.parser.RDFXMLParser.parse(RDFXMLParser.java:73)
+	at uk.ac.manchester.cs.owl.owlapi.OWLOntologyFactoryImpl.loadOWLOntology(OWLOntologyFactoryImpl.java:197)
+	at uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.actualParse(OWLOntologyManagerImpl.java:1098)
+	at uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.loadOntology(OWLOntologyManagerImpl.java:1054)
+	at uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.loadOntologyFromOntologyDocument(OWLOntologyManagerImpl.java:1004)
+	at uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.loadOntologyFromOntologyDocument(OWLOntologyManagerImpl.java:1015)
+	at org.obolibrary.robot.IOHelper.loadOntology(IOHelper.java:308)
+	at org.obolibrary.robot.IOHelper.loadOntology(IOHelper.java:192)
+	at org.obolibrary.robot.CommandLineHelper.getInputOntology(CommandLineHelper.java:294)
+	at org.obolibrary.robot.CommandLineHelper.updateInputOntology(CommandLineHelper.java:351)
+Makefile:161: recipe for target 'imports/ncbitaxon_import.owl' failed
+make: *** [imports/ncbitaxon_import.owl] Error 1
+```
