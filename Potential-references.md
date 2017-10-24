@@ -72,6 +72,9 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Influence of the physical environment on polar phytoplankton blooms: A case study in the Fram St](http://www.sciencedirect.com/science/article/pii/S0924796313002649) **DOI:10.1016/j.jmarsys.2013.11.008** publication from Mariana Soppa about phytoplankton time series and phenology sent by Tilman. 
 
+[Diversity and evolutionary history of plastids and their hosts](http://www.amjbot.org/content/91/10/1481.full) **doi: 10.3732/ajb.91.10.1481** Citation describing how algae don't have a common ancestor but their plastids seem to have a single cyanobacterial origin. 
+
+
 ### population processes
 
 [On the establishment, persistence, and inevitable extinction of populations](https://link.springer.com/article/10.1007%2Fs00285-015-0903-2) [and here](https://arxiv.org/pdf/1410.2973.pdf) **DOI: 10.1007/s00285-015-0903-2**
