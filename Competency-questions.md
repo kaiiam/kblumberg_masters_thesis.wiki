@@ -19,6 +19,10 @@ Competency questions:
 
 > "What processes are involved in the 'degradation of toxins from algal bloom process'?
 
+> "What compounds play a role as algae metabolites?"
+//Make use of the CHEBI class: [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
+//could have a link to this from soon to be PCO:alga for example ``'has part' some CHEBI'algal metabolite'``
+
 # old ideas
 > What metabolic functions can be assigned with an environment such as a polar ice sheet?
 
