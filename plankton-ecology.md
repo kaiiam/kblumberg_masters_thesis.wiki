@@ -273,10 +273,17 @@ A population growth process during which the size of a plankton population trans
 
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
-## algae 
+
+
+
+
+## algae related classes:
+
+
 
 ### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
-// move to be subclass of phytoplankton bloom process
+``is a 'phytoplankton bloom process'``
+``'has participant' some 'alga'``
 
 ### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
 // move to be subclass of plankton bloom collapse
@@ -285,17 +292,60 @@ A population growth process during which the size of a plankton population trans
 // move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
 
 
-### [alga](http://purl.obolibrary.org/obo/ENVO_02500019) 
+### plankton community
+```
+A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
+```
+``is a 'ecological community'``
+``'adjacent to' some 'water body'``
+``'has exact synonym' 'plankton'``
 
-// class should be moved to PCO and given a definition see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
+[dbxref](https://en.wikipedia.org/wiki/Plankton)
+
+### phytoplankton community
+```
+A plankton community which consists of photosynthetic organisms. 
+```
+``is a 'plankton community'``
+``'has exact synonym' 'phytoplankton'``
+``'participates in' some 'photoautotrophic biomass formation'
+
+
+[dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
+
+
+### zooplankton community
+```
+
+```
+``is a 'plankton community'``
+``'has exact synonym' 'zooplankton'``
+ 
+
+### algae
+// previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
+//to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
+//In the imported NCBITaxon hierarchy within ENVO: cellular organisms, Eukaryota, Bacteria have NCBITaxon //purls, however alga has an ENVO purl. 
+```
+A collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
+```
+Comment:
+```
+Debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae 
+```
+``is a 'phytoplankton community'``
+``'has part' some CHEBI'algal metabolite'``
+``'has exact synonym' 'alga'``
+
+[dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga)
+
+
 
 ### microphytobenthos community
 // add to PCO
 
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
-// create ENVO: **plankton**, **phytoplankton**, **zooplankton**
 
-// create PCO: **plankton community**, **phytoplankton community**, **zooplankton community**
 
 // PCO:phytoplankton org which can't swim against currents in waterbody and photosynthesize. 
 //general population or community
