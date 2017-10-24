@@ -212,6 +212,9 @@ axioms:
 ``has part PCO:zooplankton community`` //To create
 ``has part ENVO:zooplankton`` //To create
 
+### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
+//existing envo class
+
 
 ### plankton bloom process
 ```
@@ -274,12 +277,7 @@ A population growth process during which the size of a plankton population trans
 [xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 
-
-
-
 ## algae related classes:
-
-
 
 ### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
 ``is a 'phytoplankton bloom process'``
@@ -331,7 +329,7 @@ A collection of unrelated organisms which undertake photosynthesis and or posses
 ```
 Comment:
 ```
-Debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae 
+There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.`
 ```
 ``is a 'phytoplankton community'``
 ``'has part' some CHEBI'algal metabolite'``
@@ -343,6 +341,8 @@ Debate within the scientific community exists concerning whether or not to inclu
 
 ### microphytobenthos community
 // add to PCO
+
+
 
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 
