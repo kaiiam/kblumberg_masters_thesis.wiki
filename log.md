@@ -1014,5 +1014,7 @@ specifically OWLTOOLS_MEMORY=12G, which may explain the ``error='Cannot allocate
 
 [From here](https://www.linuxquestions.org/questions/linux-newbie-8/how-do-i-find-out-how-much-ram-my-box-has-202689/) ``cat /proc/meminfo`` shows that I have ``MemTotal: 8066808 kB`` which is how much ram I have, which is ~8G, so that explains why my little computer can't handle it. I guess I could try editing this line ``OWLTOOLS_MEMORY=12G`` in the Makefile to something like ``OWLTOOLS_MEMORY=7G`` and see if that works. I'll try this later (when I have my charger I forgot it at the moment).
 
+trying now, with 7G see if it builds. 
+
 working on [plankton ecology classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
 link to [ECOCORE ontology](https://github.com/EcologicalSemantics/ecocore)
