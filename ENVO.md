@@ -236,6 +236,7 @@ A process during which an organism produces biomass from abiotic components duri
 ```
 ``is a 'autotrophic biomass formation'``
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
+``'occurs in' some 'planetary photic zone'``
 ``'has synonym' 'photosynthetic biomass formation'``
 
 ### surface photoautotrophic biomass formation
@@ -244,6 +245,7 @@ A process during which organisms, at the surface of a planetary photic zone, pro
 ```
 ``is a 'photoautotrophic biomass formation'``
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
+``'occurs in' some ('planetary photic zone' and 'adjacent to' some 'planetary surface')`` //Can I do this? Both 'planetary photic zone' and 'planetary surface' are independent continuants will this work?
 ``'has exact synonym' 'surface primary productivity'``
 
 ### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
