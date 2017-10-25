@@ -8,7 +8,7 @@ Links to references which may be useful for my thesis and subsequent work.
 
 ### Policy and SDGIOs
 
-[Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) **DOI: 10.1371/journal.pbio.1000531** From Pier about Ocean policy. 
+[Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) **DOI: 10.1371/journal.pbio.1000531** From Pier about Ocean policy. read it not too substantial maybe just a bit of intro. 
 
 [DOOS Consultative Draft](http://deepoceanobserving.org/wp-content/uploads/2017/07/DOOS-Consultative-Draft-V5-1-2017-06-19.pdf) **no DOI** for insight into functions that can be understood as ecosystem services of the deep, and thus linked to natural capital.
 
@@ -82,6 +82,9 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 [Microphytobenthos](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291) **DOI: 10.1007/978-94-017-8801-4_291**
 
 [Microphytobenthos: The ecological role of the “secret garden” of unvegetated, shallow-water marine habitats. I. Distribution, abundance and primary production](https://link.springer.com/article/10.2307/1352224) **https://doi.org/10.2307/1352224**
+
+### related to plankton ecology:
+[Recurrent patterns of microdiversity in a temperate coastal marine environment](https://www.nature.com/ismej/journal/vaop/ncurrent/full/ismej2017165a.html) **doi: 10.1038/ismej.2017.165** Recent collaboration with Antonio and Pier on micro-diversity patterns in bloom and non-bloom conditions. 
 
 ### population processes
 
