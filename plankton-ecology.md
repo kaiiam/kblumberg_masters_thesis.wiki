@@ -28,6 +28,67 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **PCO:**
 
+**communities** 
+
+### plankton community
+```
+A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
+```
+``is a 'ecological community'``
+``'adjacent to' some ENVO:'water body'``
+``'has exact synonym' 'plankton'``
+[dbxref](https://en.wikipedia.org/wiki/Plankton)
+
+### phytoplankton community
+```
+A plankton community which consists of photosynthetic organisms. 
+```
+``is a 'plankton community'``
+``'participates in' some ENVO:'photoautotrophic biomass formation'
+``'has part' some CHEBI:'chlorophyll a'``
+``'causal agent in' some ECOCORE:'photoautotrophy'``
+``'has exact synonym' 'phytoplankton'``
+[dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
+
+### zooplankton community
+```
+A plankton community which consists of heterotrophic organisms
+```
+``is a 'plankton community'``
+``'has exact synonym' 'zooplankton'``
+// add link to heterotrophy or carnivorism ``'causal agent in' some ECOCORE:'heterotrophy'`` 
+
+### algae
+// previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
+//to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
+//In the imported NCBITaxon hierarchy within ENVO: cellular organisms, Eukaryota, Bacteria have NCBITaxon //purls, however alga has an ENVO purl. 
+```
+A collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
+```
+Comment:
+```
+There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.`
+```
+``is a 'phytoplankton community'``
+``'has part' some CHEBI'algal metabolite'``
+``'has exact synonym' 'alga'``
+[dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga)
+
+### microphytobenthos community
+// add to PCO
+
+
+
+
+
+
+
+
+
+
+
+**population processes** 
+
 ### population persistence process
 ```
 A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
@@ -175,7 +236,7 @@ A population process during which the growth rate of a population transitions fr
 
 ### population bloom collapse
 ```
-A population process during which the rapid growth rate of a population undergoing a population bloom ceases, and the population size decreases due to death, predation, and transport or displacement.
+A population process during which the rapid growth of a population undergoing a population bloom ceases, and the population size decreases due to death, predation, and transport or displacement.
 ```
 ``is a 'carrying capacity saturation to population decline transition'``
 ``'has part' some 'population decline'
@@ -184,7 +245,7 @@ A population process during which the rapid growth rate of a population undergoi
 
 ### plankton bloom collapse
 ```
-A population process during which the rapid growth rate of a plankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A population process during which the rapid growth of a plankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'population bloom collapse'``
 ``ends some 'plankton bloom process'``
@@ -192,15 +253,18 @@ A population process during which the rapid growth rate of a plankton population
 
 ### phytoplankton bloom collapse
 ```
-A population process during which the rapid growth rate of a phytoplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A population process during which the rapid growth of a phytoplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'plankton bloom collapse'``
 ``ends some 'phytoplankton bloom process'``
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
 
-### algal bloom collapse
+### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
+Existing definition:
+> A process during which the rapid growth of algal populations that result in an algal bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+
 ```
-A population process during which the rapid growth rate of an algae population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A population process during which the rapid growth of an algae population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'phytoplankton bloom collapse'``
 ``ends some 'algal bloom process'``
@@ -208,7 +272,7 @@ A population process during which the rapid growth rate of an algae population u
 
 ### zooplankton bloom collapse
 ```
-A population process during which the rapid growth rate of a zooplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A population process during which the rapid growth of a zooplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'plankton bloom collapse'``
 ``ends some 'zooplankton bloom process'``
@@ -435,60 +499,6 @@ axioms:
 
 ### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
 // move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
-
-
-### plankton community
-```
-A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
-```
-``is a 'ecological community'``
-``'adjacent to' some 'water body'``
-``'has exact synonym' 'plankton'``
-
-[dbxref](https://en.wikipedia.org/wiki/Plankton)
-
-### phytoplankton community
-```
-A plankton community which consists of photosynthetic organisms. 
-```
-``is a 'plankton community'``
-``'has exact synonym' 'phytoplankton'``
-``'participates in' some 'photoautotrophic biomass formation'
-``'has part' some CHEBI:'chlorophyll a'``
-``'causal agent in' some ECOCORE:'photoautotrophy'``
-[dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
-
-
-### zooplankton community
-```
-A plankton community which consists of heterotrophic organisms
-```
-``is a 'plankton community'``
-``'has exact synonym' 'zooplankton'``
-// add link to heterotrophy or carnivorism ``'causal agent in' some ECOCORE:'heterotrophy'`` 
-
-### algae
-// previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
-//to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
-//In the imported NCBITaxon hierarchy within ENVO: cellular organisms, Eukaryota, Bacteria have NCBITaxon //purls, however alga has an ENVO purl. 
-```
-A collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
-```
-Comment:
-```
-There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.`
-```
-``is a 'phytoplankton community'``
-``'has part' some CHEBI'algal metabolite'``
-``'has exact synonym' 'alga'``
-
-[dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga)
-
-
-
-### microphytobenthos community
-// add to PCO
-
 
 
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
