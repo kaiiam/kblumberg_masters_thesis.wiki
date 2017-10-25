@@ -36,6 +36,7 @@
 **week 6:**
 [23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017),
 [24.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241017),
+[25.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#251017),
 
 
 # 19.09.17
@@ -1059,3 +1060,59 @@ make: *** [imports/ncbitaxon_import.owl] Error 1
 tried again with 8G
 
 same issue. 
+
+
+# 25.10.17
+
+Of relavance to me from last night's esip meeting [VirtualVoCamp](http://vocamp.org/wiki/VirtualVoCamp2018) a virtual hack-a-thon like session to expand the semantics of Glacier. Tentatively scheduled for 02.02.17. The VirtualVoCamp proposes quite a few ideas we've already added to ENVO during my lab rotation. Pier says it will look good for my MSc outcomes. [Meeting minutes](https://docs.google.com/document/d/1vdHTXbp1G6wiwdyrC0Uw9IKgTgJF4G6vjThR2eNJ-q8/edit?usp=sharing)
+
+[Link for the esip semantic telecons](http://wiki.esipfed.org/index.php/Semantic_Web_Telecons)
+
+For my java to run owltools pier suggest the folling links:
+
+[increasing heap size in java](https://stackoverflow.com/questions/1565388/increase-heap-size-in-java#1566026) and [increasing heap for intensive applications](https://stackoverflow.com/questions/3030263/increasing-the-jvm-maximum-heap-size-for-memory-intensive-applications#3067285)
+
+For the AWI computer system:
+```
+Allgemeine Daten für alle Dienste
+For All Services
+Username 	kblumber
+Passwort, Password 	-)tjJ!7r
+Status, Affiliation 	- Student
+Ablaufdatum
+Expiration Date 	01.05.2018
+Mail
+Mail-Adresse, Mail 	kai.blumberg@awi.de
+Zusätzliche Mail-Adresse(n)
+Additional Mail Adress(es) 	kblumber@awi.de
+Webmail 	https://owa.awi.de
+Server eingehende Mail (IMAP/POP3)
+Incoming Mail Server 	imap.awi.de
+Server ausgehender Mail (SMTP)
+Outgoing Mail Server 	smtp.awi.de
+Anleitung
+Instructions 	http://www2.awi.de/de/dienste/rechenzentrum_wissenschaftliches_rechnen/dienste/email/
+Ansprechpartner, Contact Persons 	Jörg Kosinski, +49(471)4831-1577
+Siegfried Makedanz, +49(471)4831-1250
+Potsdam: Heiko Gericke, +49(331)288-2172
+Windows mit Metaframe (New!)
+Ansprechpartner
+Contact Persons 	Helpdesk, +49(471)4831-1403
+Potsdam: Heiko Gericke, +49(331)288-2172
+VPN (New!)
+VPN-Username 	kai.blumberg@awi.de
+VPN Server: https://vpnasa.awi.de
+Bitte folgen Sie dann den Anweisungen auf dieser Seite.
+Please follow the instructions on this page. 	
+Ansprechpartner, Contact Person 	Jens-Michael Schlüter, +49(471)4831-1416
+Unix (New!)
+UID (User ID) 	7664
+GID (Group ID) 	210
+Gruppe, Workgroup 	BIO
+Home Directory 	/home/bios1/kblumber
+Ansprechpartner
+Contact Persons 	Herbert Liegmahl-Pieper, +49(471)4831-1269
+Potsdam: Heiko Gericke, +49(331)288-2172
+
+Account erstellt: 20171025
+```
