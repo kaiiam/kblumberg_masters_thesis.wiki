@@ -1126,3 +1126,5 @@ a similar hierarchy for population (going down to phytoplantkon population bloom
 Algal bloom process phase add a downstream of or within axiom from algal bloom process, but keep as subclass of environmental system. 
 
 Look for specific GO terms to answer the algal bloom toxin production/degradation questions. 
+
+Idea people are contracting Leptospirosis bacteria from animal urine contaminated water, as is happening now in Puerto Rico, perhaps this is an example indicator species for human health. 
