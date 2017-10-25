@@ -1117,3 +1117,12 @@ Potsdam: Heiko Gericke, +49(331)288-2172
 
 Account erstellt: 20171025
 ```
+Express the bloom hierarchy as subclasses of community 
+
+a similar hierarchy for population (going down to phytoplantkon population bloom) make examples of arctic relevant phytoplankton diatoms pheocystics etc, so that later an instance class can be created using both the community bloom _> phytoplankton bloom class and one of the population bloom classes to represent specific awi data. This could then be further paired with links to other environmental contexts so I can answer a competency questions in the vein of (or more specific than):
+
+"Can I find data about plankton blooms which involve different primary driving species and which occur under different environmental contexts? 
+
+Algal bloom process phase add a downstream of or within axiom from algal bloom process, but keep as subclass of environmental system. 
+
+Look for specific GO terms to answer the algal bloom toxin production/degradation questions. 
