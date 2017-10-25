@@ -14,6 +14,10 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [UN publication: TRANSFORMING OUR WORLD: THE 2030 AGENDA FOR SUSTAINABLE DEVELOPMENT](https://sustainabledevelopment.un.org/content/documents/21252030%20Agenda%20for%20Sustainable%20Development%20web.pdf) **no DOI** reference for the sustainable development goals and targets. 
 
+### climate change
+[Microorganisms and ocean global change](https://www.researchgate.net/publication/317750381_Microorganisms_and_ocean_global_change) **DOI: 10.1038/nmicrobiol.2017.58** From Pier, a good article to mine for some ontology content linked to global change.
+
+
 ### Ontology
 
 [The OBO Foundry: coordinated evolution of ontologies to support biomedical data
