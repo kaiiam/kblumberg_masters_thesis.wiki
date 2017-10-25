@@ -26,7 +26,7 @@ I will read chapter 3 of the modeling book to get some incites into how modelers
 # Ontology 
 Ontologizing population blooms. Background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017) Describing lag phase, log phase/exponential phase, stationary phase, death phase, using the terms from the logistic growth equation in the definition.
 
-**PCO:**
+## PCO
 
 **communities** 
 
@@ -35,7 +35,7 @@ Ontologizing population blooms. Background ideas described [here](https://github
 A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
 ```
 ``is a 'ecological community'``
-``'adjacent to' some ENVO:'water body'``
+``'adjacent to' some ENVO:'water body'`` OR should it be: ``'adjacent to' some ENVO:'aquatic environment'``
 ``'has exact synonym' 'plankton'``
 [dbxref](https://en.wikipedia.org/wiki/Plankton)
 
@@ -56,7 +56,8 @@ A plankton community which consists of heterotrophic organisms
 ```
 ``is a 'plankton community'``
 ``'has exact synonym' 'zooplankton'``
-// add link to heterotrophy or carnivorism ``'causal agent in' some ECOCORE:'heterotrophy'`` 
+// add link to heterotrophy or carnivorism 
+``'causal agent in' some ECOCORE:'heterotrophy'`` 
 
 ### algae
 // previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
@@ -67,7 +68,7 @@ A collection of unrelated organisms which undertake photosynthesis and or posses
 ```
 Comment:
 ```
-There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.`
+There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.
 ```
 ``is a 'phytoplankton community'``
 ``'has part' some CHEBI'algal metabolite'``
@@ -75,11 +76,17 @@ There exists debate within the scientific community exists concerning whether or
 [dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga)
 
 ### microphytobenthos community
-// add to PCO
-
-
-
-
+```
+A collection of unicellular eukaryotic algae and or cyanobacteria which are associated with illuminated benthic substrates.
+```
+comment:
+```
+Microphytobenthos have a subtle brownish or greenish appearance. They are usually found as single cells but may also occur as filamentous or colonial forms.
+```
+``is a algae``
+``'has exact synonym' 'microphytobenthos'``
+``'has related synonym' 'benthic microalgae'``
+[dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
 
 
 
@@ -467,7 +474,6 @@ A plankton bloom which arises from a rapid increase or accumulation in the popul
 ``'has part' some CHEBI:chlorophyll a``
 ``'has part' some PCO:'phytoplankton community'`` 
 
-
 ### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
 //existing ENVO class, definition:
 > A feature that arises from a rapid increase or accumulation in the population of algae (typically microscopic) in an aquatic system.
@@ -491,11 +497,6 @@ axioms:
 
 
 
-## algae related classes:
-
-
-### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
-// move to be subclass of plankton bloom collapse
 
 ### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
 // move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
