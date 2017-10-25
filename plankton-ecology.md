@@ -304,6 +304,8 @@ A population bloom process during which the populations in a community of jellyf
 ```
 ``is a 'population bloom'``
 ``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)//could add this but it would require NCBITaxon to be further imported into PCO 
+[dbxref](https://link.springer.com/article/10.1007/s10750-012-1048-6#CR57)
+
 
 ### plankton bloom process
 ```
