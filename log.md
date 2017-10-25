@@ -1072,7 +1072,8 @@ For my java to run owltools pier suggest the folling links:
 
 [increasing heap size in java](https://stackoverflow.com/questions/1565388/increase-heap-size-in-java#1566026) and [increasing heap for intensive applications](https://stackoverflow.com/questions/3030263/increasing-the-jvm-maximum-heap-size-for-memory-intensive-applications#3067285)
 
-For the AWI computer system:
+For the AWI computer system: [password change](https://web-apps.awi.de/awipasswordchange/) // not working
+[more info](http://www2.awi.de/) //also not working. Maybe I have to wait the 3 days for the accounts to be received. 
 ```
 Allgemeine Daten für alle Dienste
 For All Services
