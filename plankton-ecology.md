@@ -119,6 +119,47 @@ A population process during which the growth rate of a population transitions fr
 ``'causally upstream of or within' some 'carrying capacity saturation by a population'``
 ``'has related synonym' 'exponential to stationary population growth transition'``
 
+### population bloom saturation
+```
+A population process during which a population undergoing a bloom achieve a maximum growth rate and or population size. 
+```
+``is a 'multiplicative population growth to carrying capacity saturation transition'``
+``'causally downstream of or within' some 'population bloom'``
+
+
+### plankton bloom saturation 
+```
+A population process during which a plankton population undergoing a bloom achieve a maximum growth rate and or population size. 
+```
+Comment:
+```
+This could result from a plankton population reaching the carrying capacity of their environment or from a decrease in the carrying capacity due to a physical processes altering the environment such as an increasing of the mixed layer depth reducing light availability.
+```
+``is a 'population bloom saturation'``
+``'causally downstream of or within' some 'plankton bloom process'``
+[dbxref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
+
+### phytoplankton bloom saturation
+```
+A population process during which a phytoplankton population undergoing a bloom achieve a maximum growth rate and or population size. 
+```
+``is a 'plankton bloom saturation'``
+``'causally downstream of or within' some 'phytoplankton bloom process'``
+
+### algal bloom saturation 
+```
+A population process during which a algal population undergoing a bloom achieve a maximum growth rate and or population size. 
+```
+``is a 'phytoplankton bloom saturation'``
+``'causally downstream of or within' some 'algal bloom process'``
+
+### zooplankton bloom saturation 
+```
+A population process during which a zooplankton population undergoing a bloom achieve a maximum growth rate and or population size. 
+```
+``is a 'plankton bloom saturation'``
+``'causally downstream of or within' some 'zooplankton bloom process'``
+
 ### carrying capacity saturation to population decline transition
 ```
 A population process during which the growth rate of a population transitions from being constrained by the carrying capacity of their environment to a decreasing growth rate.
@@ -275,14 +316,6 @@ A population growth process during which the growth and reproduction rate of a z
 
 
 
-### plankton bloom saturation process
-```
-A population growth process during which the size of a plankton population transitions from increasing exponentially to a non changing (neither increasing nor decreasing) population size. This occurs when a plankton population is nearing the maximum size dictated by the carrying capacity of its environment due to decreasing nutrient concentrations. Physical processes such as an increasing mixed layer depth reducing light availability could also affect a plankton population's environment, decreasing the carrying capacity. 
-```
-``is a PCO:exponential to stationary population growth transition``
-``causally downstream of or within a plankton bloom process``
-
-[xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 
 
