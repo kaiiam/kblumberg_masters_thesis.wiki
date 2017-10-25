@@ -130,6 +130,51 @@ A population process during which the growth rate of a population transitions fr
 ``'causally upstream of or within' some 'population decline'``
 ``'has related synonym' 'stationary to declining population growth transition'``
 
+**bloom collapse**
+
+### population bloom collapse
+```
+A population process during which the rapid growth rate of a population undergoing a population bloom ceases, and the population size decreases due to death, predation, and transport or displacement.
+```
+``is a 'carrying capacity saturation to population decline transition'``
+``'has part' some 'population decline'
+``ends some 'population bloom'``
+``'causally downstream of or within' some 'population bloom'``
+
+### plankton bloom collapse
+```
+A population process during which the rapid growth rate of a plankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'population bloom collapse'``
+``ends some 'plankton bloom process'``
+``'causally downstream of or within' some 'plankton bloom process'``
+
+### phytoplankton bloom collapse
+```
+A population process during which the rapid growth rate of a phytoplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'plankton bloom collapse'``
+``ends some 'phytoplankton bloom process'``
+``'causally downstream of or within' some 'phytoplankton bloom process'``
+
+### algal bloom collapse
+```
+A population process during which the rapid growth rate of an algae population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'phytoplankton bloom collapse'``
+``ends some 'algal bloom process'``
+``'causally downstream of or within' some 'algal bloom process'``
+
+### zooplankton bloom collapse
+```
+A population process during which the rapid growth rate of a zooplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'plankton bloom collapse'``
+``ends some 'zooplankton bloom process'``
+``'causally downstream of or within' some 'zooplankton bloom process'``
+
+
+
 **bloom process classes**
 
 ### population bloom
@@ -181,6 +226,64 @@ An population growth process during which the populations in a community of zoop
 ``is a 'plankton bloom process'``
 ``'has participant' some ENVO:'zooplankton bloom'``
 ``'has participant' some 'zooplankton community'`` 
+
+
+**bloom initiation**
+
+### population bloom initiation
+```
+A population process during which the growth and reproduction rate of a population exceeds the rate of death, predation, and or transport, initiating a population bloom.
+```
+``is a 'population establishment to multiplicative population growth transition'``
+``starts some 'population bloom'``
+``'causally upstream of or within' some 'population bloom'``
+
+### plankton bloom initiation
+```
+A population growth process during which the growth and reproduction rate of a plankton population exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
+```
+``is a 'population bloom initiation'``
+``starts some 'plankton bloom process'``
+``'causally upstream of or within' some 'plankton bloom process'``
+
+### phytoplankton bloom initiation
+```
+A population growth process during which the growth and reproduction rate of a phytoplankton population exceeds the rate of death, predation, and or transport, initiating a phytoplankton bloom.
+```
+``is a 'plankton bloom initiation'``
+``starts some 'phytoplankton bloom process'``
+``'causally upstream of or within' some 'phytoplankton bloom process'``
+
+### algal bloom initiation
+```
+A population growth process during which the growth and reproduction rate of a algal population exceeds the rate of death, predation, and or transport, initiating a algal bloom.
+```
+``is a 'phytoplankton bloom initiation'``
+``starts some 'algal bloom process'``
+``'causally upstream of or within' some 'algal bloom process'``
+
+### zooplankton bloom initiation
+```
+A population growth process during which the growth and reproduction rate of a zooplankton population exceeds the rate of death, predation, and or transport, initiating a zooplankton bloom.
+```
+``is a 'plankton bloom initiation'``
+``starts some 'zooplankton bloom process'``
+``'causally upstream of or within' some 'zooplankton bloom process'``
+
+
+
+
+
+
+### plankton bloom saturation process
+```
+A population growth process during which the size of a plankton population transitions from increasing exponentially to a non changing (neither increasing nor decreasing) population size. This occurs when a plankton population is nearing the maximum size dictated by the carrying capacity of its environment due to decreasing nutrient concentrations. Physical processes such as an increasing mixed layer depth reducing light availability could also affect a plankton population's environment, decreasing the carrying capacity. 
+```
+``is a PCO:exponential to stationary population growth transition``
+``causally downstream of or within a plankton bloom process``
+
+[xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
+
 
 
 
@@ -289,31 +392,6 @@ axioms:
 ``'participates in' some ECOCORE:heterotrophy``
 ``'has part' some PCO:'zooplankton community'`` 
 
-### plankton bloom initiation
-```
-A population growth process during which the growth and reproduction rate of a plankton population exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
-```
-``is a PCO:lagged to exponential population growth transition``
-``starts a plankton bloom process``
-``causally upstream of or within a plankton bloom process``
-
-### plankton bloom collapse
-// add link to like has part PCO:declining population class
-```
-A population growth process during which the rapid growth of a plankton population that result in an plankton bloom ceases, and cell densities begin to fall due to death, predation, and transport.
-```
-``is a PCO:stationary to declining population growth transition``
-``ends a plankton bloom process``
-``causally downstream of or within a plankton bloom process``
-
-### plankton bloom saturation process
-```
-A population growth process during which the size of a plankton population transitions from increasing exponentially to a non changing (neither increasing nor decreasing) population size. This occurs when a plankton population is nearing the maximum size dictated by the carrying capacity of its environment due to decreasing nutrient concentrations. Physical processes such as an increasing mixed layer depth reducing light availability could also affect a plankton population's environment, decreasing the carrying capacity. 
-```
-``is a PCO:exponential to stationary population growth transition``
-``causally downstream of or within a plankton bloom process``
-
-[xref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 
 ## algae related classes:
