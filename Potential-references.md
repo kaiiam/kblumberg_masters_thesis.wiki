@@ -78,7 +78,11 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 
 [Diversity and evolutionary history of plastids and their hosts](http://www.amjbot.org/content/91/10/1481.full) **doi: 10.3732/ajb.91.10.1481** Citation describing how algae don't have a common ancestor but their plastids seem to have a single cyanobacterial origin. 
 
+### microphytobenthos
+[Microphytobenthos](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291) **DOI: 10.1007/978-94-017-8801-4_291**
+
+[Microphytobenthos: The ecological role of the “secret garden” of unvegetated, shallow-water marine habitats. I. Distribution, abundance and primary production](https://link.springer.com/article/10.2307/1352224) **https://doi.org/10.2307/1352224**
 
 ### population processes
 
-[On the establishment, persistence, and inevitable extinction of populations](https://link.springer.com/article/10.1007%2Fs00285-015-0903-2) [and here](https://arxiv.org/pdf/1410.2973.pdf) **DOI: 10.1007/s00285-015-0903-2**
+[On the establishment, persistence, and inevitable extinction of populations](https://link.springer.com/article/10.1007%2Fs00285-015-0903-2) [and here](https://arxiv.org/pdf/1410.2973.pdf) **DOI: 10.1007/s00285-015-0903-2** **DIDN'T END UP USING THIS**
