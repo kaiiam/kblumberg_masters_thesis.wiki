@@ -1127,4 +1127,4 @@ Algal bloom process phase add a downstream of or within axiom from algal bloom p
 
 Look for specific GO terms to answer the algal bloom toxin production/degradation questions. 
 
-Idea people are contracting Leptospirosis bacteria from animal urine contaminated water, as is happening now in Puerto Rico, perhaps this is an example indicator species for human health. 
+Idea people are contracting [Leptospirosis bacteria](https://en.wikipedia.org/wiki/Leptospirosis) from animal urine contaminated water, as is happening now in Puerto Rico, perhaps this is an example indicator species for human health/SDGs. 
