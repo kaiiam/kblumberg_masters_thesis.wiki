@@ -28,7 +28,6 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **PCO:**
 
-
 ### population persistence process
 ```
 A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
@@ -131,6 +130,69 @@ A population process during which the growth rate of a population transitions fr
 ``'causally upstream of or within' some 'population decline'``
 ``'has related synonym' 'stationary to declining population growth transition'``
 
+**bloom process classes**
+
+### population bloom
+```
+A population process during which a population within an ecosystem undergo rapid growth, resulting in high abundances that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a PCO:'population process'``
+``'occurs in' some ENVO:ecosystem'``
+``'has participant' some 'population of organisms'``
+[dbxref1](https://en.wikipedia.org/wiki/Bloom), [dbxref2](https://doi.org/10.1007/s10750-012-1048-6)
+
+### jellyfish bloom
+```
+A population bloom process during which the populations in a community of jellyfish in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a 'population bloom'``
+``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)//could add this but it would require NCBITaxon to be further imported into PCO 
+
+### plankton bloom process
+```
+A population bloom process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a 'population bloom'``
+``'has participant' some 'plankton bloom'``
+``'occurs in' some ENVO:'water body'`` OR should it be ``'occurs in' some ENVO:'aquatic environment'``
+``'has participant' some 'plankton community'`` 
+[dbxref](https://en.wikipedia.org/wiki/Plankton)
+
+### phytoplankton bloom process
+```
+A population growth process during which the populations in a community of phytoplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a 'plankton bloom process'``
+``'has participant' some ENVO:'phytoplankton bloom'``
+``'has participant' some 'phytoplankton community'`` 
+[dbxref](https://en.wikipedia.org/wiki/Phytoplankton)
+
+### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
+//To cede to PCO
+``is a 'phytoplankton bloom process'``
+``'has participant' some ENVO:'algal bloom'``
+``'has participant' some PCO:'algae'``
+[dbxref](https://en.wikipedia.org/wiki/Algal_bloom)
+
+### zooplankton bloom process
+```
+An population growth process during which the populations in a community of zooplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a 'plankton bloom process'``
+``'has participant' some ENVO:'zooplankton bloom'``
+``'has participant' some 'zooplankton community'`` 
+
+
+
+
+
+
+
+
+
+
+
+
 
 **PATO:**
 ### exponential rate
@@ -170,7 +232,7 @@ A limiting factor which consists of a nutrient essential for the growth of a pop
 
 ### light limitation
 ```
-A limiting factor which consists of a ... essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+A limiting factor which consists of light from solar electromagnetic radiation, essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
 ```
 
 To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
@@ -181,74 +243,51 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 
 **ENVO:**
 
+### swarm or school
+//something to capture the idea of a large mass of organism plus other accompanying material a swarm, school  look at some papers on this topic I guess?
+
+### marine swarm or school
+//adjacent to a waterbody
+
 ### plankton bloom
 ```
 A hydrographic feature which arises from a rapid increase or accumulation in the population of plankton followed by a population crash. 
 ```
-``is a hydrographic feature``
-``has quality planktonic``
-``has part PCO:plankton community`` //To create
-``has part ENVO:plankton`` //To create
+``is a 'hydrographic feature'`` //Pier wants to depopulate hydrographic feature so I'll try to think of better super class
+``'has quality' 'planktonic'`` //To make in PATO
+``'has part' some PCO:'plankton community'`` 
+
 
 ### phytoplankton bloom
 ```
 A plankton bloom which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
 ```
-``is a plankton bloom``
-``participates in some ECOCORE:photoautotrophy``
-``has part CHEBI:chlorophyll a``
-``has part PCO:phytoplankton community`` //To create
-``has part ENVO:phytoplankton`` //To create
+``is a 'plankton bloom'``
+``'participates in' some ECOCORE:'photoautotrophy'``
+``'has part' some CHEBI:chlorophyll a``
+``'has part' some PCO:'phytoplankton community'`` 
 
-//NOTE:  also we can probably move **algal bloom** to be a subclass of **phytoplankton bloom**
+
+### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
+//existing ENVO class, definition:
+> A feature that arises from a rapid increase or accumulation in the population of algae (typically microscopic) in an aquatic system.
+
+New definition:
+```
+A phytoplankton bloom which arises from a rapid increase or accumulation in the population of algae followed by a population crash.
+```
+``is a 'phytoplankton bloom'``
+``'has part' some CHEBI:chlorophyll``
+``'has part' some PCO:'algae'`` 
 
 ### zooplankton bloom
 ```
 A plankton bloom which arises from a rapid increase or accumulation in the population of zooplankton, followed by a population crash. 
 ```
 axioms:
-``is a plankton bloom``
-``participates in some ECOCORE:heterotrophy``
-``has part PCO:zooplankton community`` //To create
-``has part ENVO:zooplankton`` //To create
-
-### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
-//existing envo class
-
-
-### plankton bloom process
-```
-A population growth process during which the populations in a community of plankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
-```
-``is a PCO:exponential population growth``
-``has participant plankton bloom``
-``occurs in some aquatic environment``
-``has participant some PCO:plankton community`` //To create
-``has participant some ENVO:plankton`` //To create
-
-### phytoplankton bloom process
-```
-A population growth process during which the populations in a community of phytoplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
-```
-``is a PCO:plankton bloom process``
-``has participant phytoplankton bloom``
-``occurs in some aquatic environment``
-``has participant some PCO:phytoplankton community`` //To create
-``has participant some ENVO:phytoplankton`` //To create
-
-
-//NOTE:  also we can probably move **algal bloom process** to be a subclass of **phytoplankton bloom process**
-
-### zooplankton bloom process
-```
-An population growth process during which the populations in a community of zooplankton in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
-```
-``is a PCO:plankton bloom process``
-``has participant zooplankton bloom``
-``occurs in some aquatic environment``
-``has participant some PCO:zooplankton community`` //To create
-``has participant some ENVO:zooplankton`` //To create
-
+``is a 'plankton bloom'``
+``'participates in' some ECOCORE:heterotrophy``
+``'has part' some PCO:'zooplankton community'`` 
 
 ### plankton bloom initiation
 ```
@@ -279,9 +318,6 @@ A population growth process during which the size of a plankton population trans
 
 ## algae related classes:
 
-### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
-``is a 'phytoplankton bloom process'``
-``'has participant' some 'alga'``
 
 ### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
 // move to be subclass of plankton bloom collapse
