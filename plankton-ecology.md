@@ -300,7 +300,7 @@ A population process during which a population within an ecosystem undergo rapid
 
 ### jellyfish bloom
 ```
-A population bloom process during which the populations in a community of jellyfish in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A population bloom process during which the populations in a community of jellyfish in a marine or freshwater ecosystem undergo rapid growth, resulting in high concentrations of jellyfish that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'population bloom'``
 ``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)//could add this but it would require NCBITaxon to be further imported into PCO 
