@@ -1167,4 +1167,20 @@ process
     multi-organism process 
   
   population process
-    
+     
+
+
+
+
+
+**aphros**
+
+Connect to aphros: the workgroup bioinformatics server for the Deep Sea Ecology and Technology (AWI-MPI) group
+First run the cisco AnyConnect Secure Mobility Client
+```
+ssh kblumber@aphros
+```
+
+made myself a directory here: kblumber@aphros:/scratch2/kblumber
+
+Will need to make a list of software to ask to be installed on aphros to do ontology and sparql work such as jena-arq
