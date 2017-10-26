@@ -28,14 +28,14 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 ## PCO
 
-**communities** 
+**ecological community** 
 
 ### plankton community
 ```
 A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
 ```
 ``is a 'ecological community'``
-``'adjacent to' some ENVO:'water body'`` OR should it be: ``'adjacent to' some ENVO:'aquatic environment'``
+``'adjacent to' some ENVO:'water body'``
 ``'has exact synonym' 'plankton'``
 [dbxref](https://en.wikipedia.org/wiki/Plankton)
 
@@ -62,9 +62,8 @@ A plankton community which consists of heterotrophic organisms
 ### algae
 // previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
 //to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
-//In the imported NCBITaxon hierarchy within ENVO: cellular organisms, Eukaryota, Bacteria have NCBITaxon //purls, however alga has an ENVO purl. 
 ```
-A collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
+A community of a collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
 ```
 Comment:
 ```
@@ -87,10 +86,6 @@ Microphytobenthos have a subtle brownish or greenish appearance. They are usuall
 ``'has exact synonym' 'microphytobenthos'``
 ``'has related synonym' 'benthic microalgae'``
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
-
-
-
-
 
 
 
