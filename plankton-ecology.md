@@ -30,6 +30,11 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **ecological community** 
 
+**microbial community**
+
+### 
+
+
 ### plankton community
 ```
 A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
@@ -86,6 +91,9 @@ Microphytobenthos have a subtle brownish or greenish appearance. They are usuall
 ``'has exact synonym' 'microphytobenthos'``
 ``'has related synonym' 'benthic microalgae'``
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
+
+
+
 
 
 
