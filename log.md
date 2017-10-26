@@ -1141,8 +1141,12 @@ Notes From Eddie:
 
 #### Diatoms:
 major group of microalgae
+class: [Bacillariophyceae](http://purl.obolibrary.org/obo/NCBITaxon_33849)
+phyla: [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
 
 #### Dinoflagellates 
+class: [Dinophyceae](http://purl.obolibrary.org/obo/NCBITaxon_2864)
+
 
 #### Syndiniales: 
 order of dinoflagellates
