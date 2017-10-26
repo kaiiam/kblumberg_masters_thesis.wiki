@@ -1150,4 +1150,21 @@ order of dinoflagellates
 #### phaeocystis
 genus of algae belonging to the Prymnesiophyte class
 
+In PCO we have:
 
+material entity
+  environmental feature
+    organismal entity 
+      collection of organisms
+        multi-species collection of organisms
+          ecological community
+
+        single species collection of organisms
+          population of organisms 
+
+process
+  biological process
+    multi-organism process 
+  
+  population process
+    
