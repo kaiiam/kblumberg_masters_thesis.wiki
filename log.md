@@ -37,6 +37,7 @@
 [23.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231017),
 [24.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241017),
 [25.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#251017),
+[26.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#261017),
 
 
 # 19.09.17
@@ -1127,4 +1128,26 @@ Algal bloom process phase add a downstream of or within axiom from algal bloom p
 
 Look for specific GO terms to answer the algal bloom toxin production/degradation questions. 
 
-Idea people are contracting [Leptospirosis bacteria](https://en.wikipedia.org/wiki/Leptospirosis) from animal urine contaminated water, as is happening now in Puerto Rico, perhaps this is an example indicator species for human health/SDGs. 
+Idea people are contracting [Leptospirosis bacteria](https://en.wikipedia.org/wiki/Leptospirosis) from animal urine contaminated water, as is happening now in Puerto Rico, perhaps this is an example indicator species for human health/SDGs. Mitigating environmental hazards and climate shocks. 
+
+
+# 26.10.17
+
+Leptospirosis would be at the level of mitigating environmental hazards and climate shocks. 
+
+Notes From Eddie:
+
+**Plankton classes and groups of interest:**
+
+#### Diatoms:
+major group of microalgae
+
+#### Dinoflagellates 
+
+#### Syndiniales: 
+order of dinoflagellates
+
+#### phaeocystis
+genus of algae belonging to the Prymnesiophyte class
+
+
