@@ -64,6 +64,10 @@ Also associate is Pier's paper [Biogeographic patterns of bacterial microdiversi
 #### [Dr. Katja Metfies](https://www.awi.de/en/about-us/organisation/staff/katja-metfies.html)
 Her paper [Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012](http://epic.awi.de/40188/1/Metfies2016.PDF) Paper from Dr. Katja Metfies has data about physical oceanography data and nutrient data measurements of ARKXXVII1-3 (in PANGAEA), Sea ice concentration (website Meereisportal) and genetic sequences European Nucleotide Archive (ENA) under Accession PRJEB1449. could serve as the data set I'll work with for the thesis. If I can't assembly anything useful from this I could also ask her for metadata about microbial observatory. Christian wolf one of her scientists may have the data published under his name. 
 
+From this I will use her 18S rRNA data figure 6 to make use of the phytoplankton dominated classes. The paper has Dinophycaea syndiniales, phaeocystacea, Bacillariophyceae (diatoms)
+
+Figure 5 has them as the class level: Syndiniales, Dinoflagellates
+
 
 ### [Biogenic particle flux](https://doi.pangaea.de/10.1594/PANGAEA.714844) 10 parameters seems quite relevant 
 
