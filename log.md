@@ -1158,6 +1158,7 @@ material entity
       collection of organisms
         multi-species collection of organisms
           ecological community
+            microbial community
 
         single species collection of organisms
           population of organisms 
@@ -1170,6 +1171,15 @@ process
     
 ```
      
+Could instead try having subclasses phytoplankton community such as diatom dominated community. e.g. primarily composed of diatoms. get diatom from NCBITaxon. This alleviates the need to have population of organisms classes such as populations of individual diatom species. 
+
+
+//make some classes for the following:
+phytoplankton community: Diatoms: Dinoflagellates  phaeocystis //check to make sure they are phytoplankton
+plankton community : Syndiniales //check if they are phytoplankton or just plankton
+
+
+microbial community: Flavobacteria Alteromonas SAR11 SAR202 Oceanospirillales 
 
 
 
@@ -1186,3 +1196,5 @@ ssh kblumber@aphros
 made myself a directory here: kblumber@aphros:/scratch2/kblumber
 
 Will need to make a list of software to ask to be installed on aphros to do ontology and sparql work such as jena-arq
+
+
