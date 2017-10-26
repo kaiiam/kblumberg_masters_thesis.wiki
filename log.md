@@ -1151,7 +1151,7 @@ order of dinoflagellates
 genus of algae belonging to the Prymnesiophyte class
 
 In PCO we have:
-
+```
 material entity
   environmental feature
     organismal entity 
@@ -1167,6 +1167,8 @@ process
     multi-organism process 
   
   population process
+    
+```
      
 
 
