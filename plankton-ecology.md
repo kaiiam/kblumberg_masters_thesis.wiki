@@ -32,12 +32,45 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **microbial community**
 
-### 
+### flavobacteria dominated community
+```
+A microbial community which is composed primarily of bacteria of the class Flavobacteriia.
+```
+``'composed primarily of' some NCBITaxon:Flavobacteriia`` 
+//class [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
+[dbxref](https://en.wikipedia.org/wiki/Flavobacteriia)
+
+### oceanospirillales dominated community
+```
+A microbial community which is composed primarily of bacteria of the order Oceanospirillales.
+```
+``'composed primarily of' some NCBITaxon:Oceanospirillales`` 
+//order [Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
+
+
+### sar11 dominated community
+
+
+**ecological community**
+
+### algae
+// previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
+//to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
+//make it a union class of phytoplankton or kelp or cyanobacteria ... or other green stuff in water
+```
+An ecological community which consists of any type of photosynthetic organism unicellular or multicellular, sessile or non-sessile, residing in a body of water, including phytoplankton, plants, protists or cyanobacteria.   
+```
+``is a 'ecological community'``
+``'has part' some CHEBI'algal metabolite'``
+``'has exact synonym' 'alga'``
+``'has exact synonym' 'algal community'``
+[dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga), [dbxref3](https://en.wikipedia.org/wiki/Heterokont)
+
 
 
 ### plankton community
 ```
-A diverse collection of organisms which reside in a body of water and who are unable to sustain directed movement which would overcome displacement by physical forces such as currents.
+An ecological community which reside in a body of water and are unable to sustain directed movement to overcome displacement by physical forces such as currents.
 ```
 ``is a 'ecological community'``
 ``'adjacent to' some ENVO:'water body'``
@@ -55,29 +88,38 @@ A plankton community which consists of photosynthetic organisms.
 ``'has exact synonym' 'phytoplankton'``
 [dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
 
-### zooplankton community
-```
-A plankton community which consists of heterotrophic organisms
-```
-``is a 'plankton community'``
-``'has exact synonym' 'zooplankton'``
-// add link to heterotrophy or carnivorism 
-``'causal agent in' some ECOCORE:'heterotrophy'`` 
 
-### algae
-// previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
-//to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
+
+
+////TODO FIX:
+### dinoflagellate dominated community 
 ```
-A community of a collection of unrelated organisms which undertake photosynthesis and or possess plastids which evolutionarily derive from cyanobacteria. 
+An plankton community which is composed primarily of bacteria of the order Oceanospirillales.
 ```
-Comment:
-```
-There exists debate within the scientific community exists concerning whether or not to include photosynthetic prokaryotes (cyanobacteria) into the definition of algae.
-```
-``is a 'phytoplankton community'``
-``'has part' some CHEBI'algal metabolite'``
-``'has exact synonym' 'alga'``
-[dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga)
+``'composed primarily of' some NCBITaxon:Oceanospirillales`` 
+
+class: [Dinophyceae](http://purl.obolibrary.org/obo/NCBITaxon_2864)
+
+
+[dbxref1](https://en.wikipedia.org/wiki/Dinoflagellate), [dbxref2](https://www.algae.info/Algaecomplete.aspx)
+
+### syndiniales dominated community
+//check if it should be under plankton instead of phytoplankton
+//order of dinoflagellates 
+order [Syndiniales](http://purl.obolibrary.org/obo/NCBITaxon_88547)
+[dbxref](https://en.wikipedia.org/wiki/Syndiniales)
+``is a 'dinoflagellate dominated community'``
+
+
+### diatom dominated community
+phyla: [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
+[dbxref](https://en.wikipedia.org/wiki/Diatom)
+
+
+### Phaeocystaceae dominated community
+family: [Phaeocystaceae](http://purl.obolibrary.org/obo/NCBITaxon_418920)
+[dbxref](https://en.wikipedia.org/wiki/Phaeocystis)
+
 
 ### microphytobenthos community
 ```
@@ -92,6 +134,14 @@ Microphytobenthos have a subtle brownish or greenish appearance. They are usuall
 ``'has related synonym' 'benthic microalgae'``
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
 
+### zooplankton community
+```
+A plankton community which consists of heterotrophic organisms
+```
+``is a 'plankton community'``
+``'has exact synonym' 'zooplankton'``
+// add link to heterotrophy or carnivorism 
+``'causal agent in' some ECOCORE:'heterotrophy'`` 
 
 
 
