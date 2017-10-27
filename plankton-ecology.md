@@ -398,24 +398,22 @@ A multi-organism process that has as primary participant an ecological community
 
 ### community persistence process
 ```
-A community process during which the reproductive rate of a community is of sufficient magnitude to approximately replace the same number of individuals lost from the community by emigration, death or predation. 
+A community process during which the reproductive rate of one or more of the populations in a community, is of sufficient magnitude to approximately replace the same number of individuals lost by emigration, death or predation. 
 ```
 ``is a 'ecological community process'``
 ``'has exact synonym' 'community maintenance process'``
 
 ### carrying capacity saturation by a community
 ```
-A process during which a community, having reached the carrying capacity of their environment, maintains a constant size. 
+A process during which one or more of the populations in a community, have reached the carrying capacity of their environment, and maintain a constant population size. 
 ```
-> The population's growth rate is equal to the population's death rate.
-
 ``is a 'ecological community process'``
 ``'has related synonym' 'community stationary phase'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community establishment process
 ```
-A process during which a community is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the community must undergo physiological or behavioral changes in order for the community to realize its net potential reproduction rate within their new environment.
+A process during which one or more of the populations in a community are introduced into a new environment, or are subject to different environmental conditions, and in which individuals must undergo physiological or behavioral changes in order for populations within the community to realize their net potential reproduction rate within their new environment.
 ```
 ``is a 'ecological community process'``
 ``'has part' some 'community persistence process'``
@@ -424,22 +422,22 @@ A process during which a community is introduced into a new environment, or is s
 
 ### community decline
 ```
-A process during which the size of a community decreases as the community's growth rate is lower than the death, predation, or emigration rate.
+A process during which the size of one or more of the populations in a community decreases as their growth rates are lower than the death, predation, or emigration rates.
 ```
 ``is a 'ecological community process'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community growth 
 ```
-A process that leads to an increase in the number of individuals in a community.
+A process that leads to an increase in the number of individuals in one or more of the populations in a community.
 ```
 ``is a 'ecological community process'``
 
 ### multiplicative community growth
 ```
-A community growth process during which the size of a community increases at a rate which is of a factor multiplicative of the size of the community. 
+A community growth process during which the size of one or more of the populations in a community increase at a rate which is of a factor multiplicative of the size of such populations. 
 ```
-``is a 'ecological community process'``
+``is a 'community growth'``
 ``'has related synonym' 'logarithmic community growth'``
 ``'has related synonym' 'exponential community growth'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
@@ -448,7 +446,7 @@ A community growth process during which the size of a community increases at a r
 
 ### community establishment to multiplicative growth transition
 ```
-A community process during which the rate of growth of a community, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the community.
+A process during which the rate of growth of one or more of the populations in a community, which was previously becoming established to a new environment, transition from non-changing growth rate, to a rate which is of a factor multiplicative of the size of such populations.
 ```
 ``is a 'ecological community process'``
 ``'causally downstream of or within' some 'community establishment process'``
@@ -457,7 +455,7 @@ A community process during which the rate of growth of a community, previously b
 
 ### multiplicative community growth to carrying capacity saturation transition
 ```
-A community process during which the growth rate of a community transitions from a rate which is of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
+A process during which the growth rate of one or more of the populations in a community, transition from a rate which is of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
 ```
 ``is a 'ecological community process'``
 ``'causally downstream of or within' some 'multiplicative community growth'``
@@ -466,14 +464,21 @@ A community process during which the growth rate of a community transitions from
 
 ### community bloom saturation
 ```
-A community process during which a community undergoing a bloom achieve a maximum growth rate and or size. 
+A community process during which one or more of the populations in a community undergoing a bloom, achieve a maximum growth rate and or size. 
 ```
 ``is a 'multiplicative community growth to carrying capacity saturation transition'``
 ``'causally downstream of or within' some 'community bloom'``
 
+### algal bloom saturation 
+```
+A community process during which one or more of the populations in a algal community undergoing a bloom, achieve a maximum growth rate and or size.   
+```
+``is a 'community bloom saturation'``
+``'causally downstream of or within' some 'algal bloom process'``
+
 ### plankton bloom saturation 
 ```
-A community process during which a plankton community undergoing a bloom achieve a maximum growth rate and or size. 
+A community process during which one or more of the populations in a plankton community undergoing a bloom, achieve a maximum growth rate and or size.  
 ```
 Comment:
 ```
@@ -485,60 +490,37 @@ This could result from a plankton community reaching the carrying capacity of th
 
 ### phytoplankton bloom saturation
 ```
-A community process during which a phytoplankton community undergoing a bloom achieve a maximum growth rate and or size. 
+A community process during which one or more of the populations in a phytoplankton community undergoing a bloom, achieve a maximum growth rate and or size.
 ```
 ``is a 'plankton bloom saturation'``
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
 
-### algal bloom saturation 
-```
-A community process during which a algal population undergoing a bloom achieve a maximum growth rate and or population size. 
-```
-``is a 'phytoplankton bloom saturation'``
-``'causally downstream of or within' some 'algal bloom process'``
-
 ### zooplankton bloom saturation 
 ```
-A community process during which a zooplankton community undergoing a bloom achieve a maximum growth rate and or size. 
+A community process during which one or more of the populations in a zooplankton community undergoing a bloom, achieve a maximum growth rate and or size.
 ```
 ``is a 'plankton bloom saturation'``
 ``'causally downstream of or within' some 'zooplankton bloom process'``
 
 ### carrying capacity saturation to population decline transition
 ```
-A community process during which the growth rate of a community transitions from being constrained by the carrying capacity of their environment to a decreasing growth rate.
+A community process during which the growth rate of one or more of the populations in a community transition from being constrained by the carrying capacity of their environment to a decreasing growth rate.
 ```
 ``is a 'ecological community process'``
-``'causally downstream of or within' some 'carrying capacity saturation by a population'``
-``'causally upstream of or within' some 'population decline'``
-``'has related synonym' 'stationary to declining population growth transition'``
+``'causally downstream of or within' some 'carrying capacity saturation by a community'``
+``'causally upstream of or within' some 'community decline'``
+``'has related synonym' 'stationary to declining community growth transition'``
 
 **bloom collapse**
 
 ### community bloom collapse
 ```
-A community process during which the rapid growth of a community undergoing a community bloom ceases, and the community size decreases due to death, predation, and transport or displacement.
+A community process during which the rapid growth of one or more of the populations in a community undergoing a community bloom cease, and the population's size decreases due to death, predation, transport or displacement.
 ```
 ``is a 'carrying capacity saturation to community decline transition'``
 ``'has part' some 'community decline'
 ``ends some 'community bloom'``
 ``'causally downstream of or within' some 'community bloom'``
-
-### plankton bloom collapse
-```
-A community process during which the rapid growth of a plankton community undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
-```
-``is a 'population bloom collapse'``
-``ends some 'plankton bloom process'``
-``'causally downstream of or within' some 'plankton bloom process'``
-
-### phytoplankton bloom collapse
-```
-A community process during which the rapid growth of a phytoplankton population undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
-```
-``is a 'plankton bloom collapse'``
-``ends some 'phytoplankton bloom process'``
-``'causally downstream of or within' some 'phytoplankton bloom process'``
 
 ### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
 //cede from ENVO
@@ -546,15 +528,31 @@ Existing definition:
 > A process during which the rapid growth of algal populations that result in an algal bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 
 ```
-A community process during which the rapid growth of an algae community undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of one or more of the populations in a algal community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
-``is a 'phytoplankton bloom collapse'``
+``is a 'community bloom collapse'``
 ``ends some 'algal bloom process'``
 ``'causally downstream of or within' some 'algal bloom process'``
 
+### plankton bloom collapse
+```
+A community process during which the rapid growth of one or more of the populations in a plankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'community bloom collapse'``
+``ends some 'plankton bloom process'``
+``'causally downstream of or within' some 'plankton bloom process'``
+
+### phytoplankton bloom collapse
+```
+A community process during which the rapid growth of one or more of the populations in a phytoplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+```
+``is a 'plankton bloom collapse'``
+``ends some 'phytoplankton bloom process'``
+``'causally downstream of or within' some 'phytoplankton bloom process'``
+
 ### zooplankton bloom collapse
 ```
-A community process during which the rapid growth of a zooplankton community undergoing a bloom ceases, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of one or more of the populations in a zooplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'plankton bloom collapse'``
 ``ends some 'zooplankton bloom process'``
@@ -576,7 +574,6 @@ A process during which one or more of the populations in a community, within an 
 ``'occurs in' some ENVO:'water body'``
 ``'has participant' some ENVO:'algal bloom'``
 [dbxref](https://en.wikipedia.org/wiki/Algal_bloom)
-
 
 ### jellyfish bloom
 ```
