@@ -32,6 +32,15 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **microbial community**
 
+### Cyanobacteria dominated microbial community
+```
+A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
+```
+``is a 'microbial community'``
+``'composed primarily of' some NCBITaxon:Cyanobacteria`` 
+//phylum [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+[dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
+
 ### bacteroidetes dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum Bacteroidetes.
@@ -106,15 +115,6 @@ A microbial community which is composed primarily of Alphaproteobacteria of the 
 //family [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
 
-### Cyanobacteria dominated microbial community
-```
-A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
-```
-``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Cyanobacteria`` 
-//phylum [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
-[dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
-
 **ecological community**
 
 ### algae
@@ -152,7 +152,6 @@ An ecological community which reside in a body of water and are unable to sustai
 ``'has exact synonym' 'plankton'``
 [dbxref](https://en.wikipedia.org/wiki/Plankton)
 
-
 ### syndiniales dominated community
 ```
 An plankton community which is composed primarily of endosymbiotic alveolates of the order Syndiniales.
@@ -173,6 +172,7 @@ A plankton community which is composed primarily of dinoflagellates.
 ```
 ``is a 'plankton community'``
 ``'composed primarily of' some NCBITaxon:Alveolata`` 
+``'causal agent in' some ECOCORE:heterotrophy or autotrophy``
 
 editors note:
 > NCBITaxon does not contain the Phylum: Dinoflagellata of which this class should be composed primarily of.
@@ -182,9 +182,9 @@ editors note:
 
 ### dinophyceae dominated community 
 ```
-A dinoflagellate community which is composed primarily of organisms of the class Dinophyceae.
+A plankton community which is composed primarily of dinoflagellates of the class Dinophyceae.
 ```
-``is a 'plankton community'``
+``is a 'dinoflagellate dominated community'``
 ``'composed primarily of' some NCBITaxon:Dinophyceae`` 
 //class: [Dinophyceae](http://purl.obolibrary.org/obo/NCBITaxon_2864)
 [dbxref1](https://en.wikipedia.org/wiki/Dinoflagellate), [dbxref2](https://en.wikipedia.org/wiki/Dinophyceae)
@@ -206,8 +206,9 @@ A phytoplankton community which is composed primarily of organisms of the phyla 
 ```
 ``is a 'phytoplankton community'``
 ``'composed primarily of' some NCBITaxon:Bacillariophyta`` 
+``'has part' some CHEBI:'silicic acid'`` [silicic acid](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=26675)
 //phyla: [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
-[dbxref](https://en.wikipedia.org/wiki/Diatom)
+[dbxref1](https://en.wikipedia.org/wiki/Diatom), [dbxref2](https://en.wikipedia.org/wiki/Silicic_acid)
 
 ### Phaeocystaceae dominated community
 ```
@@ -225,7 +226,6 @@ A plankton community which consists of heterotrophic organisms
 ``is a 'plankton community'``
 ``'has exact synonym' 'zooplankton'``
 ``'causal agent in' some ECOCORE:heterotrophy`` 
-
 
 
 
