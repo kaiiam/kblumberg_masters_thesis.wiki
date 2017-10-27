@@ -32,27 +32,72 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **microbial community**
 
+### bacteroidetes dominated microbial community
+```
+A microbial community which is composed primarily of bacteria of the phylum Bacteroidetes.
+```
+``is a 'microbial community'``
+``'composed primarily of' some NCBITaxon:Bacteroidetes`` 
+//phylum [Bacteroidetes](http://purl.obolibrary.org/obo/NCBITaxon_976)
+[dbxref](https://en.wikipedia.org/wiki/Bacteroidetes)
+
 ### flavobacteria dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the class Flavobacteriia.
 ```
-``is a 'microbial community'``
+``is a 'bacteroidetes dominated microbial community'``
 ``'composed primarily of' some NCBITaxon:Flavobacteriia`` 
 //class [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
 [dbxref](https://en.wikipedia.org/wiki/Flavobacteriia)
 
-### oceanospirillales dominated microbial community
+### proteobacteria dominated microbial community
 ```
-A microbial community which is composed primarily of bacteria of the order Oceanospirillales.
+A microbial community which is composed primarily of bacteria of the phylum proteobacteria.
 ```
 ``is a 'microbial community'``
+``'composed primarily of' some NCBITaxon:Proteobacteria`` 
+//phylum [Proteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1224)
+[dbxref](https://en.wikipedia.org/wiki/Proteobacteria)
+
+### gammaproteobacteria dominated microbial community
+```
+A microbial community which is composed primarily of proteobacteria of the class Gammaproteobacteria.
+```
+``is a 'proteobacteria dominated microbial community'``
+``'composed primarily of' some NCBITaxon:Gammaproteobacteria`` 
+//class [Gammaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1236)
+[dbxref](https://en.wikipedia.org/wiki/Gammaproteobacteria)
+
+### oceanospirillales dominated microbial community
+```
+A microbial community which is composed primarily of gammaproteobacteria of the order Oceanospirillales.
+```
+``is a 'gammaproteobacteria dominated microbial community'``
 ``'composed primarily of' some NCBITaxon:Oceanospirillales`` 
 //order [Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
 [dbxref](https://en.wikipedia.org/wiki/Oceanospirillales)
 
+### alteromonas dominated microbial community
+```
+A microbial community which is composed primarily of gammaproteobacteria of the genus Alteromonas.
+```
+``is a 'gammaproteobacteria dominated microbial community'``
+``'composed primarily of' some NCBITaxon:Alteromonas`` 
+//genus [Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
+[dbxref](https://en.wikipedia.org/wiki/Alteromonas)
+
+### alphaproteobacteria dominated microbial community
+```
+A microbial community which is composed primarily of proteobacteria of the class Alphaproteobacteria.
+```
+``is a 'proteobacteria dominated microbial community'``
+``'composed primarily of' some NCBITaxon:Alphaproteobacteria`` 
+//class [Alphaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_28211)
+[dbxref](https://en.wikipedia.org/wiki/Alphaproteobacteria)
+
 ### pelagibacteraceae dominated microbial community
 ```
-A microbial community which is composed primarily of bacteria of the family Pelagibacteraceae, which includes the SAR11 clade. 
+A microbial community which is composed primarily of Alphaproteobacteria of the family Pelagibacteraceae, which includes the SAR11 clade. 
 ```
 ``is a 'microbial community'``
 ``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` 
@@ -60,13 +105,15 @@ A microbial community which is composed primarily of bacteria of the family Pela
 //family [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
 
-### alteromonas dominated microbial community
+
+### Cyanobacteria dominated microbial community
 ```
-A microbial community which is composed primarily of bacteria of the genus Alteromonas.
+A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Alteromonas`` 
-//genus [Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
+``'composed primarily of' some NCBITaxon:Cyanobacteria`` 
+//phylum [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+[dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
 
 **ecological community**
 
@@ -77,7 +124,8 @@ A microbial community which is composed primarily of bacteria of the genus Alter
 An ecological community which consists of any type of photosynthetic organism unicellular or multicellular, sessile or non-sessile, residing in a body of water, including but not limited to phytoplankton, plants, protists and or cyanobacteria.   
 ```
 ``is a 'ecological community'``
-``'has part' some CHEBI'algal metabolite'``
+``'adjacent to' some ENVO:'water body'``
+``'has part' some CHEBI:'algal metabolite'`` [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
 ``'has exact synonym' 'alga'``
 ``'has exact synonym' 'algal community'``
 [dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga), [dbxref3](https://en.wikipedia.org/wiki/Heterokont), [dbxref4](https://www.algae.info/Algaecomplete.aspx)
@@ -118,7 +166,6 @@ Syndiniales are found exclusively as endosymbionts of the tintinnid ciliates, cr
 ``'causal agent in' some ECOCORE:'symbiosis, encompassing mutualism through parasitism'``
 //order [Syndiniales](http://purl.obolibrary.org/obo/NCBITaxon_88547)
 [dbxref1](https://en.wikipedia.org/wiki/Syndiniales), [dbxref2](http://aem.asm.org/content/78/11/3958)
-
 
 ### dinoflagellate dominated community 
 ```
