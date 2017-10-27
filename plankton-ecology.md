@@ -278,6 +278,17 @@ A process during which the size of a population decreases as the population's gr
 
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
+### [population growth](http://purl.obolibrary.org/obo/PCO_0000011)
+definition
+> A process that leads to a change in the number of individuals (positive or negative) in a
+  population.
+
+new definition:
+```
+A process that leads to an increase in the number of individuals in a population.
+```
+``is a 'population process'``
+
 ### multiplicative population growth
 //existing PCO term: [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
 > A population growth process that leads to an exponential increase in the number of individuals in a population.
@@ -377,134 +388,104 @@ multi-organism process
   community process
 ```
 
-collection of organisms (A material entity that consists of two or more organisms, viruses, or viroids.)
-
-multi-species collection of organisms (A collection of organisms that consists of two or more organisms from at least two species.)
-
-ecological community (A community of at least two different species, living in a particular area. Must have at least two populations of different species as members.)
-
 ### community process
-//could instead be about an ecological community
+//I'm not sure which **organismal entity** subclass to use, we could alternatively use ecological community or perhaps we could move **ecological community** to be a subclass of **community** instead of **multi-species collection of organisms** I'm not sure. 
 ```
 A multi-organism process that has as primary participant a community. 
 ```
 ``is a 'multi-organism process'``
+``'has participant' some community``
 
+### community persistence process
+```
+A community process during which the reproductive rate of a community is of sufficient magnitude to approximately replace the same number of individuals lost from the community by emigration, death or predation. 
+```
+``is a 'community process'``
+``'has exact synonym' 'community maintenance process'``
 
-### population persistence process
+### carrying capacity saturation by a community
 ```
-A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
-```
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'has exact synonym' 'population maintenance process'``
-
-### carrying capacity saturation by a population
-```
-A process during which a population, having reached the carrying capacity of their environment, maintains a constant population size. 
+A process during which a community, having reached the carrying capacity of their environment, maintains a constant size. 
 ```
 > The population's growth rate is equal to the population's death rate.
 
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'has related synonym' 'stationary phase'``
-
+``is a 'community process'``
+``'has related synonym' 'community stationary phase'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### population establishment process
+### community establishment process
 ```
-A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their new environment.
+A process during which a community is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the community must undergo physiological or behavioral changes in order for the community to realize its net potential reproduction rate within their new environment.
 ```
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'has part' some 'population persistence process'``
-``'has related synonym' 'lag phase'``
-
+``is a 'community process'``
+``'has part' some 'community persistence process'``
+``'has related synonym' 'community lag phase'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### population decline
+### community decline
 ```
-A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate.
+A process during which the size of a community decreases as the community's growth rate is lower than the death, predation, or emigration rate.
 ```
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-
+``is a 'community process'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
-### multiplicative population growth
-//existing PCO term: [exponential population growth](http://purl.obolibrary.org/obo/PCO_0000013)
-> A population growth process that leads to an exponential increase in the number of individuals in a population.
-
-new definition:
+### community growth 
 ```
-A population growth process during which the size of a population increases at a rate which is of a factor multiplicative of the size of the population. 
+A process that leads to an increase in the number of individuals in a community.
 ```
-``is a 'population growth'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'has related synonym' 'logarithmic population growth'``
-``'has related synonym' 'exponential population growth'``
+``is a 'community process'``
 
+### multiplicative community growth
+```
+A community growth process during which the size of a community increases at a rate which is of a factor multiplicative of the size of the community. 
+```
+``is a 'community growth'``
+``'has related synonym' 'logarithmic community growth'``
+``'has related synonym' 'exponential community growth'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
-
-### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
-//existing PCO class add axioms:
-``'has quality' some ECOCORE:'carrying capacity'``
-``'occurs in' some ENVO:'ecosystem'``
-``'has participant' some 'population of organisms'``
 
 **Transitions** 
-//based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
 
-### population establishment to multiplicative population growth transition
+### community establishment to multiplicative growth transition
 ```
-A population process during which the rate of growth of a population, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the population.
+A community process during which the rate of growth of a community, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the community.
 ```
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'causally downstream of or within' some 'population establishment process'``
-``'causally upstream of or within' some 'multiplicative population growth'``
-``'has related synonym' 'lagged to exponential population growth transition'``
+``is a 'community process'``
+``'causally downstream of or within' some 'community establishment process'``
+``'causally upstream of or within' some 'multiplicative community growth'``
+``'has related synonym' 'lagged to exponential community growth transition'``
 
-### multiplicative population growth to carrying capacity saturation transition
+### multiplicative community growth to carrying capacity saturation transition
 ```
-A population process during which the growth rate of a population transitions from a rate which is of a factor multiplicative of the size of the population, to an fixed population growth rate, constrained by the carrying capacity of the environment.
+A community process during which the growth rate of a community transitions from a rate which is of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
 ```
-``is a 'population process'``
-``'occurs in' some ENVO:ecosystem'``
-``'has participant' some 'population of organisms'``
-``'causally downstream of or within' some 'multiplicative population growth'``
-``'causally upstream of or within' some 'carrying capacity saturation by a population'``
-``'has related synonym' 'exponential to stationary population growth transition'``
+``is a 'community process'``
+``'causally downstream of or within' some 'multiplicative community growth'``
+``'causally upstream of or within' some 'carrying capacity saturation by a community'``
+``'has related synonym' 'exponential to stationary community growth transition'``
 
-### population bloom saturation
+### community bloom saturation
 ```
-A population process during which a population undergoing a bloom achieve a maximum growth rate and or population size. 
+A community process during which a community undergoing a bloom achieve a maximum growth rate and or size. 
 ```
-``is a 'multiplicative population growth to carrying capacity saturation transition'``
-``'causally downstream of or within' some 'population bloom'``
-
+``is a 'multiplicative community growth to carrying capacity saturation transition'``
+``'causally downstream of or within' some 'community bloom'``
 
 ### plankton bloom saturation 
 ```
-A population process during which a plankton population undergoing a bloom achieve a maximum growth rate and or population size. 
+A community process during which a plankton community undergoing a bloom achieve a maximum growth rate and or size. 
 ```
 Comment:
 ```
-This could result from a plankton population reaching the carrying capacity of their environment or from a decrease in the carrying capacity due to a physical processes altering the environment such as an increasing of the mixed layer depth reducing light availability.
+This could result from a plankton community reaching the carrying capacity of their environment or from a decrease in the carrying capacity due to a physical processes altering the environment such as an increasing of the mixed layer depth reducing light availability.
 ```
-``is a 'population bloom saturation'``
+``is a 'community bloom saturation'``
 ``'causally downstream of or within' some 'plankton bloom process'``
 [dbxref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
 ### phytoplankton bloom saturation
 ```
-A population process during which a phytoplankton population undergoing a bloom achieve a maximum growth rate and or population size. 
+A community process during which a phytoplankton community undergoing a bloom achieve a maximum growth rate and or size. 
 ```
 ``is a 'plankton bloom saturation'``
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
