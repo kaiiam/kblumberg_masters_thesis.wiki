@@ -100,12 +100,11 @@ A microbial community which is composed primarily of proteobacteria of the class
 ```
 A microbial community which is composed primarily of Alphaproteobacteria of the family Pelagibacteraceae, which includes the SAR11 clade. 
 ```
-``is a 'microbial community'``
+``is a 'alphaproteobacteria dominated microbial community'``
 ``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` 
 ``'has narrow synonym' 'sar11 dominated community'``
 //family [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
-
 
 ### Cyanobacteria dominated microbial community
 ```
