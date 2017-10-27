@@ -234,9 +234,7 @@ A plankton community which consists of heterotrophic organisms
 **population processes** 
 
 ### [population process](http://purl.obolibrary.org/obo/PCO_0000005)
-has axiom 
-> ``'has participant' some 'population of organisms'``
-add axiom:
+//add axiom:
 ``'occurs in' some ENVO:ecosystem``
 
 ### population persistence process
@@ -306,7 +304,7 @@ A population growth process during which the size of a population increases at a
 **Transitions** 
 //based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
 
-### population establishment to multiplicative population growth transition
+### population establishment to multiplicative growth transition
 ```
 A population process during which the rate of growth of a population, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the population.
 ```
@@ -366,7 +364,7 @@ A population process during which a population within an ecosystem undergo rapid
 ```
 A population process during which the growth and reproduction rate of a population exceeds the rate of death, predation, and or transport, initiating a population bloom.
 ```
-``is a 'population establishment to multiplicative population growth transition'``
+``is a 'population establishment to multiplicative growth transition'``
 ``starts some 'population bloom'``
 ``'causally upstream of or within' some 'population bloom'``
 *************************************************************************************************************
@@ -391,6 +389,7 @@ A multi-organism process that has as primary participant an ecological community
 A community process during which the reproductive rate of one or more of the populations in a community, is of sufficient magnitude to approximately replace the same number of individuals lost by emigration, death or predation. 
 ```
 ``is a 'ecological community process'``
+``'has part' some 'population persistence process'``
 ``'has exact synonym' 'community maintenance process'``
 
 ### carrying capacity saturation by a community
@@ -398,8 +397,8 @@ A community process during which the reproductive rate of one or more of the pop
 A process during which one or more of the populations in a community, have reached the carrying capacity of their environment, and maintain a constant population size. 
 ```
 ``is a 'ecological community process'``
-``'has related synonym' 'community stationary phase'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+``'has part' some 'carrying capacity saturation by a population'``
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community establishment process
 ```
@@ -407,7 +406,7 @@ A process during which one or more of the populations in a community are introdu
 ```
 ``is a 'ecological community process'``
 ``'has part' some 'community persistence process'``
-``'has related synonym' 'community lag phase'``
+``'has part' some 'population establishment process'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community decline
@@ -415,6 +414,7 @@ A process during which one or more of the populations in a community are introdu
 A process during which the size of one or more of the populations in a community decreases as their growth rates are lower than the death, predation, or emigration rates.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'population decline'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community growth 
@@ -422,14 +422,14 @@ A process during which the size of one or more of the populations in a community
 A process that leads to an increase in the number of individuals in one or more of the populations in a community.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'population growth'``
 
 ### multiplicative community growth
 ```
 A community growth process during which the size of one or more of the populations in a community increase at a rate which is of a factor multiplicative of the size of such populations. 
 ```
 ``is a 'community growth'``
-``'has related synonym' 'logarithmic community growth'``
-``'has related synonym' 'exponential community growth'``
+``'has part' some 'multiplicative population growth'``
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 **Transitions** 
@@ -439,24 +439,25 @@ A community growth process during which the size of one or more of the populatio
 A process during which the rate of growth of one or more of the populations in a community, which was previously becoming established to a new environment, transition from non-changing growth rate, to a rate which is of a factor multiplicative of the size of such populations.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'population establishment to multiplicative growth transition'``
 ``'causally downstream of or within' some 'community establishment process'``
 ``'causally upstream of or within' some 'multiplicative community growth'``
-``'has related synonym' 'lagged to exponential community growth transition'``
 
 ### multiplicative community growth to carrying capacity saturation transition
 ```
 A process during which the growth rate of one or more of the populations in a community, transition from a rate which is of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'multiplicative population growth to carrying capacity saturation transition'``
 ``'causally downstream of or within' some 'multiplicative community growth'``
 ``'causally upstream of or within' some 'carrying capacity saturation by a community'``
-``'has related synonym' 'exponential to stationary community growth transition'``
 
 ### community bloom saturation
 ```
 A community process during which one or more of the populations in a community undergoing a bloom, achieve a maximum growth rate and or size. 
 ```
 ``is a 'multiplicative community growth to carrying capacity saturation transition'``
+``'has part' some 'population bloom saturation'``
 ``'causally downstream of or within' some 'community bloom'``
 
 ### algal bloom saturation 
@@ -497,9 +498,9 @@ A community process during which one or more of the populations in a zooplankton
 A community process during which the growth rate of one or more of the populations in a community transition from being constrained by the carrying capacity of their environment to a decreasing growth rate.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'carrying capacity saturation to population decline transition'``
 ``'causally downstream of or within' some 'carrying capacity saturation by a community'``
 ``'causally upstream of or within' some 'community decline'``
-``'has related synonym' 'stationary to declining community growth transition'``
 
 **bloom collapse**
 
@@ -509,6 +510,7 @@ A community process during which the rapid growth of one or more of the populati
 ```
 ``is a 'carrying capacity saturation to community decline transition'``
 ``'has part' some 'community decline'
+``'has part' some 'population bloom collapse'``
 ``ends some 'community bloom'``
 ``'causally downstream of or within' some 'community bloom'``
 
@@ -555,6 +557,7 @@ A community process during which the rapid growth of one or more of the populati
 A process during which one or more of the populations in a community, within an ecosystem, undergo rapid growth, resulting in high population abundances that occur only periodically and briefly in that ecosystem, relative to their abundances through the majority of the planetary orbital period.
 ```
 ``is a 'ecological community process'``
+``'has part' some 'population bloom'``
 [dbxref1](https://en.wikipedia.org/wiki/Bloom), [dbxref2](https://doi.org/10.1007/s10750-012-1048-6)
 
 ### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
@@ -565,13 +568,14 @@ A process during which one or more of the populations in a community, within an 
 ``'has participant' some ENVO:'algal bloom'``
 [dbxref](https://en.wikipedia.org/wiki/Algal_bloom)
 
-### jellyfish bloom
+### scyphozoa bloom
 ```
-A community bloom process during which one or more of the populations in a community of jellyfish, in a body of water, undergo rapid growth, resulting in high concentrations of jellyfish that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A community bloom process during which one or more of the populations in a community of scyphozoa, in a body of water, undergo rapid growth, resulting in high concentrations of scyphozoa that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'community bloom'``
 ``'occurs in' some ENVO:'water body'``
-``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)[dbxref](https://link.springer.com/article/10.1007/s10750-012-1048-6#CR57)
+``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)[dbxref1](https://link.springer.com/article/10.1007/s10750-012-1048-6#CR57), [dbxref2](https://en.wikipedia.org/wiki/Jellyfish)
+``'has related synonym' 'jellyfish bloom'``
 
 ### plankton bloom process
 ```
@@ -607,7 +611,8 @@ A plankton bloom process during which one or more of the populations in a commun
 ```
 A process during which the growth and reproduction rate of one or more of the populations in a community exceeds the rate of death, predation, and or transport, initiating a community bloom.
 ```
-``is a 'population establishment to multiplicative population growth transition'``
+``is a 'population establishment to multiplicative growth transition'``
+``'has part' some 'population bloom initiation'``
 ``starts some 'population bloom'``
 ``'causally upstream of or within' some 'population bloom'``
 
@@ -642,7 +647,6 @@ A process during which the growth and reproduction rate of one or more of the po
 ``is a 'plankton bloom initiation'``
 ``starts some 'zooplankton bloom process'``
 ``'causally upstream of or within' some 'zooplankton bloom process'``
-
 *************************************************************************************************************
 
 
