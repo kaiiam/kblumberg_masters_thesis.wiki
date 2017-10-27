@@ -38,6 +38,7 @@
 [24.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241017),
 [25.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#251017),
 [26.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#261017),
+[27.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271017),
 
 
 # 19.09.17
@@ -1201,4 +1202,10 @@ made myself a directory here: kblumber@aphros:/scratch2/kblumber
 
 Will need to make a list of software to ask to be installed on aphros to do ontology and sparql work such as jena-arq
 
+
+# 27.10.17
+
+created [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13) to add hole in ice bloom class based on Eddie's presentation. 
+
+[MPO Metadata Provenance Ontology](https://mpo.psfc.mit.edu/about.html) Automated Metadata, Provenance Catalog, And Navigable Interfaces: Ensuring The Usefulness Of Extreme-Scale Data. Represents scientific workflows in an ontology, cool stuff. 
 
