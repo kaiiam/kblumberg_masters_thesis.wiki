@@ -213,13 +213,12 @@ A phytoplankton community which is composed primarily of organisms of the phyla 
 //phyla: [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
 [dbxref1](https://en.wikipedia.org/wiki/Diatom), [dbxref2](https://en.wikipedia.org/wiki/Silicic_acid)
 
-### Phaeocystaceae dominated community
+### phaeocystaceae dominated community
 ```
-An phytoplankton community which is composed primarily of organisms of the family Phaeocystaceae.
+A phytoplankton community which is composed primarily of organisms of the family Phaeocystaceae.
 ```
 ``is a 'phytoplankton community'``
-``'composed primarily of' some NCBITaxon:Phaeocystaceae`` 
-//family: [Phaeocystaceae](http://purl.obolibrary.org/obo/NCBITaxon_418920)
+``'composed primarily of' some NCBITaxon:Phaeocystaceae`` [Phaeocystaceae](http://purl.obolibrary.org/obo/NCBITaxon_418920)
 [dbxref](https://en.wikipedia.org/wiki/Phaeocystis)
 
 ### zooplankton community
