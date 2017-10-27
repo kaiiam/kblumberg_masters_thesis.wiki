@@ -56,7 +56,7 @@ A microbial community which is composed primarily of bacteria of the family Pela
 ```
 ``is a 'microbial community'``
 ``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` 
-``'has narrow synonym' 'sar11 dominated community'
+``'has narrow synonym' 'sar11 dominated community'``
 //family [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
 
@@ -73,9 +73,8 @@ A microbial community which is composed primarily of bacteria of the genus Alter
 ### algae
 // previous label: ENVO:[alga](http://purl.obolibrary.org/obo/ENVO_02500019)
 //to be ceded to PCO see [pato issue 58](https://github.com/PopulationAndCommunityOntology/pco/issues/58)
-//make it a union class of phytoplankton or kelp or cyanobacteria ... or other green stuff in water
 ```
-An ecological community which consists of any type of photosynthetic organism unicellular or multicellular, sessile or non-sessile, residing in a body of water, including but not limited to phytoplankton, plants, protists or cyanobacteria.   
+An ecological community which consists of any type of photosynthetic organism unicellular or multicellular, sessile or non-sessile, residing in a body of water, including but not limited to phytoplankton, plants, protists and or cyanobacteria.   
 ```
 ``is a 'ecological community'``
 ``'has part' some CHEBI'algal metabolite'``
@@ -127,8 +126,10 @@ A plankton community which is composed primarily of dinoflagellates.
 ```
 ``is a 'plankton community'``
 ``'composed primarily of' some NCBITaxon:Alveolata`` 
+
 editors note:
 > NCBITaxon does not contain the Phylum: Dinoflagellata of which this class should be composed primarily of.
+
 //unranked group [Alveolata](http://purl.obolibrary.org/obo/NCBITaxon_33630)
 [dbxref1](https://en.wikipedia.org/wiki/Dinoflagellate), [dbxref2](https://www.algae.info/Algaecomplete.aspx)
 
