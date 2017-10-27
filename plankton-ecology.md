@@ -37,9 +37,11 @@ Ontologizing population blooms. Background ideas described [here](https://github
 A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Cyanobacteria`` 
-``'has related synonym' 'blue-green algae'``
-//phylum [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+``'composed primarily of' some NCBITaxon:Cyanobacteria`` [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+``'participates in' some ENVO:'photoautotrophic biomass formation'``
+``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+``'has related synonym' 'blue-green algae'`` 
 [dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
 
 ### bacteroidetes dominated microbial community
@@ -47,8 +49,7 @@ A microbial community which is composed primarily of bacteria of the phylum Cyan
 A microbial community which is composed primarily of bacteria of the phylum Bacteroidetes.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Bacteroidetes`` 
-//phylum [Bacteroidetes](http://purl.obolibrary.org/obo/NCBITaxon_976)
+``'composed primarily of' some NCBITaxon:Bacteroidetes`` [Bacteroidetes](http://purl.obolibrary.org/obo/NCBITaxon_976)
 [dbxref](https://en.wikipedia.org/wiki/Bacteroidetes)
 
 ### flavobacteria dominated microbial community
@@ -56,9 +57,8 @@ A microbial community which is composed primarily of bacteria of the phylum Bact
 A microbial community which is composed primarily of bacteroidetes of the class Flavobacteriia.
 ```
 ``is a 'bacteroidetes dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Flavobacteriia`` 
+``'composed primarily of' some NCBITaxon:Flavobacteriia`` [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
 ``'has exact synonym' 'flavobacteriia dominated microbial community'``
-//class [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
 [dbxref](https://en.wikipedia.org/wiki/Flavobacteriia)
 
 ### proteobacteria dominated microbial community
@@ -66,8 +66,7 @@ A microbial community which is composed primarily of bacteroidetes of the class 
 A microbial community which is composed primarily of bacteria of the phylum proteobacteria.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Proteobacteria`` 
-//phylum [Proteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1224)
+``'composed primarily of' some NCBITaxon:Proteobacteria`` [Proteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1224)
 [dbxref](https://en.wikipedia.org/wiki/Proteobacteria)
 
 ### gammaproteobacteria dominated microbial community
@@ -75,8 +74,7 @@ A microbial community which is composed primarily of bacteria of the phylum prot
 A microbial community which is composed primarily of proteobacteria of the class Gammaproteobacteria.
 ```
 ``is a 'proteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Gammaproteobacteria`` 
-//class [Gammaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1236)
+``'composed primarily of' some NCBITaxon:Gammaproteobacteria`` [Gammaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1236)
 [dbxref](https://en.wikipedia.org/wiki/Gammaproteobacteria)
 
 ### oceanospirillales dominated microbial community
@@ -84,8 +82,7 @@ A microbial community which is composed primarily of proteobacteria of the class
 A microbial community which is composed primarily of gammaproteobacteria of the order Oceanospirillales.
 ```
 ``is a 'gammaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Oceanospirillales`` 
-//order [Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
+``'composed primarily of' some NCBITaxon:Oceanospirillales`` [Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
 [dbxref](https://en.wikipedia.org/wiki/Oceanospirillales)
 
 ### alteromonas dominated microbial community
@@ -93,8 +90,7 @@ A microbial community which is composed primarily of gammaproteobacteria of the 
 A microbial community which is composed primarily of gammaproteobacteria of the genus Alteromonas.
 ```
 ``is a 'gammaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Alteromonas`` 
-//genus [Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
+``'composed primarily of' some NCBITaxon:Alteromonas`` [Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
 [dbxref](https://en.wikipedia.org/wiki/Alteromonas)
 
 ### alphaproteobacteria dominated microbial community
@@ -102,8 +98,7 @@ A microbial community which is composed primarily of gammaproteobacteria of the 
 A microbial community which is composed primarily of proteobacteria of the class Alphaproteobacteria.
 ```
 ``is a 'proteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Alphaproteobacteria`` 
-//class [Alphaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_28211)
+``'composed primarily of' some NCBITaxon:Alphaproteobacteria`` [Alphaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_28211)
 [dbxref](https://en.wikipedia.org/wiki/Alphaproteobacteria)
 
 ### pelagibacteraceae dominated microbial community
@@ -111,9 +106,8 @@ A microbial community which is composed primarily of proteobacteria of the class
 A microbial community which is composed primarily of Alphaproteobacteria of the family Pelagibacteraceae, which includes the SAR11 clade. 
 ```
 ``is a 'alphaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` 
+``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 ``'has narrow synonym' 'sar11 dominated community'``
-//family [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
 
 **ecological community**
@@ -126,6 +120,9 @@ An ecological community which consists of any type of photosynthetic organism un
 ```
 ``is a 'ecological community'``
 ``'adjacent to' some ENVO:'water body'``
+``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+``'participates in' some ENVO:'photoautotrophic biomass formation'``
+``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
 ``'has part' some CHEBI:'algal metabolite'`` [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
 ``'has exact synonym' 'alga'``
 ``'has exact synonym' 'algal community'``
@@ -141,13 +138,12 @@ Microphytobenthos have a subtle brownish or greenish appearance. They are usuall
 ```
 ``is a 'ecological community'``
 ``'has part' some (algae or 'Cyanobacteria dominated microbial community')``
-``'causal agent in' some ECOCORE:autotrophy`` [autotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000009)
+``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
 ``'participates in' some ENVO:'photoautotrophic biomass formation'``
 ``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
 ``'adjacent to' some ENVO:('illuminated biosphere part' and 'marine sediment')``
 ``'has exact synonym' 'microphytobenthos'``
 ``'has related synonym' 'benthic microalgae'``
-
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
 
 ### plankton community
@@ -201,9 +197,9 @@ A plankton community which is composed primarily of dinoflagellates of the class
 A plankton community which consists of photosynthetic organisms. 
 ```
 ``is a 'plankton community'``
+``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
 ``'participates in' some ENVO:'photoautotrophic biomass formation'``
-``'has part' some CHEBI:'chlorophyll a'``
-``'causal agent in' some ECOCORE:'photoautotrophy'``
+``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
 ``'has exact synonym' 'phytoplankton'``
 [dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
 
