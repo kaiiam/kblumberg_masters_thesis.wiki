@@ -43,10 +43,11 @@ A microbial community which is composed primarily of bacteria of the phylum Bact
 
 ### flavobacteria dominated microbial community
 ```
-A microbial community which is composed primarily of bacteria of the class Flavobacteriia.
+A microbial community which is composed primarily of bacteroidetes of the class Flavobacteriia.
 ```
 ``is a 'bacteroidetes dominated microbial community'``
 ``'composed primarily of' some NCBITaxon:Flavobacteriia`` 
+``'has exact synonym' 'flavobacteriia dominated microbial community'``
 //class [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
 [dbxref](https://en.wikipedia.org/wiki/Flavobacteriia)
 
