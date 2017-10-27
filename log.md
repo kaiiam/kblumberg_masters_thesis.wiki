@@ -1209,3 +1209,6 @@ created [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13)
 
 [MPO Metadata Provenance Ontology](https://mpo.psfc.mit.edu/about.html) Automated Metadata, Provenance Catalog, And Navigable Interfaces: Ensuring The Usefulness Of Extreme-Scale Data. Represents scientific workflows in an ontology, cool stuff. 
 
+working on plankton ecology page subclasses classes of ecological community, microbial communites phytoplankton algae etc. 
+
+I had a interesting conversation with Ivo about using this kind of work to support GfBio. We'll see if having classes like **gammaproteobacteria dominated microbial community** which link to  NCBITaxon and other otologies such as ENVO or CHEBI when appropriated is a useful for annotating Gfbio submissions. 
