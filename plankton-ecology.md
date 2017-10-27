@@ -38,6 +38,7 @@ A microbial community which is composed primarily of bacteria of the phylum Cyan
 ```
 ``is a 'microbial community'``
 ``'composed primarily of' some NCBITaxon:Cyanobacteria`` 
+``'has related synonym' 'blue-green algae'``
 //phylum [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
 [dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
 
@@ -132,15 +133,21 @@ An ecological community which consists of any type of photosynthetic organism un
 
 ### microphytobenthos community
 ```
-A collection of unicellular eukaryotic algae and or cyanobacteria which are associated with illuminated benthic substrates.
+An ecological community which consists of unicellular eukaryotic algae and or cyanobacteria, associated with illuminated benthic substrates.
 ```
 comment:
 ```
 Microphytobenthos have a subtle brownish or greenish appearance. They are usually found as single cells but may also occur as filamentous or colonial forms.
 ```
-``is a algae``
+``is a 'ecological community'``
+``'has part' some (algae or 'Cyanobacteria dominated microbial community')``
+``'causal agent in' some ECOCORE:autotrophy`` [autotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000009)
+``'participates in' some ENVO:'photoautotrophic biomass formation'``
+``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+``'adjacent to' some ENVO:('illuminated biosphere part' and 'marine sediment')``
 ``'has exact synonym' 'microphytobenthos'``
 ``'has related synonym' 'benthic microalgae'``
+
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
 
 ### plankton community
@@ -194,7 +201,7 @@ A plankton community which is composed primarily of dinoflagellates of the class
 A plankton community which consists of photosynthetic organisms. 
 ```
 ``is a 'plankton community'``
-``'participates in' some ENVO:'photoautotrophic biomass formation'
+``'participates in' some ENVO:'photoautotrophic biomass formation'``
 ``'has part' some CHEBI:'chlorophyll a'``
 ``'causal agent in' some ECOCORE:'photoautotrophy'``
 ``'has exact synonym' 'phytoplankton'``
