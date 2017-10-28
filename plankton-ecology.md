@@ -32,7 +32,7 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **microbial community**
 
-### Cyanobacteria dominated microbial community
+### cyanobacteria dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
 ```
