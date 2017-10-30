@@ -40,6 +40,9 @@
 [26.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#261017),
 [27.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271017),
 
+**week 7:**
+[30.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301017),
+
 
 # 19.09.17
 
@@ -1212,3 +1215,8 @@ created [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13)
 working on plankton ecology page subclasses classes of ecological community, microbial communites phytoplankton algae etc. 
 
 I had a interesting conversation with Ivo about using this kind of work to support GfBio. We'll see if having classes like **gammaproteobacteria dominated microbial community** which link to  NCBITaxon and other otologies such as ENVO or CHEBI when appropriated is a useful for annotating Gfbio submissions. 
+
+# 30.10.17
+
+Added swarm class and related classes to have as superclass for plankton bloom (material entity) see [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#envo)
+
