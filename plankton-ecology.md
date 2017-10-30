@@ -4,11 +4,14 @@ A project to represent the knowledge about plankton ecology bloom processes etc,
 [background](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#background)
 
 **ontology**
-[PCO]()
 
-[ECOCORE]()
+[PCO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#pco)
 
-[ENVO]()
+[PATO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#pato)
+
+[ECOCORE](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#ecocore)
+
+[ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#envo)
 
 
 # background
