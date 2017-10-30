@@ -733,29 +733,53 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 
 
 ## ENVO
-### swarm or school
-//something to capture the idea of a large mass of organism plus other accompanying material a swarm, school  look at some papers on this topic I guess?
 
-### marine swarm or school
-//adjacent to a waterbody
+```
+environmental system process
+  material transport process
+    material flocking process
+```
+### material flocking process
+```
+A process during which a large number of self-propelled material entities exhibit collective motion.
+```
+[dbxref1](https://en.wikipedia.org/wiki/Swarm_behaviour), [dbxref2](http://iopscience.iop.org/article/10.1088/0305-4470/32/8/002/meta)
+```
+object aggregate
+  material flock
+    biological swarm
+```
+### material flock
+```
+An object aggregate which consists of a non-continuous mass of self-propelled material entities exhibiting collective motion. 
+```
+``is a 'object aggregate'``
+``'formed as result of' some 'material flocking process'
+[dbxref](http://iopscience.iop.org/article/10.1088/0305-4470/32/8/002/meta)
+
+### biological swarm 
+```
+A material flock which consists of the aggregated mass of a collection of biological entities. 
+```
+``is a 'material flock'``
+``'has part' some 'organism or virus or viroid'``
+[dbxref1](https://en.wikipedia.org/wiki/Swarm_behaviour), [dbxref2](http://iopscience.iop.org/article/10.1088/0305-4470/32/8/002/meta)
+
+### biological swarm in a water body
+```
+A biological swarm which consists of biological entities in a water body. 
+```
+``is a 'biological swarm'``
+``adjacent to' some 'water body '``
 
 ### plankton bloom
 ```
-A hydrographic feature which arises from a rapid increase or accumulation in the population of plankton followed by a population crash. 
+A biological swarm which consists of an aggregation of plankton, resulting from a plankton bloom process.
 ```
-``is a 'hydrographic feature'`` //Pier wants to depopulate hydrographic feature so I'll try to think of better super class
+``is a 'biological swarm in a water body'`` 
+``'formed as result of' some 'plankton bloom process'
 ``'has quality' 'planktonic'`` //To make in PATO
-``'has part' some PCO:'plankton community'`` 
-
-
-### phytoplankton bloom
-```
-A plankton bloom which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
-```
-``is a 'plankton bloom'``
-``'participates in' some ECOCORE:'photoautotrophy'``
-``'has part' some CHEBI:chlorophyll a``
-``'has part' some PCO:'phytoplankton community'`` 
+``'has part' some 'plankton community'``
 
 ### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
 //existing ENVO class, definition:
@@ -763,25 +787,36 @@ A plankton bloom which arises from a rapid increase or accumulation in the popul
 
 New definition:
 ```
-A phytoplankton bloom which arises from a rapid increase or accumulation in the population of algae followed by a population crash.
+A biological swarm which consists of an aggregation of algae (typically microscopic), resulting from an algal bloom process.
 ```
-``is a 'phytoplankton bloom'``
+``is a 'biological swarm in a water body'`` 
+``'formed as result of' some 'algal bloom process'
+``'participates in' some ECOCORE:'photoautotrophy'``
 ``'has part' some CHEBI:chlorophyll``
 ``'has part' some PCO:'algae'`` 
 
+### phytoplankton bloom
+```
+A plankton bloom which consists of an aggregation of phytoplankton, resulting from a phytoplankton bloom process.
+```
+``is a 'plankton bloom'``
+``'formed as result of' some 'phytoplankton bloom process'
+``'participates in' some ECOCORE:'photoautotrophy'``
+``'has part' some CHEBI:chlorophyll``
+``'has part' some PCO:'phytoplankton community'`` 
+
 ### zooplankton bloom
 ```
-A plankton bloom which arises from a rapid increase or accumulation in the population of zooplankton, followed by a population crash. 
+A plankton bloom which consists of an aggregation of zooplankton, resulting from a zooplankton bloom process.
 ```
 axioms:
 ``is a 'plankton bloom'``
+``'formed as result of' some 'zooplankton bloom process'
 ``'participates in' some ECOCORE:heterotrophy``
 ``'has part' some PCO:'zooplankton community'`` 
 
 ### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
-// move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
-
-
+``'causally downstream of or within' some 'algal bloom process'``
 
 
 
