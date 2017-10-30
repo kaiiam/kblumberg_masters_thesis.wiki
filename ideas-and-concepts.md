@@ -446,7 +446,10 @@ A population process during which a population's growth rate is above the carryi
 comment:
 > This generally occurs when a population size is nearing the maximum size dictated by the carrying capacity of its environment, subsequently slowing the rate of population increase to zero.  
 
-
+### phytoplankton bloom
+```
+A plankton bloom which arises from a rapid increase or accumulation in the population of phytoplankton followed by a population crash. 
+```
 
 
 
