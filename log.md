@@ -1244,6 +1244,13 @@ ecological community
     phytoplankton community
       diatom dominated community
 ```
+
+As well as the ... hierarchy
+```
+community bloom 
+  plankton bloom process
+    phytoplankton bloom process
+```
 ### diatom-dominated lake community
 ``is a 'diatom dominated community'``
 ``'adjacent to' some lake``
