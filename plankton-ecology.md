@@ -791,12 +791,12 @@ A biological swarm which consists of biological entities in a water body.
 ``is a 'biological swarm'``
 ``'adjacent to' some 'water body'``
 
-### aggregation of shoaling fish
+### swarm of shoaling fish
 ```
 A biological swarm which consists of an aggregation of fish, resulting from a fish shoaling process.
 ```
 ``is a 'biological swarm in a water body'`` 
-``'formed as result of' some 'fish shoaling process'
+``'formed as result of' some 'fish shoaling process'``
 ``'has related synonym' 'school of fish'``
 [dbxref](https://en.wikipedia.org/wiki/Shoaling_and_schooling)
 
@@ -805,7 +805,7 @@ A biological swarm which consists of an aggregation of fish, resulting from a fi
 A biological swarm which consists of an aggregation of plankton, resulting from a plankton bloom process.
 ```
 ``is a 'biological swarm in a water body'`` 
-``'formed as result of' some 'plankton bloom process'
+``'formed as result of' some 'plankton bloom process'``
 ``'has quality' 'planktonic'`` //To make in PATO
 ``'has part' some 'plankton community'``
 [dbxref](https://en.wikipedia.org/wiki/Swarm_behaviour)
@@ -815,7 +815,7 @@ A biological swarm which consists of an aggregation of plankton, resulting from 
 A biological swarm which consists of an aggregation of scyphozoa, resulting from a scyphozoa bloom process.
 ```
 ``is a 'biological swarm in a water body'`` 
-``'formed as result of' some 'scyphozoa bloom process'
+``'formed as result of' some 'scyphozoa bloom process'``
 ``'has related synonym' 'jellyfish bloom'``
 
 ### [algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
@@ -827,7 +827,7 @@ New definition:
 A biological swarm which consists of an aggregation of algae (typically microscopic), resulting from an algal bloom process.
 ```
 ``is a 'biological swarm in a water body'`` 
-``'formed as result of' some 'algal bloom process'
+``'formed as result of' some 'algal bloom process'``
 ``'participates in' some ECOCORE:'photoautotrophy'``
 ``'has part' some CHEBI:chlorophyll``
 ``'has part' some PCO:'algae'`` 
@@ -837,7 +837,7 @@ A biological swarm which consists of an aggregation of algae (typically microsco
 A plankton bloom which consists of an aggregation of phytoplankton, resulting from a phytoplankton bloom process.
 ```
 ``is a 'plankton bloom'``
-``'formed as result of' some 'phytoplankton bloom process'
+``'formed as result of' some 'phytoplankton bloom process'``
 ``'participates in' some ECOCORE:'photoautotrophy'``
 ``'has part' some CHEBI:chlorophyll``
 ``'has part' some PCO:'phytoplankton community'`` 
@@ -849,7 +849,7 @@ A plankton bloom which consists of an aggregation of zooplankton, resulting from
 ```
 axioms:
 ``is a 'plankton bloom'``
-``'formed as result of' some 'zooplankton bloom process'
+``'formed as result of' some 'zooplankton bloom process'``
 ``'participates in' some ECOCORE:heterotrophy``
 ``'has part' some PCO:'zooplankton community'`` 
 [dbxref](https://en.wikipedia.org/wiki/Swarm_behaviour)
