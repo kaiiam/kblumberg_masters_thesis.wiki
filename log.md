@@ -1253,7 +1253,7 @@ community bloom
 ```
 ### diatom-dominated lake community
 ``is a 'diatom dominated community'``
-``'adjacent to' some lake``
+``'located in' some lake``
 ``'composed primarily of' some NCBITaxon:Bacillariophyta``
 ``'formed as result of' some 'phytoplankton bloom process'``
 
@@ -1267,3 +1267,8 @@ community bloom
 ``overlaps some ('location of' some 'community bloom')`` // this works 
 ``'has active participant' some NCBITaxon:Bacillariophyta``
 ``'formed as result of' some 'community bloom'``
+
+## For my thesis
+Illustrate how with semantic research we can defining complex envo classes such **ecosystem determined by lentic diatom community** and **ecosystem determined by lentic diatom community bloom** I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way. 
+
+Pier had a good idea about how to employ the entire scientific method for creating such defined classes. Can we create an example class as the hypothesis, use smaller class fragments as the materials and methods, query some examples for results. 
