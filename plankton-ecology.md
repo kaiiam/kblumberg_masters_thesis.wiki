@@ -662,9 +662,35 @@ A process during which the growth and reproduction rate of one or more of the po
 ## PATO
 
 ### exponential rate
+``is a PATO:'growth quality of occurrent'``??
+
 ### linear rate
-// both as: ``is a PATO:growth quality of occurrent``
+``is a PATO:'growth quality of occurrent'``??
 // there also exists the class PATO:[growth rate](http://purl.obolibrary.org/obo/PATO_0001492) which is to be obsoleted. 
+
+### northward direction
+
+// note: use astronomy article on how north is defined these aren't absolutely essential but would help to deal with the current velocity direction data (among other things). 
+``is a PATO:direction``
+
+### southward direction
+``is a PATO:direction``
+
+### eastward direction
+``is a PATO:direction``
+
+### westward direction
+``is a PATO:direction``
+
+### salinity
+// need class to express salinity in water. to do so we need to create a PATO salinity class. 
+``is a osmolarity?``
+
+### planktonic 
+
+
+
+
 
 
 ## ECOCORE
@@ -694,7 +720,6 @@ A limiting factor which consists of a nutrient essential for the growth of a pop
 ```
 // make and add to ECOCORE issue tracker. 
 ``'has part' some CHEBI:'[nutrient](http://purl.obolibrary.org/obo/CHEBI_33284)'`` 
-
 
 ### light limitation
 ```
@@ -753,20 +778,14 @@ axioms:
 ``'participates in' some ECOCORE:heterotrophy``
 ``'has part' some PCO:'zooplankton community'`` 
 
-
-
-
 ### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
 // move to be perhaps subclass of 'stationary population growth phase' or 'phytoplankton bloom process' I'm not sure yet
 
 
+
+
+
 // To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
-
-
-// PCO:phytoplankton org which can't swim against currents in waterbody and photosynthesize. 
-//general population or community
-
-//pco phytoplankton community; assemblage of >1 species which are phytoplankton. 
 
 currents etc prioritize in terms of key phenomena. 
 
