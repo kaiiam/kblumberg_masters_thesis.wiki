@@ -3,7 +3,13 @@ A project to represent the knowledge about plankton ecology bloom processes etc,
 # Index
 [background](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#background)
 
-[Ontology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#ontology)
+**ontology**
+[PCO]()
+
+[ECOCORE]()
+
+[ENVO]()
+
 
 # background
 
@@ -23,7 +29,7 @@ From [this paper](https://academic.oup.com/plankt/article/22/1/91/1549635/The-re
 
 I will read chapter 3 of the modeling book to get some incites into how modelers deal with population and community growth and death dynamics, and I would like to generalize this to encoding some basic ecological population dynamics concepts into PCO. Perhaps I could make the population community growth events like plankton bloom have a more general superclass along the lines of a population bloom in PCO. Which may also fit in with concepts about overfishing and population collapse to get at the idea of fish stock collapse and restoration. 
 
-# Ontology 
+**Ontology**
 Ontologizing population blooms. Background ideas described [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051017) Describing lag phase, log phase/exponential phase, stationary phase, death phase, using the terms from the logistic growth equation in the definition.
 
 ## PCO
@@ -650,26 +656,15 @@ A process during which the growth and reproduction rate of one or more of the po
 *************************************************************************************************************
 
 
+## PATO
 
-
-
-
-
-
-
-
-
-
-
-
-**PATO:**
 ### exponential rate
 ### linear rate
 // both as: ``is a PATO:growth quality of occurrent``
 // there also exists the class PATO:[growth rate](http://purl.obolibrary.org/obo/PATO_0001492) which is to be obsoleted. 
 
 
-**ECOCORE:**
+## ECOCORE
 
 ### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
 //re-frame as quality of an ecosystem 
@@ -709,8 +704,7 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 
 
 
-**ENVO:**
-
+## ENVO
 ### swarm or school
 //something to capture the idea of a large mass of organism plus other accompanying material a swarm, school  look at some papers on this topic I guess?
 
