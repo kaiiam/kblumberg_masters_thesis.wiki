@@ -1220,3 +1220,43 @@ I had a interesting conversation with Ivo about using this kind of work to suppo
 
 Added swarm class and related classes to have as superclass for plankton bloom (material entity) see [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology#envo)
 
+Idea from Pier
+
+Can make examples of both Pre and post composing complicated classes such as cyanobacterial bloom in marine water body.
+
+Could precompose a definition in PCO like I did for cyanobacterial dominated microbial community
+
+or post-compose for example in ENVO by having a class be a subclass of ecosystem, be 'determined by' some bloom population or community
+
+ecosystem of species X bloom
+'overlaps' some 'marine water body'
+'overlaps (location of (population/community bloom))'
+'has active participant' some 'species X'
+
+## example class creation
+Here I will create the class diatom-dominated lake community using both pre-composition and post-composition design patterns. 
+
+**Pre-composition example:**
+To specify a diatom dominated community I need the following classes in the ecological community hierarchy. 
+```
+ecological community
+  plankton community
+    phytoplankton community
+      diatom dominated community
+```
+### diatom-dominated lake community
+``is a 'diatom dominated community'``
+``'adjacent to' some lake``
+``'composed primarily of' some NCBITaxon:Bacillariophyta``
+``'formed as result of' some 'phytoplankton bloom process'``
+
+'diatom bloom'
+
+**Post-composition example:**
+
+### diatom-dominated lake community
+``is a 'ecological community'`` //if removed will put as subclass of thing
+``overlaps some lake``
+``overlaps some ('location of' some 'community bloom')`` // this works 
+``'has active participant' some NCBITaxon:Bacillariophyta``
+``'formed as result of' some 'community bloom'``
