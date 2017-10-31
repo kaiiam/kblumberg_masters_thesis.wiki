@@ -1280,3 +1280,5 @@ Pier had a good idea about how to employ the entire scientific method for creati
 [ESIP meeting notes](https://docs.google.com/document/d/1vdHTXbp1G6wiwdyrC0Uw9IKgTgJF4G6vjThR2eNJ-q8/edit?usp=sharing)
 
 [sweet alignment issue](https://github.com/ESIPFed/sweet/pull/56)
+
+[Semantic Sensor Network (SSN) ontology](http://www.w3.org/TR/vocab-ssn/)
