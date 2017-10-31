@@ -42,6 +42,7 @@
 
 **week 7:**
 [30.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301017),
+[31.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#311017),
 
 
 # 19.09.17
@@ -1272,3 +1273,10 @@ community bloom
 Illustrate how with semantic research we can defining complex envo classes such **ecosystem determined by lentic diatom community** and **ecosystem determined by lentic diatom community bloom** I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way. 
 
 Pier had a good idea about how to employ the entire scientific method for creating such defined classes. Can we create an example class as the hypothesis, use smaller class fragments as the materials and methods, query some examples for results. 
+
+
+# 31.10.17
+
+[ESIP meeting notes](https://docs.google.com/document/d/1vdHTXbp1G6wiwdyrC0Uw9IKgTgJF4G6vjThR2eNJ-q8/edit?usp=sharing)
+
+[sweet alignment issue](https://github.com/ESIPFed/sweet/pull/56)
