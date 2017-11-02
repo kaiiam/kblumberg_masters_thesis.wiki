@@ -1297,3 +1297,5 @@ Added Any23 idea from lewis to the [sparql page](https://github.com/kaiiam/kblum
 The paper [A communal catalogue reveals Earth’s multiscale microbial diversity](https://www.nature.com/nature/journal/vaop/ncurrent/full/nature24621.html) just came out. It uses EMPO a light-weight application ontology built on ENVO the Earth Microbiome Project Ontology, perhaps relevant to my thesis and the [Alliance for Microbial Ontology Curation (AMOC)](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017) project proposal. 
 
 [PCO repository](https://github.com/PopulationAndCommunityOntology/pco)
+
+closed issue #14 see [PCO tracker](https://github.com/PopulationAndCommunityOntology/pco/issues/61)
