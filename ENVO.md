@@ -214,8 +214,6 @@ axioms:
 ``'has part' some PCO:'zooplankton community'`` 
 [dbxref](https://en.wikipedia.org/wiki/Swarm_behaviour)
 
-### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
-``'causally downstream of or within' some 'algal bloom process'``
 
 
 
