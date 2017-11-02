@@ -73,12 +73,18 @@ see [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13)
 
 Get Eddie's input for hole in the ice bloom class plus some of the useful microbial communities for his work. Perhaps I could even use some of his 16 rRNA data for my pulled together dataset. 
 
-From Eddie's input the **hole in the ice bloom class** would be something along the lines of **ice free zone in ice-covered region** He will also send me his ORCID so I can put it on the PCO classes. 
-
-
+From Eddie's input the **hole in the ice bloom class** would be something along the lines of **ice free zone in ice-covered region** He will also send me his ORCID so I can put it on the PCO classes. The 16s data should be published by the end of the year so it should be available for use it for the thesis. 
 
 # Pre and Post-composition of complex classes
 
 [see](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#for-my-thesis)
 
-Illustrate how with semantic research we can defining complex envo classes such ecosystem determined by lentic diatom community and ecosystem determined by lentic diatom community bloom I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
+Illustrate how with semantic research we can defining complex envo classes such 
+
+### ecosystem determined by lentic diatom community 
+
+and 
+
+### ecosystem determined by lentic diatom community bloom 
+
+I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
