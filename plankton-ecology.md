@@ -41,82 +41,113 @@ Ontologizing population blooms. Background ideas described [here](https://github
 
 **microbial community**
 
-### cyanobacteria dominated microbial community
+### [ecological community](http://purl.obolibrary.org/obo/PCO_0000002)
+``'located in' some ecosystem`` ENVO:[ecosystem](http://purl.obolibrary.org/obo/ENVO_01001110)
+
+### cyanobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Cyanobacteria`` [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
-``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
-``'participates in' some ENVO:'photoautotrophic biomass formation'``
-``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
+``'composed primarily of' some Cyanobacteria`` NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+
+``'causal agent in' some 'photoautotrophy'`` ECOCORE:[photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+
+``'participates in' some 'photoautotrophic biomass formation'`` ENVO:[no purl yet]()
+
+``'has part' some 'chlorophyll'`` CHEBI:[chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
 ``'has related synonym' 'blue-green algae'`` 
+
 [dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
 
-### bacteroidetes dominated microbial community
+### bacteroidetes-dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum Bacteroidetes.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Bacteroidetes`` [Bacteroidetes](http://purl.obolibrary.org/obo/NCBITaxon_976)
+
+``'composed primarily of' some Bacteroidetes`` NCBITaxon:[Bacteroidetes](http://purl.obolibrary.org/obo/NCBITaxon_976)
+
 [dbxref](https://en.wikipedia.org/wiki/Bacteroidetes)
 
-### flavobacteria dominated microbial community
+### flavobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of bacteroidetes of the class Flavobacteriia.
 ```
-``is a 'bacteroidetes dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Flavobacteriia`` [Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
-``'has exact synonym' 'flavobacteriia dominated microbial community'``
-[dbxref](https://en.wikipedia.org/wiki/Flavobacteriia)
+``is a 'bacteroidetes-dominated microbial community'``
 
-### proteobacteria dominated microbial community
+``'composed primarily of' some Flavobacteriia`` NCBITaxon:[Flavobacteriia](http://purl.obolibrary.org/obo/NCBITaxon_117743)
+
+``'has exact synonym' 'flavobacteriia-dominated microbial community'``
+
+``'causal agent in' some 'aerobic respiration'`` GO:[aerobic respiration](http://purl.obolibrary.org/obo/GO_0009060)
+
+``'causal agent in' some heterotrophy`` ECOCORE:[heterotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000011)
+
+[dbxref](https://en.wikipedia.org/wiki/Flavobacteriia), [dbxref2](Brock Biology of Microorganisms ISBN 13: 9780321649638)
+
+### proteobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum proteobacteria.
 ```
 ``is a 'microbial community'``
-``'composed primarily of' some NCBITaxon:Proteobacteria`` [Proteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1224)
+
+``'composed primarily of' some Proteobacteria`` NCBITaxon:[Proteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1224)
+
 [dbxref](https://en.wikipedia.org/wiki/Proteobacteria)
 
-### gammaproteobacteria dominated microbial community
+### gammaproteobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of proteobacteria of the class Gammaproteobacteria.
 ```
-``is a 'proteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Gammaproteobacteria`` [Gammaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1236)
+``is a 'proteobacteria-dominated microbial community'``
+
+``'composed primarily of' some Gammaproteobacteria`` NCBITaxon:[Gammaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1236)
+
 [dbxref](https://en.wikipedia.org/wiki/Gammaproteobacteria)
 
-### oceanospirillales dominated microbial community
+### oceanospirillales-dominated microbial community
 ```
 A microbial community which is composed primarily of gammaproteobacteria of the order Oceanospirillales.
 ```
-``is a 'gammaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Oceanospirillales`` [Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
+``is a 'gammaproteobacteria-dominated microbial community'``
+
+``'composed primarily of' some Oceanospirillales`` NCBITaxon:[Oceanospirillales](http://purl.obolibrary.org/obo/NCBITaxon_135619)
+
 [dbxref](https://en.wikipedia.org/wiki/Oceanospirillales)
 
-### alteromonas dominated microbial community
+### alteromonas-dominated microbial community
 ```
 A microbial community which is composed primarily of gammaproteobacteria of the genus Alteromonas.
 ```
-``is a 'gammaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Alteromonas`` [Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
+``is a 'gammaproteobacteria-dominated microbial community'``
+
+``'composed primarily of' some Alteromonas`` NCBITaxon:[Alteromonas](http://purl.obolibrary.org/obo/NCBITaxon_226)
+
 [dbxref](https://en.wikipedia.org/wiki/Alteromonas)
 
-### alphaproteobacteria dominated microbial community
+### alphaproteobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of proteobacteria of the class Alphaproteobacteria.
 ```
-``is a 'proteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Alphaproteobacteria`` [Alphaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_28211)
+``is a 'proteobacteria-dominated microbial community'``
+
+``'composed primarily of' some Alphaproteobacteria`` NCBITaxon:[Alphaproteobacteria](http://purl.obolibrary.org/obo/NCBITaxon_28211)
+
 [dbxref](https://en.wikipedia.org/wiki/Alphaproteobacteria)
 
-### pelagibacteraceae dominated microbial community
+### pelagibacteraceae-dominated microbial community
 ```
 A microbial community which is composed primarily of Alphaproteobacteria of the family Pelagibacteraceae, which includes the SAR11 clade. 
 ```
-``is a 'alphaproteobacteria dominated microbial community'``
-``'composed primarily of' some NCBITaxon:Pelagibacteraceae`` [Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
+``is a 'alphaproteobacteria-dominated microbial community'``
+
+``'composed primarily of' some Pelagibacteraceae`` NCBITaxon:[Pelagibacteraceae](http://purl.obolibrary.org/obo/NCBITaxon_1655514)
+
 ``'has narrow synonym' 'sar11 dominated community'``
+
 [dbxref1](https://dx.doi.org/10.1128%2FAEM.70.7.4129-4135.2004), [dbxref2](https://en.wikipedia.org/wiki/Pelagibacterales)
 
 **ecological community**
@@ -128,13 +159,21 @@ A microbial community which is composed primarily of Alphaproteobacteria of the 
 An ecological community which consists of any type of photosynthetic organism unicellular or multicellular, sessile or non-sessile, residing in a body of water, including but not limited to phytoplankton, plants, protists and or cyanobacteria.   
 ```
 ``is a 'ecological community'``
-``'adjacent to' some ENVO:'water body'``
-``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
-``'participates in' some ENVO:'photoautotrophic biomass formation'``
-``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
-``'has part' some CHEBI:'algal metabolite'`` [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
+
+``'located in' some 'water body'`` ENVO:[water body](http://purl.obolibrary.org/obo/ENVO_00000063)
+
+``'causal agent in' some 'photoautotrophy'`` ECOCORE:[photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+
+``'participates in' some 'photoautotrophic biomass formation'`` ENVO:[no purl yet]()
+
+``'has part' some 'chlorophyll'`` CHEBI:[chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
+``'has part' some 'algal metabolite'`` CHEBI:[algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
+
 ``'has exact synonym' 'alga'``
+
 ``'has exact synonym' 'algal community'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Algae), [dbxref2](doi: 10.3732/ajb.91.10.1481), [dbxref2](http://www.wordnik.com/words/alga), [dbxref3](https://en.wikipedia.org/wiki/Heterokont), [dbxref4](https://www.algae.info/Algaecomplete.aspx)
 
 ### microphytobenthos community
@@ -146,13 +185,21 @@ comment:
 Microphytobenthos have a subtle brownish or greenish appearance. They are usually found as single cells but may also occur as filamentous or colonial forms.
 ```
 ``is a 'ecological community'``
-``'has part' some (algae or 'Cyanobacteria dominated microbial community')``
-``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
-``'participates in' some ENVO:'photoautotrophic biomass formation'``
-``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
-``'adjacent to' some ENVO:('illuminated biosphere part' and 'marine sediment')``
+
+``'has part' some (algae or 'cyanobacteria-dominated microbial community')``
+
+``'causal agent in' some 'photoautotrophy'`` ECOCORE:[photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+
+``'participates in' some 'photoautotrophic biomass formation'`` ENVO:[no purl yet]()
+
+``'has part' some 'chlorophyll'`` CHEBI:[chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
+``'adjacent to' some ('illuminated biosphere part' and 'marine sediment')`` ENVO:[illuminated biosphere part](http://purl.obolibrary.org/obo/ENVO_01000823), ENVO:[marine sediment](http://purl.obolibrary.org/obo/ENVO_03000033)
+
 ``'has exact synonym' 'microphytobenthos'``
+
 ``'has related synonym' 'benthic microalgae'``
+
 [dbxref1](https://link.springer.com/referenceworkentry/10.1007%2F978-94-017-8801-4_291), [dbxref2](https://link.springer.com/article/10.2307/1352224)
 
 ### plankton community
@@ -160,11 +207,14 @@ Microphytobenthos have a subtle brownish or greenish appearance. They are usuall
 An ecological community which reside in a body of water and are unable to sustain directed movement to overcome displacement by physical forces such as currents.
 ```
 ``is a 'ecological community'``
-``'adjacent to' some ENVO:'water body'``
+
+``'located in' some 'water body'`` ENVO:[water body](http://purl.obolibrary.org/obo/ENVO_00000063)
+
 ``'has exact synonym' 'plankton'``
+
 [dbxref](https://en.wikipedia.org/wiki/Plankton)
 
-### syndiniales dominated community
+### syndiniales-dominated community
 ```
 An plankton community which is composed primarily of endosymbiotic alveolates of the order Syndiniales.
 ```
@@ -173,32 +223,36 @@ comment:
 Syndiniales are found exclusively as endosymbionts of the tintinnid ciliates, crustaceans, fish, protozoa, algae, and other dinoflagellates. Many are thought to be parasites.
 ```
 ``is a 'plankton community'``
-``'composed primarily of' some NCBITaxon:Syndiniales`` 
-``'causal agent in' some ECOCORE:'symbiosis, encompassing mutualism through parasitism'``
-//order [Syndiniales](http://purl.obolibrary.org/obo/NCBITaxon_88547)
+
+``'composed primarily of' some Syndiniales`` NCBITaxon:[Syndiniales](http://purl.obolibrary.org/obo/NCBITaxon_88547)
+
+``'causal agent in' some 'symbiosis, encompassing mutualism through parasitism'``GO:[symbiosis, encompassing mutualism through parasitism](http://purl.obolibrary.org/obo/GO_0044403)
+
 [dbxref1](https://en.wikipedia.org/wiki/Syndiniales), [dbxref2](http://aem.asm.org/content/78/11/3958)
 
-### dinoflagellate dominated community 
+### dinoflagellate-dominated community 
 ```
 A plankton community which is composed primarily of dinoflagellates.
 ```
 ``is a 'plankton community'``
-``'composed primarily of' some NCBITaxon:Alveolata`` 
-``'causal agent in' some ECOCORE:heterotrophy or autotrophy``
+
+``'composed primarily of' some Alveolata`` NCBITaxon:[Alveolata](http://purl.obolibrary.org/obo/NCBITaxon_33630)
+
+``'causal agent in' some autotrophy or (heterotrophy and autotrophy)`` ECOCORE:[heterotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000011), ECOCORE:[autotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000009)
 
 editors note:
 > NCBITaxon does not contain the Phylum: Dinoflagellata of which this class should be composed primarily of.
 
-//unranked group [Alveolata](http://purl.obolibrary.org/obo/NCBITaxon_33630)
 [dbxref1](https://en.wikipedia.org/wiki/Dinoflagellate), [dbxref2](https://www.algae.info/Algaecomplete.aspx)
 
-### dinophyceae dominated community 
+### dinophyceae-dominated community 
 ```
 A plankton community which is composed primarily of dinoflagellates of the class Dinophyceae.
 ```
-``is a 'dinoflagellate dominated community'``
-``'composed primarily of' some NCBITaxon:Dinophyceae`` 
-//class: [Dinophyceae](http://purl.obolibrary.org/obo/NCBITaxon_2864)
+``is a 'dinoflagellate-dominated community'``
+
+``'composed primarily of' some Dinophyceae`` NCBITaxon:[Dinophyceae](http://purl.obolibrary.org/obo/NCBITaxon_2864)
+
 [dbxref1](https://en.wikipedia.org/wiki/Dinoflagellate), [dbxref2](https://en.wikipedia.org/wiki/Dinophyceae)
 
 ### phytoplankton community
@@ -206,28 +260,37 @@ A plankton community which is composed primarily of dinoflagellates of the class
 A plankton community which consists of photosynthetic organisms. 
 ```
 ``is a 'plankton community'``
-``'causal agent in' some ECOCORE:'photoautotrophy'`` [photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
-``'participates in' some ENVO:'photoautotrophic biomass formation'``
-``'has part' some CHEBI:'chlorophyll'`` [chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
+``'causal agent in' some 'photoautotrophy'`` ECOCORE:[photoautotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000013)
+
+``'participates in' some 'photoautotrophic biomass formation'`` ENVO:[no purl yet]()
+
+``'has part' some 'chlorophyll'`` CHEBI:[chlorophyll](http://purl.obolibrary.org/obo/CHEBI_28966)
+
 ``'has exact synonym' 'phytoplankton'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Plankton), [dbxref2](https://en.wikipedia.org/wiki/Phytoplankton)
 
-### diatom dominated community
+### diatom-dominated community
 ```
 A phytoplankton community which is composed primarily of organisms of the phyla Bacillariophyta (also known as Ochrophyta).
 ```
 ``is a 'phytoplankton community'``
-``'composed primarily of' some NCBITaxon:Bacillariophyta`` 
-``'has part' some CHEBI:'silicic acid'`` [silicic acid](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=26675)
-//phyla: [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
+
+``'composed primarily of' some Bacillariophyta`` NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
+
+``'has part' some 'silicic acid'`` CHEBI:[silicic acid](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=26675)
+
 [dbxref1](https://en.wikipedia.org/wiki/Diatom), [dbxref2](https://en.wikipedia.org/wiki/Silicic_acid)
 
-### phaeocystaceae dominated community
+### phaeocystaceae-dominated community
 ```
 A phytoplankton community which is composed primarily of organisms of the family Phaeocystaceae.
 ```
 ``is a 'phytoplankton community'``
-``'composed primarily of' some NCBITaxon:Phaeocystaceae`` [Phaeocystaceae](http://purl.obolibrary.org/obo/NCBITaxon_418920)
+
+``'composed primarily of' some Phaeocystaceae`` NCBITaxon:[Phaeocystaceae](http://purl.obolibrary.org/obo/NCBITaxon_418920)
+
 [dbxref](https://en.wikipedia.org/wiki/Phaeocystis)
 
 ### zooplankton community
@@ -235,8 +298,10 @@ A phytoplankton community which is composed primarily of organisms of the family
 A plankton community which consists of heterotrophic organisms
 ```
 ``is a 'plankton community'``
+
 ``'has exact synonym' 'zooplankton'``
-``'causal agent in' some ECOCORE:heterotrophy`` 
+
+``'causal agent in' some heterotrophy`` ECOCORE:[heterotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000011)
 
 
 *************************************************************************************************************
@@ -244,13 +309,14 @@ A plankton community which consists of heterotrophic organisms
 
 ### [population process](http://purl.obolibrary.org/obo/PCO_0000005)
 //add axiom:
-``'occurs in' some ENVO:ecosystem``
+``'occurs in' some ecosystem`` ENVO:[ecosystem](http://purl.obolibrary.org/obo/ENVO_01001110)
 
 ### population persistence process
 ```
 A population process during which the reproductive rate of a population is of sufficient magnitude to approximately replace the same number of individuals lost from the population by emigration, death or predation. 
 ```
 ``is a 'population process'``
+
 ``'has exact synonym' 'population maintenance process'``
 
 ### carrying capacity saturation by a population
@@ -260,26 +326,34 @@ A process during which a population, having reached the carrying capacity of the
 > The population's growth rate is equal to the population's death rate.
 
 ``is a 'population process'``
+
 ``'has related synonym' 'stationary phase'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 ### population establishment process
 ```
 A process during which a population is introduced into a new environment, or is subject to different environmental conditions, and in which individuals of the population must undergo physiological or behavioral changes in order for the population to realize its net potential reproduction rate within their new environment.
 ```
 ``is a 'population process'``
+
 ``'has part' some 'population persistence process'``
+
 ``'has related synonym' 'lag phase'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 ### population decline
 ```
 A process during which the size of a population decreases as the population's growth rate is lower than the death, predation, or emigration rate.
 ```
 ``is a 'population process'``
+
 ``'has related synonym' 'death phase'``
+
 ``'has related synonym' 'decline phase'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 ### [population growth](http://purl.obolibrary.org/obo/PCO_0000011)
 definition
@@ -300,15 +374,20 @@ new definition:
 A population growth process during which the size of a population increases at a rate which is of a factor multiplicative of the size of the population. 
 ```
 ``is a 'population growth'``
+
 ``'has related synonym' 'logarithmic population growth'``
+
 ``'has related synonym' 'exponential population growth'``
+
 ``'has related synonym' 'exponential phase``
+
 ``'has related synonym' 'log phase``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 ### [logistic population growth](http://purl.obolibrary.org/obo/PCO_0000012)
 //existing PCO class. Perhaps add axiom?
-``'has quality' some ECOCORE:'carrying capacity'``
+``'has quality' some 'carrying capacity'`` PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009) // carrying capacity class may be ported to ECOCORE
 
 **Transitions** 
 //based on the fact that their exists in NCIT the [G1 to S Transition Process](http://purl.obolibrary.org/obo/NCIT_C25868), I figure I can model the transitions between population growth processes as additional processes, (which will later come in handy for a bloom initiation process). 
@@ -318,10 +397,15 @@ A population growth process during which the size of a population increases at a
 A population process during which the rate of growth of a population, previously becoming established in a new environment, transitions from not changing to a rate which is of a factor multiplicative of the size of the population.
 ```
 ``is a 'population process'``
+
 ``'causally downstream of or within' some 'population establishment process'``
+
 ``'causally upstream of or within' some 'multiplicative population growth'``
+
 ``'has related synonym' 'lagged to exponential population growth transition'``
+
 ``'has related synonym' 'lag to exponential phase transition'``
+
 ``'has related synonym' 'lag to log phase transition'``
 
 ### multiplicative population growth to carrying capacity saturation transition
@@ -329,10 +413,15 @@ A population process during which the rate of growth of a population, previously
 A population process during which the growth rate of a population transitions from a rate which is of a factor multiplicative of the size of the population, to an fixed population growth rate, constrained by the carrying capacity of the environment.
 ```
 ``is a 'population process'``
+
 ``'causally downstream of or within' some 'multiplicative population growth'``
+
 ``'causally upstream of or within' some 'carrying capacity saturation by a population'``
+
 ``'has related synonym' 'exponential to stationary population growth transition'``
+
 ``'has related synonym' 'exponential to stationary phase transition'``
+
 ``'has related synonym' 'log to stationary phase transition'``
 
 ### population bloom saturation
@@ -340,6 +429,7 @@ A population process during which the growth rate of a population transitions fr
 A population process during which a population undergoing a bloom achieves a maximum growth rate and or population size. 
 ```
 ``is a 'multiplicative population growth to carrying capacity saturation transition'``
+
 ``'causally downstream of or within' some 'population bloom'``
 
 ### carrying capacity saturation to population decline transition
@@ -347,10 +437,15 @@ A population process during which a population undergoing a bloom achieves a max
 A population process during which the growth rate of a population transitions from being constrained by the carrying capacity of their environment to a decreasing growth rate.
 ```
 ``is a 'population process'``
+
 ``'causally downstream of or within' some 'carrying capacity saturation by a population'``
+
 ``'causally upstream of or within' some 'population decline'``
+
 ``'has related synonym' 'stationary to declining population growth transition'``
+
 ``'has related synonym' 'stationary to death phase transition'``
+
 ``'has related synonym' 'stationary to decline phase transition'``
 
 ### population bloom collapse
@@ -358,8 +453,11 @@ A population process during which the growth rate of a population transitions fr
 A population process during which the rapid growth of a population undergoing a population bloom ceases, and the population size decreases due to death, predation, transport or displacement.
 ```
 ``is a 'carrying capacity saturation to population decline transition'``
+
 ``'has part' some 'population decline'
+
 ``ends some 'population bloom'``
+
 ``'causally downstream of or within' some 'population bloom'``
 
 ### population bloom
@@ -367,6 +465,7 @@ A population process during which the rapid growth of a population undergoing a 
 A population process during which a population within an ecosystem undergo rapid growth, resulting in high abundances that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'population process'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Bloom), [dbxref2](https://doi.org/10.1007/s10750-012-1048-6)
 
 ### population bloom initiation
@@ -374,8 +473,11 @@ A population process during which a population within an ecosystem undergo rapid
 A population process during which the growth and reproduction rate of a population exceeds the rate of death, predation, and or transport, initiating a population bloom.
 ```
 ``is a 'population establishment to multiplicative growth transition'``
+
 ``starts some 'population bloom'``
+
 ``'causally upstream of or within' some 'population bloom'``
+
 *************************************************************************************************************
 
 **community processes**
@@ -390,95 +492,118 @@ multi-organism process
 A multi-organism process that has as primary participant an ecological community. 
 ```
 ``is a 'multi-organism process'``
-``'occurs in' some ENVO:ecosystem``
+
+``'occurs in' some ecosystem`` ENVO:[ecosystem](http://purl.obolibrary.org/obo/ENVO_01001110)
+
 ``'has participant' some 'ecological community'``
 
 ### community persistence process
 ```
-A community process during which the reproductive rate of one or more of the populations in a community, is of sufficient magnitude to approximately replace the same number of individuals lost by emigration, death or predation. 
+A community process during which the reproductive rates of at least two of the populations within a community, are of sufficient magnitude to approximately replace the same number of individuals lost by emigration, death or predation. 
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'population persistence process'``
+
 ``'has exact synonym' 'community maintenance process'``
 
 ### carrying capacity saturation by a community
 ```
-A process during which one or more of the populations in a community, have reached the carrying capacity of their environment, and maintain a constant population size. 
+A process during which at least two of the populations in a community, have reached the carrying capacity of their environment, and maintain a constant population size. 
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'carrying capacity saturation by a population'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 ### community establishment process
 ```
-A process during which one or more of the populations in a community are introduced into a new environment, or are subject to different environmental conditions, and in which individuals must undergo physiological or behavioral changes in order for populations within the community to realize their net potential reproduction rate within their new environment.
+A process during which at least two of the populations in a community are introduced into a new environment, or are subject to different environmental conditions, and in which individuals must undergo physiological or behavioral changes in order for populations within the community to realize their net potential reproduction rate within their new environment.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'community persistence process'``
+
 ``'has part' some 'population establishment process'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth) [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community decline
 ```
-A process during which the size of one or more of the populations in a community decreases as their growth rates are lower than the death, predation, or emigration rates.
+A process during which the size of at least two of the populations in a community decrease as their growth rates are lower than the death, predation, or emigration rates.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'population decline'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
 
 ### community growth 
 ```
-A process that leads to an increase in the number of individuals in one or more of the populations in a community.
+A process that leads to an increase in the number of individuals in at least two of the populations in a community.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'population growth'``
 
 ### multiplicative community growth
 ```
-A community growth process during which the size of one or more of the populations in a community increase at a rate which is of a factor multiplicative of the size of such populations. 
+A community growth process during which the size of at least two of the populations in a community increase at a rate which is of a factor multiplicative of the size of such populations. 
 ```
 ``is a 'community growth'``
+
 ``'has part' some 'multiplicative population growth'``
-[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth) [dbxref3](ISBN-13: 978-0691123448)
+
+[dbxref1](https://en.wikipedia.org/wiki/Population_growth), [dbxref2](https://en.wikipedia.org/wiki/Bacterial_growth), [dbxref3](ISBN-13: 978-0691123448)
 
 **Transitions** 
 
 ### community establishment to multiplicative growth transition
 ```
-A process during which the rate of growth of one or more of the populations in a community, which was previously becoming established to a new environment, transition from non-changing growth rate, to a rate which is of a factor multiplicative of the size of such populations.
+A community process during which the rate of growth of at least two of the community's populations, previously becoming established within a new environment, transition from a non-changing growth rate, to a rate which is of a factor multiplicative of the size of such populations.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'population establishment to multiplicative growth transition'``
+
 ``'causally downstream of or within' some 'community establishment process'``
+
 ``'causally upstream of or within' some 'multiplicative community growth'``
 
 ### multiplicative community growth to carrying capacity saturation transition
 ```
-A process during which the growth rate of one or more of the populations in a community, transition from a rate which is of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
+A community process during which the growth rate of at least two of the populations in a community, transition from growth rates of a factor multiplicative of the size of the community, to an fixed growth rate, constrained by the carrying capacity of the environment.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'multiplicative population growth to carrying capacity saturation transition'``
+
 ``'causally downstream of or within' some 'multiplicative community growth'``
+
 ``'causally upstream of or within' some 'carrying capacity saturation by a community'``
 
 ### community bloom saturation
 ```
-A community process during which one or more of the populations in a community undergoing a bloom, achieve a maximum growth rate and or size. 
+A community process during which at least two of the populations in a community undergoing a bloom, achieve a maximum growth rate and or size. 
 ```
 ``is a 'multiplicative community growth to carrying capacity saturation transition'``
+
 ``'has part' some 'population bloom saturation'``
+
 ``'causally downstream of or within' some 'community bloom'``
 
 ### algal bloom saturation 
 ```
-A community process during which one or more of the populations in a algal community undergoing a bloom, achieve a maximum growth rate and or size.   
+A community process during which at least two of the populations in a algal community undergoing a bloom, achieve a maximum growth rate and or size.   
 ```
 ``is a 'community bloom saturation'``
+
 ``'causally downstream of or within' some 'algal bloom process'``
 
 ### plankton bloom saturation 
 ```
-A community process during which one or more of the populations in a plankton community undergoing a bloom, achieve a maximum growth rate and or size.  
+A community process during which at least two of the populations in a plankton community undergoing a bloom, achieve a maximum growth rate and or size.  
 ```
 Comment:
 ```
@@ -490,37 +615,45 @@ This could result from a plankton community reaching the carrying capacity of th
 
 ### phytoplankton bloom saturation
 ```
-A community process during which one or more of the populations in a phytoplankton community undergoing a bloom, achieve a maximum growth rate and or size.
+A community process during which at least two of the populations in a phytoplankton community undergoing a bloom, achieve a maximum growth rate and or size.
 ```
 ``is a 'plankton bloom saturation'``
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
 
 ### zooplankton bloom saturation 
 ```
-A community process during which one or more of the populations in a zooplankton community undergoing a bloom, achieve a maximum growth rate and or size.
+A community process during which at least two of the populations in a zooplankton community undergoing a bloom, achieve a maximum growth rate and or size.
 ```
 ``is a 'plankton bloom saturation'``
+
 ``'causally downstream of or within' some 'zooplankton bloom process'``
 
 ### carrying capacity saturation to population decline transition
 ```
-A community process during which the growth rate of one or more of the populations in a community transition from being constrained by the carrying capacity of their environment to a decreasing growth rate.
+A community process during which the growth rate of at least two of the populations in a community transition from being constrained by the carrying capacity of their environment to a decreasing growth rate.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'carrying capacity saturation to population decline transition'``
+
 ``'causally downstream of or within' some 'carrying capacity saturation by a community'``
+
 ``'causally upstream of or within' some 'community decline'``
 
 **bloom collapse**
 
 ### community bloom collapse
 ```
-A community process during which the rapid growth of one or more of the populations in a community undergoing a community bloom cease, and the population's size decreases due to death, predation, transport or displacement.
+A community process during which the rapid growth of at least two of the populations in a community undergoing a community bloom cease, and the population's size decreases due to death, predation, transport or displacement.
 ```
 ``is a 'carrying capacity saturation to community decline transition'``
+
 ``'has part' some 'community decline'``
+
 ``'has part' some 'population bloom collapse'``
+
 ``ends some 'community bloom'``
+
 ``'causally downstream of or within' some 'community bloom'``
 
 ### [algal bloom collapse](http://purl.obolibrary.org/obo/ENVO_02500021)
@@ -529,133 +662,169 @@ Existing definition:
 > A process during which the rapid growth of algal populations that result in an algal bloom ceases, and cell densities begin to fall due to death, predation, and transport.
 
 ```
-A community process during which the rapid growth of one or more of the populations in a algal community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of at least two of the populations in a algal community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'community bloom collapse'``
+
 ``ends some 'algal bloom process'``
+
 ``'causally downstream of or within' some 'algal bloom process'``
 
 ### plankton bloom collapse
 ```
-A community process during which the rapid growth of one or more of the populations in a plankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of at least two of the populations in a plankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'community bloom collapse'``
+
 ``ends some 'plankton bloom process'``
+
 ``'causally downstream of or within' some 'plankton bloom process'``
 
 ### phytoplankton bloom collapse
 ```
-A community process during which the rapid growth of one or more of the populations in a phytoplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of at least two of the populations in a phytoplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'plankton bloom collapse'``
+
 ``ends some 'phytoplankton bloom process'``
+
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
 
 ### zooplankton bloom collapse
 ```
-A community process during which the rapid growth of one or more of the populations in a zooplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
+A community process during which the rapid growth of at least two of the populations in a zooplankton community undergoing a bloom cease, and cell densities begin to fall due to death, predation, and transport.
 ```
 ``is a 'plankton bloom collapse'``
+
 ``ends some 'zooplankton bloom process'``
+
 ``'causally downstream of or within' some 'zooplankton bloom process'``
 
 **bloom process classes**
 
 ### community bloom
 ```
-A process during which one or more of the populations in a community, within an ecosystem, undergo rapid growth, resulting in high population abundances that occur only periodically and briefly in that ecosystem, relative to their abundances through the majority of the planetary orbital period.
+A process during which at least two of the populations in a community, within an ecosystem, undergo rapid growth, resulting in high population abundances that occur only periodically and briefly in that ecosystem, relative to their abundances through the majority of the planetary orbital period.
 ```
 ``is a 'ecological community process'``
+
 ``'has part' some 'population bloom'``
+
 [dbxref1](https://en.wikipedia.org/wiki/Bloom), [dbxref2](https://doi.org/10.1007/s10750-012-1048-6)
 
 ### [algal bloom process](http://purl.obolibrary.org/obo/ENVO_02500018)
 //To cede to PCO from ENVO
+
 ``is a 'community bloom'``
+
 ``'has participant' some algae``
-``'occurs in' some ENVO:'water body'``
-``'has participant' some ENVO:'algal bloom'``
+
+``'occurs in' some 'water body'`` ENVO:[water body](http://purl.obolibrary.org/obo/ENVO_00000063)
+
+``'has participant' some 'algal bloom'`` ENVO:[algal bloom](http://purl.obolibrary.org/obo/ENVO_2000004)
+
 [dbxref](https://en.wikipedia.org/wiki/Algal_bloom)
 
 ### scyphozoa bloom process
 ```
-A community bloom process during which one or more of the populations in a community of scyphozoa, in a body of water, undergo rapid growth, resulting in high concentrations of scyphozoa that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A community bloom process during which at least two of the populations in a community of scyphozoa, in a body of water, undergo rapid growth, resulting in high concentrations of scyphozoa that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'community bloom'``
-``'occurs in' some ENVO:'water body'``
-``'has participant' some NCBITaxon:'Scyphozoa'`` [Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)[dbxref1](https://link.springer.com/article/10.1007/s10750-012-1048-6#CR57), [dbxref2](https://en.wikipedia.org/wiki/Jellyfish)
+
+``'occurs in' some 'water body'`` ENVO:[water body](http://purl.obolibrary.org/obo/ENVO_00000063)
+
+``'has participant' some 'Scyphozoa'`` NCBITaxon:[Scyphozoa](http://purl.obolibrary.org/obo/NCBITaxon_6142)
+
 ``'has related synonym' 'jellyfish bloom process'``
+
+[dbxref1](https://link.springer.com/article/10.1007/s10750-012-1048-6#CR57), [dbxref2](https://en.wikipedia.org/wiki/Jellyfish)
 
 ### plankton bloom process
 ```
-A community bloom process during which one or more of the populations in a community of plankton, in a body of water, undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A community bloom process during which at least two of the populations in a community of plankton, in a body of water, undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'population bloom'``
+
 ``'has participant' some 'plankton community'`` 
-``'occurs in' some ENVO:'water body'``
-``'has participant' some ENVO:'plankton bloom'``
+
+``'occurs in' some 'water body'`` ENVO:[water body](http://purl.obolibrary.org/obo/ENVO_00000063)
+
 [dbxref](https://en.wikipedia.org/wiki/Plankton)
 
 ### phytoplankton bloom process
 ```
-A plankton bloom process during which one or more of the populations in a community of phytoplankton, in a body of water, undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A plankton bloom process during which at least two of the populations in a community of phytoplankton, in a body of water, undergo rapid growth, resulting in high concentrations of phytoplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'plankton bloom process'``
-``'has participant' some ENVO:'phytoplankton bloom'``
+
 ``'has participant' some 'phytoplankton community'`` 
+
 [dbxref](https://en.wikipedia.org/wiki/Phytoplankton)
 
 ### zooplankton bloom process
 ```
-A plankton bloom process during which one or more of the populations in a community of zooplankton, in a body of water, undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+A plankton bloom process during which at least two of the populations in a community of zooplankton, in a body of water, undergo rapid growth, resulting in high concentrations of zooplankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
 ``is a 'plankton bloom process'``
-``'has participant' some ENVO:'zooplankton bloom'``
+
 ``'has participant' some 'zooplankton community'`` 
+
 [dbxref](https://en.wikipedia.org/wiki/Zooplankton)
 
 **bloom initiation**
 
 ### community bloom initiation
 ```
-A process during which the growth and reproduction rate of one or more of the populations in a community exceeds the rate of death, predation, and or transport, initiating a community bloom.
+A process during which the growth and reproduction rate of at least two of the populations in a community exceeds the rate of death, predation, and or transport, initiating a community bloom.
 ```
 ``is a 'population establishment to multiplicative growth transition'``
+
 ``'has part' some 'population bloom initiation'``
+
 ``starts some 'population bloom'``
+
 ``'causally upstream of or within' some 'population bloom'``
 
 ### algal bloom initiation
 ```
-A process during which the growth and reproduction rate of one or more of the populations in an algal community exceeds the rate of death, predation, and or transport, initiating a algal bloom.
+A process during which the growth and reproduction rate of at least two of the populations in an algal community exceeds the rate of death, predation, and or transport, initiating an algal bloom.
 ```
 ``is a 'community bloom initiation'``
+
 ``starts some 'algal bloom process'``
+
 ``'causally upstream of or within' some 'algal bloom process'``
 
 ### plankton bloom initiation
 ```
-A process during which the growth and reproduction rate of one or more of the populations in a plankton community exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
+A process during which the growth and reproduction rate of at least two of the populations in a plankton community exceeds the rate of death, predation, and or transport, initiating a plankton bloom.
 ```
 ``is a 'community bloom initiation'``
+
 ``starts some 'plankton bloom process'``
+
 ``'causally upstream of or within' some 'plankton bloom process'``
 
 ### phytoplankton bloom initiation
 ```
-A process during which the growth and reproduction rate of one or more of the populations in a phytoplankton community exceeds the rate of death, predation, and or transport, initiating a phytoplankton bloom.
+A process during which the growth and reproduction rate of at least two of the populations in a phytoplankton community exceeds the rate of death, predation, and or transport, initiating a phytoplankton bloom.
 ```
 ``is a 'plankton bloom initiation'``
+
 ``starts some 'phytoplankton bloom process'``
+
 ``'causally upstream of or within' some 'phytoplankton bloom process'``
 
 ### zooplankton bloom initiation
 ```
-A process during which the growth and reproduction rate of one or more of the populations in a zooplankton community exceeds the rate of death, predation, and or transport, initiating a zooplankton bloom.
+A process during which the growth and reproduction rate of at least two of the populations in a zooplankton community exceeds the rate of death, predation, and or transport, initiating a zooplankton bloom.
 ```
 ``is a 'plankton bloom initiation'``
+
 ``starts some 'zooplankton bloom process'``
+
 ``'causally upstream of or within' some 'zooplankton bloom process'``
+
 *************************************************************************************************************
 
 
@@ -694,6 +863,9 @@ A process during which the growth and reproduction rate of one or more of the po
 
 
 ## ECOCORE
+
+### Phagocytosis/phagotrophy
+[dbxref](https://en.wikipedia.org/wiki/Phagocytosis)
 
 ### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
 //re-frame as quality of an ecosystem 
