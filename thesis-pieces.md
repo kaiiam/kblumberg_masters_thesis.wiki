@@ -81,10 +81,10 @@ From Eddie's input the **hole in the ice bloom class** would be something along 
 
 Illustrate how with semantic research we can defining complex envo classes such 
 
-### ecosystem determined by lentic diatom community 
+### ecosystem determined by marine diatom community 
 
 and 
 
-### ecosystem determined by lentic diatom community bloom 
+### ecosystem determined by marine diatom community bloom 
 
 I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
