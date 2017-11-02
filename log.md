@@ -43,6 +43,7 @@
 **week 7:**
 [30.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301017),
 [31.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#311017),
+[02.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#021117),
 
 
 # 19.09.17
@@ -1286,3 +1287,9 @@ Pier had a good idea about how to employ the entire scientific method for creati
 http://purl.obolibrary.org/obo/ENVO_01001145
 from Chris M to everyone:
 https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_00001998
+
+# 02.11.17
+
+Created a page [thesis pieces](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces) where I will write small sections of my thesis one snipit/competency question at a time. 
+
+just add them to the sparql page. hexastore the other one pier sent me and apache23
