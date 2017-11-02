@@ -12,18 +12,6 @@ Material ideas and information to be harvested into ENVO.
 
 ### nutrient transition to non biologically available form
 
-### nutrient depletion in marine water mass
-```
-A process during which nutrients within a water mass decrease a range below a threshold beneath which biological processes, resulting from the nutrient consumption of biotic growth processes. 
-```
-``is a 'material decumulation process'``
-``'results in formation of' some 'oligotrophic water'``
-``'occurs in' some 'marine water mass'``
-``'has participant' some 'cellular organisms'`` 
-//[cellular organisms](http://purl.obolibrary.org/obo/NCBITaxon_131567)
-``'causally downstream of' some PCO:'plankton bloom process'``
-// phytoplankton blooms can be terminated by nutrient depletion
-
 
 
 
@@ -224,4 +212,16 @@ axioms:
 ``is a seawater``
 
 
+
+### nutrient depletion in marine water mass
+```
+A process during which nutrients within a water mass decrease a range below a threshold beneath which biological processes, resulting from the nutrient consumption of biotic growth processes. 
+```
+``is a 'material decumulation process'``
+``'results in formation of' some 'oligotrophic water'``
+``'occurs in' some 'marine water mass'``
+``'has participant' some 'cellular organisms'`` 
+//[cellular organisms](http://purl.obolibrary.org/obo/NCBITaxon_131567)
+``'causally downstream of' some PCO:'plankton bloom process'``
+// phytoplankton blooms can be terminated by nutrient depletion
 
