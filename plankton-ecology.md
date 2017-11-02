@@ -1019,7 +1019,7 @@ A water body which is characterized by distinct layers of water masses of differ
 
 ``'has quality' stratified`` PATO:[stratified](http://purl.obolibrary.org/obo/PATO_0002068)
 
-``'causally upstream of, negative effect' some 'vertical water mass mixing'
+``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 
 comment
 > A stratified water mass can serve as a barrier to vertical water mixing processes, potentially hindering the mixing of nutrients and oxygen between water layers, leading to anoxia and or oligotrophic surface waters. 
