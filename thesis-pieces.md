@@ -98,3 +98,13 @@ and
 ### ecosystem determined by marine diatom community bloom 
 
 I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
+
+# Query processes involving sea ice which may have an effect on phytoplankton blooms
+
+# PCO contributions
+
+# ENVO contributions
+
+# ECOCORE contributions
+
+# PATO contributions
