@@ -1295,3 +1295,5 @@ Created a page [thesis pieces](https://github.com/kaiiam/kblumberg_masters_thesi
 Added Any23 idea from lewis to the [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql) in case it could help with my attempt to pull all the data together to create a little data repository for the project. 
 
 The paper [A communal catalogue reveals Earth’s multiscale microbial diversity](https://www.nature.com/nature/journal/vaop/ncurrent/full/nature24621.html) just came out. It uses EMPO a light-weight application ontology built on ENVO the Earth Microbiome Project Ontology, perhaps relevant to my thesis and the [Alliance for Microbial Ontology Curation (AMOC)](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017) project proposal. 
+
+[PCO repository](https://github.com/PopulationAndCommunityOntology/pco)
