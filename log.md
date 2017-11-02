@@ -1292,6 +1292,6 @@ https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary
 
 Created a page [thesis pieces](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces) where I will write small sections of my thesis one snipit/competency question at a time. 
 
-just add them to the sparql page. hexastore the other one pier sent me and apache23
+Added Any23 idea from lewis to the [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql) in case it could help with my attempt to pull all the data together to create a little data repository for the project. 
 
-A paper on EMPO just came out perhaps relevant to the [Alliance for Microbial Ontology Curation (AMOC)](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017) project proposal. 
+The paper [A communal catalogue reveals Earth’s multiscale microbial diversity](https://www.nature.com/nature/journal/vaop/ncurrent/full/nature24621.html) just came out. It uses EMPO a light-weight application ontology built on ENVO the Earth Microbiome Project Ontology, perhaps relevant to my thesis and the [Alliance for Microbial Ontology Curation (AMOC)](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121017) project proposal. 
