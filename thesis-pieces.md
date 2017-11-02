@@ -1,3 +1,9 @@
+# Table of Contents:
+
+[Lookup author of ontology term]()
+
+[Hunting for knowledge preying upon Eddie]()
+
 # Lookup author of ontology term
 
 For work up to this project see log from [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
@@ -57,3 +63,6 @@ returning
 From which we can grep out: ``<email:email>s.garcia@orcid.org</email:email>``
 
 Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) perhaps continue [here](https://members.orcid.org/api/getting-started). I emailed the ORCID support with these questions to see if they can help answer this question. For now this is proof of concept for a way to answer the competency question. 
+
+
+# Hunting for knowledge preying upon Eddie
