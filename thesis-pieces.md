@@ -73,6 +73,8 @@ see [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13)
 
 Get Eddie's input for hole in the ice bloom class plus some of the useful microbial communities for his work. Perhaps I could even use some of his 16 rRNA data for my pulled together dataset. 
 
+From Eddie's input the **hole in the ice bloom class** would be something along the lines of **ice free zone in ice-covered region** He will also send me his ORCID so I can put it on the PCO classes. 
+
 
 
 # Pre and Post-composition of complex classes
