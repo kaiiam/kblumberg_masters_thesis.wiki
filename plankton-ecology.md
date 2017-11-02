@@ -454,7 +454,7 @@ A population process during which the rapid growth of a population undergoing a 
 ```
 ``is a 'carrying capacity saturation to population decline transition'``
 
-``'has part' some 'population decline'
+``'has part' some 'population decline'``
 
 ``ends some 'population bloom'``
 
