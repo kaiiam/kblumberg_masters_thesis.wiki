@@ -66,3 +66,5 @@ Unfortunately I can't yet get this to work with different ORCID's (mine or Piers
 
 
 # Hunting for knowledge preying upon Eddie
+
+see [issue 13](https://github.com/kaiiam/kblumberg_masters_thesis/issues/13)
