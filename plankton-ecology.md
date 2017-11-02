@@ -1063,7 +1063,7 @@ A water body stratification process during which water within a marine water bod
 ```
 A layer within a fluid where the salinity composition changes rapidly with depth.
 ```
-``is a 'chemocline'
+``is a 'chemocline'``
 
 ``'has quality' some salinity`` PATO:[salinity](no purl yet)
 
@@ -1073,7 +1073,7 @@ A layer within a fluid where the salinity composition changes rapidly with depth
 ```
 A halocline caused by a strong, vertical salinity gradient within a body of marine water. 
 ```
-``is a 'halocline'
+``is a 'halocline'``
 
 ``'causally upstream of, positive effect' some 'water body stratification'``
 
