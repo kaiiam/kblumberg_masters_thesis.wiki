@@ -2,9 +2,9 @@
 
 [Lookup author of ontology term]()
 
-[Hunting for knowledge preying upon Eddie]()
+[Hunting for knowledge preying upon Eddie](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#hunting-for-knowledge-preying-upon-eddie)
 
-[Pre and Post-composition of complex classes]
+[Pre and Post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
 # Lookup author of ontology term
 
