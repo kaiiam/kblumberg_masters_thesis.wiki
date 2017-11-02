@@ -968,6 +968,15 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 
 ``'formed as result of' some 'marine current flow'``
 
+### [water mass](http://purl.obolibrary.org/obo/ENVO_01000685)
+> A mass of water.
+
+new def:
+```
+A water body which is distinguishable from its surrounding waters, bearing distinctive physical properties such as temperature, salinity, and chemical isotopic ratios. 
+```
+``is a 'water body'``
+
 ### [marine water mass](http://purl.obolibrary.org/obo/ENVO_01000686)
 > A mass of marine water.
 
