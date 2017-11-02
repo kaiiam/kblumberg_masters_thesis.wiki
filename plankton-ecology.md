@@ -910,6 +910,9 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 
 ## ENVO
 
+### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
+``'causally downstream of or within' some 'algal bloom process'``
+
 **autotrophic biomass formation classes**
 
 ### autotrophic biomass formation
@@ -931,7 +934,7 @@ A process during which an organism produces biomass from abiotic components duri
 
 ### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
 ``is a 'photoautotrophic biomass formation'``
-``'has participant' some 'algae'``
+``'has participant' some 'algae'`` PCO:[algae](to get new purl)
 
 ### surface photoautotrophic biomass formation
 ```
