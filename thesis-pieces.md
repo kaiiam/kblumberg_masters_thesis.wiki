@@ -2,7 +2,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 # Table of Contents:
 
-[Lookup author of ontology term]()
+[Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
 
 [Hunting for knowledge preying upon Eddie](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#hunting-for-knowledge-preying-upon-eddie)
 
