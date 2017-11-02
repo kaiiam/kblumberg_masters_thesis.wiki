@@ -1,3 +1,5 @@
+# Lookup author of ontology term
+
 For work up to this project see log from [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
 
 To answer a competancy question such as:
