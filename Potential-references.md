@@ -29,6 +29,10 @@ integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:
 
 [Gene Ontology: tool for the unification of biology](https://www.nature.com/ng/journal/v25/n1/full/ng0500_25.html) **doi:10.1038/75556**
 
+#### ontology uses
+
+[A communal catalogue reveals Earth’s multiscale microbial diversity](https://www.nature.com/nature/journal/vaop/ncurrent/full/nature24621.html) **doi:10.1038/nature24621** Uses EMPO a light-weight application ontology built on ENVO the Earth Microbiome Project Ontology
+
 ### FRAM & HAUSGARTEN
 
 [HAUSGARTEN: Multidisciplinary investigations at a deep-sea, long-term observatory in the Arctic Ocean](https://www.researchgate.net/publication/232031794_HAUSGARTEN_Multidisciplinary_investigations_at_a_deep-sea_long-term_observatory_in_the_Arctic_Ocean) **DOI: 10.5670/oceanog.2005.24** HAUSGARTEN introduction. 
