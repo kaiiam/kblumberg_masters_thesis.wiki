@@ -898,6 +898,8 @@ A limiting factor which consists of a nutrient essential for the growth of a pop
 A limiting factor which consists of light from solar electromagnetic radiation, essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
 ```
 
+can use ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026)
+
 To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
 
 I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
@@ -1041,6 +1043,17 @@ A stratification process during which water within a water body is separated by 
 
 ``'causally upstream of, negative effect' some 'vertical water mass mixing'``
 
+### marine water body stratification
+```
+A water body stratification process during which water within a marine water body is separated by density into layers which sit atop one another.
+```
+``is a 'stratification process'``
+
+``'has input' some 'marine water body'``
+
+``'results in formation of' some 'marine layer'`` 
+
+
 ### halocline 
 ```
 A layer within a fluid where the salinity composition changes rapidly with depth.
@@ -1076,6 +1089,9 @@ Because salinity affects the density of seawater, a halocline can increase verti
 
 **sea ice related classes:**
 
+### sea ice
+``'has quality' some 'opacity'`` PATO:[opacity](http://purl.obolibrary.org/obo/PATO_0000957) //sea-ice reduces light penetration into the water column
+
 ### sea ice cover
 ```
 Quality of a marine water body which inheres in a water body by virtue of the interface of that water body and the atmosphere being interrupted by sea ice.  
@@ -1084,15 +1100,17 @@ Quality of a marine water body which inheres in a water body by virtue of the in
 
 ``'has exact synonym' 'sea ice coverage'``
 
-//sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration //into the water column, which negatively affects the growth of algae in and under the sea ice
+//sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice
 
 ### sea ice melting 
 ``is a 'ice melt'``
+
 ``'has output' some 'meltwater'`` // the output being 'fresh water' is deliberated upon in an editors note in 'ice melt' but 'meltwater' is better
 
-``'causally upstream of' some 'water body stratification'``
-//melting sea ice causes water body stratification 
-//during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. 
+``'causally upstream of' some 'marine water body stratification'``
+
+//during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. Maybe try to make a class or at least axioms which describe the release of sea-ice plankton?
+ 
 //This process can accelerate the spring bloom 
 
 //melting of sea-ice increases the upper ocean stability since freshwater is released into the upper ocean layer
