@@ -6,6 +6,16 @@
 
 [Pre and Post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
+[Query processes involving sea ice which may have an effect on phytoplankton blooms?]
+
+[PCO contributions]()
+
+[ENVO contributions]()
+
+[ECOCORE contributions]()
+
+[PATO contributions]()
+
 # Lookup author of ontology term
 
 For work up to this project see log from [20.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201017)
