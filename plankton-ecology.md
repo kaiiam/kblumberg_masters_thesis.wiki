@@ -977,7 +977,7 @@ A marine water body which is distinguishable from its surrounding waters, bearin
 ```
 ``'has quality' some temperature`` PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 
-``'has quality' some 'mass density'` PATO:[mass density](http://purl.obolibrary.org/obo/PATO_0001019)
+``'has quality' some 'mass density'`` PATO:[mass density](http://purl.obolibrary.org/obo/PATO_0001019)
 
 ``'has quality' some salinity`` PATO:[salinity](no purl yet)
 
