@@ -610,6 +610,7 @@ Comment:
 This could result from a plankton community reaching the carrying capacity of their environment or from a decrease in the carrying capacity due to a physical processes altering the environment such as an increasing of the mixed layer depth reducing light availability.
 ```
 ``is a 'community bloom saturation'``
+
 ``'causally downstream of or within' some 'plankton bloom process'``
 [dbxref](https://serc.carleton.edu/eet/phytoplankton/primer.html)
 
@@ -618,6 +619,7 @@ This could result from a plankton community reaching the carrying capacity of th
 A community process during which at least two of the populations in a phytoplankton community undergoing a bloom, achieve a maximum growth rate and or size.
 ```
 ``is a 'plankton bloom saturation'``
+
 ``'causally downstream of or within' some 'phytoplankton bloom process'``
 
 ### zooplankton bloom saturation 
