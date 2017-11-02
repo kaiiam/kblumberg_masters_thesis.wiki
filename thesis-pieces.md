@@ -1,3 +1,5 @@
+The beginning draft(s) for written sections of my masters thesis. I want to employ a write as I go strategy once I have an application ontology and and data compiled, such that I may iteratively ask competency questions, solve them by querying and write about it. Hence I wish to iteratively add to the written thesis and application ontology. 
+
 # Table of Contents:
 
 [Lookup author of ontology term]()
@@ -6,15 +8,15 @@
 
 [Pre and Post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
-[Query processes involving sea ice which may have an effect on phytoplankton blooms?]
+[Query processes involving sea ice which may have an effect on phytoplankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#query-processes-involving-sea-ice-which-may-have-an-effect-on-phytoplankton-blooms)
 
-[PCO contributions]()
+[PCO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-contributions)
 
-[ENVO contributions]()
+[ENVO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#envo-contributions)
 
-[ECOCORE contributions]()
+[ECOCORE contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#ecocore-contributions)
 
-[PATO contributions]()
+[PATO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pato-contributions)
 
 # Lookup author of ontology term
 
