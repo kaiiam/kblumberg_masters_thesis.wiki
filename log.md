@@ -1322,6 +1322,11 @@ More useful information about sea ice and phytoplankton blooms:
 //or suppress them by increasing grazing pressure from zooplankton
 [dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
 
+marginal ice zone
+//promotes promotes phytoplankton blooms and enhanced biological productivity
+
+
+
 A useful link for [marginal ice zone](http://www.npolar.no/en/facts/the-marginal-ice-zone.html) from the Norwegian Polar Institute. The talk about how the marginal ice zone is the site of high productivity and plankton bloom, as well as essential for the energy budjet of arctic species gulls polar bears seal etc and serves as a habbitat for many of such animals to reproduce. 
 
 Maybe if I could find some example of an animal which is of cultural importance to an indigenous community in the affected in the Arctic marginal ice zone, I could use the satelite data and marginal sea ice zone semantics to link to sustainable development goals. Like an endangered seal species living in the MIZ which is hunted by x indigenous people. 
