@@ -1136,14 +1136,7 @@ Because salinity affects the density of seawater, a halocline can increase verti
 ### [marine lysocline](http://purl.obolibrary.org/obo/ENVO_01000079)
 ``'part of' some 'marine water body'``
 
-
-
-
-
 **sea ice related classes:**
-
-### sea ice
-``'has quality' some 'opacity'`` PATO:[opacity](http://purl.obolibrary.org/obo/PATO_0000957) //sea-ice reduces light penetration into the water column
 
 ### sea ice melting 
 ```
@@ -1159,30 +1152,112 @@ An icemelt process during which meltwater is produced by the melting of sea ice,
 
 [dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008), [dbxref2](https://en.wikipedia.org/wiki/Attenuation), [dbxref3](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice)
 
-### sea ice edge 
-//has a bloom associate with the edge as it retreats. 
-// how is this related to the Marginal Ice Zone?
-
 ### marginal ice zone
 ```
 An environmental zone in which is the site of the transition between the open ocean and sea ice. 
 ```
 ``is a 'environmental zone'``
 
+``'location of' some 'sea ice' and 'marine water body'``
+
 ``'has quality' 'partial ice cover'``
 
 ``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
+
 ``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
-//promotes promotes phytoplankton blooms and enhanced biological productivity
+
+``'has related synonym' 'sea ice edge'`` //could maybe make a separate class for this. 
 
 [dbxref1](http://www.npolar.no/en/facts/the-marginal-ice-zone.html), [dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
 
-
 ### sea ice drift
+```
+A material transport process during which an ice mass is displaced and moved.
+```
+``is a 'material transport process'``
 
-### sea ice advection
+``'has input' some 'ice mass'``
+
+**Biogenic particle flux & carbon pump classes**
+
+### aquatic detritus in a water body
+```
+Detritus which is sourced from the the growth of surface organisms in the photic zone of a water body, which slowly descends from the upper layers of the water column in a body of water.
+```
+``is a detritus``
+
+``'located in' some 'water body'
+
+### [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
+previous definition:
+> Marine snow is a continuous shower of mostly organic detritus falling from the upper layers of the water column. Its origin lies in activities within the productive photic zone.
+
+new definition:
+```
+Detritus which is sourced from the the growth of surface organisms in the photic zone of a marine water body, which slowly descends from the upper layers of the water column in a body of marine water.
+```
+``is a 'aquatic detritus in a water body'``
+
+``'located in' some 'water body'
+
+``'has part' some 'carbohydrate'`` CHEBI:[carbohydrate](http://purl.obolibrary.org/obo/CHEBI_16646)
+
+``'has part' some ''`` CHEBI:[lipid](http://purl.obolibrary.org/obo/CHEBI_18059)
+
+``'has part' some ''`` CHEBI:[protein](http://purl.obolibrary.org/obo/CHEBI_36080)
+
+### aggregation of aquatic detritus in a water body
+```
+A material accumulation process during which particulate matter consisting primarily of organic detritus sourced from the the growth of surface organisms in the photic zone of a water body, collide and stick together forming particulate aggregates.
+```
+``is a 'material accumulation process'``
+
+``'has input' some detritus``
+
+``'has output' some 'aquatic detritus in a water body'``
+
+``'occurs in' some ('planetary photic zone' and 'adjacent to' some 'water body')``
+
+### marine snow formation process
+```
+A material accumulation process during which particulate matter consisting primarily of organic detritus sourced from the the growth of surface organisms in the photic zone of a marine water body, collide and stick together forming particulate aggregates known as marine snow.
+```
+``is a 'aggregation of suspended particles in a water body'``
+
+``'has input' some detritus``
+
+``'has output' some 'marine snow'``
+
+``'occurs in' some ('marine photic zone' and 'adjacent to' some 'marine water body')``
+
+``'has related synonym 'marine particle aggregation process'``
+
+### sinking of suspended particle aggregates in a water body
+```
+A material transport process during which suspended particle aggregates consisting of organic detritus sourced from the the growth of surface organisms in the photic zone, descend vertically in a water body. 
+```
+``is a 'material transport process'``
+
+``'has synonym' 'vertical particle flux'``
+
+### marine particle sinking process
+```
+A material transport process during which 
+```
+
+//synonym: marine snow sinking 
+
+//to finish later
 
 
+
+
+### benthic export process
+//has part some marine snow
+//marine carbon export process
+//for the carbon pump
+// is a material transport process
+//plankton bloom causually upstream of this
 
 
 
