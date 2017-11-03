@@ -1310,3 +1310,34 @@ Ideas from pier for axioms for the class **sea ice melting**
 use the PATO: degree of illumination classes, has input some sea ice and water column adjacent to sea ice and atmosphere adjacent to sea ice where the sea ice has decreased illumination, then have output water column with increased illumination, so I can answer competancy question such as: 
 > "What processes result in increased illumination of a marine water body?"
 
+added to thesis pieces [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#increased-illumination-of-a-marine-water-body)
+
+More useful information about sea ice and phytoplankton blooms:
+
+//sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice
+//during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. Maybe try to make a class or at least axioms which describe the release of sea-ice plankton?
+//This process can accelerate the spring bloom 
+//melting of sea-ice increases the upper ocean stability since freshwater is released into the upper ocean layer
+//This can either promote blooms by keeping plankton closer to the surface where light levels are favorable
+//or suppress them by increasing grazing pressure from zooplankton
+[dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
+
+A useful link for [marginal ice zone](http://www.npolar.no/en/facts/the-marginal-ice-zone.html) from the Norwegian Polar Institute. The talk about how the marginal ice zone is the site of high productivity and plankton bloom, as well as essential for the energy budjet of arctic species gulls polar bears seal etc and serves as a habbitat for many of such animals to reproduce. 
+
+Maybe if I could find some example of an animal which is of cultural importance to an indigenous community in the affected in the Arctic marginal ice zone, I could use the satelite data and marginal sea ice zone semantics to link to sustainable development goals. Like an endangered seal species living in the MIZ which is hunted by x indigenous people. 
+
+## meeting with Ivo
+
+Ivo request a example based usage of how GFbio should use the following terms to annotate data. Environment, ecosystem, biome, habitat. 
+
+If you sample the surface of the desk what is the 
+
+where does the biome end and the ecosystem begin, what's the proper way to understand the overlap. 
+
+### Example use case of ontology term requests from the scientific community. 
+annotating data with ontology classes examples from GFbio submission, 
+Ideas for competancy questions. 
+
+1) Given an abstract/manuscript what ontology terms could be suggested for the annotation of such dataset (using a textming aproach similar to what I did int the lab rotation). Could do this with gfbio submissions of which we could use the manually finished annotations as the "true" reference. Could alternatively do this on ENA datasets, the same subset as Henny is working on in her review of the Nagoya protocols. Give me the id of all datasets of certain type, then give me all samples from all datasets and give me all properties of type environmetal feature, environmental biome, aggregate back to a dataset level, the samples in this data set have these ... biomes. 
+
+2) Disscuss a how to propagate ontology annotations done on a sample back up to a whole data set inoreder to be able to do a semantic search (for example with GFbio) for ontology classes associated with datasets. Now the envo anotations are in the samples not in the data sets. Does GFbio propagate all unique envo terms from all samples in a dataset up to the dataset level, or do we annotate a dataset only with higher level classes. 
