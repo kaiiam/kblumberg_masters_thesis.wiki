@@ -832,6 +832,39 @@ A process during which the growth and reproduction rate of at least two of the p
 
 ## PATO
 
+### ice cover
+```
+A physical quality which inheres in a bearer by virtue of that bearer being partially or completely surrounded by ice. 
+```
+``is a 'physical quality'``
+
+``'inheres in' some continuant``
+
+``'has exact synonym' 'ice coverage'``
+
+### complete ice cover
+```
+An ice cover quality which inheres in a bearer by virtue of that bearer being completely surrounded by ice. 
+```
+``is a 'ice cover'``
+
+``'has exact synonym' 'completely ice covered'``
+
+### partial ice cover
+```
+An ice cover quality which inheres in a bearer by virtue of that bearer being partially surrounded by ice. 
+```
+``is a 'ice cover'``
+
+``'has exact synonym' 'partially ice covered'``
+
+
+
+### salinity
+// need class to express salinity in water. to do so we need to create a PATO salinity class. 
+``is a osmolarity?``
+
+
 ### exponential rate
 ``is a PATO:'growth quality of occurrent'``??
 
@@ -853,12 +886,7 @@ A process during which the growth and reproduction rate of at least two of the p
 ### westward direction
 ``is a PATO:direction``
 
-### salinity
-// need class to express salinity in water. to do so we need to create a PATO salinity class. 
-``is a osmolarity?``
-
 ### planktonic 
-
 
 
 
@@ -1117,69 +1145,19 @@ Because salinity affects the density of seawater, a halocline can increase verti
 ### sea ice
 ``'has quality' some 'opacity'`` PATO:[opacity](http://purl.obolibrary.org/obo/PATO_0000957) //sea-ice reduces light penetration into the water column
 
-### ice cover
-```
-A physical quality which inheres in a bearer by virtue of that bearer being partially or completely surrounded by ice. 
-```
-``is a 'physical quality'``
-
-``'inheres in' some 'geographic feature'``
-
-``'participates in' some radiation
-
-``'has exact synonym' 'ice coverage'``
-
-### complete ice cover
-```
-An ice cover quality which inheres in a bearer by virtue of that bearer being completely surrounded by ice. 
-```
-``is a 'ice cover'``
-
-``'has exact synonym' 'completely ice covered'``
-
-### partial ice cover
-```
-An ice cover quality which inheres in a bearer by virtue of that bearer being partially surrounded by ice. 
-```
-``is a 'ice cover'``
-
-``'has exact synonym' 'partially ice covered'``
-
-### water body ice cover
-```
-A ice cover quality inhering in a water body by virtue of the interface of that water body and the atmosphere being interrupted by ice.  
-```
-``is a 'ice cover'``
-
-``'inheres in' some 'water body'``
-
 ### sea ice melting 
 ```
-An icemelt process during which water is produced by the melting of sea ice and becomes part of the hydrological surface runoff.
+An icemelt process during which meltwater is produced by the melting of sea ice, increasing stratification in the underlying water column, and increasing the amount of electromagnetic radiation absorbed within the site previously occupied by sea ice, which acted as a medium by which to attenuate and reflect incoming electromagnetic radiation. 
 ```
 ``is a 'ice melt'``
 
-//ideas from pier use the PATO: degree of illumination classes, has input some sea ice and watercolumn adjacent to sea ice and atmosphere adjacent to sea ice where the sea ice has decreased illumination,
-//then have output water column with increased illumination
-//ANswer competancy question what processes result in increased illumination?
+``'has input' some ('sea ice' and ('adjacent to' some troposphere) and ('adjacent to' some 'marine water body')) and 'decreased degree of illumination'`` PATO:[decreased degree of illumination](http://purl.obolibrary.org/obo/PATO_0015015)
 
-
-//sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice
-
-
-
-``'has output' some 'meltwater'`` // the output being 'fresh water' is deliberated upon in an editors note in 'ice melt' but 'meltwater' is better
+``'has output' some (meltwater and ('adjacent to' some troposphere) and ('adjacent to' some 'marine water body')) and 'increased degree of illumination'`` PATO:[increased degree of illumination](http://purl.obolibrary.org/obo/PATO_0015014)
 
 ``'causally upstream of' some 'marine water body stratification'``
 
-//during the ice melt, sea-ice plankton, nutrients and trace elements are released into the upper ocean layer. Maybe try to make a class or at least axioms which describe the release of sea-ice plankton?
- 
-//This process can accelerate the spring bloom 
-
-//melting of sea-ice increases the upper ocean stability since freshwater is released into the upper ocean layer
-//This can either promote blooms by keeping plankton closer to the surface where light levels are favorable
-//or suppress them by increasing grazing pressure from zooplankton
-[xref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
+[dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008), [dbxref2](https://en.wikipedia.org/wiki/Attenuation), [dbxref3](https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice)
 
 ### sea ice edge 
 //has a bloom associate with the edge as it retreats. 
@@ -1187,12 +1165,18 @@ An icemelt process during which water is produced by the melting of sea ice and 
 
 ### marginal ice zone
 ```
-An environmental zone in which ...
+An environmental zone in which is the site of the transition between the open ocean and sea ice. 
 ```
 ``is a 'environmental zone'``
+
+``'has quality' 'partial ice cover'``
+
 ``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
 ``'causally upstream of, positive effect' some 'photoautotrophic biomass formation'``
 //promotes promotes phytoplankton blooms and enhanced biological productivity
+
+[dbxref1](http://www.npolar.no/en/facts/the-marginal-ice-zone.html), [dbxref](https://doi.org/10.1016/j.jmarsys.2013.11.008) 
+
 
 ### sea ice drift
 
@@ -1219,10 +1203,10 @@ An environmental zone in which ...
 
 ### ecosystem-determined-by marine phytoplankton community bloom
 
-``'causally downstream of, negative effect' some 'water body stratification'``
+``'causally downstream of, negative effect' some 'marine water body stratification'``
 
 ### ecosystem-determined-by marine diatom community bloom
-`` is a 'ecosystem determined by marine phytoplankton community bloom'``
+`` is a 'ecosystem-determined-by marine phytoplankton community bloom'``
 
 
 
