@@ -18,6 +18,9 @@ A project to represent the knowledge about plankton ecology bloom processes etc,
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://pdfs.semanticscholar.org/b32c/41cfaa75f498a6dfed77d9589ae4d7003234.pdf) Associated with  Tillman satellite chlorophyll data and the plankton bloom ontology classes. 
 
+Tilman data about: ice cover and chlorophyll 
+
+
 Instructions from pier [here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#280917)
 
 [Eduard Bauerfeind](https://www.researchgate.net/profile/Eduard_Bauerfeind) is a good source of publications on the subject. 
@@ -1238,21 +1241,41 @@ A material transport process during which suspended particle aggregates consisti
 ```
 ``is a 'material transport process'``
 
-``'has synonym' 'vertical particle flux'``
+``'has input' some 'aquatic detritus in a water body'``
+
+``'has output' some ('part of' some ('sea floor' and 'biogenous sediment'))``
+
+``'occurs in' some 'water body'``
+
+``'has related synonym' 'vertical particle flux'``
 
 ### marine particle sinking process
 ```
-A material transport process during which 
+A sinking process during which suspended particle aggregates consisting of organic detritus sourced from the the growth of surface organisms in the photic zone, descend vertically in a marine water body. 
 ```
+``is a 'sinking of suspended particle aggregates in a water body'``
 
-//synonym: marine snow sinking 
+``'has input' some 'marine snow'``
 
-//to finish later
+``'has output' some ('part of' some ('sea floor' and 'biogenous sediment' and 'marine sediment'))``
+
+``'occurs in' some 'marine water body'``
+
+``'has exact synonym' 'marine snow sinking'``
 
 
 
 
 ### benthic export process
+```
+A material transport process during which particulate matter consisting primarily of organic detritus sourced from the the growth of surface organisms in the photic zone of a marine water body, collide and stick together forming particulate aggregates, which descends vertically in a marine water body reaching the underlying
+```
+``is a 'material transport process'``
+
+//make axioms to begin and end all necessary processes.
+
+``'has related synonym' 'biological carbon pump'``
+
 //has part some marine snow
 //marine carbon export process
 //for the carbon pump
@@ -1288,9 +1311,5 @@ A material transport process during which
 
 
 
-// To do next: create terms for processes like **remineralisation of organic matter**, **nutrient depletion**, **water stagnation** etc.  
 
 
-data: ice cover and chlorophyll 
-
-make links to the phenomena surrounding this. 
