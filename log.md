@@ -1304,3 +1304,9 @@ closed issue #14 see [PCO tracker](https://github.com/PopulationAndCommunityOnto
 # 03.11.17
 
 Working on plankton ecology ENVO terms. 
+
+Ideas from pier for axioms for the class **sea ice melting**
+
+use the PATO: degree of illumination classes, has input some sea ice and water column adjacent to sea ice and atmosphere adjacent to sea ice where the sea ice has decreased illumination, then have output water column with increased illumination, so I can answer competancy question such as: 
+> "What processes result in increased illumination of a marine water body?"
+
