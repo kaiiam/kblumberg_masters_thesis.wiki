@@ -1117,18 +1117,56 @@ Because salinity affects the density of seawater, a halocline can increase verti
 ### sea ice
 ``'has quality' some 'opacity'`` PATO:[opacity](http://purl.obolibrary.org/obo/PATO_0000957) //sea-ice reduces light penetration into the water column
 
-### sea ice cover
+### ice cover
 ```
-Quality of a marine water body which inheres in a water body by virtue of the interface of that water body and the atmosphere being interrupted by sea ice.  
+A physical quality which inheres in a bearer by virtue of that bearer being partially or completely surrounded by ice. 
 ```
-``is a 'environmental condition'``
+``is a 'physical quality'``
 
-``'has exact synonym' 'sea ice coverage'``
+``'inheres in' some 'geographic feature'``
+
+``'participates in' some radiation
+
+``'has exact synonym' 'ice coverage'``
+
+### complete ice cover
+```
+An ice cover quality which inheres in a bearer by virtue of that bearer being completely surrounded by ice. 
+```
+``is a 'ice cover'``
+
+``'has exact synonym' 'completely ice covered'``
+
+### partial ice cover
+```
+An ice cover quality which inheres in a bearer by virtue of that bearer being partially surrounded by ice. 
+```
+``is a 'ice cover'``
+
+``'has exact synonym' 'partially ice covered'``
+
+### water body ice cover
+```
+A ice cover quality inhering in a water body by virtue of the interface of that water body and the atmosphere being interrupted by ice.  
+```
+``is a 'ice cover'``
+
+``'inheres in' some 'water body'``
+
+### sea ice melting 
+```
+An icemelt process during which water is produced by the melting of sea ice and becomes part of the hydrological surface runoff.
+```
+``is a 'ice melt'``
+
+//ideas from pier use the PATO: degree of illumination classes, has input some sea ice and watercolumn adjacent to sea ice and atmosphere adjacent to sea ice where the sea ice has decreased illumination,
+//then have output water column with increased illumination
+//ANswer competancy question what processes result in increased illumination?
+
 
 //sea-ice cover can influence phytoplankton blooms in a variety of ways: Firstly, sea-ice reduces light penetration into the water column, which negatively affects the growth of algae in and under the sea ice
 
-### sea ice melting 
-``is a 'ice melt'``
+
 
 ``'has output' some 'meltwater'`` // the output being 'fresh water' is deliberated upon in an editors note in 'ice melt' but 'meltwater' is better
 
