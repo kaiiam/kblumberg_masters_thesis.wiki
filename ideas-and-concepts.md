@@ -458,6 +458,21 @@ A hydroform which is part of a marine water body and which overlaps the continuo
 ``is a hydroform``
 ``overlaps a marine current flow``
 
+### sea ice edge
+//has a bloom associate with the edge as it retreats. 
+// how is this related to the Marginal Ice Zone?
+
+### sea ice
+``'has quality' some 'opacity'`` PATO:[opacity](http://purl.obolibrary.org/obo/PATO_0000957) //sea-ice reduces light penetration into the water column
+
+### sea ice advection
+
+### seston
+// perhaps make this
+//all particulate matter organic and inorganic which is suspended in a water body. 
+//http://www.wordnik.com/words/seston
+
+
 
 ## [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice](http://onlinelibrary.wiley.com/doi/10.1002/2016JC012325/abstract)
 
