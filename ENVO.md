@@ -30,35 +30,6 @@ Material ideas and information to be harvested into ENVO.
 
 
 
-**Biogenic particle flux & carbon pump classes**
-
-### [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
-//add axioms for has parts some CHEBI carbohydrates, lipids proteins. 
-
-### seston
-// perhaps make this
-//all particulate matter organic and inorganic which is suspended in a water body. 
-//http://www.wordnik.com/words/seston
-
-
-### marine particle aggregation process
-// synonym marine snow formation ?
-
-### sinking of suspended particles in a aquatic water body
-``is a 'material transport process'``
-``'has synonym' 'vertical particle flux'``
-
-### marine particle sinking process
-//synonym: marine snow sinking 
-
-### benthic export process
-//has part some marine snow
-//marine carbon export process
-//for the carbon pump
-// is a material transport process
-//plankton bloom causually upstream of this
-
-
 
 
 
