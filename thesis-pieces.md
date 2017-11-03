@@ -8,6 +8,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Pre and Post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
+[Increased illumination of a marine water body]()
+
 [Query processes involving sea ice which may have an effect on phytoplankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#query-processes-involving-sea-ice-which-may-have-an-effect-on-phytoplankton-blooms)
 
 [PCO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-contributions)
@@ -100,6 +102,16 @@ and
 ### ecosystem determined by marine diatom community bloom 
 
 I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
+
+# Increased illumination of a marine water body
+
+[see entry here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031117)
+
+To answer the following competency question:
+> "What processes result in increased illumination of a marine water body?"
+
+Making use of the ENVO class [sea ice melting]() which contains the axioms ... we are able to perform the following query ... to give us any process which affects the illumination state of a water body. The query returns the [sea ice melting]() class. 
+
 
 # Query processes involving sea ice which may have an effect on phytoplankton blooms
 
