@@ -8,7 +8,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Pre and Post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
-[Increased illumination of a marine water body]()
+[Increased illumination of a marine water body](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#increased-illumination-of-a-marine-water-body)
 
 [Query processes involving sea ice which may have an effect on phytoplankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#query-processes-involving-sea-ice-which-may-have-an-effect-on-phytoplankton-blooms)
 
