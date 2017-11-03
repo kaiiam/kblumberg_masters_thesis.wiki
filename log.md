@@ -44,6 +44,7 @@
 [30.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301017),
 [31.10.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#311017),
 [02.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#021117),
+[03.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031117),
 
 
 # 19.09.17
@@ -1299,3 +1300,7 @@ The paper [A communal catalogue reveals Earth’s multiscale microbial diversity
 [PCO repository](https://github.com/PopulationAndCommunityOntology/pco)
 
 closed issue #14 see [PCO tracker](https://github.com/PopulationAndCommunityOntology/pco/issues/61)
+
+# 03.11.17
+
+Working on plankton ecology ENVO terms. 
