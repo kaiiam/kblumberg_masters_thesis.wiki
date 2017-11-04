@@ -953,6 +953,9 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 
 ## ENVO
 
+### [marine photic zone](http://purl.obolibrary.org/obo/ENVO_00000209)
+``'has related synonym' 'euphotic zone'``
+
 ### [algal bloom process phase](http://purl.obolibrary.org/obo/ENVO_02500022)
 ``'causally downstream of or within' some 'algal bloom process'``
 
