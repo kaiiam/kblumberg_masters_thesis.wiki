@@ -5,6 +5,8 @@ Competency questions:
 ### 1
 > "Can we find the author of an ontology term and if so give me their contact information"
 
+[see Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
+
 # working
 
 ### 2
