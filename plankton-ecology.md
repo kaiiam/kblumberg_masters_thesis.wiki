@@ -750,7 +750,7 @@ A community bloom process during which at least two of the populations in a comm
 ```
 A community bloom process during which at least two of the populations in a community of plankton, in a body of water, undergo rapid growth, resulting in high concentrations of plankton that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
 ```
-``is a 'population bloom'``
+``is a 'community bloom'``
 
 ``'has participant' some 'plankton community'`` 
 
@@ -767,6 +767,14 @@ A plankton bloom process during which at least two of the populations in a commu
 ``'has participant' some 'phytoplankton community'`` 
 
 [dbxref](https://en.wikipedia.org/wiki/Phytoplankton)
+
+### diatom bloom process
+```
+A phytoplankton bloom process during which at least two of the populations in a community of diatoms, in a body of water, undergo rapid growth, resulting in high concentrations of diatoms that occur only periodically and briefly in that ecosystem, relative to their concentrations through the majority of the planetary orbital period.
+```
+``is a 'phytoplankton bloom process'``
+
+``'has participant' some 'diatom-dominated community'`` 
 
 ### zooplankton bloom process
 ```
@@ -1289,9 +1297,10 @@ A material transport process during which particulate matter consisting primaril
 
 
 
+********************************************************************************************************************
 
-
-**Environment determined by, pre and post composition class examples** // we could change these to Ecosystem determined by ...
+**Environment determined by, pre and post composition class examples** 
+// we could change these to Ecosystem determined by ...
 
 ### environment determined by an ecological community
 ```
@@ -1307,8 +1316,6 @@ An environmental system which has an ecological community as part, such that the
 A marine environmental system which has an ecological community as part, such that the community exerts a strong causal influence on the function of the marine environmental system, and the removal of the community would cause the marine environmental system to collapse. 
 ```
 ``is a 'environment determined by an ecological community'``
-
-``'determined by' some 'ecological community'`` PATO:[ecological community](http://purl.obolibrary.org/obo/PCO_0000002)
 
 ``'determined by' some 'marine water body'``
 
@@ -1344,39 +1351,52 @@ A marine environmental system which has an diatom-dominated community as part, s
 NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
 
 
-
 **community bloom**
 
 ### environment determined by a community bloom
 ```
-An environmental system which has an community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exerts a strong causal influence on the function of the environmental system, and the removal of the blooming community would cause the environmental system to collapse. 
+An environmental system which has a community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exert a strong causal influence on the function of the environmental system, and the removal of the blooming community would cause the environmental system to collapse. 
 ```
 ``is a 'environmental system'``
 
 ``'determined by' some 'community bloom'`` PATO:[community bloom](no purl yet)
 
-
 ### marine environment determined by a community bloom
 ```
-A marine environmental system which has an community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exerts a strong causal influence on the function of the marine environmental system, and the removal of the blooming community would cause the marine environmental system to collapse. 
+A marine environmental system which has a community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exert a strong causal influence on the function of the marine environmental system, and the removal of the blooming community would cause the marine environmental system to collapse. 
 ```
 ``is a 'environment determined by a community bloom'``
 
 ``'determined by' some 'marine water body'``
 
+### marine environment determined by a phytoplankton community bloom
+```
+A marine environmental system which has a phytoplankton community bloom as part, such that the rapid growth of at least two of the populations in a blooming community of phytoplankton, exert a strong causal influence on the function of the marine environmental system, and the removal of the blooming phytoplankton community would cause the marine environmental system to collapse. 
+```
+``is a 'marine environment determined by a community bloom'``
+
+``'determined by' some 'phytoplankton bloom process'`` PATO:[phytoplankton bloom process](no purl yet)
+
+``'causally downstream of, negative effect' some 'marine water body stratification'`` //for the competency question about processes causally downstream of sea ice melting
+
+### marine environment determined by a diatom community bloom
+```
+A marine environmental system which has a diatom community bloom as part, such that the rapid growth of at least two of the populations in a blooming community of diatoms, exert a strong causal influence on the function of the marine environmental system, and the removal of the blooming diatom community would cause the marine environmental system to collapse. 
+```
+``is a 'marine environment determined by a community bloom'``
+
+``'determined by' some 'diatom bloom process'``
+
+**using post composition we could recreate the same class**
+
+### marine environment determined by a diatom community bloom
+```
+A marine environmental system which has a diatom community bloom as part, such that the rapid growth of at least two of the populations in a blooming community of diatoms, exert a strong causal influence on the function of the marine environmental system, and the removal of the blooming diatom community would cause the marine environmental system to collapse. 
+```
+``is a 'environmental system'``
 
 
-### ecosystem-determined-by marine phytoplankton community bloom
 
-``'causally downstream of, negative effect' some 'marine water body stratification'``
-
-### ecosystem-determined-by marine diatom community bloom
-`` is a 'ecosystem-determined-by marine phytoplankton community bloom'``
-
-
-
-
-
-
+'determined by' some (('ecological community' and 'composed primarily of' some Bacillariophyta) and 'marine water body')
 
 
