@@ -766,6 +766,8 @@ A plankton bloom process during which at least two of the populations in a commu
 
 ``'has participant' some 'phytoplankton community'`` 
 
+``'part of' some 'surface photoautotrophic biomass formation'``
+
 [dbxref](https://en.wikipedia.org/wiki/Phytoplankton)
 
 ### diatom bloom process
@@ -1199,7 +1201,7 @@ Detritus which is sourced from the the growth of surface organisms in the photic
 ```
 ``is a detritus``
 
-``'located in' some 'water body'
+``'located in' some 'water body'``
 
 ### [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
 previous definition:
@@ -1230,6 +1232,9 @@ A material accumulation process during which particulate matter consisting prima
 ``'has output' some 'aquatic detritus in a water body'``
 
 ``'occurs in' some ('planetary photic zone' and 'adjacent to' some 'water body')``
+
+``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')``
+
 
 ### marine snow formation process
 ```
@@ -1267,35 +1272,26 @@ A sinking process during which suspended particle aggregates consisting of organ
 
 ``'has input' some 'marine snow'``
 
-``'has output' some ('part of' some ('sea floor' and 'biogenous sediment' and 'marine sediment'))``
+``'has output' some (('organic material' or ('part of' some 'biogenous sediment')) and 'part of' some 'ocean floor')``
 
 ``'occurs in' some 'marine water body'``
 
 ``'has exact synonym' 'marine snow sinking'``
 
-### benthic export process
+
+
+### marine benthic carbon export process
+//I'm not sure if this class is necessary being that it is a union of the marine snow formation marine particle sinking classes. 
 ```
 A material transport process during which particulate matter consisting primarily of organic detritus sourced from the the growth of surface organisms in the photic zone of a marine water body, collide and stick together forming particulate aggregates, which descends vertically in a marine water body reaching the underlying
 ```
 ``is a 'material transport process'``
 
-//make axioms to begin and end all necessary processes.
+``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')``
+
+``'has part' some ('marine snow formation process' and 'marine particle sinking process')
 
 ``'has related synonym' 'biological carbon pump'``
-
-//has part some marine snow
-//marine carbon export process
-//for the carbon pump
-// is a material transport process
-//plankton bloom causually upstream of this
-
-
-
-
-
-
-
-
 
 ********************************************************************************************************************
 
