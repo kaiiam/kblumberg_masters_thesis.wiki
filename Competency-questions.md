@@ -32,7 +32,7 @@ All of this is contained in the more easily searchable union class **marine bent
 
 
 ### 4
-> "Can ontology users create their own complex union class post compositionally to achieve the same effect as precomposed classes such as **marine environment determined by a diatom community** and **marine environment determined by a diatom community bloom**
+> "Can ontology users create their own complex union class post compositionally to achieve the same effect as precomposed classes such as **marine environment determined by a diatom community** and **marine environment determined by a diatom community bloom**?
 
 Answer:
 
