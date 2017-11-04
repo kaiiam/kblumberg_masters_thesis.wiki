@@ -1,9 +1,6 @@
 # proposed ENVO classes:
 Material ideas and information to be harvested into ENVO.
 
-
-
-
 ### enrichment process
 //mirror depletion
 
@@ -11,27 +8,6 @@ Material ideas and information to be harvested into ENVO.
 //reduction in the concentration of something 
 
 ### nutrient transition to non biologically available form
-
-
-
-
-
-
-### [marine wind mixed layer](http://purl.obolibrary.org/obo/ENVO_01000061)
-// existing term to fit into puzzle. 
-
-### ENVO:marine warm-water sphere
-
-### ENVO:marine cold-water sphere
-
-
-
-
-
-
-
-
-
 
 ## solar radiation & photosynthesis classes:
 
@@ -41,15 +17,6 @@ Material ideas and information to be harvested into ENVO.
 ### solar radiation
 
 ### light penetration depth of marine water body
-
-### [marine photic zone](http://purl.obolibrary.org/obo/ENVO_00000209)
-// add synonym: euphotic zone
-// we have envo:'neritic epipelagic zone biome' which encompasses the euphotic zone should help with definiton/axioms. 
-
-
-
-
-
 
 ## put aside/ incorrect
 
