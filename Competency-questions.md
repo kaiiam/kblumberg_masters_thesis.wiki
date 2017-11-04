@@ -18,13 +18,27 @@ answer using a query for the causally down stream axioms which should link
 **sea ice melting** -> **marine water body stratification** -> **marine environment determined by a phytoplankton community bloom**
 
 ### 3
-> "By what processes is a phytoplankton bloom connected to a 'marine benthic feature'?"
+> "By what processes is a phytoplankton bloom connected to the 'ocean floor'?"
 
-Answer using ...
+//could revise wording
+
+Answer:
+
+**phytoplankton bloom process** is ``'part of' some 'surface photoautotrophic biomass formation'`` This can then be linked to classes within **aggregation of aquatic detritus in a water body** hierarchy which inherit the axiom ``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')`` **marine snow formation process** subclass of **aggregation of aquatic detritus in a water body** ``'has output' some 'marine snow'`` then the **marine particle sinking process** ``'has input' some 'marine snow'`` and finally ``'has output' some (('organic material' or ('part of' some 'biogenous sediment')) and 'part of' some 'ocean floor')``
+
+All of this is contained in the more easily searchable union class **marine benthic carbon export process** which ``'has related synonym' 'biological carbon pump'``
+
 
 ### 4
-> "What classes are associated with nitrate in a marine water body?"
-revise
+> "Can ontology users create their own complex union class post compositionally to achieve the same effect as precomposed classes such as **marine environment determined by a diatom community** and **marine environment determined by a diatom community bloom**
+
+Answer:
+
+For **marine environment determined by a diatom community**, Instead of using the **environment determined by an ecological community** hierarchy to get **marine environment determined by a diatom community** as a subclass with the axioms: ``is a 'marine environment determined by a phytoplankton community'`` and ``'determined by' some 'diatom-dominated community'``. An ontology user could instead create the class post compositionally using the axioms: ``is a 'environmental system'`` and ``'determined by' some (('ecological community' and 'composed primarily of' some Bacillariophyta) and 'marine water body')``
+
+For **marine environment determined by a diatom community bloom** ... same idea. 
+
+
 
 ### 5
 > "What genes are involved in 'accumulation of toxins from algal bloom process'?"
@@ -42,7 +56,9 @@ revise
 //Make use of the CHEBI class: [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
 //could have a link to this from soon to be PCO:alga for example ``'has part' some CHEBI'algal metabolite'``
 
-
+### 8
+> "What classes are associated with nitrate in a marine water body?"
+I'm not sure about his yet perhaps I need to revise it. 
 
 # old ideas
 > What metabolic functions can be assigned with an environment such as a polar ice sheet?
