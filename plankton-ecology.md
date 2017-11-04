@@ -843,8 +843,6 @@ A process during which the growth and reproduction rate of at least two of the p
 ``'causally upstream of or within' some 'zooplankton bloom process'``
 
 *************************************************************************************************************
-
-
 ## PATO
 
 ### ice cover
@@ -873,39 +871,22 @@ An ice cover quality which inheres in a bearer by virtue of that bearer being pa
 
 ``'has exact synonym' 'partially ice covered'``
 
-
-
-### salinity
-// need class to express salinity in water. to do so we need to create a PATO salinity class. 
-``is a osmolarity?``
-
-
-### exponential rate
-``is a PATO:'growth quality of occurrent'``??
-
-### linear rate
-``is a PATO:'growth quality of occurrent'``??
-// there also exists the class PATO:[growth rate](http://purl.obolibrary.org/obo/PATO_0001492) which is to be obsoleted. 
-
-### northward direction
-
-// note: use astronomy article on how north is defined these aren't absolutely essential but would help to deal with the current velocity direction data (among other things). 
-``is a PATO:direction``
-
-### southward direction
-``is a PATO:direction``
-
-### eastward direction
-``is a PATO:direction``
-
-### westward direction
-``is a PATO:direction``
+### organismal quality
+``'inheres in' some 'organism or virus or viroid'``
 
 ### planktonic 
+```
+An organismal quality inhering in a bearer by virtue of the bearer's inability to sustain directed movement to overcome displacement by physical forces such as currents.
+```
+``is a 'organismal quality'``
 
+### salinity
+```
+An osmolarity quality inhering in a bearer by virtue of the bearer's amount of solute, composed primarily of dissolved ionic compounds, per liter of solution.
+```
+``is a osmolarity``
 
-
-
+*************************************************************************************************************
 
 ## ECOCORE
 
@@ -949,7 +930,7 @@ To be able to express light there is an issue [NTRs: radiation](https://github.c
 
 I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
 
-
+*************************************************************************************************************
 
 ## ENVO
 
