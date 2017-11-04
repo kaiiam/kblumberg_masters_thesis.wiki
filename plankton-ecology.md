@@ -1395,8 +1395,10 @@ A marine environmental system which has a diatom community bloom as part, such t
 ```
 ``is a 'environmental system'``
 
+``'determined by' some (('community bloom' and 'has participant' some  ('ecological community' and 'composed primarily of' some Bacillariophyta)) and 'marine water body')``
 
+// is a 'community bloom' and 'has participant' some 'diatom-dominated community'
+//'diatom-dominated community' = 'ecological community' and 'composed primarily of' some Bacillariophyta
 
-'determined by' some (('ecological community' and 'composed primarily of' some Bacillariophyta) and 'marine water body')
 
 
