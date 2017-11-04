@@ -965,7 +965,7 @@ A process during which an organism produces biomass from abiotic components duri
 ``'occurs in' some 'planetary photic zone'``
 ``'has synonym' 'photosynthetic biomass formation'``
 
-### envo:[algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
+### [algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
 ``is a 'photoautotrophic biomass formation'``
 ``'has participant' some 'algae'`` PCO:[algae](to get new purl)
 
@@ -1291,12 +1291,80 @@ A material transport process during which particulate matter consisting primaril
 
 
 
-**Ecosystem determined by, pre and post composition class examples**
+**Environment determined by, pre and post composition class examples** // we could change these to Ecosystem determined by ...
 
-### ecosystem-determined-by marine phytoplankton community 
+### environment determined by an ecological community
+```
+An environmental system which has an ecological community as part, such that the community exerts a strong causal influence on the function of the environmental system, and the removal of the community would cause the environmental system to collapse. 
+```
+``is a 'environmental system'``
 
-### ecosystem-determined-by marine diatom community 
-`` is a 'ecosystem-determined-by marine phytoplankton community'``
+``'determined by' some 'ecological community'`` PATO:[ecological community](http://purl.obolibrary.org/obo/PCO_0000002)
+
+
+### marine environment determined by an ecological community
+```
+A marine environmental system which has an ecological community as part, such that the community exerts a strong causal influence on the function of the marine environmental system, and the removal of the community would cause the marine environmental system to collapse. 
+```
+``is a 'environment determined by an ecological community'``
+
+``'determined by' some 'ecological community'`` PATO:[ecological community](http://purl.obolibrary.org/obo/PCO_0000002)
+
+``'determined by' some 'marine water body'``
+
+
+### marine environment determined by a phytoplankton community 
+```
+A marine environmental system which has an phytoplankton community as part, such that the phytoplankton community exerts a strong causal influence on the function of the marine environmental system, and the removal of the phytoplankton community would cause the marine environmental system to collapse. 
+```
+``is a 'marine environment determined by an ecological community'``
+
+``'determined by' some 'phytoplankton community'`` PATO:[phytoplankton community](no purl yet)
+
+
+### marine environment determined by a diatom community 
+```
+A marine environmental system which has an diatom-dominated community as part, such that the diatom-dominated community exerts a strong causal influence on the function of the marine environmental system, and the removal of the diatom-dominated community would cause the marine environmental system to collapse. 
+```
+``is a 'marine environment determined by a phytoplankton community'``
+
+``'determined by' some 'diatom-dominated community'`` PATO:[diatom-dominated community](no purl yet)
+
+
+**using post composition we could recreate the same class**
+
+### marine environment determined by a diatom community
+```
+A marine environmental system which has an diatom-dominated community as part, such that the diatom-dominated community exerts a strong causal influence on the function of the marine environmental system, and the removal of the diatom-dominated community would cause the marine environmental system to collapse. 
+```
+``is a 'environmental system'``
+
+``'determined by' some (('ecological community' and 'composed primarily of' some Bacillariophyta) and 'marine water body')`` 
+
+NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
+
+
+
+**community bloom**
+
+### environment determined by a community bloom
+```
+An environmental system which has an community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exerts a strong causal influence on the function of the environmental system, and the removal of the blooming community would cause the environmental system to collapse. 
+```
+``is a 'environmental system'``
+
+``'determined by' some 'community bloom'`` PATO:[community bloom](no purl yet)
+
+
+### marine environment determined by a community bloom
+```
+A marine environmental system which has an community bloom as part, such that the rapid growth of at least two of the populations in a blooming community, exerts a strong causal influence on the function of the marine environmental system, and the removal of the blooming community would cause the marine environmental system to collapse. 
+```
+``is a 'environment determined by a community bloom'``
+
+``'determined by' some 'marine water body'``
+
+
 
 ### ecosystem-determined-by marine phytoplankton community bloom
 
