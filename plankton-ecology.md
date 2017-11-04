@@ -47,6 +47,8 @@ Ontologizing population blooms. Background ideas described [here](https://github
 ### [ecological community](http://purl.obolibrary.org/obo/PCO_0000002)
 ``'located in' some ecosystem`` ENVO:[ecosystem](http://purl.obolibrary.org/obo/ENVO_01001110)
 
+//Eddie's ORCID: http://orcid.org/0000-0002-2289-2949
+
 ### cyanobacteria-dominated microbial community
 ```
 A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
@@ -1262,9 +1264,6 @@ A sinking process during which suspended particle aggregates consisting of organ
 ``'occurs in' some 'marine water body'``
 
 ``'has exact synonym' 'marine snow sinking'``
-
-
-
 
 ### benthic export process
 ```
