@@ -880,11 +880,15 @@ An organismal quality inhering in a bearer by virtue of the bearer's inability t
 ```
 ``is a 'organismal quality'``
 
+[dbxref](https://en.wikipedia.org/wiki/Plankton)
+
 ### salinity
 ```
 An osmolarity quality inhering in a bearer by virtue of the bearer's amount of solute, composed primarily of dissolved ionic compounds, per liter of solution.
 ```
 ``is a osmolarity``
+
+[dbxref1](https://en.wikipedia.org/wiki/Salt_(chemistry)), [dbxref2](https://en.wikipedia.org/wiki/Salinity),
 
 *************************************************************************************************************
 
