@@ -59,10 +59,14 @@ For **marine environment determined by a diatom community bloom** ... same idea.
 //could have a link to this from soon to be PCO:alga for example ``'has part' some CHEBI'algal metabolite'``
 
 ### 8
+> "Can PCO classes describing bloom dynamics be used to represent knowledge about where and when a phytoplankton bloom may have occurred within satellite chlorophyll data?"
+
+Discussion with Pier about the Tilman satellite data it's a bit sparse but we can try to use the bloom semantics I created to represent parts of the data, demonstrating the value of the semantic work. Could maybe make a figure regarding this. 
+
+# old/other ideas
 > "What classes are associated with nitrate in a marine water body?"
 I'm not sure about his yet perhaps I need to revise it. 
 
-# old ideas
 > What metabolic functions can be assigned with an environment such as a polar ice sheet?
 
 > What data do we have that can access the the natural capital of sea ice?
