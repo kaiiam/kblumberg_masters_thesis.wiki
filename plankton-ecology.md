@@ -1070,7 +1070,7 @@ A process during which water inherent within separate water masses within a wate
 ```
 ``is a 'environmental system process'``
 
-``'has participant' some 'water body'``
+``'occurs in' some 'water body'``
 
 ``'has participant' min 2 'water mass'``
 
