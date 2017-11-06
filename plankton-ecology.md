@@ -243,7 +243,7 @@ A plankton community which is composed primarily of dinoflagellates.
 
 ``'composed primarily of' some Alveolata`` NCBITaxon:[Alveolata](http://purl.obolibrary.org/obo/NCBITaxon_33630)
 
-``'causal agent in' some autotrophy or (heterotrophy and autotrophy)`` ECOCORE:[heterotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000011), ECOCORE:[autotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000009)
+``'causal agent in' some autotrophy or (phagocytosis and autotrophy)`` ECOCORE:[phagocytosis](no purl yet), ECOCORE:[autotrophy](http://purl.obolibrary.org/obo/ECOCORE_00000009)
 
 editors note:
 > NCBITaxon does not contain the Phylum: Dinoflagellata of which this class should be composed primarily of.
@@ -300,7 +300,7 @@ A phytoplankton community which is composed primarily of organisms of the family
 
 ### zooplankton community
 ```
-A plankton community which consists of heterotrophic organisms
+A plankton community which consists of heterotrophic organisms.
 ```
 ``is a 'plankton community'``
 
@@ -896,13 +896,17 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ### phagocytosis
 ```
-A heterotrophic process during which a living cellular entity acquires food and energy by engulfing a solid organic particle.
+A heterotrophic process during which a living cell acquires food and energy by engulfing a solid organic particle.
 ```
 ``is a heterotrophy``
 
 ``'has exact synonym' phagotrophy``
 
+``'occurs in' some ('unicellular organism' or 'part of' some 'multicellular organism')`` CARO:[unicellular organism](http://purl.obolibrary.org/obo/CARO_0000064), CARO:[multicellular organism](http://purl.obolibrary.org/obo/CARO_0000012)
+
 [dbxref1](https://en.wikipedia.org/wiki/Phagocytosis), [dbxref2](https://www.britannica.com/science/protist/Respiration-and-nutrition#ref469956)
+
+### quality of an ecosystem
 
 ### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
 //re-frame as quality of an ecosystem 
@@ -914,6 +918,8 @@ new definition:
 ```
 A quality inherent in an an ecosystem, in which a population residing within and depending upon such ecosystem, is restricted to a maximum sustainable population size.
 ```
+``is a 
+
 [dbxref](https://en.wikipedia.org/wiki/Carrying_capacity)
 
 ### limiting factor
@@ -952,22 +958,30 @@ I could also try to deal with the PAR issue [New class: photosynthetically activ
 ``'causally downstream of or within' some 'algal bloom process'``
 
 **autotrophic biomass formation classes**
+//I could potentially see these going to ECOCORE instead of ENVO
 
 ### autotrophic biomass formation
 ```
 A process during which an organism produces biomass from abiotic components using an autotrophic growth process.
 ```
 ``is a 'environmental system process'``
+
 ``'formed as result of' some ECOCORE:'autotrophy'``
-``'has synonym' 'primary productivity'`` // or should that be a continuant which is contributed by this process?
+
+``'has related synonym' 'primary productivity'``
 
 ### photoautotrophic biomass formation
 ```
-A process during which an organism produces biomass from abiotic components during photosynthesis.
+A process during which an organism produces biomass from abiotic components using photosynthesis.
 ```
 ``is a 'autotrophic biomass formation'``
+
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
+
 ``'occurs in' some 'planetary photic zone'``
+
+``'has part' some photosynthesis``
+
 ``'has synonym' 'photosynthetic biomass formation'``
 
 ### [algal production](http://purl.obolibrary.org/obo/ENVO_02500023)
@@ -979,8 +993,11 @@ A process during which an organism produces biomass from abiotic components duri
 A process during which organisms, at the surface of a planetary photic zone, produce biomass from abiotic components during photosynthesis.
 ```
 ``is a 'photoautotrophic biomass formation'``
+
 ``'formed as result of' some ECOCORE:'photoautotrophy'``
-``'occurs in' some ('planetary photic zone' and 'adjacent to' some 'planetary surface')`` //Can I do this? Both 'planetary photic zone' and 'planetary surface' are independent continuants will this work?
+
+``'occurs in' some ('planetary photic zone' and 'adjacent to' some 'planetary surface')`` //may have to change to located in if zone is a site. 
+
 ``'has exact synonym' 'surface primary productivity'``
 
 **currents and water masses:**
@@ -1288,7 +1305,7 @@ A material transport process during which particulate matter consisting primaril
 
 ``'has related synonym' 'biological carbon pump'``
 
-********************************************************************************************************************
+*******************************************************************************************************************
 
 **Environment determined by, pre and post composition class examples** 
 // we could change these to Ecosystem determined by ...
