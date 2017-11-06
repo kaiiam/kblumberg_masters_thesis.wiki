@@ -18,6 +18,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [What compounds play a role as algae metabolites?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-compounds-play-a-role-as-algae-metabolites)
 
+[PCO classes used to represent knowledge about phytoplankton blooms in satellite chlorophyll data]
+
 
 ## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
 
@@ -174,6 +176,19 @@ All of this is contained in the more easily searchable union class **marine bent
 
 //Make use of the CHEBI class: [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
 //could have a link to this from soon to be PCO:alga for example ``'has part' some CHEBI'algal metabolite'``
+
+
+
+## PCO classes used to represent knowledge about phytoplankton blooms in satellite chlorophyll data
+
+To answer the question:
+
+> "Can PCO classes describing bloom dynamics be used to represent knowledge about where and when a phytoplankton bloom may have occurred within satellite chlorophyll data?"
+
+Discussion with Pier about the Tilman satellite data it's a bit sparse but we can try to use the bloom semantics I created to represent parts of the data, demonstrating the value of the semantic work. Could maybe make a figure regarding this. 
+
+
+
 
 
 
