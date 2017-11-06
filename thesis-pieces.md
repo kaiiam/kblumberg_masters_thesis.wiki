@@ -91,7 +91,9 @@ From Eddie's input the **hole in the ice bloom class** would be something along 
 
 # Pre and Post-composition of complex classes
 
-[see](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#for-my-thesis)
+[log entry](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#for-my-thesis)
+
+[see competency question 4](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions#4)
 
 Illustrate how with semantic research we can defining complex envo classes such 
 
@@ -115,7 +117,11 @@ Making use of the ENVO class [sea ice melting]() which contains the axioms ... w
 
 # Query processes involving sea ice which may have an effect on phytoplankton blooms
 
+[see comp question here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions#2)
+
 # PCO contributions
+
+[possibly see PCO issue 61](https://github.com/PopulationAndCommunityOntology/pco/issues/61)
 
 # ENVO contributions
 
