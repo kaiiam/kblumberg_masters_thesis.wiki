@@ -18,7 +18,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [What compounds play a role as algae metabolites?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-compounds-play-a-role-as-algae-metabolites)
 
-[PCO classes used to represent knowledge about phytoplankton blooms in satellite chlorophyll data]
+[PCO classes used to represent knowledge about phytoplankton blooms in satellite chlorophyll data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-classes-used-to-represent-knowledge-about-phytoplankton-blooms-in-satellite-chlorophyll-data)
 
 
 ## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
