@@ -894,9 +894,28 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ## ECOCORE
 
+//see [PCO issue #62](https://github.com/PopulationAndCommunityOntology/pco/issues/62) perhaps it would be better not to cede the following two classes to ECOCORE until ECOCORE has resolvable purls.  
+### quality of an ecosystem
+```
+A quality that inheres in an ecosystem.
+```
+``is a quality``
+
+### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
+
+current PCO definition:
+> The maximum number of individuals that can be supported in a population that is growing according to logistic growth.
+new definition:
+```
+A quality inherent in an an ecosystem, in which a population residing within and depending upon such ecosystem, is restricted to a maximum sustainable population size.
+```
+``is a 'quality of an ecosystem'``
+
+[dbxref](https://en.wikipedia.org/wiki/Carrying_capacity)
+
 ### phagocytosis
 ```
-A heterotrophic process during which a living cell acquires food and energy by engulfing a solid organic particle.
+A heterotrophic process during which living cells acquires food and energy by engulfing solid organic particles.
 ```
 ``is a heterotrophy``
 
@@ -906,46 +925,35 @@ A heterotrophic process during which a living cell acquires food and energy by e
 
 [dbxref1](https://en.wikipedia.org/wiki/Phagocytosis), [dbxref2](https://www.britannica.com/science/protist/Respiration-and-nutrition#ref469956)
 
-### quality of an ecosystem
-
-### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
-//re-frame as quality of an ecosystem 
-// make an issue on the PCO issue tracker, to transfer PCO:carrying capacity to ECOCORE. 
-
-current PCO definition:
-> The maximum number of individuals that can be supported in a population that is growing according to logistic growth.
-new definition:
+### deposition of an ecosystem
 ```
-A quality inherent in an an ecosystem, in which a population residing within and depending upon such ecosystem, is restricted to a maximum sustainable population size.
+A disposition which is realized by an ecosystem or system parts thereof.
 ```
-``is a 
+``is a disposition``
 
-[dbxref](https://en.wikipedia.org/wiki/Carrying_capacity)
+``'inheres in' some ecosystem``
 
-### limiting factor
+### disposition to limit the growth of an ecological assemblage
 ```
-A material or non material entity essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+A disposition of an ecosystem in which the absence of a material or non material entity from an ecosystem, essential for the growth of a population or community of organisms within an ecosystem, is realized by the limitation of growth of a population or community within an ecosystem.
 ```
+``is a 'deposition of an ecosystem'``
+
+``'realized in' some ('population growth' or 'community growth')`` PCO:[population growth](http://purl.obolibrary.org/obo/PCO_0000011), PCO:[population growth](no purl yet)
+
+``'has related synonym' 'growth limiting factor'``
+
 [dbxref](https://en.wikipedia.org/wiki/Limiting_factor)
-// make and add to ECOCORE issue tracker. 
 
-### limiting nutrient
+### growth-limiting nutrient
 ```
-A limiting factor which consists of a nutrient essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+A chemical entity which serves as a nutrient essential for the growth of organisms in an ecosystem, which when lacking in an ecosystem, will limit the growth of a population or community of organisms.
 ```
-// make and add to ECOCORE issue tracker. 
-``'has part' some CHEBI:'[nutrient](http://purl.obolibrary.org/obo/CHEBI_33284)'`` 
+``is a 'chemical entity'`` CHEBI:[chemical entity](http://purl.obolibrary.org/obo/CHEBI_24431)
 
-### light limitation
-```
-A limiting factor which consists of light from solar electromagnetic radiation, essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
-```
+``'has role' nutrient`` CHEBI:[nutrient](http://purl.obolibrary.org/obo/CHEBI_33284)
 
-can use ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026)
-
-To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
-
-I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
+``'has disposition' 'disposition to limit the growth of an ecological assemblage'``
 
 *************************************************************************************************************
 
