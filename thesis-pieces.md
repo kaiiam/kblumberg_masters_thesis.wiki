@@ -2,7 +2,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 # Table of Contents
 
-## [competency questions]()
+## [competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#competency-questions-1)
 
 [Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
 
@@ -12,13 +12,15 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Query processes involving sea ice which may have an effect on phytoplankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#query-processes-involving-sea-ice-which-may-have-an-effect-on-phytoplankton-blooms)
 
-## [collaborations]()
+[What processes connect phytoplankton blooms to the ocean floor?]()
+
+## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
 
 [Hunting for knowledge preying upon Eddie](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#hunting-for-knowledge-preying-upon-eddie)
 
-[Example GFbio use cases of ontology term requests from the scientific community]()
+[Example GFbio use cases of ontology term requests from the scientific community](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#example-gfbio-use-cases-of-ontology-term-requests-from-the-scientific-community)
 
-## [ontology contributions]()
+## [ontology contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#ontology-contributions-1)
 
 [PCO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-contributions)
 
@@ -30,7 +32,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 ***********************************************************************************************************
 
-# competency questions
+# [competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions)
 
 ## Lookup author of ontology term
 
@@ -124,6 +126,30 @@ Making use of the ENVO class [sea ice melting]() which contains the axioms ... w
 
 [see comp question here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions#2)
 
+To answer the question:
+> "Are there any processes involving sea ice which may have an effect on phytoplankton blooms?"
+
+Which could also be asked as: 
+> "What processes are causally downstream of sea ice melting?"
+
+answer using a query for the causally down stream axioms which should link
+
+**sea ice melting** -> **marine water body stratification** -> **marine environment determined by a phytoplankton community bloom**
+
+## What processes connect phytoplankton blooms to the ocean floor?
+
+To answer the question:
+> "What processes connect phytoplankton blooms to the ocean floor?"
+//could revise wording
+
+Answer:
+
+**phytoplankton bloom process** is ``'part of' some 'surface photoautotrophic biomass formation'`` This can then be linked to classes within **aggregation of aquatic detritus in a water body** hierarchy which inherit the axiom ``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')`` **marine snow formation process** subclass of **aggregation of aquatic detritus in a water body** ``'has output' some 'marine snow'`` then the **marine particle sinking process** ``'has input' some 'marine snow'`` and finally ``'has output' some (('organic material' or ('part of' some 'biogenous sediment')) and 'part of' some 'ocean floor')``
+
+All of this is contained in the more easily searchable union class **marine benthic carbon export process** which ``'has related synonym' 'biological carbon pump'``
+
+
+
 # collaborations
 
 ## Hunting for knowledge preying upon Eddie
@@ -135,6 +161,17 @@ Get Eddie's input for hole in the ice bloom class plus some of the useful microb
 From Eddie's input the **hole in the ice bloom class** would be something along the lines of **ice free zone in ice-covered region** He will also send me his ORCID so I can put it on the PCO classes. The 16s data should be published by the end of the year so it should be available for use it for the thesis. 
 
 ## Example GFbio use cases of ontology term requests from the scientific community
+
+From discussions with Ivo. He request a example based usage of how GFbio should use the following terms to annotate data. Environment, ecosystem, biome, habitat. 
+
+On the theme of annotating data with ontology classes using examples from GFbio submissions we could etch out potential competancy questions such as:
+
+1) Given an abstract/manuscript what ontology terms could be suggested for the annotation of such dataset (using a textming aproach similar to what I did int the lab rotation). Could do this with gfbio submissions of which we could use the manually finished annotations as the "true" reference. Could alternatively do this on ENA datasets, the same subset as Henny is working on in her review of the Nagoya protocols. Give me the id of all datasets of certain type, then give me all samples from all datasets and give me all properties of type environmetal feature, environmental biome, aggregate back to a dataset level, the samples in this data set have these ... biomes. 
+
+2) Disscuss a how to propagate ontology annotations done on a sample back up to a whole data set inoreder to be able to do a semantic search (for example with GFbio) for ontology classes associated with datasets. Now the envo anotations are in the samples not in the data sets. Does GFbio propagate all unique envo terms from all samples in a dataset up to the dataset level, or do we annotate a dataset only with higher level classes. 
+
+
+
 
 # ontology contributions
 
