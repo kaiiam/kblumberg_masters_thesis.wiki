@@ -1135,7 +1135,7 @@ A water body stratification process during which water within a marine water bod
 ```
 ``is a 'water body stratification'``
 
-``'has input' some 'marine water body'``
+``'occurs in' some 'marine water body'``
 
 ``'results in formation of' some 'stratified marine water body'`` 
 
@@ -1195,9 +1195,11 @@ An environmental zone in which is the site of the transition between the open oc
 ```
 ``is a 'environmental zone'``
 
-``'location of' some 'sea ice' and 'marine water body'``
-
 ``'has quality' 'partial ice cover'``
+
+``'location of' some 'sea ice' and 'marine water body'`` //not sure if we need this with when we have the overlaps axiom
+
+``overlaps some ('sea ice' and 'marine water body')``
 
 ``'causally upstream of, positive effect' some 'phytoplankton bloom process'``
 
@@ -1235,13 +1237,13 @@ Detritus which is sourced from the the growth of surface organisms in the photic
 ```
 ``is a 'aquatic detritus in a water body'``
 
-``'located in' some 'water body'
+``'located in' some 'water body'``
 
 ``'has part' some 'carbohydrate'`` CHEBI:[carbohydrate](http://purl.obolibrary.org/obo/CHEBI_16646)
 
-``'has part' some ''`` CHEBI:[lipid](http://purl.obolibrary.org/obo/CHEBI_18059)
+``'has part' some 'lipid'`` CHEBI:[lipid](http://purl.obolibrary.org/obo/CHEBI_18059)
 
-``'has part' some ''`` CHEBI:[protein](http://purl.obolibrary.org/obo/CHEBI_36080)
+``'has part' some 'protein'`` CHEBI:[protein](http://purl.obolibrary.org/obo/CHEBI_36080)
 
 ### aggregation of aquatic detritus in a water body
 ```
@@ -1311,7 +1313,7 @@ A material transport process during which particulate matter consisting primaril
 
 ``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')``
 
-``'has part' some ('marine snow formation process' and 'marine particle sinking process')
+``'has part' some ('marine snow formation process' and 'marine particle sinking process')``
 
 ``'has related synonym' 'biological carbon pump'``
 
