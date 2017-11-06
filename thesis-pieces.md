@@ -28,6 +28,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [PATO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pato-contributions)
 
+***********************************************************************************************************
+
 # competency questions
 
 ## Lookup author of ontology term
