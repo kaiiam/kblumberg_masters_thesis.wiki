@@ -16,7 +16,7 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [What genes are involved in the accumulation of toxins from algal bloom process?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-genes-are-involved-in-the-accumulation-of-toxins-from-algal-bloom-process)
 
-[What compounds play a role as algae metabolites?]()
+[What compounds play a role as algae metabolites?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-compounds-play-a-role-as-algae-metabolites)
 
 
 ## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
