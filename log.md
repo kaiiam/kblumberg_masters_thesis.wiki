@@ -46,6 +46,8 @@
 [02.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#021117),
 [03.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#031117),
 
+**week 8:**
+[06.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
 
 # 19.09.17
 
@@ -1346,3 +1348,30 @@ Ideas for competancy questions.
 1) Given an abstract/manuscript what ontology terms could be suggested for the annotation of such dataset (using a textming aproach similar to what I did int the lab rotation). Could do this with gfbio submissions of which we could use the manually finished annotations as the "true" reference. Could alternatively do this on ENA datasets, the same subset as Henny is working on in her review of the Nagoya protocols. Give me the id of all datasets of certain type, then give me all samples from all datasets and give me all properties of type environmetal feature, environmental biome, aggregate back to a dataset level, the samples in this data set have these ... biomes. 
 
 2) Disscuss a how to propagate ontology annotations done on a sample back up to a whole data set inoreder to be able to do a semantic search (for example with GFbio) for ontology classes associated with datasets. Now the envo anotations are in the samples not in the data sets. Does GFbio propagate all unique envo terms from all samples in a dataset up to the dataset level, or do we annotate a dataset only with higher level classes. 
+
+
+# 06.11.17
+
+Made issue on [PCO tracker](https://github.com/PopulationAndCommunityOntology/pco/issues/62) for PCO:carrying capacity to be ceded to ECOCORE.
+
+For ECOCORE creating the disposition classes for growth limitation. For my thesis I could describe the axiomatization which would be necessary for to create a class: **light limitation of photosynthetic organisms in a marine water body** or something along those lines similar to the class **growth-limiting nutrient** making use of ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026), ECOCORE:**dispostion to limit the growth of an ecological assemblage**
+
+
+overflow from ECOCORE editing process:
+
+### limiting nutrient
+```
+A limiting factor which consists of a nutrient essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+```
+``'has part' some CHEBI:'[nutrient](http://purl.obolibrary.org/obo/CHEBI_33284)'`` 
+
+### light limitation
+```
+A limiting factor which consists of light from solar electromagnetic radiation, essential for the growth of a population of organisms within an ecosystem, which when lacking in an environment, will limit the growth of a population, despite the presence of other essential material or non material entities required for growth. 
+```
+can use ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026)
+
+To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
+
+I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
+
