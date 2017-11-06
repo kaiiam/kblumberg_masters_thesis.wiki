@@ -1119,7 +1119,7 @@ A stratification process during which water within a water body is separated by 
 ```
 ``is a 'stratification process'``
 
-``'has input' some 'water body'``
+``'occurs in' some 'water body'``
 
 ``'results in formation of' some 'stratified water body'``
 
