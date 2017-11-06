@@ -894,8 +894,15 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ## ECOCORE
 
-### Phagocytosis/phagotrophy
-[dbxref](https://en.wikipedia.org/wiki/Phagocytosis)
+### phagocytosis
+```
+A heterotrophic process during which a living cellular entity acquires food and energy by engulfing a solid organic particle.
+```
+``is a heterotrophy``
+
+``'has exact synonym' phagotrophy``
+
+[dbxref1](https://en.wikipedia.org/wiki/Phagocytosis), [dbxref2](https://www.britannica.com/science/protist/Respiration-and-nutrition#ref469956)
 
 ### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
 //re-frame as quality of an ecosystem 
