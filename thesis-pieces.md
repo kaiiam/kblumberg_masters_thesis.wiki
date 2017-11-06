@@ -12,7 +12,10 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Query processes involving sea ice which may have an effect on phytoplankton blooms](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#query-processes-involving-sea-ice-which-may-have-an-effect-on-phytoplankton-blooms)
 
-[What processes connect phytoplankton blooms to the ocean floor?]()
+[What processes connect phytoplankton blooms to the ocean floor?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-processes-connect-phytoplankton-blooms-to-the-ocean-floor)
+
+[What genes are involved in the accumulation of toxins from algal bloom process?]()
+
 
 ## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
 
@@ -102,15 +105,20 @@ Unfortunately I can't yet get this to work with different ORCID's (mine or Piers
 
 [see competency question 4](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions#4)
 
-Illustrate how with semantic research we can defining complex envo classes such 
+To answer the question:
+> "Can ontology users create their own complex union class post compositionally to achieve the same effect as precomposed classes such as **marine environment determined by a diatom community** and **marine environment determined by a diatom community bloom**?
 
-### ecosystem determined by marine diatom community 
+As well as to illustrate how with semantic research we can defining complex classes:
 
-and 
+Answer:
 
-### ecosystem determined by marine diatom community bloom 
+For **marine environment determined by a diatom community**, Instead of using the **environment determined by an ecological community** hierarchy to get **marine environment determined by a diatom community** as a subclass with the axioms: ``is a 'marine environment determined by a phytoplankton community'`` and ``'determined by' some 'diatom-dominated community'``. An ontology user could instead create the class post compositionally using the axioms: ``is a 'environmental system'`` and ``'determined by' some (('ecological community' and 'composed primarily of' some Bacillariophyta) and 'marine water body')``
+
+For **marine environment determined by a diatom community bloom** ... same idea. 
 
 I will do it once as a pre-composition where I push and get an iri for the whole class. Then I will illustrate how to post-compose such classes using pieces from other classes as building blocks to illustrate how it can be done either way.
+
+
 
 ## Increased illumination of a marine water body
 
@@ -147,6 +155,17 @@ Answer:
 **phytoplankton bloom process** is ``'part of' some 'surface photoautotrophic biomass formation'`` This can then be linked to classes within **aggregation of aquatic detritus in a water body** hierarchy which inherit the axiom ``'causally downstream of or within' some ('surface photoautotrophic biomass formation' and 'located in' some 'water body')`` **marine snow formation process** subclass of **aggregation of aquatic detritus in a water body** ``'has output' some 'marine snow'`` then the **marine particle sinking process** ``'has input' some 'marine snow'`` and finally ``'has output' some (('organic material' or ('part of' some 'biogenous sediment')) and 'part of' some 'ocean floor')``
 
 All of this is contained in the more easily searchable union class **marine benthic carbon export process** which ``'has related synonym' 'biological carbon pump'``
+
+
+
+
+## What genes are involved in the accumulation of toxins from algal bloom process?
+
+// Similar to the [ontobee sparql tutorial](http://www.ontobee.org/sparql) example query #7
+
+
+
+
 
 
 
