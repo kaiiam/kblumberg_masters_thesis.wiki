@@ -1357,6 +1357,10 @@ Made issue on [PCO tracker](https://github.com/PopulationAndCommunityOntology/pc
 For ECOCORE creating the disposition classes for growth limitation. For my thesis I could describe the axiomatization which would be necessary for to create a class: **light limitation of photosynthetic organisms in a marine water body** or something along those lines similar to the class **growth-limiting nutrient** making use of ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026), ECOCORE:**dispostion to limit the growth of an ecological assemblage**
 
 
+Discussion with Pier about the Tilman satelite data it's a bit sparse but we can try to use the bloom semantics I created to represent parts of the data, demonstrating the value of the semantic work. 
+
+
+
 overflow from ECOCORE editing process:
 
 ### limiting nutrient
