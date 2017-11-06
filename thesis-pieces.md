@@ -218,6 +218,8 @@ On the theme of annotating data with ontology classes using examples from GFbio 
 
 # ontology contributions
 
+[make sure to reference all the work done in the plankton ecology project](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology) or the final versions thereof
+
 ## PCO contributions
 
 [possibly see PCO issue 61](https://github.com/PopulationAndCommunityOntology/pco/issues/61)
