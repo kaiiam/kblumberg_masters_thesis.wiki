@@ -901,6 +901,8 @@ A quality that inheres in an ecosystem.
 ```
 ``is a quality``
 
+``'inheres in' some ecosystem``
+
 ### PCO:[carrying capacity](http://purl.obolibrary.org/obo/PCO_0000009)
 
 current PCO definition:
@@ -935,7 +937,7 @@ A disposition which is realized by an ecosystem or system parts thereof.
 
 ### disposition to limit the growth of an ecological assemblage
 ```
-A disposition of an ecosystem in which the absence of a material or non material entity from an ecosystem, essential for the growth of a population or community of organisms within an ecosystem, is realized by the limitation of growth of a population or community within an ecosystem.
+A disposition of an ecosystem in which the absence of a material or non-material entity from an ecosystem, essential for the growth of a population or community of organisms within an ecosystem, is realized by the limitation of growth of a population or community within an ecosystem.
 ```
 ``is a 'deposition of an ecosystem'``
 
@@ -947,7 +949,7 @@ A disposition of an ecosystem in which the absence of a material or non material
 
 ### growth-limiting nutrient
 ```
-A chemical entity which serves as a nutrient essential for the growth of organisms in an ecosystem, which when lacking in an ecosystem, will limit the growth of a population or community of organisms.
+A chemical entity which serves as a nutrient and is essential for the growth of organisms in an ecosystem, which when lacking in an ecosystem, will limit the growth of a population or community of organisms.
 ```
 ``is a 'chemical entity'`` CHEBI:[chemical entity](http://purl.obolibrary.org/obo/CHEBI_24431)
 
