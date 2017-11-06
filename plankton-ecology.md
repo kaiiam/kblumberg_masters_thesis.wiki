@@ -871,7 +871,7 @@ An ice cover quality which inheres in a bearer by virtue of that bearer being pa
 
 ``'has exact synonym' 'partially ice covered'``
 
-### organismal quality
+### [organismal quality](http://purl.obolibrary.org/obo/PATO_0001995)
 ``'inheres in' some 'organism or virus or viroid'``
 
 ### planktonic 
