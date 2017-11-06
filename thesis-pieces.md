@@ -14,7 +14,9 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [What processes connect phytoplankton blooms to the ocean floor?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-processes-connect-phytoplankton-blooms-to-the-ocean-floor)
 
-[What genes are involved in the accumulation of toxins from algal bloom process?]()
+[What genes are involved in the accumulation of toxins from algal bloom process?](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#what-genes-are-involved-in-the-accumulation-of-toxins-from-algal-bloom-process)
+
+[What compounds play a role as algae metabolites?]()
 
 
 ## [collaborations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#collaborations-1)
@@ -165,6 +167,13 @@ All of this is contained in the more easily searchable union class **marine bent
 
 
 
+## What compounds play a role as algae metabolites?
+
+
+> "What compounds play a role as algae metabolites?"
+
+//Make use of the CHEBI class: [algal metabolite](http://purl.obolibrary.org/obo/CHEBI_84735)
+//could have a link to this from soon to be PCO:alga for example ``'has part' some CHEBI'algal metabolite'``
 
 
 
