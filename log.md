@@ -48,7 +48,7 @@
 
 **week 8:**
 [06.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
-[07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
+[07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071117),
 
 # 19.09.17
 
