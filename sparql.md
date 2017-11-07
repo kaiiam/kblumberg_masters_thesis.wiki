@@ -1,4 +1,8 @@
-# [sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
+# [learning sparql book tutorials](http://www.learningsparql.com/2ndeditionexamples/index.html)
+
+also check out the [SPARQL in 11 minutes](https://www.youtube.com/watch?v=FvGndkpa4K0)
+
+# [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
 
 Associated with the tutorial are the [discussion forum](http://supportcenter.cambridgesemantics.com/forums/-/message_boards/category/22034) and [SPARQL Cheat Sheet](https://www.slideshare.net/LeeFeigenbaum/sparql-cheat-sheet)
 
