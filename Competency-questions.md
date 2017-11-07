@@ -2,7 +2,7 @@ Competency questions:
 
 # completed
 
-> "Can we find the author of an ontology term and if so give me their contact information"
+### > "Can we find the author of an ontology term and if so give me their contact information"
 
 [question completed, writing incomplete](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
 
