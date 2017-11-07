@@ -1441,4 +1441,16 @@ short term funding, but check for it.
 exchanging research and innovation staff, and sharing knowledge and ideas from research to 
 market (and vice-versa).
 
-Doesn't look as promising. 
+Doesn't look as promising. I don't think this would apply to me as:
+> For RISE:  supported staff  members must  be (early-stage  or experienced)
+researchers or administrative, managerial or technical staff supporting the research and innovation activities 
+under  the  action.  They must be  actively  engaged  in  or  linked  to  research  and/or  innovation 
+activities  for  at  least one month (full-time  equivalent)  at  the  sending  institution,  before
+the first period of secondment. 
+
+
+**take away**
+try to write a cofund grand if Pier is accepted. Pier thinks it may be a non issue. 
+
+## From pier:
+He will give me some best practice protocols to clean up, and convert into html. 
