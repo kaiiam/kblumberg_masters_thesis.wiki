@@ -10,22 +10,17 @@ In this work I am researching Arctic and related oceanographic and biological se
 
 ## Projects
 
-[interlinking AWI data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
-
 [plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
-
-[UN-SDGIO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/UN-SDGIO)
+//Ontology contributions
 
 [Competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions)
+//List of questions linking to answers in thesis pieces page.
 
-[Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Lookup-author-of-ontology-term)
+[thesis pieces](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces)
+//First written drafts of written sections, answers to competency questions etc. 
+
+[interlinking AWI data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets)
+//Data sets to be used
 
 [cryptocurrency ontology connection](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryptocurrency-ontology-connection)
-
-## Ontology Contributions
-
-[ENVO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/ENVO)
-
-[PATO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/PATO)
-
-[PCO](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/PCO)
+//Outside scope of thesis, but long term goals to work toward.
