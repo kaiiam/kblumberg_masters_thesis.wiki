@@ -2,7 +2,7 @@ Competency questions:
 
 # completed
 
-### > "Can we find the author of an ontology term and if so give me their contact information"
+> "Can we find the author of an ontology term and if so give me their contact information"
 
 [question completed, writing incomplete](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
 
@@ -35,6 +35,10 @@ Competency questions:
 > "Can PCO classes describing bloom dynamics be used to represent knowledge about where and when a phytoplankton bloom may have occurred within satellite chlorophyll data?"
 
 [barely started](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-classes-used-to-represent-knowledge-about-phytoplankton-blooms-in-satellite-chlorophyll-data)
+
+# working ideas
+
+**A question or two about sea ice classes or glaciers referencing my lab rotation work.**
 
 
 # old/other ideas
