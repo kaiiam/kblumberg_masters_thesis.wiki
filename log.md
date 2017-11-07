@@ -48,6 +48,7 @@
 
 **week 8:**
 [06.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
+[07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
 
 # 19.09.17
 
@@ -1375,7 +1376,69 @@ A limiting factor which consists of light from solar electromagnetic radiation, 
 ```
 can use ENVO:[electromagnetic radiation](http://purl.obolibrary.org/obo/ENVO_01001026)
 
-To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
+To be able to express light there is an issue [NTRs: radiation](https://github.com/EnvironmentOntology/envo/issues/255) which uses NPO's way of modeling it. According to Chris on the [npo issue 6](https://github.com/sobolevnrm/npo/issues/6) the NPO definition for radiation came from NCIT. Pier suggests I should
+ fork ENVO and try to import the relevant classes (the electromagnetic radiation hierarchy) from [NPO](http://bioportal.bioontology.org/ontologies/NPO)
 
 I could also try to deal with the PAR issue [New class: photosynthetically active radiation #364](https://github.com/EnvironmentOntology/envo/issues/364) while I'm at it. 
 
+# 07.11.17
+
+From Pier Ofert some recomendations for applying for phd funding. 
+
+[cordis](http://cordis.europa.eu/home_en.html) the Community Research and Development Service, hosts material regarding funding opportunities, the most relevant being [Horizon 2020](http://ec.europa.eu/programmes/horizon2020/)
+
+## [Excellent Science](http://ec.europa.eu/programmes/horizon2020/en/h2020-section/excellent-science)
+
+### [Future and Emerging Technologies (FET) page](http://ec.europa.eu/programmes/horizon2020/node/94)
+Could also look for potential opportunities in here 
+
+### [Marie Skłodowska-Curie actions](http://ec.europa.eu/programmes/horizon2020/node/8)
+This seems like the place to look for phd funding opportunities. See the [Work Programme 2018 - 2020 pdf](http://ec.europa.eu/research/participants/data/ref/h2020/wp/2018-2020/main/h2020-wp1820-msca_en.pdf)
+This has the instances of the marie-currie actions available for the 2018-2020 time frame. Also see the [applying and submitting grant proposals page](http://ec.europa.eu/research/participants/docs/h2020-funding-guide/grants/applying-for-funding/submit-proposals_en.htm)
+
+For Marie Skłodowska-Curie actions, [Work Programme 2018 - 2020 pdf](http://ec.europa.eu/research/participants/data/ref/h2020/wp/2018-2020/main/h2020-wp1820-msca_en.pdf) see:
+Eligibility and admissibility conditions: 
+> The admissibility conditions are described in General Annex  B  of  the  work  programme.  The  eligibility  conditions  for  Marie  Skłodowska-Curie actions apply. Please read the dedicated section in the Marie Skłodowska-Curie  part  of  the work programme.
+
+Evaluation  criteria,  scoring  and  threshold: 
+> The  selection  criteria  are  described  in  General Annex  H  of  the  work  programme.  The  award  criteria,  scoring  and  threshold  for  Marie Skłodowska-Curie actions apply. Please read the dedicated section in the Marie Skłodowska-Curie part of the work programme.
+
+Evaluation Procedure: 
+> The evaluation procedure for Marie Skłodowska-Curie actions applies. 
+Please read the dedicated section in the Marie Skłodowska-Curie part of the work programme. 
+
+
+**Research networks (ITN): support for Innovative Training Networks**
+// for cross institutional degree, perhaps we could try to partner York with [JCOMM](http://www.jcomm.info/index.php?), or Antje's group or another of Piers collaborators. 
+
+> ITN   supports   competitively   selected   joint   research   training   and/or   doctoral 
+programmes,  implemented  by  partnerships  of  universities,  research  institutions,  research 
+infrastructures,  businesses,  SMEs,  and  other  socioeconomic  actors  from  different  countries 
+across Europe and beyond.
+
+> Partnerships  take  the  form  of collaborative  European  Training  Networks  (ETN),  European 
+Industrial Doctorates (EID) or European Joint Doctorates (EJD)
+
+focuses on inter-organizational collaboration. 
+
+**Individual fellowships (IF)**
+//Pier Ofert mentioned this, could cover a couple years phd salary, if this applies to mobility being between Germany and the UK? Pier O said it might. 
+
+**Co-funding of regional, national and international programmes that finance fellowships involving mobility to or from another country (COFUND)**
+It says: "The scheme can support doctoral and fellowship programmes."
+This may have been what Pier O was referring to. 
+Their doctoral programs:
+
+> Doctoral programmes address the development and broadening of the research competencies of  early-stage  researchers.  The  training  follows  the EU  Principles  on  Innovative  Doctoral Training.  Substantial  training  modules,  including  digital  ones,  addressing  key  transferable skills  common  to  all  fields  and  fostering  the  culture  of  Open  Science,  innovation  and entrepreneurship  will  be  supported.  Collaboration  with  a  wider  set  of  partner  organisations, including from   the   non-academic   sector,   which   may   provide   hosting   or   secondment opportunities   or   training   in   research   or   transferable   skills,   as   well  as   innovative and interdisciplinary  elements  of  the  proposed  programme,  will  be  positively  taken  into  account during the evaluation.
+
+Also: "Each researcher must be enrolled in a doctoral programm" //I'm not sure if this means I would have to be accepted into a doctoral program first then being accepted could apply for this?
+
+
+**Research and Innovation Staff Exchanges (RISE)** 
+short term funding, but check for it.
+
+> The  RISE  scheme  promotes  international  and  cross-sector  collaboration  through 
+exchanging research and innovation staff, and sharing knowledge and ideas from research to 
+market (and vice-versa).
+
+Doesn't look as promising. 
