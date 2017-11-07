@@ -1396,7 +1396,7 @@ Could also look for potential opportunities in here
 This seems like the place to look for phd funding opportunities. See the [Work Programme 2018 - 2020 pdf](http://ec.europa.eu/research/participants/data/ref/h2020/wp/2018-2020/main/h2020-wp1820-msca_en.pdf)
 This has the instances of the marie-currie actions available for the 2018-2020 time frame. Also see the [applying and submitting grant proposals page](http://ec.europa.eu/research/participants/docs/h2020-funding-guide/grants/applying-for-funding/submit-proposals_en.htm)
 
-For Marie Skłodowska-Curie actions, [Work Programme 2018 - 2020 pdf](http://ec.europa.eu/research/participants/data/ref/h2020/wp/2018-2020/main/h2020-wp1820-msca_en.pdf) see:
+For Marie Skłodowska-Curie actions, [Work Programme 2018 - 2020 pdf](http://ec.europa.eu/research/participants/data/ref/h2020/wp/2018-2020/main/h2020-wp1820-msca_en.pdf) see (I believe p59 is what theses are referencing):
 Eligibility and admissibility conditions: 
 > The admissibility conditions are described in General Annex  B  of  the  work  programme.  The  eligibility  conditions  for  Marie  Skłodowska-Curie actions apply. Please read the dedicated section in the Marie Skłodowska-Curie  part  of  the work programme.
 
