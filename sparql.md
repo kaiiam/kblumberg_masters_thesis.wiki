@@ -42,9 +42,28 @@ WHERE
 This isn't working for now, I'll try to learn more about dbpedia to be able to use the right predicate. 
 
 trying to use this as object: http://dbpedia.org/page/Category:Canadian_rock_guitarists also link comes up as 
-http://dbpedia.org/resource/Category:Canadian_rock_guitarists
+http://dbpedia.org/resource/Category:Canadian_rock_guitarists and this bit d:birthDate
+... still no.
 
-d:birthDate
+try a question like 
+> "Get me all artists who played with the artist jimi hendrix, and where they were born. 
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+
+SELECT ?artist ?place
+WHERE
+{
+
+?artist d:associatedBand :Jimi_Hendrix.
+?artist d:birthPlace ?place
+
+}
+
+```
+this works
+
+> 
 
 
 # [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
