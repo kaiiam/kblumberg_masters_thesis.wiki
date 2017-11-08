@@ -1459,3 +1459,7 @@ He will give me some best practice protocols to clean up, and convert into html.
 # 08.11.17
 
 Reading sparql book, waiting for the best practice protocols to clean up. 
+
+working on sparql queries of dbpedia see [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql).
+
+Idea from Pier to become a dbpedia/wikipedia editor and add some ENVO annotations to some sea ice environment classes (like ones from my lab rotation) to demonstrate an outreach case for the awi to have knowledge quickly disseminated to the public on Wikipedia. 
