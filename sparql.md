@@ -41,9 +41,7 @@ WHERE
   ?guitarist dcterms:subject crg  .
 }
 ```
-
 for whatever reason using <http://dbpedia.org/resource/Category:Canadian_rock_guitarists> works but: PREFIX c: <http://dbpedia.org/page/Category/> and c:Canadian_rock_guitarists doesn't
-
 
 ```
 PREFIX d: <http://dbpedia.org/ontology/>
@@ -84,16 +82,47 @@ PREFIX d: <http://dbpedia.org/ontology/>
 SELECT ?artist ?place
 WHERE
 {
-
 ?artist d:associatedBand :Jimi_Hendrix.
 ?artist d:birthPlace ?place
-
 }
-
 ```
 this works
 
-> 
+#### querying dbpedia for ice related environments. 
+
+```
+SELECT ?property ?hasValue ?isValueOf
+WHERE {
+  { <https://en.wikipedia.org/wiki/Glacier> ?property ?hasValue }
+  UNION
+  { ?isValueOf ?property <http://dbpedia.org/ontology/Person> }
+}
+```
+ doesn't really work as expected because the results are patchy of random predicates. 
+
+Could try to explain the need to add a bit of ontological strutre to 
+
+
+
+Knowledge graphs are becoming more popular and useful, need to bridge the gap between patchy but growing resources such as Wikipedia, and expert knowledge (locked away in text books), using an ontology helps to bridge this, it can be applied to querying Wikipedia data and for improved semantic representation make data FAIR. Ontology for an agreed upon term structure, (could use the band name example this concept should be aggreed up but it is misused in annotation, jimi hendrix the person was annotated as a band in wikipedia). 
+
+> what is the relationship between glacier and ice in dbpedia?
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX crg: <http://dbpedia.org/resource/Category:>
+
+SELECT ?p1 ?p2
+
+WHERE {
+   { :Glacier ?p1 crg:Bodies_of_ice .}
+UNION
+   {:Ice ?p2 :Glacier .}
+}
+```
+I had to manually search for this Bodies_of_ice object. Would need to write a query which tests for predicates which inherit ice. I'll have to learn how to do this. 
+
+
 
 
 # [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
