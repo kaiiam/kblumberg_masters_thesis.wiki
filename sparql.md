@@ -70,9 +70,9 @@ WHERE
   ?guitarist dcterms:subject crg:Canadian_rock_guitarists  .
 }
 ```
+Also works.
 
-
-add this bit d:birthDate
+// to do add this bit d:birthDate
 
 
 try a question like 
