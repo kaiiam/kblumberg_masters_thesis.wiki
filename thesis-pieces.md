@@ -27,6 +27,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Example GFbio use cases of ontology term requests from the scientific community](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#example-gfbio-use-cases-of-ontology-term-requests-from-the-scientific-community)
 
+[best practice protocols](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#best-practice-protocols)
+
 ## [ontology contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#ontology-contributions-1)
 
 [PCO contributions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pco-contributions)
@@ -214,6 +216,7 @@ On the theme of annotating data with ontology classes using examples from GFbio 
 2) Disscuss a how to propagate ontology annotations done on a sample back up to a whole data set inoreder to be able to do a semantic search (for example with GFbio) for ontology classes associated with datasets. Now the envo anotations are in the samples not in the data sets. Does GFbio propagate all unique envo terms from all samples in a dataset up to the dataset level, or do we annotate a dataset only with higher level classes. 
 
 
+## best practice protocols
 
 
 # ontology contributions
