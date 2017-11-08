@@ -21,6 +21,31 @@ arq --data ex002.ttl --query ex003.rq
 ```
 works as in the book. 
 
+### querying dbpedia
+
+[snorql](http://dbpedia.org/snorql/) 
+example query is nice, I want to try my own.
+
+> "Find the birthdays of all Canadian rock guitarists."
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX c: <http://dbpedia.org/page/Category/>
+PREFIX r: <http://purl.org/dc/terms/>
+
+SELECT ?guitarist
+WHERE
+{
+  ?guitarist r:subject :Canadian_rock_guitarists  .
+}
+```
+This isn't working for now, I'll try to learn more about dbpedia to be able to use the right predicate. 
+
+trying to use this as object: http://dbpedia.org/page/Category:Canadian_rock_guitarists also link comes up as 
+http://dbpedia.org/resource/Category:Canadian_rock_guitarists
+
+d:birthDate
+
 
 # [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
 
