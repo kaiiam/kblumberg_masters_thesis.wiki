@@ -41,6 +41,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 ## [knowledge outreach](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#knowledge-outreach)
 
+
+
 ***********************************************************************************************************
 
 # [competency questions](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Competency-questions)
@@ -238,7 +240,7 @@ include releases from lab rotation
 ## PATO contributions
 
 
-# [knowledge outreach]
+# knowledge outreach
 [log entry here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081117)
 
 Become a dbpedia/wikipedia editor and add some ENVO annotations to some sea ice environment classes (like ones from my lab rotation) to demonstrate an outreach case for the awi to have knowledge quickly disseminated to the public on Wikipedia.
