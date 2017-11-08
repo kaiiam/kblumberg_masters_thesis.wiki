@@ -1,6 +1,20 @@
+# Table of Contents:
+
+[learning sparql book tutorials]
+
+[cambridge semantics sparql tutorial]
+
+[spqarl web search engines]
+
+[Other sparql programs]
+
 # [learning sparql book tutorials](http://www.learningsparql.com/2ndeditionexamples/index.html)
 
 also check out the [SPARQL in 11 minutes](https://www.youtube.com/watch?v=FvGndkpa4K0)
+
+```
+arq --query
+```
 
 # [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
 
@@ -11,7 +25,7 @@ what rdf data looks like ![](http://medbiq.org:8090/medbiq/download/attachments/
 [Turtle - Terse RDF Triple Language](https://www.w3.org/TeamSubmission/turtle/)
 
 
-## spqarl web search engines:
+# spqarl web search engines:
 
 [OpenJena's ARQ](http://sparql.org/sparql.html) doesn't see to work
 
@@ -26,13 +40,12 @@ example from the foaf tutorial [foaf:name](http://xmlns.com/foaf/spec/#term_name
 [Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) cool guy invented the world wide web. Has some interesting seeming ted talks and essays. his friend [john seely brown](http://www.johnseelybrown.com/) also has a cool site with some interesting videos. 
 
 
-## sparql use examples:
+# Other sparql programs
 
-[Hexastore](http://crubier.github.io/Hexastore) the code seems to be depricated and I couldn't figure out how to get it to run. 
+[Hexastore](http://crubier.github.io/Hexastore) the code seems to be deprecated and I couldn't figure out how to get it to run. 
 
 [d3sparql](https://github.com/ktym/d3sparql) like a sophisticated sparql endpoint has some cool example tutorials where it queries data from a variety of places and creates visualizations such as charts and graphs. 
 
-
-# [any23](https://any23.apache.org/)
+[any23](https://any23.apache.org/)
 
 Anything To Triples is a library, a web service and a command line tool that extracts structured data in RDF format from a variety of Web documents. Any23 is licensed under the Apache License v2.0. [DOAP found here](https://s.apache.org/roxX) [download page](http://any23.apache.org/download.html) It can extract triples using the [OpenIE System](https://github.com/allenai/openie-standalone) The Open IE system runs over sentences and creates extractions that represent relations in text, in the case of Any23, this results in triples.
