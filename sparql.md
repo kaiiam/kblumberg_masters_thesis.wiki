@@ -1,20 +1,26 @@
 # Table of Contents:
 
-[learning sparql book tutorials]
+[learning sparql book tutorials](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#learning-sparql-book-tutorials)
 
-[cambridge semantics sparql tutorial]
+[cambridge semantics sparql tutorial](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#cambridge-semantics-sparql-tutorial)
 
-[spqarl web search engines]
+[spqarl web search engines](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#spqarl-web-search-engines)
 
-[Other sparql programs]
+[Other sparql programs](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#other-sparql-programs)
 
 # [learning sparql book tutorials](http://www.learningsparql.com/2ndeditionexamples/index.html)
 
 also check out the [SPARQL in 11 minutes](https://www.youtube.com/watch?v=FvGndkpa4K0)
 
+I had previously installed [arq jena](http://jena.apache.org/documentation/query/) during my lab rotation. *I will have to install this on APHROS when it's back up [see issue 12](https://github.com/kaiiam/kblumberg_masters_thesis/issues/12). 
+
+Running examples from the book, in my local computer path: ``/home/kai/Desktop/grad_school/marmic/master_thesis/sparql_exercises/learning_SPARQL_examples``
+
 ```
-arq --query
+arq --data ex002.ttl --query ex003.rq
 ```
+works as in the book. 
+
 
 # [cambridge semantics sparql tutorial](https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-by-example/)
 
