@@ -49,6 +49,7 @@
 **week 8:**
 [06.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
 [07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071117),
+[08.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081117),
 
 # 19.09.17
 
@@ -1454,3 +1455,7 @@ try to write a cofund grand if Pier is accepted. Pier thinks it may be a non iss
 
 ## From pier:
 He will give me some best practice protocols to clean up, and convert into html. 
+
+# 08.11.17
+
+Reading sparql book, waiting for the best practice protocols to clean up. 
