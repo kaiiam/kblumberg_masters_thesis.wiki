@@ -244,3 +244,6 @@ include releases from lab rotation
 [log entry here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081117)
 
 Become a dbpedia/wikipedia editor and add some ENVO annotations to some sea ice environment classes (like ones from my lab rotation) to demonstrate an outreach case for the awi to have knowledge quickly disseminated to the public on Wikipedia.
+
+
+(for the intro:) Knowledge graphs are becoming more popular and useful, need to bridge the gap between patchy but growing resources such as Wikipedia, and expert knowledge (locked away in text books), using an ontology helps to bridge this, it can be applied to querying Wikipedia data and for improved semantic representation make data FAIR. Ontology for an agreed upon term structure
