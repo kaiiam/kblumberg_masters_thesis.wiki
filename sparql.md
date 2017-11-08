@@ -31,19 +31,49 @@ example query is nice, I want to try my own.
 ```
 PREFIX d: <http://dbpedia.org/ontology/>
 PREFIX c: <http://dbpedia.org/page/Category/>
-PREFIX r: <http://purl.org/dc/terms/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+PREFIX crg: <http://dbpedia.org/resource/Category:Canadian_rock_guitarists>
 
 SELECT ?guitarist
 WHERE
 {
-  ?guitarist r:subject :Canadian_rock_guitarists  .
+  ?guitarist dcterms:subject crg  .
 }
 ```
-This isn't working for now, I'll try to learn more about dbpedia to be able to use the right predicate. 
 
-trying to use this as object: http://dbpedia.org/page/Category:Canadian_rock_guitarists also link comes up as 
-http://dbpedia.org/resource/Category:Canadian_rock_guitarists and this bit d:birthDate
-... still no.
+for whatever reason using <http://dbpedia.org/resource/Category:Canadian_rock_guitarists> works but: PREFIX c: <http://dbpedia.org/page/Category/> and c:Canadian_rock_guitarists doesn't
+
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX crg: <http://dbpedia.org/resource/Category:Canadian_rock_guitarists>
+
+SELECT ?guitarist
+WHERE
+{
+  ?guitarist dcterms:subject crg:  .
+}
+```
+also works. 
+
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX crg: <http://dbpedia.org/resource/Category:>
+
+SELECT ?guitarist
+WHERE
+{
+  ?guitarist dcterms:subject crg:Canadian_rock_guitarists  .
+}
+```
+
+
+add this bit d:birthDate
+
 
 try a question like 
 > "Get me all artists who played with the artist jimi hendrix, and where they were born. 
