@@ -50,6 +50,7 @@
 [06.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061117),
 [07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071117),
 [08.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081117),
+[09.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091117),
 
 # 19.09.17
 
@@ -1463,3 +1464,27 @@ Reading sparql book, waiting for the best practice protocols to clean up.
 working on sparql queries of dbpedia see [sparql page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql).
 
 Idea from Pier to become a dbpedia/wikipedia editor and add some ENVO annotations to some sea ice environment classes (like ones from my lab rotation) to demonstrate an outreach case for the awi to have knowledge quickly disseminated to the public on Wikipedia. 
+
+# 09.11.17
+Reading sparql book, trying queries. 
+
+from ex052.rq
+```
+PREFIX foaf: <http://xmlns.com/foaf/0.1/> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?propertyLabel ?value 
+
+#FROM <http://xmlns.com/foaf/spec/index.rdf>
+WHERE
+{
+  ?s ?property ?value . 
+  ?property rdfs:label ?propertyLabel . 
+}
+```
+I learned you can locally run such a script and call data using a url you run it like this:
+
+``arq --data ex050.ttl --data http://xmlns.com/foaf/spec/index.rdf --query ex052.rq``
+arq can take multiple --data arguments which can be hosted locally or be a url to a resource like rdf, I guess the same would apply with an link to a .owl ontology file?
+
+like I did in this line to get to ENVO on the ontobee sparql endpoint ``FROM <http://purl.obolibrary.org/obo/merged/ENVO>``
