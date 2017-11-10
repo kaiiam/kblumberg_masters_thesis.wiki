@@ -1563,3 +1563,5 @@ fixed the issue data vs datetime issue
 
 
 try using [any23](https://any23.apache.org/) to convert some awi excel data to rdf to query it as an example of what I'm doing in the future. 
+
+try installing [any23-cli-2.1.tar.gz](http://www.apache.org/dyn/closer.lua/any23/2.1/apache-any23-cli-2.1.tar.gz)
