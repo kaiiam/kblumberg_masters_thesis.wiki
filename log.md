@@ -51,6 +51,7 @@
 [07.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071117),
 [08.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081117),
 [09.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091117),
+[10.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101117),
 
 # 19.09.17
 
@@ -1488,3 +1489,16 @@ I learned you can locally run such a script and call data using a url you run it
 arq can take multiple --data arguments which can be hosted locally or be a url to a resource like rdf, I guess the same would apply with an link to a .owl ontology file?
 
 like I did in this line to get to ENVO on the ontobee sparql endpoint ``FROM <http://purl.obolibrary.org/obo/merged/ENVO>``
+
+# 10.11.17
+
+This is a neat use of the + from regular expressions added to the predicate in a sparql tripple. This allows us to search for ?s that cite paperA and recursively papers that cite papers that cite paperA etc. Perhaps this could be used to to try and link relations that are related to other relations etc for some of my competency questions. 
+```
+# filename: ex078.rq
+
+PREFIX : <http://learningsparql.com/ns/papers#>
+PREFIX c: <http://learningsparql.com/ns/citations#> 
+
+SELECT ?s
+WHERE { ?s c:cites+ :paperA . }
+```
