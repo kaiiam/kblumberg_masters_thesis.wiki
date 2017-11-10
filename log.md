@@ -1545,3 +1545,21 @@ FILTER (str(?birthdate) <= "1990")
 ```
 The commented out lines didn't work because of the some probably just one incorrect data values which threw off the datatype = xsd:datetime, I tried to FILTER for non xsd:datetype objects and to coalesce awawy bad objeccts as sugested [here](https://stackoverflow.com/questions/7582158/how-to-skip-bad-dates-in-dbpedia-sparql-request) and [here](https://stackoverflow.com/questions/13896118/how-to-validate-datetime-object-in-sparql-virtuoso-22007-error-dt006) but they didn't work. but the more hack just using the date solution worked for the dbpedia data. Presumably this same structure using a line such as ``FILTER (xsd:dateTime(?birthdate) >= "1970-01-01"^^xsd:date)`` should work with properly formatted xsd:datetype objects
 
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX crg: <http://dbpedia.org/resource/Category:>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?guitarist ?birthdate
+WHERE {
+?guitarist dcterms:subject crg:Canadian_rock_guitarists  .
+?guitarist d:birthDate ?birthdate .
+FILTER ( datatype(?birthdate) = xsd:date)
+FILTER (xsd:date(?birthdate) >= "1970-01-01"^^xsd:date && xsd:date(?birthdate) <= "1990-01-01"^^xsd:date )
+}
+```
+fixed the issue data vs datetime issue
+
+
+try using [any23](https://any23.apache.org/) to convert some awi excel data to rdf to query it as an example of what I'm doing in the future. 
