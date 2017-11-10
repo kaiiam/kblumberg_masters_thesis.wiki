@@ -1502,3 +1502,46 @@ PREFIX c: <http://learningsparql.com/ns/citations#>
 SELECT ?s
 WHERE { ?s c:cites+ :paperA . }
 ```
+
+can also do property paths:
+
+``WHERE { ?s c:cites/c:cites/c:cites :paperA . }``
+like would be in a unix directory structure. this is asking for papers 3 citation links away. 
+
+can also use the ^ as inverse operator and flip the subject and object around. This could be useful for a predicate relationship that's only going in one direction, e.g. if relation "cites" exists but "cited by" doesn't in the relations ontology. 
+
+```
+SELECT ?s
+WHERE { :paperA ^c:cites ?s }
+```
+We can mix the ^ and property path like so: 
+
+``?s c:cites/^c:cites :paperF .``
+
+get me any paper that cites a paper cited by paper F, wow, cool stuff for traversing knowledge graphs. 
+
+
+try an example using filter to get get canadian rock guitarists born after 1970.
+
+```
+PREFIX d: <http://dbpedia.org/ontology/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX crg: <http://dbpedia.org/resource/Category:>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?guitarist ?birthdate
+WHERE {
+?guitarist dcterms:subject crg:Canadian_rock_guitarists  .
+?guitarist d:birthDate ?birthdate .
+#FILTER(datatype(?birthdate) = <http://www.w3.org/2001/XMLSchema#dateTime>)
+#coalesce(xsd:datetime(?birthdate), '1000-01-01')
+#FILTER ( datatype(?birthdate) = xsd:datetime )
+#FILTER ( coalesce(xsd:datetime(str(?birthdate)), '!') != '!')
+#FILTER (xsd:dateTime(?birthdate) >= "1970-01-01"^^xsd:date)
+
+FILTER (str(?birthdate) >= "1970")
+FILTER (str(?birthdate) <= "1990")
+}
+```
+The commented out lines didn't work because of the some probably just one incorrect data values which threw off the datatype = xsd:datetime, I tried to FILTER for non xsd:datetype objects and to coalesce awawy bad objeccts as sugested [here](https://stackoverflow.com/questions/7582158/how-to-skip-bad-dates-in-dbpedia-sparql-request) and [here](https://stackoverflow.com/questions/13896118/how-to-validate-datetime-object-in-sparql-virtuoso-22007-error-dt006) but they didn't work. but the more hack just using the date solution worked for the dbpedia data. Presumably this same structure using a line such as ``FILTER (xsd:dateTime(?birthdate) >= "1970-01-01"^^xsd:date)`` should work with properly formatted xsd:datetype objects
+
