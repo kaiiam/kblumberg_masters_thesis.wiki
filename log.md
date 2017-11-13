@@ -1577,4 +1577,17 @@ also trying with the [apache-any23-2.1-src.tar.gz](http://www.apache.org/dyn/clo
 # 13.11.17
 The sparql book has it's exercises available online to query from http://learningsparql.com/2ndeditionexamples/
 
-for example http://learningsparql.com/2ndeditionexamples/ex012.ttl which I could try to figure out any23 with. 
+for example http://learningsparql.com/2ndeditionexamples/ex012.ttl which I could try to figure out any23 with.
+
+trying to use the [Apache Any23 REST Service](https://any23.apache.org/service.html)
+
+local directory on my computer ``~/Desktop/grad_school/marmic/master_thesis/sparql_exercises/testing``
+
+and some [Inorganic nutrients awi data](https://doi.pangaea.de/10.1594/PANGAEA.834685)
+
+the rest server [can take several formats](https://any23.apache.org/supported-formats.html) including HTML data, so I'll take the data from this [html link](https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download) (I clicked view as html on pangaea.) alternatively the server can take csv, so I could try downloading the file as tsv, convert to csv and use that. to try later perhaps. 
+
+format: ``http://<any23-service-host>/<output-format>/<input-uri>``
+
+trying: ``http://any23.org/ttl/https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download``
+
