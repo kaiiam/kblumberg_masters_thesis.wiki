@@ -1681,3 +1681,11 @@ I will switch to working in ``~/Desktop/grad_school/marmic/master_thesis/kblumbe
 ``any23 rover -f turtle -o test_inorganic_chem.ttl test_inorganic_chem.csv``
 
 OK this works, I have the data as in turtle format. The subjects are of relative position on my computer like ``<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem.csvEvent2>`` It recognizes some data types such as ``http://www.w3.org/2000/01/rdf-schema#label`` in the predicate or ``"3"^^<http://www.w3.org/2001/XMLSchema#integer>`` in the object position. however their are no prefixes. Perhaps I can see if specifying prefixes is one of the rover options. 
+
+The idea now being that I download a bunch of awi data clean it up use ontology terms when possible and query the local datastore as an example of what semantically querably data should be like? 
+
+I asked Antonio if such a querying schema already exists, he sent Links from  [micro3 grant agreement](https://www.microb3.eu/sites/default/files/deliverables/MB3_D3_3_PU.pdf) and [sea data net](https://www.seadatanet.org/) this searches pangaea and other data providers, is a higher level gui like pangaea to "shop" for data. similar is the [geo seas data shop](http://www.geo-seas.eu/). There is a similar gui data access portal from [NOAA](https://www.ncdc.noaa.gov/cdo-web/datatools). These are probably using machine interoperable querying something like sparql in the back end, but that doesn't seem to be available for the end users. So I'm still unsure if using my masters as a test case of querying for data (converted from PANGAEA to RDF) is redundant or not. I will have to discuss this with Pier. But for now I will try to query this example inorganic chem data. 
+
+Query local ttl of inorganic chem data something along the lines of:
+
+> Get me all sampling events where the [NO3]- was below 5 [µmol/l]
