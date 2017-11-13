@@ -1688,4 +1688,44 @@ I asked Antonio if such a querying schema already exists, he sent Links from  [m
 
 Query local ttl of inorganic chem data something along the lines of:
 
-> Get me all sampling events where the [NO3]- was below 5 [µmol/l]
+> Get me all sampling events where the Nitrate was below 10 [µmol/l] and the ?Latitude is less than 79 degrees. 
+
+```
+PREFIX ietf: <http://tools.ietf.org/html/>
+PREFIX file: <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem_cleaned.csv> 
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?Event ?Latitude ?Longitude ?Nitrate
+
+FROM <test_inorganic_chem_cleaned.ttl> 
+
+WHERE
+{ 
+?s a ietf:rfc4180Row .
+?s file:Event ?Event .
+?s file:Nitrate ?Nitrate .
+?s file:Latitude ?Latitude .
+?s file:Longitude ?Longitude .
+
+FILTER(xsd:float(?Nitrate) <= 10)
+FILTER(xsd:float(?Latitude) <= 79)
+}  
+```
+``arq --query test_inorganic_chem_cleaned.rq --data test_inorganic_chem_cleaned.ttl``
+
+it works output:
+
+```
+------------------------------------------------------------------------
+| Event | Latitude           | Longitude           | Nitrate           |
+========================================================================
+| "S3"  | "78.62"^^xsd:float | "5.0168"^^xsd:float | "5.67"^^xsd:float |
+| "S3"  | "78.62"^^xsd:float | "5.0168"^^xsd:float | "2.58"^^xsd:float |
+| "S3"  | "78.62"^^xsd:float | "5.0168"^^xsd:float | "6.04"^^xsd:float |
+| "S3"  | "78.62"^^xsd:float | "5.0168"^^xsd:float | "8.05"^^xsd:float |
+| "S3"  | "78.62"^^xsd:float | "5.0168"^^xsd:float | "3.82"^^xsd:float |
+------------------------------------------------------------------------
+```
+
+For pier's thing save as docx and html, use header formats H1 H2 etc. 
