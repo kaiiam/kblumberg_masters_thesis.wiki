@@ -1589,5 +1589,95 @@ the rest server [can take several formats](https://any23.apache.org/supported-fo
 
 format: ``http://<any23-service-host>/<output-format>/<input-uri>``
 
-trying: ``http://any23.org/ttl/https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download``
+trying: ``GET http://any23.org/ttl/https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download``
+This and going to the url: ``any23.org/any23/turtle/https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download`` both give the same errors:
 
+```
+Could not fetch input.
+================================================================
+java.io.IOException: Failed to fetch https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html: 400 Bad request
+	at org.apache.any23.http.DefaultHTTPClient.openInputStream(DefaultHTTPClient.java:104)
+	at org.apache.any23.source.HTTPDocumentSource.ensureOpen(HTTPDocumentSource.java:66)
+	at org.apache.any23.source.HTTPDocumentSource.openInputStream(HTTPDocumentSource.java:73)
+	at org.apache.any23.source.MemCopyFactory.createLocalCopy(MemCopyFactory.java:47)
+	at org.apache.any23.extractor.SingleDocumentExtraction.ensureHasLocalCopy(SingleDocumentExtraction.java:525)
+	at org.apache.any23.extractor.SingleDocumentExtraction.run(SingleDocumentExtraction.java:211)
+	at org.apache.any23.Any23.extract(Any23.java:300)
+	at org.apache.any23.Any23.extract(Any23.java:452)
+	at org.apache.any23.servlet.WebResponder.runExtraction(WebResponder.java:114)
+	at org.apache.any23.servlet.Servlet.doGet(Servlet.java:79)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:635)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:742)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:231)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:199)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:96)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:475)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:140)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:80)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:624)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:87)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.ajp.AjpProcessor.service(AjpProcessor.java:403)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:66)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:796)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1366)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1142)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:617)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:748)
+================================================================
+```
+
+
+``http://any23.org/any23/turtle/https://doi.pangaea.de/10.1594/PANGAEA.834685`` also didn't work 
+```
+Could not parse input.
+================================================================
+
+------------ BEGIN Exception context ------------
+ExtractionContext(urn:x-any23:rdf-jsonld:root-extraction-result-id:https://doi.pangaea.de/10.1594/PANGAEA.834685)
+Errors {
+}
+------------ END   Exception context ------------
+
+org.apache.any23.extractor.ExtractionException: Error while parsing RDF document.
+	at org.apache.any23.extractor.rdf.BaseRDFExtractor.run(BaseRDFExtractor.java:109)
+...
+```
+Perhaps it's because of the input format? 
+
+trying with the link from [Download dataset as tab-delimited text](https://doi.pangaea.de/10.1594/PANGAEA.834685?format=textfile)
+
+``http://any23.org/any23/turtle/https://doi.pangaea.de/10.1594/PANGAEA.834685?format=textfile``
+Again same issue ``Could not fetch input.``
+
+I'll try downloading it as tsv then maybe ...
+
+I will go back to trying the ``any23 rover [options] input IRIs {<url>|<file>}+``
+
+-f for format try something other than json and -e for extractors I should try an example with any web data to see if I can extract from it, or perhaps it even takes local files. 
+
+``any23 rover https://doi.pangaea.de/10.1594/PANGAEA.834685``
+get the error
+```
+Apache Any23 FAILURE
+
+Execution terminated with errors: Illegal character in path at index 12: Colorometric autoanalysis
+```
+
+maybe I try with a simple csv (or a cleaned up version of this one and see if I can convert it to rdf like that, perhaps the current format needs cleaning up before conversion, I think Pier said something to this effect. I made a simpler csv file and will try on it. 
+
+``any23 rover test_inorganic_chem.csv`` this works but I don't understand the output. I'll try making it a different file format than json, and output it to a file. 
+
+``any23 rover -f turtle test_inorganic_chem.csv`` gets it as turtle format which is good because I can query over that. 
+
+I will switch to working in ``~/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing`` so the files will be tracked on github. 
+
+``any23 rover -f turtle -o test_inorganic_chem.ttl test_inorganic_chem.csv``
+
+OK this works, I have the data as in turtle format. The subjects are of relative position on my computer like ``<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem.csvEvent2>`` It recognizes some data types such as ``http://www.w3.org/2000/01/rdf-schema#label`` in the predicate or ``"3"^^<http://www.w3.org/2001/XMLSchema#integer>`` in the object position. however their are no prefixes. Perhaps I can see if specifying prefixes is one of the rover options. 
