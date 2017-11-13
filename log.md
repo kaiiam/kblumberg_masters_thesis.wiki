@@ -53,6 +53,10 @@
 [09.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091117),
 [10.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101117),
 
+**week 9:**
+[13.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131117),
+
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
@@ -1567,3 +1571,10 @@ try using [any23](https://any23.apache.org/) to convert some awi excel data to r
 try installing [any23-cli-2.1.tar.gz](http://www.apache.org/dyn/closer.lua/any23/2.1/apache-any23-cli-2.1.tar.gz)
 
 also trying with the [apache-any23-2.1-src.tar.gz](http://www.apache.org/dyn/closer.lua/any23/2.1/apache-any23-2.1-src.tar.gz)
+
+
+
+# 13.11.17
+The sparql book has it's exercises available online to query from http://learningsparql.com/2ndeditionexamples/
+
+for example http://learningsparql.com/2ndeditionexamples/ex012.ttl which I could try to figure out any23 with. 
