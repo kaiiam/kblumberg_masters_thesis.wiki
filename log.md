@@ -1728,4 +1728,10 @@ it works output:
 ------------------------------------------------------------------------
 ```
 
-For pier's thing save as docx and html, use header formats H1 H2 etc. 
+For pier's thing save as docx and html, use header formats H1 H2 etc. I did it see commit from today and sent it back to him.
+
+I may need to make more turtle files to house assertions such as nitrate and phosphate are nutrients, to have as an additional from turtle file to query my local data store. This will enable me to do queries such as get me all instances of nutrients which are nice an ice mass, so the query will learn that nitrate and phosphate data are about nutrients. 
+
+Use the iao about relation, and the quality of relations in my turtle files (see board in kitchen), try to replace current the relations in my test_inorganic_chem_cleaned.csv file with those to link it to the ontology graph structure. 
+
+Another idea, if I get those other things to succeed and want to automate the process of making my local datastore, I could write python/bash scripts to do webgets on the list of pangaea data files (or even a more sophisticated web crawling script), use the python script to clean up/remove the headers, rename the columns. The have it call the any23 rover ... to make the ttl file perhaps I could even do it just once for each data type. Then Have the script go in to the ttl files and find/replace the necessary relations.  
