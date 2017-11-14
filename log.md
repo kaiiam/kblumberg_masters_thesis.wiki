@@ -1777,7 +1777,7 @@ The first line says the csv file points to an html row object which is the first
 The second line says the first row object has a row position of 0. change to inheres in? 
 
 ************************************************************************************************
-
+### NamedIndividual
 ```
 owl:NamedIndividual a rdfs:Class ;
      rdfs:label "NamedIndividual" ;
@@ -1793,19 +1793,23 @@ so I guess in RDF:
 then use it as: ``owl:NamedIndividual``
 
 
-IAO:[is about](http://purl.obolibrary.org/obo/IAO_0000136) 
+### IAO:[is about](http://purl.obolibrary.org/obo/IAO_0000136) 
 def: 
 > Is_about is a (currently) primitive relation that relates an information artifact to an entity.
 
-so in infer that the DOMAIN: is [information content entity](http://purl.obolibrary.org/obo/IAO_0000030) and the RANGE: is entity 
+Domain: [information content entity](http://purl.obolibrary.org/obo/IAO_0000030) 
 
-[inheres in](http://purl.obolibrary.org/obo/RO_0000052)
+Range: entity 
+
+### [inheres in](http://purl.obolibrary.org/obo/RO_0000052)
 
 > a relation between a specifically dependent continuant (the dependent) and an independent continuant (the bearer), in which the dependent specifically depends on the bearer for its existence
 
 Domain: specifically dependent continuant in this case: quality
 
 Range: independent continuant
+
+since the range is independent continuant the this cannot inhere in some row of a csv file which is an instance of an IAO:information content entity. As pier had suggested so I will have to rethink the schema. 
 
 
 ### IAO:[information content entity](http://purl.obolibrary.org/obo/IAO_0000030) 
