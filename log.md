@@ -55,6 +55,7 @@
 
 **week 9:**
 [13.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131117),
+[14.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141117),
 
 
 # 19.09.17
@@ -1735,3 +1736,42 @@ I may need to make more turtle files to house assertions such as nitrate and pho
 Use the iao about relation, and the quality of relations in my turtle files (see board in kitchen), try to replace current the relations in my test_inorganic_chem_cleaned.csv file with those to link it to the ontology graph structure. 
 
 Another idea, if I get those other things to succeed and want to automate the process of making my local datastore, I could write python/bash scripts to do webgets on the list of pangaea data files (or even a more sophisticated web crawling script), use the python script to clean up/remove the headers, rename the columns. The have it call the any23 rover ... to make the ttl file perhaps I could even do it just once for each data type. Then Have the script go in to the ttl files and find/replace the necessary relations.  
+
+# 14.11.17
+
+The csv data is converted to triple as follows: 
+
+The first rows of headers each is a URI to a local object and they have rdf labels and column positions for example:
+```
+<file:/...c.csvEvent>
+   rdf:label "Event";
+   rfc:cposition 0. 
+```
+We want to change these <file:/...c.csvEvent> to be a a new quality class created with the same design pattern as ENVO:[concentration of nitrate in groundwater](http://purl.obolibrary.org/obo/ENVO_09200020)
+
+
+The next rows (after the first header row) are data objects for example:
+```
+<file:/...c.csvrow0/>
+   a html:row;
+   <file:/...c.csvEvent> "HG_I" ;
+   <file:/...c.csvDatetime> "2013-06-26T06:04" ;
+   <file:/...c.csvLatitude> "79.1338" ;
+   <file:/...c.csvNitrate> "1.64" ;
+    ...
+```
+We could change the "a html:row", to "a IAO:[data item](http://purl.obolibrary.org/obo/IAO_0000027)" or IAO:[information content entity](http://purl.obolibrary.org/obo/IAO_0000030) 
+
+These <file:/...c.csvEvent>, <c.csv.X> are pointers to the column header objects in the first row, These predicates could be replaced with the IAO:[is about](http://purl.obolibrary.org/obo/IAO_0000136) relation.
+
+
+This is followed by two more lines:
+
+```
+<file:/path/to/c.csv> html:row <file:/...c.csvrow0/> .
+
+<file:/...c.csvrow0/> html:rowPosition> "0" .
+```
+The first line says the csv file points to an html row object which is the first row object. This could be changed to ... not sure...
+
+The second line says the first row object has a row position of 0. change to inheres in? 
