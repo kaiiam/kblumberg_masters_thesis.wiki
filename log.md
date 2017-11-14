@@ -1791,3 +1791,10 @@ so I guess in RDF:
 ``@ PREFIX owl: <http://www.w3.org/2002/07/owl#>``
 
 then use it as: ``owl:NamedIndividual``
+
+
+IAO:[is about](http://purl.obolibrary.org/obo/IAO_0000136) 
+def: 
+> Is_about is a (currently) primitive relation that relates an information artifact to an entity.
+
+so in infer that the DOMAIN: is [information content entity](http://purl.obolibrary.org/obo/IAO_0000030) and the RANGE: is entity 
