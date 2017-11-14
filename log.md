@@ -1798,3 +1798,18 @@ def:
 > Is_about is a (currently) primitive relation that relates an information artifact to an entity.
 
 so in infer that the DOMAIN: is [information content entity](http://purl.obolibrary.org/obo/IAO_0000030) and the RANGE: is entity 
+
+[inheres in](http://purl.obolibrary.org/obo/RO_0000052)
+
+> a relation between a specifically dependent continuant (the dependent) and an independent continuant (the bearer), in which the dependent specifically depends on the bearer for its existence
+
+Domain: specifically dependent continuant in this case: quality
+
+Range: independent continuant
+
+
+### IAO:[information content entity](http://purl.obolibrary.org/obo/IAO_0000030) 
+
+> A generically dependent continuant that is about some thing.
+
+Domain: generically dependent continuant
