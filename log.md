@@ -1775,3 +1775,19 @@ This is followed by two more lines:
 The first line says the csv file points to an html row object which is the first row object. This could be changed to ... not sure...
 
 The second line says the first row object has a row position of 0. change to inheres in? 
+
+************************************************************************************************
+
+```
+owl:NamedIndividual a rdfs:Class ;
+     rdfs:label "NamedIndividual" ;
+     rdfs:comment "The class of named individuals." ;
+     rdfs:isDefinedBy <http://www.w3.org/2002/07/owl#> ;
+     rdfs:subClassOf owl:Thing . 
+```
+
+so I guess in RDF:
+
+``@ PREFIX owl: <http://www.w3.org/2002/07/owl#>``
+
+then use it as: ``owl:NamedIndividual``
