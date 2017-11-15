@@ -1,29 +1,19 @@
 ```
-material entity
+material entity:
   ecological community
-    plankton community
-      phytoplankton community
-        diatom-dominated community
-  ...
-  microbial community
-    cyanobacteria-dominated microbial community*
-    ...
+    microbial community
+      cyanobacteria-dominated microbial community*
 
-process
+process:
   biological process
     ecological community process
-      community establishment process
-      multiplicative community growth to carrying capacity saturation transition
-        community bloom saturation
-          algal bloom saturation*
-      ...
+      community bloom saturation
+        algal bloom saturation*
 
-  population process
-    population bloom
-    carrying capacity saturation to population decline transition
-      population bloom collapse*
-    ...
-  
+    population process
+      population bloom
+      carrying capacity saturation to population decline transition
+        population bloom collapse*
 ```
 ### cyanobacteria-dominated microbial community
 ```
