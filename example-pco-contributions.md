@@ -9,7 +9,6 @@ process:
     ecological community process
       community bloom saturation
         algal bloom saturation*
-
     population process
       population bloom
       carrying capacity saturation to population decline transition
@@ -20,22 +19,14 @@ process:
 A microbial community which is composed primarily of bacteria of the phylum 
 Cyanobacteria.
 ```
-``is a 'microbial community'``
-
-``'composed primarily of' some Cyanobacteria`` 
-
-``'causal agent in' some 'photoautotrophy'`` 
-
-``'has part' some 'chlorophyll'`` 
+``is a 'microbial community'`` ``'composed primarily of' some Cyanobacteria`` ``'causal agent in' some 'photoautotrophy'`` ``'has part' some 'chlorophyll'`` 
 
 ### algal bloom saturation 
 ```
 A community process during which at least two of the populations in a algal 
 community undergoing a bloom, achieve a maximum growth rate and or size.   
 ```
-``is a 'community bloom saturation'``
-
-``'causally downstream of or within' some 'algal bloom process'``
+``is a 'community bloom saturation'`` ``'causally downstream of or within' some 'algal bloom process'``
 
 ### population bloom collapse
 ```
@@ -43,10 +34,6 @@ A population process during which the rapid growth of a population undergoing
 a population bloom ceases, and the population size decreases due to death, 
 predation, transport or displacement.
 ```
-``is a 'carrying capacity saturation to population decline transition'``
+``is a 'carrying capacity saturation to population decline transition'`` ``'has part' some 'population decline'``
 
-``'has part' some 'population decline'``
-
-``ends some 'population bloom'``
-
-``'causally downstream of or within' some 'population bloom'``
+``ends some 'population bloom'`` ``'causally downstream of or within' some 'population bloom'``
