@@ -1880,3 +1880,32 @@ Searching around for similar issues, I found [this stackoverflow post about Pyth
 Looking if I can do so in [apache jena](http://jena.apache.org/documentation/query/cmds.html)
 
 I wonder if this is the territory for a --namedgraph FILE : The data to query. It will be included as a named graph. From having a look at the [arq named graphs page](http://wifo5-03.informatik.uni-mannheim.de/bizer/ng4j/#ng-intro) and the sparql book, it seems named graphs exist at web uri's doesn't seem like this would work with local data. 
+
+Tried the python sparql a bit. I need the rdfextras modules to run 
+
+pip install rdfextras to import the #rdfextras.registerplugins() # so I can run Graph.query() (aka query the graph object) but 
+
+``pip install rdfextras`` doesn't work.
+
+```
+Exception:
+Traceback (most recent call last):
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/basecommand.py", line 215, in main
+    status = self.run(options, args)
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/commands/install.py", line 342, in run
+    prefix=options.prefix_path,
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/req/req_set.py", line 784, in install
+    **kwargs
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/req/req_install.py", line 851, in install
+    self.move_wheel_files(self.source_dir, root=root, prefix=prefix)
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/req/req_install.py", line 1064, in move_wheel_files
+    isolated=self.isolated,
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/wheel.py", line 345, in move_wheel_files
+    clobber(source, lib_dir, True)
+  File "/home/kai/.local/lib/python2.7/site-packages/pip/wheel.py", line 323, in clobber
+    shutil.copyfile(srcfile, destfile)
+  File "/usr/lib/python2.7/shutil.py", line 83, in copyfile
+    with open(dst, 'wb') as fdst:
+IOError: [Errno 13] Permission denied: '/usr/local/lib/python2.7/dist-packages/pyparsing.py'
+```
+I went to [this stack overflow page](https://stackoverflow.com/questions/22736014/getting-ioerror-errno-13-permission-denied-when-importing-pandas-datafra#24663620) and tried to do the chmod o+r trick but it isn't solving the problem yet. 
