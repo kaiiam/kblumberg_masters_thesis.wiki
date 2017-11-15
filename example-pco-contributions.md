@@ -34,6 +34,4 @@ A population process during which the rapid growth of a population undergoing
 a population bloom ceases, and the population size decreases due to death, 
 predation, transport or displacement.
 ```
-``is a 'carrying capacity saturation to population decline transition'`` ``'has part' some 'population decline'``
-
-``ends some 'population bloom'`` ``'causally downstream of or within' some 'population bloom'``
+``is a 'carrying capacity saturation to population decline transition'`` ``'has part' some 'population decline'`` ``ends some 'population bloom'`` ``'causally downstream of or within' some 'population bloom'``
