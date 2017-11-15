@@ -1,7 +1,7 @@
 ```
 material entity
   ecological community
-    plankton community*
+    plankton community
       phytoplankton community
         diatom-dominated community
   ...
@@ -11,15 +11,15 @@ material entity
 
 process
   biological process
-    ecological community process*
-      community establishment process*
+    ecological community process
+      community establishment process
       multiplicative community growth to carrying capacity saturation transition
         community bloom saturation
           algal bloom saturation*
       ...
 
   population process
-    population bloom*
+    population bloom
     carrying capacity saturation to population decline transition
       population bloom collapse*
     ...
@@ -27,7 +27,8 @@ process
 ```
 ### cyanobacteria-dominated microbial community
 ```
-A microbial community which is composed primarily of bacteria of the phylum Cyanobacteria.
+A microbial community which is composed primarily of bacteria of the phylum 
+Cyanobacteria.
 ```
 ``is a 'microbial community'``
 
@@ -45,7 +46,8 @@ A microbial community which is composed primarily of bacteria of the phylum Cyan
 
 ### algal bloom saturation 
 ```
-A community process during which at least two of the populations in a algal community undergoing a bloom, achieve a maximum growth rate and or size.   
+A community process during which at least two of the populations in a algal 
+community undergoing a bloom, achieve a maximum growth rate and or size.   
 ```
 ``is a 'community bloom saturation'``
 
@@ -53,7 +55,9 @@ A community process during which at least two of the populations in a algal comm
 
 ### population bloom collapse
 ```
-A population process during which the rapid growth of a population undergoing a population bloom ceases, and the population size decreases due to death, predation, transport or displacement.
+A population process during which the rapid growth of a population undergoing
+a population bloom ceases, and the population size decreases due to death, 
+predation, transport or displacement.
 ```
 ``is a 'carrying capacity saturation to population decline transition'``
 
