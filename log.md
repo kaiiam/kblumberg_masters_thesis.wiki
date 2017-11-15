@@ -1826,4 +1826,27 @@ Trying a variety of things to improve the csv to rdf conversion. Still using tur
 
 ``any23 rover -f ntriples -o network_planet_example1.nt network_planet_example1.csv``
 
-The output is not as clean as their example however, I think it makes more sense to do it this way. It is not as clean as their example however I can try to modify flags to make it better. 
+The output is not as clean as their example however, I think it makes more sense to do it this way. I can try to modify flags to make it better. Tried it doesn't seem super necessary just go with
+
+``any23 rover -t -p -f ntriples -o test_basic.nt test_basic.csv`` for now.  
+
+side note: I found a slide show about [Apache Any23 - Anything to Triples](https://www.slideshare.net/michele.mostarda/any23-presov11) not super useful. 
+
+now try to query the test_basic.nt file. 
+
+the example csv file is a very simple just:
+
+Event	Nitrate
+A	1.64
+B	4.1
+
+Clearing out all the unnecessary lines, we are left with the substantial information:  
+```
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0> <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvEvent> "A" .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0> <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate> "1.64"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1> <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvEvent> "B" .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1> <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate> "4.1"^^<http://www.w3.org/2001/XMLSchema#float> .
+```
