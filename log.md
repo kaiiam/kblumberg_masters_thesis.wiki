@@ -1875,7 +1875,7 @@ However when I run the query (above) I get
 ```
 Where the ?s returns just file: not the entire local file path/file <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv> Hence it seems I can't do sparql queries with links to local data. Unless I'm missing something.  
 
-Searching around for similar issues, I found [this stackoverflow post about Python Sparql Querying Local File](https://stackoverflow.com/questions/9877989/python-sparql-querying-local-file#9881920). So I'm wondering if I should switch over to using the [SPARQLWrapper] python package to run my queries. ??
+Searching around for similar issues, I found [this stackoverflow post about Python Sparql Querying Local File](https://stackoverflow.com/questions/9877989/python-sparql-querying-local-file#9881920). So I'm wondering if I should switch over to using the [SPARQLWrapper](https://pypi.python.org/pypi/SPARQLWrapper) python package to run my queries. ??
 
 Looking if I can do so in [apache jena](http://jena.apache.org/documentation/query/cmds.html)
 
