@@ -6,6 +6,10 @@ Links to references which may be useful for my thesis and subsequent work.
 
 [The FAIR Guiding Principles for scientific data management and stewardship](https://dash.harvard.edu/handle/1/26860037) **doi:10.1038/sdata.2016.18**
 
+
+[Open-source Project for a Network Data Access Protocol](https://www.opendap.org/about)
+link from Pier
+
 ### Policy and SDGIOs
 
 [Making Marine Life Count: A New Baseline for Policy](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000531) **DOI: 10.1371/journal.pbio.1000531** From Pier about Ocean policy. read it not too substantial maybe just a bit of intro. 
@@ -93,3 +97,4 @@ gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_
 ### population processes
 
 [On the establishment, persistence, and inevitable extinction of populations](https://link.springer.com/article/10.1007%2Fs00285-015-0903-2) [and here](https://arxiv.org/pdf/1410.2973.pdf) **DOI: 10.1007/s00285-015-0903-2** **DIDN'T END UP USING THIS**
+
