@@ -1836,9 +1836,9 @@ now try to query the test_basic.nt file.
 
 the example csv file is a very simple just:
 
-Event	Nitrate
-A	1.64
-B	4.1
+Event, Nitrate
+A, 1.64
+B, 4.1
 
 Clearing out all the unnecessary lines, we are left with the substantial information:  
 ```
