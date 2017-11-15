@@ -1879,4 +1879,4 @@ Searching around for similar issues, I found [this stackoverflow post about Pyth
 
 Looking if I can do so in [apache jena](http://jena.apache.org/documentation/query/cmds.html)
 
-I wonder if this is the territory for a --namedgraph FILE : The data to query. It will be included as a named graph. From having a look at the sparql book, it seems named graphs exist at web uri's doesn't seem like this would work with local data. 
+I wonder if this is the territory for a --namedgraph FILE : The data to query. It will be included as a named graph. From having a look at the [arq named graphs page](http://wifo5-03.informatik.uni-mannheim.de/bizer/ng4j/#ng-intro) and the sparql book, it seems named graphs exist at web uri's doesn't seem like this would work with local data. 
