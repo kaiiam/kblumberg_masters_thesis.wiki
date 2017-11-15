@@ -1852,3 +1852,27 @@ Clearing out all the unnecessary lines, we are left with the substantial informa
 
 <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1> <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate> "4.1"^^<http://www.w3.org/2001/XMLSchema#float> .
 ```
+
+I created a setup where I have the csv file data to query, and a supplemental ttl file where I specify that the test_basic.csv file, is about , CHEBI:nitrate
+```
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv> <http://purl.obolibrary.org/obo/IAO_0000136> <http://purl.obolibrary.org/obo/CHEBI_17632> .
+```
+in ``~/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing``
+
+run ``arq --query test_basic_1.rq --data test_basic.nt --data test_basic_supplemental.ttl``
+
+This is intending to link the csv object to being IAO:about nitrate, so I can query for objects which have some part about nitrate, (I also want to try having the nitrate column in the test_basic.csv file, IAO:is about, CHEBI:nitrate)
+
+However when I run the query (above) I get
+```
+-------------------------------------------------------------------------------------------------------
+| s     | p1                                           | o                                            |
+=======================================================================================================
+| file: | <http://purl.obolibrary.org/obo/IAO_0000136> | <http://purl.obolibrary.org/obo/CHEBI_17632> |
+-------------------------------------------------------------------------------------------------------
+```
+Where the ?s returns just file: not the entire local file path/file <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv> Hence it seems I can't do sparql queries with links to local data. Unless I'm missing something.  
+
+Searching around for similar issues, I found [this stackoverflow post about Python Sparql Querying Local File](https://stackoverflow.com/questions/9877989/python-sparql-querying-local-file#9881920). So I'm wondering if I should switch over to using the [SPARQLWrapper] python package to run my queries. ??
