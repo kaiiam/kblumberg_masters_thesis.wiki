@@ -1909,3 +1909,7 @@ Traceback (most recent call last):
 IOError: [Errno 13] Permission denied: '/usr/local/lib/python2.7/dist-packages/pyparsing.py'
 ```
 I went to [this stack overflow page](https://stackoverflow.com/questions/22736014/getting-ioerror-errno-13-permission-denied-when-importing-pandas-datafra#24663620) and tried to do the chmod o+r trick but it isn't solving the problem yet. 
+
+``sudo pip install rdfextras`` did the trick but now the module still isn't callable. 
+
+Try this again later. 
