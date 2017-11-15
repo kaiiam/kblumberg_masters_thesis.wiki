@@ -56,6 +56,7 @@
 **week 9:**
 [13.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131117),
 [14.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141117),
+[15.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#151117),
 
 
 # 19.09.17
@@ -1817,3 +1818,12 @@ since the range is independent continuant the this cannot inhere in some row of 
 > A generically dependent continuant that is about some thing.
 
 Domain: generically dependent continuant
+
+
+# 15.11.17
+
+Trying a variety of things to improve the csv to rdf conversion. Still using turtle format I tried transposing it, but this may be a dead end. I found a [website that converts csv to triple via an upload](http://levelup.networkedplanet.com/instructions) on their example page they used ntriple format, which seems more logical than what I currently have with turtle. So I tried it with their example data with any23
+
+``any23 rover -f ntriples -o network_planet_example1.nt network_planet_example1.csv``
+
+The output is not as clean as their example however, I think it makes more sense to do it this way. It is not as clean as their example however I can try to modify flags to make it better. 
