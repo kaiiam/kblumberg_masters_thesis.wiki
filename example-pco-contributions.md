@@ -36,13 +36,7 @@ Cyanobacteria.
 
 ``'causal agent in' some 'photoautotrophy'`` 
 
-``'participates in' some 'photoautotrophic biomass formation'`` 
-
 ``'has part' some 'chlorophyll'`` 
-
-``'has related synonym' 'blue-green algae'`` 
-
-[dbxref](https://en.wikipedia.org/wiki/Cyanobacteria)
 
 ### algal bloom saturation 
 ```
