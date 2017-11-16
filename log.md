@@ -1920,3 +1920,5 @@ Try this again later.
 Suggestion from Antje during the presentation, need to provide a use case example for the thesis, preferably some genomic data Katje's eurkaryote data or some of the fram microbial observatory data  + satellite data, and or inorganic chem data. 
 
 Suggestion from Felix, go to the upcoming FRAM meeting to get some incites about examples of data to interlink/possibly talk to Katje. 
+
+Antje said it was a good presentation and she thinks the works is necessary. 
