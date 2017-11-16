@@ -1923,7 +1923,7 @@ Suggestion from Felix, go to the upcoming FRAM meeting to get some incites about
 
 Antje said it was a good presentation and she thinks the works is necessary. 
 
-playing with the test_basic.py file, to query locally. I got the error message: ``You performed a query operation requiring a dataset (i.e. ConjunctiveGraph), but operating currently on a single graph.`` When trying to query a single graph object, so perhaps I need to create a ConjunctiveGraph (which I believe is a local dataset) then query the ConjunctiveGraph object. [checking out the rdflib documentation](https://github.com/RDFLib/rdflib/blob/master/rdflib/graph.py). [more documentation on rdflib read the docs page](http://rdflib.readthedocs.io/en/stable/intro_to_sparql.html)
+playing with the test_basic.py file, to query locally. I got the error message: ``You performed a query operation requiring a dataset (i.e. ConjunctiveGraph), but operating currently on a single graph.`` When trying to query a single graph object, so perhaps I need to create a ConjunctiveGraph (which I believe is a local dataset) then query the ConjunctiveGraph object. [checking out the rdflib documentation](https://github.com/RDFLib/rdflib/blob/master/rdflib/graph.py). [more documentation on rdflib read the docs page](http://rdflib.readthedocs.io/en/stable/intro_to_sparql.html) more documentation [here](https://rdflib.github.io/sparqlwrapper/doc/latest/) [json format documentation](https://www.w3.org/TR/rdf-sparql-json-res/)
 
 
 I have managed to get the the test_basic.py to be able to perform the same query as arq and get the same results, I just need to figure out how to clean it up.
