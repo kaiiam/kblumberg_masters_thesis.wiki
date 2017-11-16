@@ -57,6 +57,7 @@
 [13.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131117),
 [14.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141117),
 [15.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#151117),
+[16.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161117),
 
 
 # 19.09.17
@@ -1913,3 +1914,9 @@ I went to [this stack overflow page](https://stackoverflow.com/questions/2273601
 ``sudo pip install rdfextras`` did the trick but now the module still isn't callable. 
 
 Try this again later. 
+
+# 16.11.17
+
+Suggestion from Antje during the presentation, need to provide a use case example for the thesis, preferably some genomic data Katje's eurkaryote data or some of the fram microbial observatory data  + satellite data, and or inorganic chem data. 
+
+Suggestion from Felix, go to the upcoming FRAM meeting to get some incites about examples of data to interlink/possibly talk to Katje. 
