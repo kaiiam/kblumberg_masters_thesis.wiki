@@ -1922,3 +1922,13 @@ Suggestion from Antje during the presentation, need to provide a use case exampl
 Suggestion from Felix, go to the upcoming FRAM meeting to get some incites about examples of data to interlink/possibly talk to Katje. 
 
 Antje said it was a good presentation and she thinks the works is necessary. 
+
+playing with the test_basic.py file, to query locally. I got the error message: ``You performed a query operation requiring a dataset (i.e. ConjunctiveGraph), but operating currently on a single graph.`` When trying to query a single graph object, so perhaps I need to create a ConjunctiveGraph (which I believe is a local dataset) then query the ConjunctiveGraph object. [checking out the rdflib documentation](https://github.com/RDFLib/rdflib/blob/master/rdflib/graph.py). [more documentation on rdflib read the docs page](http://rdflib.readthedocs.io/en/stable/intro_to_sparql.html)
+
+
+I have managed to get the the test_basic.py to be able to perform the same query as arq and get the same results, I just need to figure out how to clean it up.
+```
+(rdflib.term.URIRef(u'file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0'), rdflib.term.Literal(u'1.64', datatype=rdflib.term.URIRef(u'http://www.w3.org/2001/XMLSchema#float')))
+(rdflib.term.URIRef(u'file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1'), rdflib.term.Literal(u'4.1', datatype=rdflib.term.URIRef(u'http://www.w3.org/2001/XMLSchema#float')))
+```
+This is great because I can now just use a python script with the SPARQLWRAPPER, and rdflib modules to create my own graph/datastore in a rdflib.graph.ConjunctiveGraph() object adding as many RDF files (from CSVs or other) as graph objects into the master graph, and query it all together!!!!!! (to simulate all this data being available as a sparql endpoint) This can also perform queries against a URL endpoint, which I managed to get to run queries against dbpedia. Thus I can query my datastore against the ontobee sparql endpoint to access ENVO and other obo ontology terms. I think the project is coming along in decent shape.  
