@@ -58,6 +58,7 @@
 [14.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141117),
 [15.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#151117),
 [16.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161117),
+[17.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171117),
 
 
 # 19.09.17
@@ -1932,3 +1933,71 @@ I have managed to get the the test_basic.py to be able to perform the same query
 (rdflib.term.URIRef(u'file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1'), rdflib.term.Literal(u'4.1', datatype=rdflib.term.URIRef(u'http://www.w3.org/2001/XMLSchema#float')))
 ```
 This is great because I can now just use a python script with the SPARQLWRAPPER, and rdflib modules to create my own graph/datastore in a rdflib.graph.ConjunctiveGraph() object adding as many RDF files (from CSVs or other) as graph objects into the master graph, and query it all together!!!!!! (to simulate all this data being available as a sparql endpoint) This can also perform queries against a URL endpoint, which I managed to get to run queries against dbpedia. Thus I can query my datastore against the ontobee sparql endpoint to access ENVO and other obo ontology terms. I think the project is coming along in decent shape.  
+
+# 17.11.17
+
+Doing this in python is proving to be a good choice I initialize the ConjunctiveGraph which will function as the datastore (possibly for the entire project). ``graph = g.ConjunctiveGraph()``
+
+Then I can easily add triple objects to the ConjunctiveGraph. with ``graph.parse('test_basic.nt', format='ntriples')``
+
+I had previously made an with the files: test_basic_supplemental.ttl, test_basic.nt where the former created a link saying the csv file (in the latter) IAO:is about CHEBI:nitrate. The datastore which now contains both files within a graph object, when I parse it, it intelligently merged the information from both files. For example, both rdf files mention the csv object but have different information about it. One has the link to chebi and the other has the links to the csv file's number of rows, number of columns, and the links to the specific rows of the csv file. 
+
+The individual rows of the csv files are represented as additional objects with links to their data. 
+
+```
+@prefix ns1: <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/> .
+@prefix ns2: <http://tools.ietf.org/html/> .
+@prefix ns3: <http://purl.obolibrary.org/obo/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:test_basic.csv ns3:IAO_0000136 ns3:CHEBI_17632 ;
+    ns2:rfc4180numberOfColumns 2 ;
+    ns2:rfc4180numberOfRows 2 ;
+    ns2:rfc4180row <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0>,
+        <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1> .
+
+ns1:test_basic.csvEvent rdfs:label "Event" ;
+    ns2:rfc4180columnPosition 0 .
+
+ns1:test_basic.csvNitrate rdfs:label "Nitrate" ;
+    ns2:rfc4180columnPosition 1 .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0> a ns2:rfc4180Row ;
+    ns1:test_basic.csvEvent "A" ;
+    ns1:test_basic.csvNitrate "1.64"^^xsd:float ;
+    ns2:rfc4180rowPosition "0" .
+
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1> a ns2:rfc4180Row ;
+    ns1:test_basic.csvEvent "B" ;
+    ns1:test_basic.csvNitrate "4.1"^^xsd:float ;
+    ns2:rfc4180rowPosition "1" .
+```
+
+running the script with the query:
+
+```
+PREFIX file: <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv> 
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ietf: <http://tools.ietf.org/html/>
+
+SELECT ?o ?link ?something
+FROM <test_basic.nt>
+FROM <test_basic_supplemental.ttl>
+WHERE 
+{
+?s ?p <http://purl.obolibrary.org/obo/CHEBI_17632> .
+?s ?p1 ?o .
+?link ?label "Nitrate" .
+?o ?link ?something .
+}
+```
+
+we get:
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1 | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate | 4.1
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0 | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate | 1.64
+```
