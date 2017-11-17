@@ -2001,3 +2001,13 @@ we get:
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/1 | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate | 4.1
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvrow/0 | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate | 1.64
 ```
+
+Essentially this query says get me any object which has some relation to CHEBI:Nitrate, where that object (the csv file) has a sub-object (a row from the csv file) where the thing is labeled as "Nitrate" and fetch that data.
+
+It needs cleaning up in terms of what should be about the nitrate. I think perhaps it would be better to say the column of the csv file ``file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate`` is about the nitrate. Or a class like **concentration of nitrate in seawater** inheres in this column (I don't think this fits the range of inheres in). Or the column is about the **concentration of nitrate in seawater** Regradless I'll start small with simple example of the links functioning, then try to get the semantics correctly aligned with OBO/ENVO.
+
+### next example
+I will try another example where the csv file is about some ENVO:marine water body and the nitrate column of the csv file is about some concentration of nitrate in seawater. In the query I will ask for any object which is about an ENVO:marine water body which has data about nitrate (IAO:is about CHEBI:Nitrate?).
+
+
+
