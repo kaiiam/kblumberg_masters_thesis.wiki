@@ -2009,5 +2009,12 @@ It needs cleaning up in terms of what should be about the nitrate. I think perha
 ### next example
 I will try another example where the csv file is about some ENVO:marine water body and the nitrate column of the csv file is about some concentration of nitrate in seawater. In the query I will ask for any object which is about an ENVO:marine water body which has data about nitrate (IAO:is about CHEBI:Nitrate?).
 
+tried with **concentration of nitrate in seawater** be an RDF: blank node but didn't seem to work. 
 
+so instead doing mock example with ENVO:concentration of nitrate in groundwater
 
+finally got test_basic_2.rq to work giving us:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv | 1.64
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv | 4.1
+```
