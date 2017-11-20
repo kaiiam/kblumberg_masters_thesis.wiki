@@ -2071,6 +2071,6 @@ Tested if having parsing the csv file as a n3 or a ttl makes a difference, answe
 
 Moving on to testing the inorganic chem data again. working in ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem``
 
-
+``any23 rover -t -p -f ntriples -o test_inorganic_chem_cleaned.nt test_inorganic_chem_cleaned.csv``
 
 
