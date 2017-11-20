@@ -2082,3 +2082,17 @@ I changed the Date Time column's values in the test_inorganic_chem_cleaned.csv f
 ``Latitude 79.1338 Longitude 6.0925`` I did this by adding columns for each with those values repeated over and over in the test_phys_oce_current.csv file. 
 
 ``any23 rover -t -p -f ntriples -o test_phys_oce_current.nt test_phys_oce_current.csv``
+
+in query_2 I try to link the phys and chem data. 
+
+
+backing up I read from [the sparql 1.1 doccumentation](https://www.w3.org/TR/sparql11-query/) that you can do queries like:
+```
+SELECT ?x ?name 
+  {
+     ?x  foaf:mbox <mailto:alice@example> .
+     ?x  foaf:knows [ foaf:knows [ foaf:name ?name ]]. 
+  }
+```
+So maybe I should use this patter the [ []] idea to redo some of the previous queries I did about get me the subthing about an object that is nitrate linked. etc. 
+
