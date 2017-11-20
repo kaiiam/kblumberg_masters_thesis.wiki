@@ -60,6 +60,8 @@
 [16.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161117),
 [17.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171117),
 
+**week 9:**
+[20.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201117),
 
 # 19.09.17
 
@@ -2018,3 +2020,51 @@ finally got test_basic_2.rq to work giving us:
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv | 1.64
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv | 4.1
 ```
+
+# 20.11.17
+
+Now that I have that query working, (see the previous log), I will try to do it again where I annotate the nitrate column with either a dummy concentration of nitrate in seawater class using a blank node or post compositionally using the **concentration of** class along with an axiom like
+
+``'concentration of' and ('inheres in' some (ammonium and ('part of' some soil)))``
+
+in the supplemental ttl file I added:
+```
+#the csvNitrate column is about a concentration of class and inheres in some nitrate and part of some seawater
+<file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csvNitrate> <http://purl.obolibrary.org/obo/IAO_0000136> <http://purl.obolibrary.org/obo/PATO_0000033> ;
+<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CHEBI_17632>;
+<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/ENVO_00002149> .
+``` 
+
+and with the query 
+```
+PREFIX file: <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_basic.csv> 
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ietf: <http://tools.ietf.org/html/>
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?NitrateColumn ?data
+
+FROM <test_basic.nt>
+FROM <test_basic_supplemental_2.ttl>
+
+# WHERE { ?s c:cites+ :paperA . }
+
+WHERE 
+{
+#give me any things that are linked to nitrate
+#in this case any data columns about nitrate
+?NitrateColumn ?link obo:CHEBI_17632 .
+
+# give me something that is about a marine water body, and get me it's subobjects. 
+?s obo:IAO_0000136 obo:ENVO_00001999 ;
+	?has ?subObject .
+#get data from the nitrate column of the subobject of the thing about a marine water body
+?subObject ?NitrateColumn ?data . 
+}
+```
+We were able to retrieve the csv data. 
+
+Now I want to test if I can use python to create the tripples instead of any23. 
+
+
