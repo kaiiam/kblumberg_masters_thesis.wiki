@@ -2065,6 +2065,12 @@ WHERE
 ```
 We were able to retrieve the csv data. 
 
-Now I want to test if I can use python to create the tripples instead of any23. 
+Now I want to test if I can use python to create the tripples instead of any23. Simple enough looks like no, however I could call any23 from python by echoing a bash command. I'll deal with this later if I need to. 
+
+Tested if having parsing the csv file as a n3 or a ttl makes a difference, answer seems to be no. Ok cool. 
+
+Moving on to testing the inorganic chem data again. working in ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem``
+
+
 
 
