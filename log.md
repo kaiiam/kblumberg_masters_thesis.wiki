@@ -2075,5 +2075,10 @@ Moving on to testing the inorganic chem data again. working in ``/home/kai/Deskt
 
 see query_1 in this folder, I was able to access the data as I wanted and filter by latitude. 
 
-Now try linking the data with some dummy data sourced from this [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) which I will modify to have latitude/longitudes and date times which overlap with the other dataset on [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
+Now try linking the data with some dummy data sourced from a subset of this [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) which I will modify to have latitude/longitudes and date times which overlap with the other dataset on [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
+I changed the Date Time column's values in the test_inorganic_chem_cleaned.csv file to match ones in the test_phys_oce_current.csv. And I'll add lat long metadata to the phys_oce_current which matches values in the inorg_chem. 
+
+``Latitude 79.1338 Longitude 6.0925`` I did this by adding columns for each with those values repeated over and over in the test_phys_oce_current.csv file. 
+
+``any23 rover -t -p -f ntriples -o test_phys_oce_current.nt test_phys_oce_current.csv``
