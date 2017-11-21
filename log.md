@@ -2123,3 +2123,31 @@ file: a obo:IAO_0000027 ;
 ```
 
 What I don't like about this is that it means we need some a priori knowledge about the structure of the data we are querying for, which is defeats the purpose of being able to perform sparql queries without a priori knowledge. But for the sake of this example I may have to do it this way. Unless I can perhaps create rdf files from html instead of csv. I had briefly tried and failed to do so, but I will give it another quick attempt. 
+
+doing it here: ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem/html``
+
+``wget -O test_inorg_chem.html https://doi.pangaea.de/10.1594/PANGAEA.834685?format=html#download``
+
+``any23 rover -t -p -f ntriples -o test_inorg_chem.nt test_inorg_chem.html``
+
+```
+Apache Any23 FAILURE
+
+Execution terminated with errors: Illegal character in path at index 12: Colorometric autoanalysis
+
+Total time: 5s
+Finished at: Tue Nov 21 12:15:30 CET 2017
+Final Memory: 18M/168M
+------------------------------------------------------------------------
+```
+
+This was the same error I fixed in the csv data by removing the header lines. 
+
+This isn't working, the html from pangaea is too messy and would require a lot of cleaning. I don't want to waste too much time on this however I'd like to try converting the csv to JSON or html, then the html to ttl. 
+
+``any23 rover -t -p -f rdfxml -o test_inorganic_chem_cleaned.xml test_inorganic_chem_cleaned.csv``
+
+``any23 rover -t -p -f ntriples -o test_inorganic_chem_cleaned.nt test_inorganic_chem_cleaned.xml``
+
+it ends up being exactly the same. So I guess I'll mostly likely need to stick to csv to rdf. 
+
