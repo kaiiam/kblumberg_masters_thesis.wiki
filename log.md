@@ -2170,3 +2170,6 @@ WHERE {
 }
 ```
 This shows via the ?has the columns that exist within a ?MarWatBodRows object. 
+
+
+in query_2 I was able to query two objects the physical_oceanography data and inoraganic_nutrient data, and pull each and both at the same time, however I was unable to perform what would be an Inner join in SQL. Where they have the same Lat, Long and DateTime. Perhaps such an example (although it would be cool if worked) to get data from both data types at the same time and place and join it into a new table which data from both datasets, may not be appropriate for the large heterogeneity of rdf available web data. 
