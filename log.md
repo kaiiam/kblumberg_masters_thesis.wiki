@@ -2151,3 +2151,22 @@ This isn't working, the html from pangaea is too messy and would require a lot o
 
 it ends up being exactly the same. So I guess I'll mostly likely need to stick to csv to rdf. 
 
+Back to query_1_1
+
+```
+SELECT DISTINCT ?has 
+
+FROM <test_inorganic_chem_cleaned.nt>
+FROM <test_inorganic_chem_cleaned_sup.ttl>
+
+WHERE {
+# give me a data item that is about a marine water body, and get me it's rows. 
+?s rdf:type obo:IAO_0000027;
+	obo:IAO_0000136 obo:ENVO_00001999 ;
+	ietf:rfc4180row ?MarWatBodRows .
+	#?has ?MarWatBodRows .
+
+?MarWatBodRows ?has ?stuff .
+}
+```
+This shows via the ?has the columns that exist within a ?MarWatBodRows object. 
