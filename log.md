@@ -62,6 +62,7 @@
 
 **week 9:**
 [20.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201117),
+[21.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211117),
 
 # 19.09.17
 
@@ -2096,3 +2097,29 @@ SELECT ?x ?name
 ```
 So maybe I should use this patter the [ []] idea to redo some of the previous queries I did about get me the subthing about an object that is nitrate linked. etc. 
 
+
+# 21.11.17
+
+(PolarSemantics google group link)[https://drive.google.com/drive/folders/0B9jyOTDPBdhPWi1HWWNaUWNhRTA?usp=sharing] from Ruth Deuerr.
+
+I've been working on trying to have a better design pattern to access the data csv files. unfortunately the way it's stored into a tripple makes it a bit awkward to query, 
+
+the csv file gets the location ``file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem/test_inorganic_chem_cleaned.csv`` and the columns of the file such as the nitrite column gets the location ``file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_inorganic_chem/test_inorganic_chem_cleaned.csvNitrite`` Unfortunately I don't know if it's possible to query for something get the csv path, then to add the Nitrite to the end of the URI within a sparql query. Perhaps there's a way I looked briefly into it trying to use sparql VALUES and BIND from [here](https://www.w3.org/TR/sparql11-query/#inline-data). But for now I may have to accept the kindof awkward query pattern to access data stored into tuples from csv. Which I guess means for the purposes of this project to set some conventions such as the fact that the data items will always be imported from csv meaning they follow this design pattern, where it's acceptable for me to use a query in the form:
+
+```
+# give me a data item, that is about a marine water body, and get me it's rows. 
+?s rdf:type obo:IAO_0000027;
+	obo:IAO_0000136 obo:ENVO_00001999 ;
+	ietf:rfc4180row ?MarWatBodRows .
+```
+if I don't specify the ietf:rfc4180row here, then I don't get links to all the columns of the rows of ?MarWatBodRows. 
+
+I also specified in the supplemental ttl file that
+
+```
+#the csv file is a data item, and is about a marine water body
+file: a obo:IAO_0000027 ;
+	obo:IAO_0000136 obo:ENVO_00001999 .
+```
+
+What I don't like about this is that it means we need some a priori knowledge about the structure of the data we are querying for, which is defeats the purpose of being able to perform sparql queries without a priori knowledge. But for the sake of this example I may have to do it this way. Unless I can perhaps create rdf files from html instead of csv. I had briefly tried and failed to do so, but I will give it another quick attempt. 
