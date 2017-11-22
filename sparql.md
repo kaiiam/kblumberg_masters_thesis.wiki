@@ -8,6 +8,8 @@
 
 [Other sparql programs](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/sparql#other-sparql-programs)
 
+[SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/)
+
 # [learning sparql book tutorials](http://www.learningsparql.com/2ndeditionexamples/index.html)
 
 also check out the [SPARQL in 11 minutes](https://www.youtube.com/watch?v=FvGndkpa4K0)
