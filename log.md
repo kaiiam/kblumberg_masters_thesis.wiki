@@ -2222,3 +2222,32 @@ when I move the conserved lines such as
 outside of the select the runtime becomes horrible, I'm not sure if it would finish so I just killed it. 
 
 
+When I run the query without a GROUP BY or ORDER BY, it randomly selects nLat rows + their group_concated data, so eventually you'll randomly get the right one, but I want to be able to control for it. I remember examples where people did things like group by ascending then used OFSET and or LIMIT to grab the right one. 
+
+The correct result I want is:
+
+```
+79.1338 | 79.1338 | 1.64 , 4.1 , 12.61 , 14.41 , 14.43 , 13.28 , 14.98 , 12.25 , 14.76 , 5.27 , 14.96 , 0.14 , 11.63 , 10.52 , 12.73 , 6.22 , 0.26 , 6.04 , 14.7 , 14.63 , 13.73 , 13.52 , 0.24 , 0.24 , 8.33 , 12.28 , 14.97 , 0.33 , 9.66 , 2.58 , 7.27 , 3.82 , 14.14 , 11.29 , 8.05 , 14.05 , 5.67 , 10.4 , 11.97 , 14.74 , 5.61 , 11.65 , 11.71 , 11.18 , 9.96 , 12.28 | 302.03 , 361 , 336.02 , 333.89 , 356.41 , 342.2 , 333 , 338.75 , 375.38 , 381.54 , 323.55 , 374.4 , 340.23 , 373.4 , 337.54 , 372.98 , 375.51 , 378.53 , 374.09 , 336.96 , 370.75 , 338.01 , 335.27 , 369.43 , 367.78 , 371.37 , 372.72 , 340.28 , 369.24 , 341.43 , 338.41 , 370.47 , 338.02 , 333.45 , 341.24 , 360.02 , 340.19 , 323.5 , 365.6 , 356.78 , 358 , 338.03 , 371.95 , 335.01 , 340.98 , 368.46 , 377.6 , 378.54 , 335.4 , 336.46 , 372.51 , 331.9 , 341.87 , 372.47 , 338.92 , 371.88 , 339.94 , 368.94 , 364.51 , 363.01 , 340.63 , 350.18 , 319.56 , 366.24 , 338.59 , 338.52 , 377.29 , 378.88 , 336.66 , 376.93 , 341.68 , 365.99 , 366.54 , 334.19 , 336.4 , 332.9 , 310.17 , 366.6 , 336.01 , 368.93 , 346.01 , 327.8 , 339.4 , 369.28 , 358.1 , 340.21 , 373.57 , 337.77 , 340.6 , 375.93 , 328.61 , 339.67 , 333.14 , 341.05 , 376.5 , 377.61 , 329.85 , 337.89 , 360.17 , 335.14 , 338.49 , 379.77 , 334.57 , 374.51 , 327.13 , 331.07 , 367.6 , 370.64 , 324.4 , 368.73 , 338.85 , 340.27 , 323.01 , 339.17 , 339.46 , 354.82 , 330.55 , 331.56 , 335.15 , 341.2 , 340.07 , 372.88 , 355.13 , 375.17 , 332.84 , 373.3 , 371.4 , 357.91 , 361.86 , 336.4 , 339.72 , 375.43 , 368.44 , 376.94
+```
+which I got here perchance. 
+
+In a new file query_2_s_1.rq I will try to use the following to filter the ?nLat pulled out of the nitrate data filtered with the Lat value of the oxygen data. 
+
+SUCCESS!!!!! using this [jena tutorial on filtering and optional in sparql](https://jena.apache.org/tutorials/sparql_optionals.html) I was able to solve the issue. Instead of having a seperate code select block and or union with an individual block to get the known lat out of the file in question. such as:
+
+```
+?marCurObj rdf:type obo:IAO_0000027;
+		obo:IAO_0000136 obo:ENVO_01000067 ;
+		obo:OBI_0001620 ?oLat .
+``` 
+
+I just used optional around it, which got us the ?oLat value without iterating that as many times as the code above it, then I could just pass the ?oLat into the FILTER statement which got for us rows from the marine water body object which has a Latitude matching that of ?oLat (pulled from the marine current object having an OBI:latitude value ?oLat)
+
+The final (desired) output is:
+```
+79.1338 | 14.76 , 11.65 , 12.73 , 14.74 , 5.61 , 7.27 , 4.1 , 11.29 , 1.64 , 9.66 | 371.88 , 328.61 , 346.01 , 377.61 , 339.46 , 367.78 , 364.51 , 368.44 , 358.1 , 310.17 , 319.56 , 369.43 , 370.75 , 371.95 , 340.98 , 376.93 , 337.89 , 371.37 , 336.4 , 358 , 373.57 , 356.41 , 335.27 , 372.72 , 335.4 , 341.87 , 340.21 , 375.93 , 324.4 , 372.51 , 365.6 , 336.96 , 332.9 , 340.19 , 370.64 , 341.68 , 355.13 , 370.47 , 330.55 , 372.88 , 302.03 , 338.01 , 338.41 , 323.55 , 340.63 , 369.24 , 335.15 , 357.91 , 381.54 , 335.14 , 336.4 , 378.53 , 334.19 , 331.07 , 340.23 , 374.51 , 354.82 , 374.09 , 327.13 , 339.67 , 376.5 , 338.59 , 339.4 , 332.84 , 365.99 , 363.01 , 329.85 , 338.03 , 340.28 , 374.4 , 368.93 , 340.07 , 338.92 , 368.46 , 339.94 , 333.89 , 377.29 , 377.6 , 350.18 , 361 , 331.56 , 339.72 , 338.49 , 333.45 , 338.52 , 372.47 , 366.24 , 360.17 , 336.46 , 327.8 , 367.6 , 366.6 , 378.88 , 339.17 , 334.57 , 378.54 , 375.51 , 360.02 , 341.05 , 356.78 , 338.02 , 337.54 , 366.54 , 371.4 , 369.28 , 375.43 , 341.43 , 335.01 , 379.77 , 323.5 , 333 , 375.17 , 336.02 , 338.85 , 336.66 , 342.2 , 331.9 , 341.2 , 372.98 , 333.14 , 337.77 , 336.01 , 340.6 , 323.01 , 373.3 , 373.4 , 341.24 , 361.86 , 338.75 , 375.38 , 340.27 , 376.94 , 368.94 , 368.73
+```
+
+Where the 79.1338 is the latiude in question, the values | 14.76 ... 9.66 | are the nitrate data from the marine water mass data object, and the values | 371.88 ... to the end, are the oxygen values from the marine current object which contains the latitude of 79.1338 in it's metadata, represented in the test_phys_oce_current_sup.ttl (supplemental file) 
+
+The final cleaned up version of the query files is in query_2_FINISHED.rq 
