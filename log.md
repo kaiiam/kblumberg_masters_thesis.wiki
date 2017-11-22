@@ -2184,3 +2184,8 @@ Looking back at the [SmartProtocols: competency questions issue #11 link](https:
 [sparql tutorial videos](https://www.youtube.com/watch?v=r7N7s1yejFQ&list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt) accompanying the learning sparql book. 
 
 Also from this [page on sparql rdf queries](https://www.w3.org/TR/rdf-sparql-query/) there seem to be the ability to perform joins in sparql. 
+
+Attempting more sparql functions. Tried group by order by and having. For whatever reason both python sparql and apache jena don't like HAVING. 
+
+I also tried to play with [GEOSPARQL](http://geosparql.org/) but that cannot be called from a local version of sparql you need other tools to access their api and other resources such as MarkLogic suggested from [here](https://stackoverflow.com/questions/47296551/how-to-create-and-use-geospatial-indexes-in-marklogic-from-sparql). 
+ 
