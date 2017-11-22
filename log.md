@@ -2251,3 +2251,5 @@ The final (desired) output is:
 Where the 79.1338 is the latiude in question, the values | 14.76 ... 9.66 | are the nitrate data from the marine water mass data object, and the values | 371.88 ... to the end, are the oxygen values from the marine current object which contains the latitude of 79.1338 in it's metadata, represented in the test_phys_oce_current_sup.ttl (supplemental file) 
 
 The final cleaned up version of the query files is in query_2_FINISHED.rq 
+
+I also changed the test_phys_oce_current.csv not to have lat and lon columns but to instead have that info represented in the meta data (like how it is in Pangaea) see commit a02370c6c79e34ba79bd958e1c50eb5e8c1a5c81
