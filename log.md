@@ -2209,3 +2209,16 @@ None |  | 323.55 , 339.72 , 338.52 , 378.54 , 367.78 , 369.28 , 368.93 , 334.57 
 79.1338 | 14.76 , 14.74 , 9.66 , 11.29 , 5.61 , 4.1 , 11.65 , 12.73 , 1.64 , 7.27 |
 ```
 Where I've used group_concat to get values from the 2 datsets. Where the None | refers to oxygen values from one dataset at the latitude in question and 79.1338 | refers to the nitrate values. 
+
+Back in query_2_s (simple) I ended up doing both queries 1) # give me a data item that is about a marine current and get me its Lat and Lon and 2) # give me a data item that is about a marine water body, and get its nitrate and latitude
+
+as separate sub queries joined with a UNION. this solves the problem of query 1) being repeated as many times as query 2) runs. So now I can get just one value of the lat and long data from the metadata about the query, but now to integrate this back into query_2 which already has a union between two parts. perhaps three queries with two union statements, or a union between two queries one of which has a subquery. I'll play around with this now. 
+
+when I move the conserved lines such as
+```
+#give me any things that somehow linked to nitrate
+?NitrateColumn ?no3link obo:CHEBI_17632 .
+```
+outside of the select the runtime becomes horrible, I'm not sure if it would finish so I just killed it. 
+
+
