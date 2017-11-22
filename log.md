@@ -63,6 +63,7 @@
 **week 9:**
 [20.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201117),
 [21.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211117),
+[22.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#221117),
 
 # 19.09.17
 
@@ -2177,3 +2178,9 @@ in query_2 I was able to query two objects the physical_oceanography data and in
 I had tried to get to to work with the GRAPH construct see [stack overflow on joining graphs](https://stackoverflow.com/questions/46721310/how-can-i-get-inner-join-of-two-graphs-in-apache-jena-with-sparql-without-union) Similar material documented [here](https://jena.apache.org/tutorials/sparql_datasets.html) But I can't figure this out. 
 
 Looking back at the [SmartProtocols: competency questions issue #11 link](https://smartprotocols.github.io/queries/) they make use of the group_concat function quite a lot. Perhaps that would help with the current issue. I found a similar description on [this page here.](https://stackoverflow.com/questions/34796235/sparql-group-concat-stop-ordering)
+
+# 22.11.17
+
+[sparql tutorial videos](https://www.youtube.com/watch?v=r7N7s1yejFQ&list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt) accompanying the learning sparql book. 
+
+Also from this [page on sparql rdf queries](https://www.w3.org/TR/rdf-sparql-query/) there seem to be the ability to perform joins in sparql. 
