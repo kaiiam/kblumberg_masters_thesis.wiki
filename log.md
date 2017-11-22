@@ -2189,3 +2189,23 @@ Attempting more sparql functions. Tried group by order by and having. For whatev
 
 I also tried to play with [GEOSPARQL](http://geosparql.org/) but that cannot be called from a local version of sparql you need other tools to access their api and other resources such as MarkLogic suggested from [here](https://stackoverflow.com/questions/47296551/how-to-create-and-use-geospatial-indexes-in-marklogic-from-sparql). 
  
+
+Trying to edit query_2 to be able to ask for any inorganic chem nitrate data about a marine water body which is at the same lat/long as phys ocean data about a marine current. I've nearly got the group_concat and group by clauses working but to get the filtering working to filter out the inorg chem data which is of a lat and long specified as being about the phys ocean data. 
+
+However to filter for the phys ocean data's lat/long in the same query makes it execute the get the lat long query as many times as the other query about getting the rows of data out of the other query. So in query_2_s (s for simplified as I removed the union and the fetching info from the phys ocean data) I tried using a sub-query to get the lat/long info about the marine current object. But when I ran it this way, with the query to get a data item that is about a marine water body and it's subclasses etc. the runtime became super bad and it still performed the ?marCurObj as many times as the other query. So my next thought it to switch the query about the rows of data to be in a subquery. 
+
+This is being annyoing. In theory you should be able to nest subqueries and assign limits. [as doccumented in this stackoverflow post](https://stackoverflow.com/questions/27061096/sparql-using-subquery-with-limit). However the behavior is still odd. 
+
+Moving back to query_2 I was able to solve the issues in a hack way by manually filtering with the Latitude value of 79.1338. Of course to do this I had to run the lines twice for whatever reason a simple = didn't work. 
+```
+FILTER(xsd:float(?nLat) >= xsd:float(79.1338))
+FILTER(xsd:float(?nLat) <= xsd:float(79.1338))
+```
+
+Now I just have to figure out how to simply grab the lat/long values from the data item that is about a marine current, without getting a long list or somehow just reduce the list down to one, and feed those value into my my hack above and we get:
+
+```
+None |  | 323.55 , 339.72 , 338.52 , 378.54 , 367.78 , 369.28 , 368.93 , 334.57 , 360.02 , 376.94 , 333.89 , 329.85 , 327.13 , 358.1 , 361.86 , 341.24 , 368.73 , 363.01 , 310.17 , 374.51 , 381.54 , 361 , 340.27 , 368.46 , 340.6 , 356.78 , 340.63 , 350.18 , 302.03 , 338.49 , 377.6 , 372.47 , 375.51 , 335.4 , 374.09 , 365.99 , 338.41 , 365.6 , 372.88 , 332.9 , 331.56 , 374.4 , 378.53 , 375.43 , 337.89 , 370.75 , 338.75 , 336.4 , 366.24 , 358 , 371.88 , 364.51 , 338.92 , 327.8 , 371.95 , 356.41 , 331.07 , 338.03 , 340.98 , 333.45 , 338.01 , 369.43 , 341.43 , 337.77 , 368.44 , 340.21 , 368.94 , 341.68 , 376.93 , 319.56 , 346.01 , 336.46 , 370.64 , 377.61 , 372.72 , 333.14 , 377.29 , 330.55 , 334.19 , 336.96 , 341.05 , 366.6 , 376.5 , 375.17 , 354.82 , 336.4 , 372.98 , 373.3 , 341.87 , 338.85 , 339.17 , 332.84 , 370.47 , 371.4 , 335.14 , 336.66 , 323.5 , 337.54 , 373.4 , 342.2 , 336.02 , 341.2 , 357.91 , 338.02 , 335.15 , 339.94 , 339.67 , 336.01 , 340.19 , 360.17 , 375.38 , 339.4 , 335.01 , 338.59 , 366.54 , 340.28 , 369.24 , 333 , 324.4 , 340.07 , 371.37 , 379.77 , 375.93 , 323.01 , 331.9 , 373.57 , 355.13 , 335.27 , 339.46 , 372.51 , 340.23 , 328.61 , 367.6 , 378.88
+79.1338 | 14.76 , 14.74 , 9.66 , 11.29 , 5.61 , 4.1 , 11.65 , 12.73 , 1.64 , 7.27 |
+```
+Where I've used group_concat to get values from the 2 datsets. Where the None | refers to oxygen values from one dataset at the latitude in question and 79.1338 | refers to the nitrate values. 
