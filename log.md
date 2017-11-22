@@ -2252,4 +2252,4 @@ Where the 79.1338 is the latiude in question, the values | 14.76 ... 9.66 | are 
 
 The final cleaned up version of the query files is in query_2_FINISHED.rq 
 
-I also changed the test_phys_oce_current.csv not to have lat and lon columns but to instead have that info represented in the meta data (like how it is in Pangaea) see commit a02370c6c79e34ba79bd958e1c50eb5e8c1a5c81
+I also changed the test_phys_oce_current.csv not to have lat and lon columns but to instead have that info represented in the meta data (like how it is in Pangaea) see [latest commit](https://github.com/kaiiam/kblumberg_masters_thesis/commit/a02370c6c79e34ba79bd958e1c50eb5e8c1a5c81)
