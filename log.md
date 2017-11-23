@@ -2266,3 +2266,5 @@ Pier suggested I write in the outlook that although most people won't know how t
 He says Antje wrote an internal Helmholtz grant to address the issues of data interlinking which we could possibly use as my PHD funding (if the grant is successful). Part of that work could be to design a sparql front end for accessing the data, while interlinking the data and contributing to ENVO.
 
 I can in my thesis demonstrate the semantic research aspect of the project, with an example where a column in an awi data file isn't annotated, someone (like an expert on subject material) could got to the ENVO issues page and present the issue about needing a class to represent x phenomena. 
+
+Had a meeting for the  [cryoMIxS, paper](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryoMIxS). see notes there.  
