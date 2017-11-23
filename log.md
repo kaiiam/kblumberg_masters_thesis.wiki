@@ -2271,4 +2271,4 @@ Had a meeting for the  [cryoMIxS, paper](https://github.com/kaiiam/kblumberg_mas
 
 ### iao
 
-Make an issue about needing a new iao term to describe a data set of aggregated properties, as is commonly used in the life sciences. 
+Make an issue about needing a new iao term to describe a data set of aggregated properties, as is commonly used in the life sciences. [issue temporarily here](https://github.com/kaiiam/kblumberg_masters_thesis/issues/20)
