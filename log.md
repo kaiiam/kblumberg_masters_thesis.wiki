@@ -64,6 +64,7 @@
 [20.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201117),
 [21.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211117),
 [22.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#221117),
+[23.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231117),
 
 # 19.09.17
 
@@ -2253,3 +2254,15 @@ Where the 79.1338 is the latiude in question, the values | 14.76 ... 9.66 | are 
 The final cleaned up version of the query files is in query_2_FINISHED.rq 
 
 I also changed the test_phys_oce_current.csv not to have lat and lon columns but to instead have that info represented in the meta data (like how it is in Pangaea) see [latest commit](https://github.com/kaiiam/kblumberg_masters_thesis/commit/a02370c6c79e34ba79bd958e1c50eb5e8c1a5c81)
+
+
+# 23.11.17
+
+I showed Pier, he approves. Now I need to clean up the annotations. Add the data's units information either as a csv
+or in the supplemental annotation/metadata file. 
+
+Pier suggested I write in the outlook that although most people won't know how to use sparql queries to perform such semantic searches, future work could involve creating a webapp/GUI which automates the search process with a sparql backend, possible in service of an upcoming AWI data science interlinking grant. 
+
+He says Antje wrote an internal Helmholtz grant to address the issues of data interlinking which we could possibly use as my PHD funding (if the grant is successful). Part of that work could be to design a sparql front end for accessing the data, while interlinking the data and contributing to ENVO.
+
+I can in my thesis demonstrate the semantic research aspect of the project, with an example where a column in an awi data file isn't annotated, someone (like an expert on subject material) could got to the ENVO issues page and present the issue about needing a class to represent x phenomena. 
