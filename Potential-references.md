@@ -44,6 +44,9 @@ integration](http://www.nature.com/nbt/journal/v25/n11/full/nbt1346.html) **doi:
 [FRAM-FRontiers in Arctic marine Monitoring Visions for permanent observations in a
 gateway to the Arctic Ocean](https://www.researchgate.net/publication/261457090_FRAM_-_FRontiers_in_Arctic_marine_Monitoring_Visions_for_permanent_observations_in_a_gateway_to_the_Arctic_Ocean) **DOI: 10.1109/OCEANS-Bergen.2013.6608008**
 
+##cryoMIxS
+[Minimum information about a marker gene sequence (MIMARKS) and minimum information about any (x) sequence (MIxS) specifications](https://www.nature.com/articles/nbt.1823) **doi:10.1038/nbt.1823**
+
 ## AWI data sets
 
 [litterbase reference publication](http://www.sciencedirect.com/science/article/pii/B9780128122716001046) **DOI: 10.1016/B978-0-12-812271-6.00104-6** Publication to go with AWI litter base data, if I work on ontologizing marine litter.
