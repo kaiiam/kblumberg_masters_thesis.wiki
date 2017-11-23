@@ -2268,3 +2268,7 @@ He says Antje wrote an internal Helmholtz grant to address the issues of data in
 I can in my thesis demonstrate the semantic research aspect of the project, with an example where a column in an awi data file isn't annotated, someone (like an expert on subject material) could got to the ENVO issues page and present the issue about needing a class to represent x phenomena. 
 
 Had a meeting for the  [cryoMIxS, paper](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/cryoMIxS). see notes there.  
+
+### iao
+
+Make an issue about needing a new iao term to describe a data set of aggregated properties, as is commonly used in the life sciences. 
