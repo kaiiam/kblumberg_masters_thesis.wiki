@@ -1084,6 +1084,8 @@ A water mass mixing process during which water inherent within separate water ma
 
 ``'has related synonym' 'vertical mixing'``
 
+``'has quality' vertical`` PATO:[vertical](http://purl.obolibrary.org/obo/PATO_0001854)
+
 ### stratified water body
 ```
 A water body which is characterized by distinct layers of water masses of different densities which result from chemical properties of the water such as salinity, temperature and oxygenation. 
