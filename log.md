@@ -65,6 +65,7 @@
 [21.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211117),
 [22.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#221117),
 [23.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231117),
+[24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241117),
 
 # 19.09.17
 
@@ -2272,3 +2273,42 @@ Had a meeting for the  [cryoMIxS, paper](https://github.com/kaiiam/kblumberg_mas
 ### iao
 
 Make an issue about needing a new iao term to describe a data set of aggregated properties, as is commonly used in the life sciences. [issue temporarily here](https://github.com/kaiiam/kblumberg_masters_thesis/issues/20)
+
+# 24.11.17
+
+Working on the ontology terms for the cryoMIXs paper see the [projects google drive folder](https://drive.google.com/open?id=1ODwYthWoBV8prw7a8Nj7yYthORUmP3_F3GnpLDtxbrs)
+
+I noticed that the concentration of classes for example **concentration of ammonium in soil** the axiom:
+```
+'concentration of'
+ and (
+  'inheres in' some (
+    ammonium
+     and (
+       'part of' some 
+        soil
+    )
+  )
+ )
+```
+is wrong. as stated in the editors note of BFO:part of
+
+``A specifically dependent continuant cannot be part of an independent continuant: use 'inheres in'.``
+
+Pier suggests these classes may be better defined:
+
+```
+'concentration of'
+ and ('inheres in' some (soil and 'has part' ammonium))
+
+
+    (ammonium
+     and ('part of' some soil)))
+```
+
+inheres in min 2 ammonium  
+
+CHEBI represents ammonium as an ammonium molecule, whereas envo represents portions. A portion of seawater. 
+could we have an RO class such as 'composed entirely of' but that seems wrong. 
+
+My mistake, I misread it. Its there is ammonium which is part of some soil,the concentration of class inheres in this ammonium (the one which is part of some soil). So it works as is. 
