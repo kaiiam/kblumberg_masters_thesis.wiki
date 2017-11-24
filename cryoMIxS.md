@@ -18,6 +18,6 @@ Important topic: atmosphere and ice gas exchange, for example DMSO and methane e
 
 My job in this will probably be to make sure we have ENVO correlates for the MIXs content/concepts. JZ will send around a google spreadsheet for experts to put their content term requests in, which we will harvest into ENVO. 
 
-
+ENVO contributions ported to [this document in the projects google drive folder](https://drive.google.com/open?id=1ODwYthWoBV8prw7a8Nj7yYthORUmP3_F3GnpLDtxbrs)
 
 
