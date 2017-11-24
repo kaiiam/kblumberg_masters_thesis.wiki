@@ -847,11 +847,14 @@ A process during which the growth and reproduction rate of at least two of the p
 
 ### ice cover
 ```
-A physical quality which inheres in a bearer by virtue of that bearer being partially or completely surrounded by ice. 
+A physical quality which inheres in a bearer by virtue of that bearer having a two dimensional surface layer which is partially or completely surrounded by ice. 
 ```
 ``is a 'physical quality'``
 
-``'inheres in' some continuant``
+``‘inheres in’ some 
+   (independent continuant
+   (has part 'surface layer' 
+   and ((adjacent to some atmosphere) or (adjacent to some 'outer space'))))``
 
 ``'has exact synonym' 'ice coverage'``
 
