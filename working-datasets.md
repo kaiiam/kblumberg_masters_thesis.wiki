@@ -1,7 +1,12 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
+[**For Data sets added to datastore see here**](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore)
+
 # Table of Contents:
-**Data sets added to datastore**
+
+**Potential Datasets to use**
+
+[Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
 [Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
 
@@ -9,10 +14,6 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 
 
-
-**Potential Datasets to use**
-
-[Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diatom-phenology)
 
