@@ -99,7 +99,7 @@ Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
 any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
 ```
 column | annotation | need to create class | or just add
----|---| ---|
+---|---| ---|---|
 Ord No	|| no idea
 Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
