@@ -81,15 +81,15 @@ Oxygen | concentration of oxygen in seawater | yes
 any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 ```
 
-column | annotation | need to create class
----|---| ---|
+column | annotation |
+---|---| 
 Event | | not sure what to do with this. 
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
+Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) 
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) 
+Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)
 
 ### [global_chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.875879)
 
