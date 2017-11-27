@@ -1,7 +1,20 @@
 Here are a working list of 6 datasets types for which I will attempt to create an knowledge graph to interlink different AWI data types. My rationalization/ working down to such a list is [documented here](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#to-get-a-some-datasets)
 
 # Table of Contents:
-**Used Data sets**
+**Data sets added to datastore**
+
+[Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
+
+[Physical oceanography and currents](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#physical-oceanography-and-current-meter-data-11-parameters-seems-quite-relevant)
+
+
+
+
+
+
+**Potential Datasets to use**
+
+[Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
 [Diatom Phenology in the Southern Ocean: Mean Patterns, Trends and the Role of Climate Oscillations](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#diatom-phenology)
 
@@ -11,9 +24,6 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 [Biogenic particle flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#biogenic-particle-flux-10-parameters-seems-quite-relevant)
 
-[Inorganic nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#inorganic-nutrients-12-parameters-relevant-for-ocean-biogeochemistry)
-
-[Physical oceanography and currents](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#physical-oceanography-and-current-meter-data-11-parameters-seems-quite-relevant)
 
 [Snow height on sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#snow-height-on-sea-ice-and-sea-ice-drift-from-autonomous-measurements-11-parameters-height-repeated-from-multiple-sensors-but-also-some-other-data-which-could-be-interesting-to-link-up-air-temp-and-pressure)
 
