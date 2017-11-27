@@ -2323,3 +2323,4 @@ I'm not sure about the genomic data yet the Fram microbial observatory stuff fro
 
 I'll also add an example of [Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
+Work done [here in new datastore page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore)
