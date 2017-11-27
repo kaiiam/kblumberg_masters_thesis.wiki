@@ -2324,3 +2324,5 @@ I'm not sure about the genomic data yet the Fram microbial observatory stuff fro
 I'll also add an example of [Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
 Work done [here in new datastore page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore)
+
+[this page is useful for xml date and time types](https://technet.microsoft.com/en-us/library/bb677236(v=sql.105).aspx)
