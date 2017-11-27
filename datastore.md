@@ -29,6 +29,7 @@ Example in datastore as ``inorganic_nutrients.csv``
 ```
 any23 rover -t -p -f ntriples -o inorganic_nutrients.nt inorganic_nutrients.csv
 ```
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
 
 The Date Time column's values were changed to match the ones in the ``physical_oceanography``. 
 
@@ -59,6 +60,8 @@ Example in datastore as ``physical_oceanography.csv``
 any23 rover -t -p -f ntriples -o physical_oceanography.nt physical_oceanography.csv
 ```
 
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current flow](part of phytoplankton PR)
+
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
 
 column | annotation | need to create class
@@ -82,6 +85,8 @@ Oxygen | concentration of oxygen in seawater | yes
 any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 ```
 
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
+
 column | annotation |
 ---|---| 
 Event | | not sure what to do with this. 
@@ -101,6 +106,9 @@ from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sent
 ```
 any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
 ```
+
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
+
 column | annotation |   add axiom
 ---|---| ---|
 Ord No	
