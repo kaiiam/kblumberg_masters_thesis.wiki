@@ -27,25 +27,19 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 
 **Parameters:**
 
-sample | nitrate | temperature | status
----|---|---|---
-1 | 0.4 | 3 | active
-2 | 0.3 | 6 | dormant
-... | ... | ... | ...
-
 column | annotation | need to create class
 ---|---| ---|
 Event | | 
-Date Time | | 
-Latitude | | 
-Longitude | | 
-Elevation | | 
-Water Depth | | 
-Nitrate | | 
-Nitrite | | 
-Silicate | | 
-Phosphate | | 
-Ammonium | | 
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+Elevation | [elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Nitrate | concentration of nitrate in seawater | yes
+Nitrite | concentration of nitrite in seawater | yes
+Silicate | concentration of silicate in seawater | yes
+Phosphate | concentration of phosphate in seawater | yes
+Ammonium | concentration of ammonium in seawater | yes
 
 
 
