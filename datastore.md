@@ -8,6 +8,13 @@ csv files will be converted to triple in .nt format
 
 supplemental files with annotations will be named with the suffix _sup and be .ttl files to differentiate them from the .nt files.
 
+# Table of Contents:
+
+[inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients-12-parameters)
+
+[physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography-11-parameters)
+
+
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters
 
 Example in datastore as ``inorganic_nutrients.csv``
