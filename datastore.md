@@ -144,8 +144,8 @@ link to [awi epic for the data](http://epic.awi.de/41615/)
 
 data is about first year ice 
 
-column | annotation | add axiom
----|---| ---| 
+column | annotation | need to create class | add axiom
+---|---| ---| ---| 
 Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
@@ -154,9 +154,11 @@ Snow Height Sensor 2 | snow thickness | Part of MIxS PR
 Snow Height Sensor 3 | snow thickness | Part of MIxS PR
 Snow Height Sensor 4 | snow thickness | Part of MIxS PR
 Snow Height Mean | snow thickness | Part of MIxS PR
-Atmospheric Pressure | snow thickness | Part of MIxS PR
-Air Temperature | snow thickness | Part of MIxS PR
-Ice Temperature | snow thickness | Part of MIxS PR
+Atmospheric Pressure | atmospheric pressure | Part of MIxS PR
+Air Temperature | ENVO:[temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001)
+Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | [inheres in](http://purl.obolibrary.org/obo/RO_0000052) some [sea ice](http://purl.obolibrary.org/obo/ENVO_00002200)
+
+
 
 
 
