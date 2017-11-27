@@ -16,6 +16,7 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
 
+[global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
@@ -85,6 +86,23 @@ Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.or
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Chl a | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 
+Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 
 
+[global_chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.875879)
 
+``global_chlorophyll_a.csv``
+
+```
+any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
+```
+column | annotation | need to create class
+---|---| ---|
+Ord No	|| no idea
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
+Diatom Chl A | diatom chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:Bacillariophyta
+Haptophyta Chl A | coccolithales chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
+Prok Chl A | cyanobacterial chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
