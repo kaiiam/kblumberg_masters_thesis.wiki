@@ -2325,4 +2325,4 @@ I'll also add an example of [Chlorophyll a measured on water bottle samples](htt
 
 Work done [here in new datastore page](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore)
 
-[this page is useful for xml date and time types](https://technet.microsoft.com/en-us/library/bb677236(v=sql.105).aspx)
+[this page is useful for xml date and time types](https://technet.microsoft.com/en-us/library/bb677236(v=sql.105).aspx) Unfortunately the date time format Pangaea is using for example ``2014-06-20T09:00`` doesn't seem to be compatible with any of the xml standards it's not [xsd:dateTime](http://books.xmlschemata.org/relaxng/ch19-77049.html) as the seconds are missing. Nor is it datetime, smalldatetime, date, time, or datetime2. For now I will leave these columns un annotated. 
