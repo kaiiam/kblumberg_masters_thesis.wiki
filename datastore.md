@@ -2,7 +2,7 @@ My working datastore of awi data compiled to simulate a pangaea sparql endpoint 
 
 **conventions**
 
-All data files will be named using as simple a name as possible from the pangaea name preferably the first two words becoming lowercase with underscores for example: Inorganic nutrients measured on water bottle samples at AWI HAUSGARTEN during POLARSTERN cruise MSM29. becoming ``inorganic_nutrients``
+All data files will be named using as simple a name as possible from the pangaea name preferably the first two words becoming lowercase with underscores for example: ``Inorganic nutrients measured on water bottle samples at AWI HAUSGARTEN during POLARSTERN cruise MSM29.`` will be named: ``inorganic_nutrients``
 
 csv files will be converted to triple in .nt format
 
