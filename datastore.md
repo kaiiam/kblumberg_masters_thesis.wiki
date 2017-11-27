@@ -25,6 +25,27 @@ any23 rover -t -p -f ntriples -o inorganic_nutrients.nt inorganic_nutrients.csv
 
 The Date Time column's values were changed to match the ones in the ``physical_oceanography``. 
 
+**Parameters:**
+
+sample | nitrate | temperature | status
+---|---|---|---
+1 | 0.4 | 3 | active
+2 | 0.3 | 6 | dormant
+... | ... | ... | ...
+
+column | annotation | need to create class
+---|---|
+Event | | 
+Date Time | | 
+Latitude | | 
+Longitude | | 
+Elevation | | 
+Water Depth | | 
+Nitrate | | 
+Nitrite | | 
+Silicate | | 
+Phosphate | | 
+Ammonium | | 
 
 
 
