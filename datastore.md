@@ -64,8 +64,8 @@ Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 Salinity | [salinity] | yes part of my PR 
 Horizontal Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for horizontal velocity
 Current Direction | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847) | could make new cardinal direction class not in NCIT
-East-west Current Velocity [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction
-North-south Current Velocity [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction
+East-west Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction
+North-south Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction
 Oxygen | concentration of oxygen in seawater | yes
 
 
