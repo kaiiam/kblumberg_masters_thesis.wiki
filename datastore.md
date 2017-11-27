@@ -29,7 +29,7 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 
 column | annotation | need to create class
 ---|---| ---|
-Event | | 
+Event | | not sure what to do with this. 
 Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
@@ -53,3 +53,21 @@ any23 rover -t -p -f ntriples -o physical_oceanography.nt physical_oceanography.
 ```
 
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
+
+column | annotation | need to create class
+---|---| ---|
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Gear ID | | not sure what to do with this
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Pressure | PATO:[pressure](http://purl.obolibrary.org/obo/PATO_0001025)
+Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146)
+Salinity | [salinity] | yes part of my PR 
+Horizontal Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for horizontal velocity
+Current Direction | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847) | could make new cardinal direction class not in NCIT
+East-west Current Velocity [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction
+North-south Current Velocity [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction
+Oxygen | concentration of oxygen in seawater | yes
+
+
+
+
