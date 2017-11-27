@@ -66,6 +66,7 @@
 [22.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#221117),
 [23.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231117),
 [24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241117),
+[27.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271117),
 
 # 19.09.17
 
@@ -2312,3 +2313,13 @@ CHEBI represents ammonium as an ammonium molecule, whereas envo represents porti
 could we have an RO class such as 'composed entirely of' but that seems wrong. 
 
 My mistake, I misread it. Its there is ammonium which is part of some soil,the concentration of class inheres in this ammonium (the one which is part of some soil). So it works as is. 
+
+
+# 27.11.17
+
+Today I'm going to create a mini local datastore with one example from most of the awi datasets I think I'll endup using. This is done in the path: ``/kblumberg_masters_thesis/datastore``
+
+I'm not sure about the genomic data yet the Fram microbial observatory stuff from Eddie won't be available until January and Katje's stuff isn't available on Pangaea, so I'll deal with that later perhaps by either by making a faux pangaea excel file using the data from Katje's paper: Biogeography and Photosynthetic Biomass of Arctic Marine Pico-Eukaroytes during Summer of the Record Sea Ice Minimum 2012, to create a dataset like the [Bacterial sequence information](https://doi.pangaea.de/10.1594/PANGAEA.874416) data. 
+
+I'll also add an example of [Chlorophyll a measured on water bottle samples](https://doi.pangaea.de/10.1594/PANGAEA.855799)
+
