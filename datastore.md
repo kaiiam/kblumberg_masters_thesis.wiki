@@ -126,13 +126,10 @@ Duration | PATO:[duration](http://purl.obolibrary.org/obo/PATO_0001309) |
 Sample Label
 Seston Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
 Calcium Carbonate Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 
-Particulate Organic Carbon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [organic molecular entity](http://purl.obolibrary.org/obo/CHEBI_50860)
-Particulate Organic Nitrogen Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [nitrogen molecular entity](http://purl.obolibrary.org/obo/CHEBI_51143)
-Particulate Silicon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [silicon molecular entity](http://purl.obolibrary.org/obo/CHEBI_26677)
+Particulate Organic Carbon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | ['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['organic molecular entity'](http://purl.obolibrary.org/obo/CHEBI_50860)
+Particulate Organic Nitrogen Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | ['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['nitrogen molecular entity'](http://purl.obolibrary.org/obo/CHEBI_51143)
+Particulate Silicon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | ['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['silicon molecular entity'](http://purl.obolibrary.org/obo/CHEBI_26677)
 
 
-
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 
 
