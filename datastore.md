@@ -10,12 +10,14 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 # Table of Contents:
 
-[inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients-12-parameters)
+[inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients)
 
-[physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography-11-parameters)
+[physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography)
+
+[chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
 
 
-### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters
+### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
 Example in datastore as ``inorganic_nutrients.csv``
 
@@ -44,7 +46,7 @@ Ammonium | concentration of ammonium in seawater | yes
 
 
 
-### [physical_oceanography](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters 
+### [physical_oceanography](https://doi.pangaea.de/10.1594/PANGAEA.861860) 
 
 Example in datastore as ``physical_oceanography.csv``
 
@@ -69,5 +71,5 @@ North-south Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_00
 Oxygen | concentration of oxygen in seawater | yes
 
 
-
+### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
