@@ -120,6 +120,8 @@ any23 rover -t -p -f ntriples -o biogenic_particle_flux.nt biogenic_particle_flu
 ```
 need to add lat and long to annotation file
 
+data is about 'marine particle sinking process' //part of plankton ecology PR
+
 column | annotation | add axiom
 ---|---| ---| 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
