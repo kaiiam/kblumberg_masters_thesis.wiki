@@ -103,6 +103,6 @@ Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.or
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
 Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
-Diatom Chl A | diatom chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:Bacillariophyta
+Diatom Chl A | diatom chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
 Haptophyta Chl A | coccolithales chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
 Prok Chl A | cyanobacterial chlorophyll a | make new class subclass of ENVO:[algal material] link to NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
