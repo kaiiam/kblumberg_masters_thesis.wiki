@@ -115,8 +115,24 @@ Prok Chl A | cyanobacterial chlorophyll a | make new class subclass of ENVO:[alg
 ```
 any23 rover -t -p -f ntriples -o biogenic_particle_flux.nt biogenic_particle_flux.csv
 ```
+need to add lat and long to annotation file
 
-column | annotation | need to create class
+column | annotation | need to create class | add axiom
 ---|---| ---|
-Water Depth	Date Time	Date Time End	Duration	Sample Label	Seston Flux	Calcium Carbonate Flux	Particulate Organic Carbon Flux	Particulate Organic Nitrogen Flux	Particulate Silicon Flux
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165) |  
+Date Time End | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Duration | PATO:[duration](http://purl.obolibrary.org/obo/PATO_0001309) |
+Sample Label
+Seston Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
+Calcium Carbonate Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 
+Particulate Organic Carbon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [organic molecular entity](http://purl.obolibrary.org/obo/CHEBI_50860)
+Particulate Organic Nitrogen Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [nitrogen molecular entity](http://purl.obolibrary.org/obo/CHEBI_51143)
+Particulate Silicon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some [silicon molecular entity](http://purl.obolibrary.org/obo/CHEBI_26677)
+
+
+
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+
 
