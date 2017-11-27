@@ -172,3 +172,5 @@ Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146
 
 
 
+NEXT ADD: 
+[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706)
