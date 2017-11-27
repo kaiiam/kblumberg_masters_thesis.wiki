@@ -7,8 +7,6 @@ Here are a working list of 6 datasets types for which I will attempt to create a
 
 [Physical oceanography and currents](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/working-datasets#physical-oceanography-and-current-meter-data-11-parameters-seems-quite-relevant)
 
-Example in datastore as ``physical_oceanography.csv``
-
 
 
 
@@ -130,6 +128,9 @@ No obvious accompanying publication. This paper [Physical and ecological process
 
 
 ### [Physical oceanography and current meter data](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters seems quite relevant 
+
+Example in datastore as ``physical_oceanography.csv``
+
 
 GROUP PI [Wilken-Jon von Appen](https://orcid.org/0000-0002-7200-0099). 
 
