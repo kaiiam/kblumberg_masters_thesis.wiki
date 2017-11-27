@@ -34,7 +34,7 @@ sample | nitrate | temperature | status
 ... | ... | ... | ...
 
 column | annotation | need to create class
----|---|
+---|---| ---|
 Event | | 
 Date Time | | 
 Latitude | | 
