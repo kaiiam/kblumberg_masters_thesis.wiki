@@ -16,6 +16,10 @@ Example in datastore as ``inorganic_nutrients.csv``
 any23 rover -t -p -f ntriples -o inorganic_nutrients.nt inorganic_nutrients.csv
 ```
 
+The Date Time column's values were changed to match the ones in the ``physical_oceanography``. 
+
+
+
 
 
 ### [physical_oceanography](https://doi.pangaea.de/10.1594/PANGAEA.861860) 11 parameters 
@@ -25,3 +29,5 @@ Example in datastore as ``physical_oceanography.csv``
 ```
 any23 rover -t -p -f ntriples -o physical_oceanography.nt physical_oceanography.csv
 ```
+
+Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
