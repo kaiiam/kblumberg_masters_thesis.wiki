@@ -35,7 +35,7 @@ Event | | not sure what to do with this.
 Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Elevation | [elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
+Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
 Nitrate | concentration of nitrate in seawater | yes
 Nitrite | concentration of nitrite in seawater | yes
@@ -72,4 +72,19 @@ Oxygen | concentration of oxygen in seawater | yes
 
 
 ### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
+
+```
+any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
+```
+
+column | annotation | need to create class
+---|---| ---|
+Event | | not sure what to do with this. 
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Chl a | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 
+
 
