@@ -99,6 +99,8 @@ This paper may also help later to make the connection between surface plankton a
 
 ### [Inorganic nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters relevant for ocean biogeochemistry
 
+Example in datastore as ``inorganic_nutrients.csv``
+
 No obvious accompanying publication. This paper [Physical and ecological processes at a moving ice edge in the Fram Strait as observed with an AUV](http://www.sciencedirect.com/science/article/pii/S0967063715301370) cites the data and could possibly serve as some interesting links. 
 
 1 Event label 
