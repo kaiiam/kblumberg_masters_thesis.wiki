@@ -20,6 +20,7 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
 
+[snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
@@ -95,6 +96,8 @@ Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)
 
 ``global_chlorophyll_a.csv``
 
+from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sentinel Measurements to Determine Phytoplankton Functional Types (SynSenPFT)](https://www.frontiersin.org/articles/10.3389/fmars.2017.00203/full)
+
 ```
 any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
 ```
@@ -130,6 +133,30 @@ Particulate Organic Carbon Flux | ENVO:[marine snow](http://purl.obolibrary.org/
 Particulate Organic Nitrogen Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | ['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['nitrogen molecular entity'](http://purl.obolibrary.org/obo/CHEBI_51143)
 Particulate Silicon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | ['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['silicon molecular entity'](http://purl.obolibrary.org/obo/CHEBI_26677)
 
+
+### [snow_height](https://doi.pangaea.de/10.1594/PANGAEA.846861)
+
+```
+any23 rover -t -p -f ntriples -o snow_height.nt snow_height.csv
+```
+
+link to [awi epic for the data](http://epic.awi.de/41615/)
+
+data is about first year ice 
+
+column | annotation | add axiom
+---|---| ---| 
+Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+Snow Height Sensor 1 | snow thickness | Part of MIxS PR
+Snow Height Sensor 2 | snow thickness | Part of MIxS PR
+Snow Height Sensor 3 | snow thickness | Part of MIxS PR
+Snow Height Sensor 4 | snow thickness | Part of MIxS PR
+Snow Height Mean | snow thickness | Part of MIxS PR
+Atmospheric Pressure | snow thickness | Part of MIxS PR
+Air Temperature | snow thickness | Part of MIxS PR
+Ice Temperature | snow thickness | Part of MIxS PR
 
 
 
