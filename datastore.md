@@ -1,5 +1,12 @@
 My working datastore of awi data compiled to simulate a pangaea sparql endpoint populated with relevant FRAM data. 
 
+**conventions**
+
+All data files will be named using as simple a name as possible from the pangaea name preferably the first two words becoming lowercase with underscores for example: Inorganic nutrients measured on water bottle samples at AWI HAUSGARTEN during POLARSTERN cruise MSM29. becoming ``inorganic_nutrients``
+
+csv files will be converted to triple in .nt format
+
+supplemental files with annotations will be named with the suffix _sup and be .ttl files to differentiate them from the .nt files.
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685) 12 parameters
 
