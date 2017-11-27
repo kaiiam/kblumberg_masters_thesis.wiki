@@ -18,6 +18,9 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
 
+[biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
+
+
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
 Example in datastore as ``inorganic_nutrients.csv``
@@ -106,3 +109,10 @@ Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) 
 Diatom Chl A | diatom chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836)
 Haptophyta Chl A | coccolithales chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
 Prok Chl A | cyanobacterial chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+
+### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
+
+```
+any23 rover -t -p -f ntriples -o biogenic_particle_flux.nt biogenic_particle_flux.csv
+```
+
