@@ -6,7 +6,7 @@ All data files will be named using as simple a name as possible from the pangaea
 
 csv files will be converted to triple in .nt format
 
-supplemental files with annotations will be named with the suffix _sup and be .ttl files to differentiate them from the .nt files.
+supplemental files with annotations will be be of the same name but be in .ttl format to differentiate them from the .nt files which are the triple version of the csv data. 
 
 # Table of Contents:
 
