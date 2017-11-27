@@ -98,17 +98,17 @@ Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
 ```
 any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
 ```
-column | annotation | need to create class | or just add
----|---| ---|---|
-Ord No	|| no idea
+column | annotation |   add axiom
+---|---| ---|
+Ord No	
 Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
 Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
-Diatom Chl A | diatom chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836) | part of NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
-Haptophyta Chl A | coccolithales chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917) | part of NCBITaxon:[Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
-Prok Chl A | cyanobacterial chlorophyll a | make new class subclass of ENVO:[algal material](http://purl.obolibrary.org/obo/ENVO_01001189) link to NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117) | part of NCBITaxon:[Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+Diatom Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
+Haptophyta Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)| ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
+Prok Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
 
 ### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
 
