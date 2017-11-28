@@ -24,6 +24,8 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
 
+[ice-algal-chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice-algal-chlorophyll)
+
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
 Example in datastore as ``inorganic_nutrients.csv``
@@ -206,3 +208,9 @@ to check out next:
 Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015
 
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122418
+
+[ice-algal-chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
+
+[collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) [link to paper here](https://doi.org/10.1371/journal.pone.0122418)
+
+
