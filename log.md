@@ -2385,3 +2385,13 @@ has associated axiom(nl):All parts of temporal regions are
         [119-002])isDefinedBy:bfo.owl
 
 ```
+
+I've decided to go with BFO classes.
+
+[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
+`` A connected temporal region comprising a single moment of time.`` for Date Time columns, and
+
+[temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) 
+``A connected temporal region lasting for more than a single moment of time.``
+for any Time Duration column
+
