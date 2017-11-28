@@ -6,7 +6,7 @@ All data files will be named using as simple a name as possible from the pangaea
 
 csv files will be converted to triple in .nt format. 
 
-supplemental files with annotations will be be of the same name but be in .ttl format to differentiate them from the .nt files which are the triple version of the csv data. Within the supplemental file triples will be added about the csv files to state that they are a data item (or information content entity or similar). Expressed as a triple by: ``file a obo:IAO_0000027`` where a is rdf:type and [data item](http://purl.obolibrary.org/obo/IAO_0000027) is the IAO class IAO_0000027. This is subject to change to a different class if a better idea is [recommended here](https://github.com/information-artifact-ontology/IAO/issues/202). The csv file will also have an is about axiom linking it to an ontobee term. for example: file obo:IAO_0000136 obo:ENVO_00001999 . is about a marine water body. 
+supplemental files with annotations will be be of the same name but be in .ttl format to differentiate them from the .nt files which are the triple version of the csv data. Within the supplemental file triples will be added about the csv files to state that they are a data matrix. Expressed as a triple by: ``file a obo:OBCS_0000120`` where a is rdf:type and [data matrix](http://purl.obolibrary.org/obo/OBCS_0000120) is the OBCS class OBCS_0000120, which was [recommended here](https://github.com/information-artifact-ontology/IAO/issues/202). With the supplemental file another axiom, is about, will link the csv file to an ontobee term. for example: file obo:IAO_0000136 obo:ENVO_00001999 . is about a marine water body. 
 
 # Table of Contents:
 
