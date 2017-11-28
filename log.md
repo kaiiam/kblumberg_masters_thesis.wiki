@@ -67,6 +67,7 @@
 [23.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231117),
 [24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241117),
 [27.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271117),
+[28.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#281117),
 
 # 19.09.17
 
@@ -2327,4 +2328,48 @@ Work done [here in new datastore page](https://github.com/kaiiam/kblumberg_maste
 
 [this page is useful for xml date and time types](https://technet.microsoft.com/en-us/library/bb677236(v=sql.105).aspx) Unfortunately the date time format Pangaea is using for example ``2014-06-20T09:00`` doesn't seem to be compatible with any of the xml standards it's not [xsd:dateTime](http://books.xmlschemata.org/relaxng/ch19-77049.html) as the seconds are missing. Nor is it datetime, smalldatetime, date, time, or datetime2. For now I will leave these columns un annotated. 
 
-[also useful](http://www.datypic.com/sc/xsd11/t-xsd_dateTime.html)
+[also useful](http://www.datypic.com/sc/xsd11/t-xsd_dateTime.html) for xml date time
+
+# 28.11.17
+
+Continuing the search for date time. Pier suggested either an owl time or BFO:[temporal region](http://purl.obolibrary.org/obo/BFO_0000008). 
+
+I also checked the [owl time ontology](https://www.w3.org/TR/owl-time/). 
+
+so I either go with:
+@prefix : <http://www.w3.org/2006/time#> .
+:inDateTime
+
+```
+:inDateTime
+  rdf:type owl:ObjectProperty ;
+  rdfs:comment "Position of an instant, expressed using a structured description"@en ;
+  rdfs:domain :Instant ;
+  rdfs:label "in date-time description"@en ;
+  rdfs:range :GeneralDateTimeDescription ;
+  rdfs:subPropertyOf :inTemporalPosition ;
+  skos:definition "Position of an instant, expressed using a structured description"@en ;
+``
+
+BFO:[temporal region](http://purl.obolibrary.org/obo/BFO_0000008). 
+
+```
+editor note:Temporal region doesn't have a closure axiom because the subclasses don't exhaust all possibilites. An example would be the mereological sum of a temporal instant and a temporal interval that doesn't overlap the instant. In this case the resultant temporal region is neither 0-dimensional nor 1-dimensional
+BFO CLIF specification label:TemporalRegionBFO 
+OWL specification label:t-region
+elucidation:A temporal region is an occurrent entity that is part of time as defined relative to some
+        reference frame. (axiom label in BFO2 Reference:
+        [100-001])
+has associated axiom(fol):(forall (r) (if (TemporalRegion r)
+        (occupiesTemporalRegion r r))) // axiom label in BFO2 CLIF:
+        [119-002] ; (forall (x) (if (TemporalRegion x) (Occurrent
+        x))) // axiom label in BFO2 CLIF: [100-001] ; (forall (x y)
+        (if (and (TemporalRegion x) (occurrentPartOf y x))
+        (TemporalRegion y))) // axiom label in BFO2 CLIF:
+        [101-001]
+has associated axiom(nl):All parts of temporal regions are
+        temporal regions. (axiom label in BFO2 Reference:
+        [101-001]); Every temporal region t is such that t
+        occupies_temporal_region t. (axiom label in BFO2 Reference:
+        [119-002])isDefinedBy:bfo.owl
+```
