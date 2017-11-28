@@ -2434,3 +2434,36 @@ ns1:global_chlorophyll_a.csvDiatomChlA rdfs:label "Diatom Chl A" ;
     ns2:rfc4180columnPosition 6 .
 ```
 says that the DiatomChlA column is about an instance of CHEBI:chlorophyll a, and is part of some Coccolithales
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+perhaps I could use 
+owl:unionOf
+```
+owl:unionOf a rdf:Property ;
+     rdfs:label "unionOf" ;
+     rdfs:comment "The property that determines the collection of classes or data ranges that build a union.";
+     rdfs:domain rdfs:Class ;
+     rdfs:isDefinedBy <http://www.w3.org/2002/07/owl#> ;
+     rdfs:range rdf:List . 
+```
+
+I exported envo to RDF in ttl format to understand how to properly post compose a class. For example examining the class sea ice we have the following code:
+
+```
+###  http://purl.obolibrary.org/obo/ENVO_00002200
+<http://purl.obolibrary.org/obo/ENVO_00002200> rdf:type owl:Class ;
+                                               rdfs:subClassOf <http://purl.obolibrary.org/obo/ENVO_01000277> ,
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <http://purl.obolibrary.org/obo/RO_0002473> ;
+                                                                 owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002149>
+                                                               ] ;
+                                               <http://purl.obolibrary.org/obo/IAO_0000115> "A frozen portion of sea water." ;
+                                               <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SWEETRealm:SeaIce"^^xsd:string ,
+                                                                                                        "https://en.wikipedia.org/wiki/Sea_ice"^^xsd:string ;
+                                               <http://www.geneontology.org/formats/oboInOwl#inSubset> "envoPolar" ;
+                                               rdfs:label "sea ice"^^xsd:string .
+
+```
+
