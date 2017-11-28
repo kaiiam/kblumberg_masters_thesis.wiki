@@ -105,11 +105,13 @@ Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)
 
 ``global_chlorophyll_a.csv``
 
-from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sentinel Measurements to Determine Phytoplankton Functional Types (SynSenPFT)](https://www.frontiersin.org/articles/10.3389/fmars.2017.00203/full)
-
 ```
 any23 rover -t -p -f ntriples -o global_chlorophyll_a.nt global_chlorophyll_a.csv
 ```
+see log from [24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241117),
+
+from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sentinel Measurements to Determine Phytoplankton Functional Types (SynSenPFT)](https://www.frontiersin.org/articles/10.3389/fmars.2017.00203/full)
+
 
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
 
