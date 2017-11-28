@@ -209,4 +209,4 @@ Or this data could be about an ice sheet, a class whose definition could use som
 
 Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015 [collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) link to paper [here](https://doi.org/10.1371/journal.pone.0122418)
 
-
+//the column **Depth ice/snow [m]** is probably about snow depth or ice depth. I'll have to figure out to to post compose an annotation using or. Maybe with an equivalence class see ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/working/envo_rdf.owl`` 
