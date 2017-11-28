@@ -196,7 +196,9 @@ We could try to make a class referring to a sub-sea ice environment, which would
 
 The data is about Antarctic pack ice
 
-from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack) it says ``The Arctic ice pack is the ice cover of the Arctic Ocean and its vicinity.`` So I can probably use the class with synonym **sea ice cover** which is under consideration in the cryoMIxS PR.
+from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack) it says ``The Arctic ice pack is the ice cover of the Arctic Ocean and its vicinity.`` So I can probably use the class with synonym **sea ice cover** which is under consideration in the cryoMIxS PR. 
+
+Or this data could be about an ice sheet, a class whose definition could use some cleaning up. 
 
 
 to check out next:
