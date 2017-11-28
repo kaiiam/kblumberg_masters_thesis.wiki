@@ -2467,3 +2467,38 @@ I exported envo to RDF in ttl format to understand how to properly post compose 
 
 ```
 
+
+I have a solution to post compose classes (for now) I'll have to test it to make sure it is queried in the same way as would be done against the ontobee endpoint. 
+
+In the supplemental ttle file:
+
+```
+#HaptophytaChlA column is about an owl class which is a subclass of chlorophyll a and is part of some Coccolithale
+file:HaptophytaChlA obo:IAO_0000136 _:b4 .
+
+_:b4 rdf:type owl:Class ;
+	rdfs:subClassOf obo:CHEBI_18230,
+		[obo:BFO_0000050 obo:NCBITaxon_418917] .
+```
+
+which is parsed into the datastore graph and expressed in ttl as:
+
+```
+ns1:global_chlorophyll_a.csvHaptophytaChlA rdfs:label "Haptophyta Chl A" ;
+    obo:IAO_0000136 [ a owl:Class ;
+            rdfs:subClassOf [ obo:BFO_0000050 obo:NCBITaxon_418917 ],
+                obo:CHEBI_18230 ] ;
+    ns2:rfc4180columnPosition 7 .
+```
+
+which is the equivalent of creating a class:
+
+### coccolithophore chlorophyll a
+```
+Chlorophyll a which is part of some Coccolithales.
+```
+``subclassOf 'chlorophyll a'``
+``'part of' some 'Coccolithales'``
+
+
+Next thing to work on is to query ontobee for example get me any classes which are subclasses of sea ice, and look in my local datastore and get me any data about things which are annotated with these subclasses of sea ice. Shouldn't take too long to figure this out just have to figure out how to retrieve from both the sparql endpoint and the local datastore simultaneously I have don't both separately so it should work. 
