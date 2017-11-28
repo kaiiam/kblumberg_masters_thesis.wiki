@@ -2395,3 +2395,42 @@ I've decided to go with BFO classes.
 ``A connected temporal region lasting for more than a single moment of time.``
 for any Time Duration column
 
+In order to post compositionally create classes (as opposed to pre-composing all as new classes I'm making an example of this for the [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a) 
+
+done in folder ``kblumberg_masters_thesis/testing/test_rdf``
+
+testing post composition of a class like **diatom chlorophyll a** to use to annotate the Diatom Chl A column. It was suggested to try with blank nodes. 
+
+#mock example to deal with post composition of a class diatom chlorophyll a to use to annotate the Diatom Chl A column
+
+```
+rdf:type a rdf:Property ;
+	rdfs:isDefinedBy <http://www.w3.org/1999/02/22-rdf-syntax-ns#> ;
+	rdfs:label "type" ;
+	rdfs:comment "The subject is an instance of a class." ;
+	rdfs:range rdfs:Class ;
+	rdfs:domain rdfs:Resource .
+```
+
+in the supplemental ttl file I added:
+
+```
+#mock example to deal with post composition of a class diatom chlorophyll a to use to annotate the Diatom Chl A column
+#column is about this class which is a blank node _:b1
+file:DiatomChlA obo:IAO_0000136 _:b1 .
+
+# blank node _:b1 represents this post compositionally created class diatom chlorophyll a
+# the blank node is an instance of CHEBI:chlorophyll a, and is part of some Coccolithales
+_:b1 rdf:type obo:CHEBI_18230 ;
+	obo:BFO_0000050 obo:NCBITaxon_418917.
+``` 
+
+The result: 
+
+```
+ns1:global_chlorophyll_a.csvDiatomChlA rdfs:label "Diatom Chl A" ;
+    obo:IAO_0000136 [ a obo:CHEBI_18230 ;
+            obo:BFO_0000050 obo:NCBITaxon_418917 ] ;
+    ns2:rfc4180columnPosition 6 .
+```
+says that the DiatomChlA column is about an instance of CHEBI:chlorophyll a, and is part of some Coccolithales
