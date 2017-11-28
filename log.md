@@ -2502,3 +2502,5 @@ Chlorophyll a which is part of some Coccolithales.
 
 
 Next thing to work on is to query ontobee for example get me any classes which are subclasses of sea ice, and look in my local datastore and get me any data about things which are annotated with these subclasses of sea ice. Shouldn't take too long to figure this out just have to figure out how to retrieve from both the sparql endpoint and the local datastore simultaneously I have don't both separately so it should work. 
+
+I'll do this with a smaller version of the data in ice-algal-chlorophyll.csv, where I look for any local data which has a column with a link to an obo class [multiyear ice](http://purl.obolibrary.org/obo/ENVO_03000073) which is a subclass of [sea ice](http://purl.obolibrary.org/obo/ENVO_00002200). Should be done quickly and demonstrate that I can query the obo knowledge graph to access data (in my local datastore). 
