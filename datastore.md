@@ -203,14 +203,8 @@ from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack
 Or this data could be about an ice sheet, a class whose definition could use some cleaning up. 
 
 
-to check out next:
+### [ice-algal-chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
 
-Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015
-
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122418
-
-[ice-algal-chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
-
-[collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) [link to paper here](https://doi.org/10.1371/journal.pone.0122418)
+Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015 [collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) link to paper [here](https://doi.org/10.1371/journal.pone.0122418)
 
 
