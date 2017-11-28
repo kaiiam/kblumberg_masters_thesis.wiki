@@ -60,12 +60,14 @@
 [16.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#161117),
 [17.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#171117),
 
-**week 9:**
+**week 10:**
 [20.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201117),
 [21.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211117),
 [22.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#221117),
 [23.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#231117),
 [24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#241117),
+
+**week 11:**
 [27.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271117),
 [28.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#281117),
 
