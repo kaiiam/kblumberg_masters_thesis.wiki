@@ -186,6 +186,6 @@ Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.or
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) |
 Relative Distance X |
 Relative Distance Y |
-Sea Ice Thickness | sea ice thickness | part of cryoMIxS PR
+Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR
 Signal Strength |
 
