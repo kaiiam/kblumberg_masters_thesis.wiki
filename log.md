@@ -2356,12 +2356,21 @@ so I either go with:
 BFO:[temporal region](http://purl.obolibrary.org/obo/BFO_0000008). 
 
 ```
-editor note:Temporal region doesn't have a closure axiom because the subclasses don't exhaust all possibilites. An example would be the mereological sum of a temporal instant and a temporal interval that doesn't overlap the instant. In this case the resultant temporal region is neither 0-dimensional nor 1-dimensional
+editor note:Temporal region doesn't have a closure axiom because 
+the subclasses don't exhaust all possibilites. An example would be
+the mereological sum of a temporal instant and a temporal interval 
+that doesn't overlap the instant. In this case the resultant temporal
+region is neither 0-dimensional nor 1-dimensional
+
 BFO CLIF specification label:TemporalRegionBFO 
+
 OWL specification label:t-region
-elucidation:A temporal region is an occurrent entity that is part of time as defined relative to some
-        reference frame. (axiom label in BFO2 Reference:
-        [100-001])
+
+elucidation:A temporal region is an occurrent entity that is part of 
+time as defined relative to some
+reference frame. (axiom label in BFO2 Reference:
+[100-001])
+
 has associated axiom(fol):(forall (r) (if (TemporalRegion r)
         (occupiesTemporalRegion r r))) // axiom label in BFO2 CLIF:
         [119-002] ; (forall (x) (if (TemporalRegion x) (Occurrent
