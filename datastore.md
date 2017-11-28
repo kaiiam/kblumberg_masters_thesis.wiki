@@ -184,8 +184,23 @@ column | annotation | need to create class
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) |
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) |
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) |
-Relative Distance X |
-Relative Distance Y |
+Relative Distance X | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040)
+Relative Distance Y | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040)
 Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR
-Signal Strength |
+Signal Strength | PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
 
+
+the signal strength is about under-ice optical measurements, also described as Under-ice solar radiation, downwelling planar under-ice spectral irradiance (320–950 nm). So I'm pretty sure this column is about PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
+
+We could try to make a class referring to a sub-sea ice environment, which would probably link to the class **environment determined by seawater beneath sea ice** which is under consideration in the cryoMIxS PR. 
+
+The data is about Antarctic pack ice
+
+from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack) it says ``The Arctic ice pack is the ice cover of the Arctic Ocean and its vicinity.`` So I can probably use the class with synonym **sea ice cover** which is under consideration in the cryoMIxS PR.
+
+
+to check out next:
+
+Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015
+
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122418
