@@ -1,6 +1,6 @@
 #cryoMIxS paper
 
-[link to google docs here](https://drive.google.com/drive/folders/1EbyRX5NFycPb6ulNa6I813rT-63wKMIB?usp=sharing)
+[link to google drive folder here](https://drive.google.com/drive/folders/1EbyRX5NFycPb6ulNa6I813rT-63wKMIB?usp=sharing)
 
 A [MIxS](https://www.nature.com/articles/nbt.1823) extension paper. Which I will be a coauthor on, and will include the envoPolar contributions I did during my lab rotation. 
 
