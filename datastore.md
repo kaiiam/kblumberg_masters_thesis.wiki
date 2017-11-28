@@ -182,9 +182,9 @@ From data collection: [Influence of snow depth and surface flooding on light tra
 column | annotation | need to create class 
 ---|---| ---|
 
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) |
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) |
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) |
 Relative Distance X |
 Relative Distance Y |
 Sea Ice Thickness | sea ice thickness | part of cryoMIxS PR
