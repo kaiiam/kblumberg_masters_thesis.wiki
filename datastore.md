@@ -22,6 +22,8 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
 
+[influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
+
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
 Example in datastore as ``inorganic_nutrients.csv``
@@ -38,7 +40,7 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 column | annotation | need to create class
 ---|---| ---|
 Event | | not sure what to do with this. 
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
@@ -66,7 +68,7 @@ Latitude and longitude metadata was changed to match certain values from ``inorg
 
 column | annotation | need to create class
 ---|---| ---|
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Gear ID | | not sure what to do with this
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
 Pressure | PATO:[pressure](http://purl.obolibrary.org/obo/PATO_0001025)
@@ -90,7 +92,7 @@ The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water 
 column | annotation |
 ---|---| 
 Event | | not sure what to do with this. 
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
 Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) 
@@ -112,7 +114,7 @@ The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water 
 column | annotation |   add axiom
 ---|---| ---|
 Ord No	
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
@@ -133,9 +135,9 @@ data is about 'marine particle sinking process' //part of plankton ecology PR
 column | annotation | add axiom
 ---|---| ---| 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165) |  
-Date Time End | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
-Duration | PATO:[duration](http://purl.obolibrary.org/obo/PATO_0001309) |
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
+Date Time End | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
+Duration | BFO:[temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) |
 Sample Label
 Seston Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
 Calcium Carbonate Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 
@@ -156,7 +158,7 @@ data is about first year ice
 
 column | annotation | need to create class | add axiom
 ---|---| ---| ---| 
-Date Time | PATO:[time](http://purl.obolibrary.org/obo/PATO_0000165)|  
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Snow Height Sensor 1 | snow thickness | Part of MIxS PR
@@ -172,5 +174,19 @@ Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146
 
 
 
-NEXT ADD: 
-[Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706)
+
+### [influence_snow_depth](https://doi.pangaea.de/10.1594/PANGAEA.870689)
+
+From data collection: [Influence of snow depth and surface flooding on light transmission through Antarctic pack ice, supplementary data](https://doi.pangaea.de/10.1594/PANGAEA.870706) and [paper](https://doi.org/10.1002/2016JC012325)
+
+column | annotation | need to create class 
+---|---| ---|
+
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
+Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
+Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
+Relative Distance X |
+Relative Distance Y |
+Sea Ice Thickness | sea ice thickness | part of cryoMIxS PR
+Signal Strength |
+
