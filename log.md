@@ -2351,7 +2351,7 @@ so I either go with:
   rdfs:range :GeneralDateTimeDescription ;
   rdfs:subPropertyOf :inTemporalPosition ;
   skos:definition "Position of an instant, expressed using a structured description"@en ;
-``
+```
 
 BFO:[temporal region](http://purl.obolibrary.org/obo/BFO_0000008). 
 
