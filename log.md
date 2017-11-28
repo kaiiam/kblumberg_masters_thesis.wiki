@@ -2374,4 +2374,5 @@ has associated axiom(nl):All parts of temporal regions are
         [101-001]); Every temporal region t is such that t
         occupies_temporal_region t. (axiom label in BFO2 Reference:
         [119-002])isDefinedBy:bfo.owl
+
 ```
