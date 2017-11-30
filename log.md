@@ -2613,4 +2613,4 @@ Next I'll play with a python script which can, in a modular fashion, put togethe
 
 Starting this in the same directory as for the question above:
 ``/kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll``
-in the file ``test_modular_sqparql_query_script.py``
+in the file ``test_modular_sqparql_query_script.py`` To try and get to the same answer as I had before but which was called in a more general specifying the class to get subclass of outside of query_1
