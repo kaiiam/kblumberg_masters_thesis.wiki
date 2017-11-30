@@ -2536,4 +2536,42 @@ When I try running this with sparqlwrapper and rdf lib. it doesn't work it has t
 raise Exception('ServiceGraphPattern not implemented')
 Exception: ServiceGraphPattern not implemented
 ```
-however it does work with arq jena running the same query, therefore I seems that the ServiceGraphPattern is not implemented in the python package. 
+however it does work with arq jena running the same query, therefore I seems that the ServiceGraphPattern is not implemented in the python package. I will instead use the ``SPARQLWrapper`` package. 
+
+``endpoint = SPARQLWrapper("http://dbpedia.org/sparql")`` this works to query dbpedia. 
+
+``endpoint = SPARQLWrapper("http://sparql.hegroup.org/sparql/")`` this works to query ontobee. 
+
+running the query:
+```
+SELECT ?p ?o 
+WHERE
+{
+<http://purl.obolibrary.org/obo/ENVO_00002200> ?p ?o . 
+}
+``` 
+I was able to get
+```
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type http://www.w3.org/2002/07/owl#Class
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type http://www.w3.org/2002/07/owl#Class
+http://www.w3.org/2000/01/rdf-schema#label sea ice
+http://www.w3.org/2000/01/rdf-schema#label sea ice
+http://www.w3.org/2000/01/rdf-schema#subClassOf http://purl.obolibrary.org/obo/ENVO_01000277
+http://www.w3.org/2000/01/rdf-schema#subClassOf http://purl.obolibrary.org/obo/ENVO_01000277
+http://www.w3.org/2000/01/rdf-schema#subClassOf nodeID://b43828016
+http://www.w3.org/2000/01/rdf-schema#subClassOf nodeID://b43879224
+http://www.geneontology.org/formats/oboInOwl#inSubset envoPolar
+http://www.geneontology.org/formats/oboInOwl#inSubset envoPolar
+http://www.geneontology.org/formats/oboInOwl#hasDbXref SWEETRealm:SeaIce
+http://www.geneontology.org/formats/oboInOwl#hasDbXref SWEETRealm:SeaIce
+http://www.geneontology.org/formats/oboInOwl#hasDbXref https://en.wikipedia.org/wiki/Sea_ice
+http://www.geneontology.org/formats/oboInOwl#hasDbXref https://en.wikipedia.org/wiki/Sea_ice
+http://www.geneontology.org/formats/oboInOwl#hasOBONamespace ENVO
+http://www.geneontology.org/formats/oboInOwl#hasOBONamespace ENVO
+http://www.geneontology.org/formats/oboInOwl#id ENVO:00002200
+http://www.geneontology.org/formats/oboInOwl#id ENVO:00002200
+http://purl.obolibrary.org/obo/IAO_0000115 A frozen portion of sea water.
+http://purl.obolibrary.org/obo/IAO_0000115 A frozen portion of sea water.
+```
+The info about the class sea ice. Now to get it's subclasses. 
+
