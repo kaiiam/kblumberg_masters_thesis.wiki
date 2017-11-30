@@ -2575,3 +2575,34 @@ http://purl.obolibrary.org/obo/IAO_0000115 A frozen portion of sea water.
 ```
 The info about the class sea ice. Now to get it's subclasses. 
 
+
+This was successful
+
+using the query:
+```
+SELECT ?s 
+WHERE
+{
+?s rdfs:subClassOf+ obo:ENVO_01000277 . 
+}
+```
+
+I asked get me anything that is a subclass of water ice as well as anything which is a subclass of those subclasses etc using the + operator after rdfs:subClassOf. 
+
+This returns everything as it should. 
+
+Pier suggest I have some trivial competancy questions like can I always query the latest version of the ontologies to get knowledge, answer yes using the ontobee sparql endpoint which is updated regularly.
+
+Can I query an older version of an ontology? answer yes using a locally download older release of an ontology for example from github. 
+
+Now to connect the bridge I need to figure out how to use python to take this list of subclasses generated in the query against the endpoint and feed it into another query asking for data annotated with any of these subclasses.  I think I may be able to pass in the list of python objects into the next query using the sparql  values keyword. The Values keyword is described in the sparql book on page 91. However I realize I need be able to somehow pass in the external vector of purls into the query, which is a separate file. Maybe I need to concat together a string which comprises of all the individual query parts including the sparql values filtering of the purls obtained from the list.
+
+Using this page on [python string filtering](https://www.tutorialspoint.com/python/string_join.htm) I was able to get it to work!!
+
+Now I will extend the example with 2 more dummy datasets first_year_ice.csv and smog_data.csv to make sure I'm pulling only columns that are subclasses of sea ice and not other things. 
+
+any23 rover -t -p -f ntriples -o first_year_ice.nt first_year_ice.csv
+
+any23 rover -t -p -f ntriples -o smog_data.nt smog_data.csv
+
+I modified the example to add these and it worked as expected pulling the data about the firstyear ice and multiyear ice but not the smog data. 
