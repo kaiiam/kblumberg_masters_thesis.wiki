@@ -2606,3 +2606,5 @@ any23 rover -t -p -f ntriples -o first_year_ice.nt first_year_ice.csv
 any23 rover -t -p -f ntriples -o smog_data.nt smog_data.csv
 
 I modified the example to add these and it worked as expected pulling the data about the firstyear ice and multiyear ice but not the smog data. 
+
+This could be added as a competency question. 
