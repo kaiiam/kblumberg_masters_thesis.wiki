@@ -6,6 +6,8 @@ The beginning draft(s) for written sections of my masters thesis. I want to empl
 
 [Lookup author of ontology term](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#lookup-author-of-ontology-term)
 
+[Retrieve any data which is about a subclass of sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#retrieve-any-data-which-is-about-a-subclass-of-sea-ice)
+
 [Pre and post-composition of complex classes](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#pre-and-post-composition-of-complex-classes)
 
 [Increased illumination of a marine water body](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#increased-illumination-of-a-marine-water-body)
@@ -107,6 +109,13 @@ From which we can grep out: ``<email:email>s.garcia@orcid.org</email:email>``
 
 Unfortunately I can't yet get this to work with different ORCID's (mine or Piers) perhaps continue [here](https://members.orcid.org/api/getting-started). I emailed the ORCID support with these questions to see if they can help answer this question. For now this is proof of concept for a way to answer the competency question. 
 
+## Retrieve any data which is about a subclass of sea ice
+
+[log entry](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301117)
+
+To answer the question:
+
+> "Is it possible to query the obo knowledge graph to for and retrieve any data about a subclass of sea ice?"
 
 
 ## Pre and post-composition of complex classes
