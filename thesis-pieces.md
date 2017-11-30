@@ -115,7 +115,9 @@ Unfortunately I can't yet get this to work with different ORCID's (mine or Piers
 
 To answer the question:
 
-> "Is it possible to query the obo knowledge graph to for and retrieve any data about a subclass of sea ice?"
+> "Is it possible to query the Open Biological and Biomedical Ontology (OBO) Foundry knowledge graph to for and retrieve any data about a subclass of sea ice?"
+
+example done in folder ``/kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll``
 
 
 ## Pre and post-composition of complex classes
