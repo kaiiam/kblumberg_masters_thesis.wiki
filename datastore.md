@@ -26,7 +26,7 @@ supplemental files with annotations will be be of the same name but be in .ttl f
 
 [influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
 
-[ice-algal-chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice-algal-chlorophyll)
+[ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
@@ -207,7 +207,7 @@ from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack
 Or this data could be about an ice sheet, a class whose definition could use some cleaning up. 
 
 
-### [ice-algal-chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
+### [ice_algal_chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
 
 Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015 [collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) link to paper [here](https://doi.org/10.1371/journal.pone.0122418)
 
