@@ -70,6 +70,7 @@
 **week 11:**
 [27.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271117),
 [28.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#281117),
+[30.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301117),
 
 # 19.09.17
 
@@ -2504,3 +2505,35 @@ Chlorophyll a which is part of some Coccolithales.
 Next thing to work on is to query ontobee for example get me any classes which are subclasses of sea ice, and look in my local datastore and get me any data about things which are annotated with these subclasses of sea ice. Shouldn't take too long to figure this out just have to figure out how to retrieve from both the sparql endpoint and the local datastore simultaneously I have don't both separately so it should work. 
 
 I'll do this with a smaller version of the data in ice-algal-chlorophyll.csv, where I look for any local data which has a column with a link to an obo class [multiyear ice](http://purl.obolibrary.org/obo/ENVO_03000073) which is a subclass of [sea ice](http://purl.obolibrary.org/obo/ENVO_00002200). Should be done quickly and demonstrate that I can query the obo knowledge graph to access data (in my local datastore). 
+
+# 30.11.17
+
+Attempting query proposed (just above from the end of the 20.11.17 notes). in the folder ``kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll`` I'm doing it on a small subset of data with 2 relevant columns, one with data values for snow depth and one for Sea Ice Type which is annotated with the envo PURL: http://purl.obolibrary.org/obo/ENVO_03000073 for multiyear ice. I'm not sure what the best design pattern do this would be to host data in pangaea. If you'd want to have either or both a column for ``Sea Ice Type`` with values like ``multiyear ice`` and or a column like ``Sea Ice Type PURL`` with values like ``http://purl.obolibrary.org/obo/ENVO_03000073``. Where in the former you'd use a query involving synonyms and or exact label matching to find the data which is about a specific purl. I'll ask Pier. But just query to get these data for now. 
+
+From this [video about the sparql book](https://www.youtube.com/watch?v=12YebZvhf-w&list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt&index=26) here we learn about the service keyword and the book example code to query against dbpedia inside a query:
+
+```
+# filename: ex167.rq
+
+PREFIX cat:     <http://dbpedia.org/resource/Category:>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:     <http://www.w3.org/2002/07/owl#>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+
+SELECT ?p ?o 
+WHERE
+{
+  SERVICE <http://DBpedia.org/sparql>
+  { SELECT ?p ?o 
+    WHERE { <http://dbpedia.org/resource/Joseph_Hocking> ?p ?o . }
+  }
+}
+```
+
+When I try running this with sparqlwrapper and rdf lib. it doesn't work it has the error:
+```
+raise Exception('ServiceGraphPattern not implemented')
+Exception: ServiceGraphPattern not implemented
+```
+however it does work with arq jena running the same query, therefore I seems that the ServiceGraphPattern is not implemented in the python package. 
