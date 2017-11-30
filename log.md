@@ -2508,7 +2508,7 @@ I'll do this with a smaller version of the data in ice-algal-chlorophyll.csv, wh
 
 # 30.11.17
 
-Attempting query proposed (just above from the end of the 20.11.17 notes). in the folder ``kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll`` I'm doing it on a small subset of data with 2 relevant columns, one with data values for snow depth and one for Sea Ice Type which is annotated with the envo PURL: http://purl.obolibrary.org/obo/ENVO_03000073 for multiyear ice. I'm not sure what the best design pattern do this would be to host data in pangaea. If you'd want to have either or both a column for ``Sea Ice Type`` with values like ``multiyear ice`` and or a column like ``Sea Ice Type PURL`` with values like ``http://purl.obolibrary.org/obo/ENVO_03000073``. Where in the former you'd use a query involving synonyms and or exact label matching to find the data which is about a specific purl. I'll ask Pier. But just query to get these data for now. 
+Attempting query proposed (just above from the end of the 20.11.17 notes). in the folder ``/kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll`` I'm doing it on a small subset of data with 2 relevant columns, one with data values for snow depth and one for Sea Ice Type which is annotated with the envo PURL: http://purl.obolibrary.org/obo/ENVO_03000073 for multiyear ice. I'm not sure what the best design pattern do this would be to host data in pangaea. If you'd want to have either or both a column for ``Sea Ice Type`` with values like ``multiyear ice`` and or a column like ``Sea Ice Type PURL`` with values like ``http://purl.obolibrary.org/obo/ENVO_03000073``. Where in the former you'd use a query involving synonyms and or exact label matching to find the data which is about a specific purl. I'll ask Pier. But just query to get these data for now. 
 
 From this [video about the sparql book](https://www.youtube.com/watch?v=12YebZvhf-w&list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt&index=26) here we learn about the service keyword and the book example code to query against dbpedia inside a query:
 
@@ -2607,4 +2607,10 @@ any23 rover -t -p -f ntriples -o smog_data.nt smog_data.csv
 
 I modified the example to add these and it worked as expected pulling the data about the firstyear ice and multiyear ice but not the smog data. 
 
-This could be added as a competency question. 
+This could be added as a competency question which I've added to the list.
+
+Next I'll play with a python script which can, in a modular fashion, put together and execute a sparql query on my datastore and on ontobee.  
+
+Starting this in the same directory as for the question above:
+``/kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll``
+in the file ``test_modular_sqparql_query_script.py``
