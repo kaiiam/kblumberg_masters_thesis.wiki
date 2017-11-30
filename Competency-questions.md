@@ -8,7 +8,7 @@ Competency questions:
 
 > "Is it possible to query the obo knowledge graph to for and retrieve any data about a subclass of sea ice?"
 
-[Retrieve any data which is about a subclass of sea ice](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#retrieve-any-data-which-is-about-a-subclass-of-sea-ice)
+[question completed, writing incomplete](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/thesis-pieces#retrieve-any-data-which-is-about-a-subclass-of-sea-ice)
 
 # working
 
