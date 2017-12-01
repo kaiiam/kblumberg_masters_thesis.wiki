@@ -2642,7 +2642,10 @@ I will probably eventually need to use the getopt package, however I can start t
 
 ``query_for_subclasses_of.py``
 
-Got this to work taking command line args, when running it as above ``./query_for_subclasses_of.py http://purl.obolibrary.org/obo/ENVO_00002200``
+Got this to work taking command line args, when running it as above 
+```
+./query_for_subclasses_of.py http://purl.obolibrary.org/obo/ENVO_00002200
+```
 
 Now try to do the second query, searching for data about any of the classes on the input list. 
 
@@ -2652,7 +2655,7 @@ new file ``query_for_associated_data.py``
 ./query_for_associated_data.py http://purl.obolibrary.org/obo/ENVO_03000073 http://purl.obolibrary.org/obo/ENVO_03000072 http://purl.obolibrary.org/obo/ENVO_03000071
 ```
 
-Both work seperately now try running both the query_for_subclasses_of.py and query_for_associated_data.py scripts sequentially. 
+Both work separately now try running both the query_for_subclasses_of.py and query_for_associated_data.py scripts sequentially. 
 
 ```
 ./query_for_subclasses_of.py http://purl.obolibrary.org/obo/ENVO_00002200 | ./query_for_associated_data.py
