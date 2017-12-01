@@ -2618,7 +2618,7 @@ in the file ``test_modular_sqparql_query_script.py`` To try and get to the same 
 
 # 01.12.17
 
-working on ``test_modular_sqparql_query_script.py`` I wrote several functions which do several things. the ``triple_merge()`` function takes a list of my rdf .nt and .ttl data and puts it all together into one file: datastore.ttl, so that I only need one FROM line to specify the triple store. Pier mentioned that in a real endpoint they would only have one triple store. So I will operate do it this way. 
+working on ``test_modular_sqparql_query_script.py`` I wrote several functions which do several things. the ``triple_merge()`` function takes a list of my rdf .nt and .ttl data and puts it all together into one file: ``datastore.ttl``, so that I only need one FROM line to specify the triple store. Pier mentioned that in a real endpoint they would only have one triple store. So I will operate do it this way. 
 
 I also created functions to generate sparql PREFIX, FROM, SELECT, and WHERE clauses. As well as a function ``subclass_query_function()`` which take an input ontobee PURL and calls the above mentioned functions with the input purl going to the WHERE function, all of which generates a sparql query which allows us to query against the ontobee sparql endpoint for any classes which are a subclass+ of any desired input class. 
 
