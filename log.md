@@ -2627,7 +2627,7 @@ I also created functions to generate sparql PREFIX, FROM, SELECT, and WHERE clau
 I'm doing this in a modular fashion so that I can reuse these same sparql PREFIX, FROM, SELECT, and WHERE clause generating functions to begin building the back end for a sparql GUI. 
 
 Pier suggests to write a series of python scripts to do individual query pieces such as query for subclasses of x, query for processes linked to x, query for data concerning x etc. Each as individual python scripts. 
-For the processes linked to x or similar I'd need to figure out how to make an interactive interface which prompts questions and answer to the command line about what they want to search to mimic a GUI. 
+For the processes linked to x or similar I'd need to figure out how to make an interactive interface which prompts questions and answer to the command line about what they want to search to mimic a GUI. Next is parts and meriat topology ? probably the wrong spelling.
 
 I was able to recreate completely in python the code to do the same queries as in ``test_ice_algal_chlorophyll.py`` in the ``test_modular_sqparql_query_script.py`` script. Now that I have some ideas about how to make the modules necessary, I can use these advancements to try to write the set of scripts that pier had suggested. 
 
