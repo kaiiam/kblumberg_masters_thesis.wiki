@@ -2662,3 +2662,4 @@ Both work separately now try running both the query_for_subclasses_of.py and que
 ```
 Unfortunately this isn't working. It is probably not piping the output of the first the way I want it to. 
 
+Instead of trying to figure out how to pipe it between bash stdout and python Pier suggests I just do it between files, that way it can be run on any system be easier for me to setup and be diagnosable with intermediate files. 
