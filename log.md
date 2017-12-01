@@ -71,6 +71,7 @@
 [27.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#271117),
 [28.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#281117),
 [30.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301117),
+[01.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#011217),
 
 # 19.09.17
 
@@ -2614,3 +2615,11 @@ Next I'll play with a python script which can, in a modular fashion, put togethe
 Starting this in the same directory as for the question above:
 ``/kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll``
 in the file ``test_modular_sqparql_query_script.py`` To try and get to the same answer as I had before but which was called in a more general specifying the class to get subclass of outside of query_1
+
+# 01.12.17
+
+working on ``test_modular_sqparql_query_script.py`` I wrote several functions which do several things. the ''triple_merge()'' function takes a list of my rdf .nt and .ttl data and puts it all together into one file: datastore.ttl, so that I only need one FROM line to specify the triple store. Pier mentioned that in a real endpoint they would only have one triple store. So I will operate do it this way. 
+
+I also created functions to generate sparql PREFIX, FROM, SELECT, and WHERE clauses. As well as a function ``subclass_query_function()`` which take an input ontobee PURL and calls the above mentioned functions with the input purl going to the WHERE function, all of which generates a sparql query which allows us to query against the ontobee sparql endpoint for any classes which are a subclass+ of any desired input class. 
+
+I'm doing this in a modular fashion so that I can reuse these same sparql PREFIX, FROM, SELECT, and WHERE clause generating functions to begin building the back end for a sparql GUI. 
