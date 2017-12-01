@@ -2651,3 +2651,11 @@ new file ``query_for_associated_data.py``
 ```
 ./query_for_associated_data.py http://purl.obolibrary.org/obo/ENVO_03000073 http://purl.obolibrary.org/obo/ENVO_03000072 http://purl.obolibrary.org/obo/ENVO_03000071
 ```
+
+trying running both the query_for_subclasses_of.py and query_for_associated_data.py scripts sequentially. 
+
+```
+./query_for_subclasses_of.py http://purl.obolibrary.org/obo/ENVO_00002200 | ./query_for_associated_data.py
+```
+Unfortunately this isn't working. It is probably not piping the output of the first the way I want it to. 
+
