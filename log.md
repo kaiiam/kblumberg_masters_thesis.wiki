@@ -2707,7 +2707,8 @@ fixed this issue with the line ``in_args += [line.rstrip('\n') for line in in_fi
 
 Now I need to take the input from the command line instead of just hard coded from a specific .txt file. Got it!. 
 
-had to fix ``query_for_associated_data.py`` but now it works you can run it with: ``./query_for_associated_data.py query_for_subclasses_of_out.txt`` making sure the .txt file is a list of PURLs
+had to fix ``query_for_associated_data.py`` but now it works you can run it with: ``./query_for_associated_data.py query_for_subclasses_of_out.txt`` making sure the .txt file is a list of PURLs. Next step for this script is to have it print to an output file, and possibly use a slightly modified version of the sparql query to choose  more appropriate columns such as the csv file it came from the label of the csvColumn the data came from and the data. Something along those lines.  //TODO
+
 
 Next task: make a python script which calls the any23 program for every csv file in an input directory to generate .nt triple files for each csv dataset. Prototyping done in ``/kblumberg_masters_thesis/testing/script_prototyping``
 
