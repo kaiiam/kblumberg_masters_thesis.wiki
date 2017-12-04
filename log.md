@@ -2713,4 +2713,5 @@ had to fix ``query_for_associated_data.py`` but now it works you can run it with
 Next task: make a python script which calls the any23 program for every csv file in an input directory to generate .nt triple files for each csv dataset. Prototyping done in ``/kblumberg_masters_thesis/testing/script_prototyping``
 
 call the script: ``create_rdf_triples_from_csv_files.py``
-  
+
+[This stack overflow page on %s](https://stackoverflow.com/questions/997797/what-does-s-mean-in-python#997807) taught me about a really cool function raw_input() which prompts the shell for user input. So I could use something along these lines to make a decision tree for a user query for a demonstration, which I could use for the meritopoligically related to processes of given class example Pier suggested. 
