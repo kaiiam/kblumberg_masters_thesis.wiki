@@ -73,6 +73,9 @@
 [30.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301117),
 [01.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#011217),
 
+**week 11:**
+[04.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041217),
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
@@ -2663,3 +2666,12 @@ Both work separately now try running both the query_for_subclasses_of.py and que
 Unfortunately this isn't working. It is probably not piping the output of the first the way I want it to. 
 
 Instead of trying to figure out how to pipe it between bash stdout and python Pier suggests I just do it between files, that way it can be run on any system be easier for me to setup and be diagnosable with intermediate files. 
+
+
+# 04.12.17
+
+Created a new directory script_prototyping path: 
+
+``kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll/script_prototyping`` to put the testing versions of the modular python scripts which do specific functions while I write them for now. 
+
+Got ``query_for_subclasses_of.py`` to write out to file. Now to get ``query_for_associated_data.py`` to read in from file. 
