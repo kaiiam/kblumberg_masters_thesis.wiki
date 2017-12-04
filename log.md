@@ -2689,3 +2689,25 @@ I want to try making this find the in_args internally instead of the user having
 Got it to work, I just make use of a temp file to write all the lines of all the triple files to then read the temp file parse it and delete the temp file. 
 
 Pier suggest to note the version of python and all packages as part of my materials and methods. 
+
+For ``query_for_associated_data.py`` the issues is the line spacing for the generated query. 
+
+```
+filter (?c != ?p) 
+VALUES (?filter) { (<http://purl.obolibrary.org/obo/ENVO_03000073
+>)(<http://purl.obolibrary.org/obo/ENVO_03000072
+>)(<http://purl.obolibrary.org/obo/ENVO_03000071
+>) }
+}
+```
+I think that While reading the infile I need to ger rid of the line breaks. Could try this by making it a list?
+``['http://purl.obolibrary.org/obo/ENVO_03000073\n'`` I think it's the line break in there. 
+
+fixed this issue with the line ``in_args += [line.rstrip('\n') for line in in_file]``
+
+Now I need to take the input from the command line instead of just hard coded from a specific .txt file. Got it!. 
+
+Next task: make a python script which calls the any23 program for every csv file in an input directory to generate .nt triple files for each csv dataset. Prototyping done in ``/kblumberg_masters_thesis/testing/script_prototyping``
+
+call the script: ``create_rdf_triples_from_csv_files.py``
+  
