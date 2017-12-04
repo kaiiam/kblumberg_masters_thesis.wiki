@@ -2717,3 +2717,33 @@ call the script: ``create_rdf_triples_from_csv_files.py``
 [This stack overflow page on %s](https://stackoverflow.com/questions/997797/what-does-s-mean-in-python#997807) taught me about a really cool function raw_input() which prompts the shell for user input. So I could use something along these lines to make a decision tree for a user query for a demonstration, which I could use for the meritopoligically related to processes of given class example Pier suggested. 
 
 using [this stackover flow page](https://stackoverflow.com/questions/23183924/get-bash-output-with-python) for a helper function to send out bash commands from python I got the ``create_rdf_triples_from_csv_files.py`` script to work. 
+
+[mereotopologically related to](http://purl.obolibrary.org/obo/RO_0002323)
+
+Next competency question suggested from Pier:
+
+for a given process give me any subclasses of that process. 
+
+For each of those processes, check if it has any [participates in]() relations mainly 'input of' 'output of' and get those continuants. Then look for any data about any of those continuants. 
+
+
+could vary this to use causal relations instead of participates in relations. But start with the participates in (input output for now). 
+
+
+I'll do it with 3 scripts. The first to get anything that's a subclass+ of a given input class (which I already have a script for) A second which takes all subclasses of an object property, for example 'participates in' has subproperties: 'output of', 'formed as result of', 'input of'
+
+
+Then Another script which takes both the list of processes which are subprocesses generated from the first scipt, a list of subproperties generated from the second script, and looks for the continuant classes which stem from the pairing of the first and second lists.  as a triple it would be like ``inputClass[1:n] inputProperties [1:n] ?predicateClass`` 
+
+Then return back a table like:
+
+subject | object | predicate
+---| ---| ---| 
+inputClass[1] | inputProperty[1]  | continuant[1]
+inputClass[1] | inputProperty[2]  | continuant[2]
+inputClass[1] | inputProperty[2]  | continuant[3]
+inputClass[2] | inputProperty[1]  | continuant[4]
+
+etc. 
+
+Finally I search the list of continuants in the predicates column to see if I have any data about them in my datastore and or columns about them in my datastore. 
