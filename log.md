@@ -2675,3 +2675,13 @@ Created a new directory script_prototyping path:
 ``kblumberg_masters_thesis/testing/test_ice_algal_chlorophyll/script_prototyping`` to put the testing versions of the modular python scripts which do specific functions while I write them for now. 
 
 Got ``query_for_subclasses_of.py`` to write out to file. Now to get ``query_for_associated_data.py`` to read in from file. 
+
+First I want to make the script which will build the datastore, which will be called. ``merge_triples_to_datastore.py`` 
+
+test run it with:
+
+``./merge_triples_to_datastore.py *.nt`` works also try:
+
+``./merge_triples_to_datastore.py *.nt *.ttl`` also works, due to the line: ``in_args = sys.argv[1:]`` take all the in arguments after sys.argv[0] (which is the name of python file itself)
+
+I want to try making this find the in_args internally instead of the user having to explicitly pass them in like the previous command. So I'll look into python reading in files in directory. Got this to work. Currently it takes all files in the current working directory, filters for .nt and .ttl files, and prints the contents of those out to datastore.ttl. It would be cool perhaps if this also made use of ``rdflib`` module to print out an already parsed datastore.ttl file. This isn't necessary for now however it would make examining the ttl file easier cleaner and probably be a more correct simulation of building a datastore of triples. Later I could try to add a function to add indvidual csvs to the master triple datatore, to simulate iteratively adding data but for now, I'll stick with just building one from the .ttl and .nt files in the directory.  
