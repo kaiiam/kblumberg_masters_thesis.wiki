@@ -2715,3 +2715,5 @@ Next task: make a python script which calls the any23 program for every csv file
 call the script: ``create_rdf_triples_from_csv_files.py``
 
 [This stack overflow page on %s](https://stackoverflow.com/questions/997797/what-does-s-mean-in-python#997807) taught me about a really cool function raw_input() which prompts the shell for user input. So I could use something along these lines to make a decision tree for a user query for a demonstration, which I could use for the meritopoligically related to processes of given class example Pier suggested. 
+
+using [this stackover flow page](https://stackoverflow.com/questions/23183924/get-bash-output-with-python) for a helper function to send out bash commands from python I got the ``create_rdf_triples_from_csv_files.py`` script to work. 
