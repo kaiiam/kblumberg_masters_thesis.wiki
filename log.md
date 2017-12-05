@@ -2822,4 +2822,23 @@ I got this working. I renamed it from ``query_for_associated_data.py`` to ``quer
 ./query_data_columns_associated_with_subclasses_of_input_purl.py subclasses_of_ENVO_00002200.txt
 ```
 
+Back to ``query_for_classes_which_participate_in_input_processes.py`` I notice that the subproperties I have generated in the list of subproperties are classes like ``input of`` but not their inverse version like ``has input`` which we used to annotate the subclasses of 'water ice formation process' So I'll need to find a way of adding the inverseOf classes. I can't find an inverseOf class in rdf or rdfs, and on ontobee 'participates in ' subclasses have the inverse of as a text defintion not a class. ``Definition: Inverse of has input
+``
 
+I wonder if I could run the same subproperties function with the inverse of 'participates in' which should be 'has participant' PURL: http://purl.obolibrary.org/obo/RO_0000057 and see if I get the desired 'has input', 'has output' classes. 
+
+```
+./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0000057
+```
+
+The results have the desired classes such as 'has input' 'has output' etc. For run the ``query_for_classes_which_participate_in_input_processes.py`` with both subproperties files as inputs and join the lists inside the function. This could be done elsewhere. Preferably within the ``query_for_subproperties_of_input_purl.py`` script which would make use of the inverseOf. which I found in as an [owl](http://www.w3.org/2002/07/owl) class:
+```
+owl:inverseOf a rdf:Property ;
+     rdfs:label "inverseOf" ;
+     rdfs:comment "The property that determines that two given properties are inverse." ;
+     rdfs:domain owl:ObjectProperty ;
+     rdfs:isDefinedBy <http://www.w3.org/2002/07/owl#> ;
+     rdfs:range owl:ObjectProperty . 
+```
+
+I will modify the ``query_for_subproperties_of_input_purl.py`` to also search any sub properties of the inverse of the input class if their exists an inverseOf the input. 
