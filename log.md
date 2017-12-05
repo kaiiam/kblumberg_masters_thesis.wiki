@@ -2861,3 +2861,22 @@ Now back to ``query_for_classes_which_participate_in_input_processes.py`` run as
 ```
 ./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000950.txt subproperties_of_RO_0000057.txt
 ```
+
+Now I need to deal with structuring sparql queries to be able to access subclasses from obo ontologies which are structured in owl in a more complex manor. [This stack overflow post may help with this](https://stackoverflow.com/questions/22474838/universal-sparql-query) as we need the queries to be able to handle rdfs:subClassOf which have owl:Restriction and or owl:unionOf. The example makes use of '/' to specify a more complex/deeper path for a triple to follow. I'll try it. 
+
+Make use of the file ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/working/envo_rdf.owl`` which is envo.owl exported as rdf, to figure out how to make the queries, as well as the ontobee sparql endpoint. 
+
+Along these lines I created the page: [post composition annotation](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/post-composition-annotation) to formalize dealing with these issues. 
+
+The following query is making incremental progress, returning ?o's which are of type owl restriction. 
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT ?o
+WHERE {
+<http://purl.obolibrary.org/obo/ENVO_03000056> rdfs:subClassOf/rdf:type ?o .
+} 
+```
