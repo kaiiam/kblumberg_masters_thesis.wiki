@@ -2855,4 +2855,9 @@ WHERE {
 ```
 I am able to use either RO_0000056 or RO_0000057 and retrieve the other class (as expected). 
 
-I successfully modified the function to return a complete list of subproperties of both the input class and the inverse of the input class. I check and the list of result is as expected. 
+I successfully modified the function to return a complete list of subproperties of both the input class and the inverse of the input class. I check and the list of result is as expected, when run as ``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0000057`` It runs a bit slower most likely because it's sending out 3 queries, one for the inverse an input term, then 2 for the subclasses of the original term and the input term. 
+
+Now back to ``query_for_classes_which_participate_in_input_processes.py`` run as
+```
+./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000950.txt subproperties_of_RO_0000057.txt
+```
