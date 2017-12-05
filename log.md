@@ -2842,3 +2842,17 @@ owl:inverseOf a rdf:Property ;
 ```
 
 I will modify the ``query_for_subproperties_of_input_purl.py`` to also search any sub properties of the inverse of the input class if their exists an inverseOf the input. 
+
+running the following query against the [ontobee sparql endpoint](http://www.ontobee.org/sparql):
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT DISTINCT ?s
+WHERE { 
+?s owl:inverseOf <http://purl.obolibrary.org/obo/RO_0000057> .
+#?s owl:inverseOf <http://purl.obolibrary.org/obo/RO_0000056> .
+}
+```
+I am able to use either RO_0000056 or RO_0000057 and retrieve the other class (as expected). 
+
+I successfully modified the function to return a complete list of subproperties of both the input class and the inverse of the input class. I check and the list of result is as expected. 
