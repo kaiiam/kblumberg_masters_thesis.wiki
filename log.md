@@ -2787,3 +2787,39 @@ http://purl.obolibrary.org/obo/ERO_0001520
 http://purl.obolibrary.org/obo/RO_0002463
 http://purl.obolibrary.org/obo/RO_0002462
 ```
+
+Next step to make a script that will query all inputClasses and inputProperties. This work will be done in folder: ``/kblumberg_masters_thesis/testing/script_prototyping/classes_processes_participate_in``
+
+It will take as input ``subproperties_of_RO_0000056.txt`` (participates in) and subclasses of ENVO:[water ice formation process](http://purl.obolibrary.org/obo/ENVO_01000950). This example is relevant to the arctic research of AWI, and nicely makes use of work I did in my lab rotation. 
+
+so first run: ``./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_01000950`` to get my list of processes: ``subclasses_of_ENVO_01000950.txt``
+
+create the script: ``query_for_classes_which_participate_in_input_processes.py`` for now the script will take both .txt files as parameters and must be called as:
+
+```
+./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000950.txt subproperties_of_RO_0000056.txt
+```
+
+Later I can figure out how to use getopt and have it be run with proper input parameters. 
+
+I've got it taking in the two input files as lists. Now I'm going to temporarily shift gears to the script ``query_for_associated_data.py`` to make it print to outfile instead of to console, as I will need this or similar functionality in ``query_for_classes_which_participate_in_input_processes.py``
+
+```./query_for_associated_data.py subclasses_of_ENVO_00002200.txt```
+
+first I need to strip the term_URI from the input and write to that, so similar coding to what I just did in ``query_for_subproperties_of_input_purl.py``
+
+right now the results returned form a local query are of type ``<class'rdflib.plugins.sparql.processor.SPARQLResult'>`` I need to deal with multiple column data which is returned from these local queries. I propose a list of tuples. the list being a list of tuples as long as the number of rows, and each tuple representing one row which has x number of columns.
+
+list( row1(column1, column2), row2(column1, column2) ... ) I'll see if I can pipe the weird 'rdflib.plugins.sparql.processor.SPARQLResult' object using %s into a list of tuples. This was unnecessary I just used: 
+```
+for row in results:
+   f.write( "%s,%s\n" % row)
+```
+
+I got this working. I renamed it from ``query_for_associated_data.py`` to ``query_data_columns_associated_with_subclasses_of_input_purl.py``  and run it with:
+
+```
+./query_data_columns_associated_with_subclasses_of_input_purl.py subclasses_of_ENVO_00002200.txt
+```
+
+
