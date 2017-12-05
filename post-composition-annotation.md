@@ -22,7 +22,7 @@ ns1:global_chlorophyll_a.csvHaptophytaChlA rdfs:label "Haptophyta Chl A" ;
 ```
 See the end of the log from this day: [28.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#281117).
 
-###//TODO: 
+### //TODO: 
 I need to check if I can query for a data about this column using the blank node annotation. 
 
 What I'd like to do is post-compositionally annotate classes to be in the same format as is done by owl to add annotation properties to it's classes. This way querying against ontology and querying post-compositionally annotated data can be done in the same way, which makes my scripts more standard and powerful. 
