@@ -73,8 +73,9 @@
 [30.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#301117),
 [01.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#011217),
 
-**week 11:**
+**week 12:**
 [04.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#041217),
+[05.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051217),
 
 # 19.09.17
 
@@ -2747,3 +2748,42 @@ inputClass[2] | inputProperty[1]  | continuant[4]
 etc. 
 
 Finally I search the list of continuants in the predicates column to see if I have any data about them in my datastore and or columns about them in my datastore. 
+
+# 05.12.17
+
+Suggestion from pier/ thoughts on how to do the data about processes and their participants question (above) to use the a nested for loop for each element in inputClassList with each element of inputPropertyList and pipe all these combinations into a big where clause.
+
+First I need to modify the ``query_for_subclasses_of.py`` script to print out the results to a file with the name of the input purl. Got it.
+
+run it with: ``./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_00002200``
+
+
+now try running the subclasses script with RO:[participates in](http://purl.obolibrary.org/obo/RO_0000056)
+
+``./query_for_subclasses_of.py http://purl.obolibrary.org/obo/RO_0000056`` no results it's probably because they are of a different relation it has Subproperty Of, instead of rdfs:subClassOf 
+
+find the subproperty relation in [rdfs](http://www.w3.org/2000/01/rdf-schema) here we go it's: ``rdfs:subPropertyOf``
+
+now I will make a new script ``query_for_subproperties_of_input_purl.py`` mirror of query_for_subclasses_of_input_purl.py but with rdfs:subPropertyOf instead of subclass. 
+
+run it: ``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0000056``
+
+mostly works however some of the results are links to non ontobee purls. like ``http://www.obofoundry.org/ro/ro.owl#agent_in`` or ``http://www.ebi.ac.uk/swo/SWO_0000088`` which don't resolve. So I will modify the script to filter for results with ``http://purl.obolibrary.org/obo/`` Got this to work, now 
+
+``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0000056`` produces the file ``subproperties_of_RO_0000056.txt`` containing the list:
+
+```
+http://purl.obolibrary.org/obo/RO_0002461
+http://purl.obolibrary.org/obo/OOSTT_00000042
+http://purl.obolibrary.org/obo/ERO_0002095
+http://purl.obolibrary.org/obo/RO_0002217
+http://purl.obolibrary.org/obo/RO_0002353
+http://purl.obolibrary.org/obo/RO_0002352
+http://purl.obolibrary.org/obo/IDO_0100200
+http://purl.obolibrary.org/obo/OBI_0000312
+http://purl.obolibrary.org/obo/OBI_0000295
+http://purl.obolibrary.org/obo/RO_0002354
+http://purl.obolibrary.org/obo/ERO_0001520
+http://purl.obolibrary.org/obo/RO_0002463
+http://purl.obolibrary.org/obo/RO_0002462
+```
