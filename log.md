@@ -2949,3 +2949,90 @@ _:ub1bL65703C64 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibra
 _:ub1bL65703C64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:ub1bL65703C64 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002006> .
 ```
+
+when I run the following query:
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?nodeProp
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?nodeProp .
+}
+```
+
+I get:
+```
+http://purl.obolibrary.org/obo/RO_0002233
+http://purl.obolibrary.org/obo/RO_0002234
+http://purl.obolibrary.org/obo/RO_0002233
+http://purl.obolibrary.org/obo/RO_0002234
+```
+has input and has output each twice (I'm not sure why twice yet), but I am getting the input and outputs as desired. 
+
+This query:
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?nodeProp ?someClass
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+
+?node <http://www.w3.org/2002/07/owl#onProperty> ?nodeProp .
+
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?someClass .
+}
+```
+with output:
+
+```
+nodeProp	                                   someClass
+http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476
+http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684
+```
+Is working as desired where the ?node is either ``'has input' some water`` or ``'has output' some nodeID://b43832476`` or ``'has output' some nodeID://b43883684``
+
+Now to figure out what ``nodeID://b43832476`` and ``nodeID://b43883684`` are I'm hoping one of them is the owl subclass assertion: 
+```
+'has output' some 
+    ('frazil ice' or shuga or 'slush ice')
+```
+
+It seems to be so, and the union class seems to be stored as an rdf list.
+
+the list starts with:
+
+``node1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000046> .`` the `frazil ice`
+
+``node1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> node2 . ``
+
+``node2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000075>`` the 'shuga'
+
+``node2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> node3 . ``
+
+``node3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000076>`` the 'slush ice'
+
+Finally the list ends with:
+``node3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>``
+
+I figured this out using variations on the query:
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?p ?something
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?nodeProp .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?someClass .
+<nodeID://b43832476> <http://www.w3.org/2002/07/owl#unionOf> ?o .
+?o <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000046> .
+?o <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?o2 .
+?o2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?o3 .
+?o3 ?p ?something
+}
