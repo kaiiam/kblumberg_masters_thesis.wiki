@@ -3255,3 +3255,30 @@ returning:
 value_1	                                        value_2	                                           value_3	                                        node4
 http://purl.obolibrary.org/obo/ENVO_03000046	http://purl.obolibrary.org/obo/ENVO_03000075	http://purl.obolibrary.org/obo/ENVO_03000076	http://www.w3.org/1999/02/22-rdf-syntax-ns#nil
 ```
+
+This stack overflow post about [OWL ontology: SPARQL query a range or domain of an ObjectProperty when they're unionOf classes](https://stackoverflow.com/questions/33032978/owl-ontology-sparql-query-a-range-or-domain-of-an-objectproperty-when-theyre-u#33045102) may have what I need to figure out contained within it, especially the part about the property path accessing what's inside the unionOf ``?p rdfs:domain/(owl:unionOf/rdf:rest*/rdf:first)* ?d``
+
+Using what I code from that page I was able to access all the members of the union in the query:
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT DISTINCT ?o
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+?value owl:unionOf/rdf:rest*/rdf:first ?o .
+}  
+```
+which returns:
+```
+http://purl.obolibrary.org/obo/ENVO_03000076
+http://purl.obolibrary.org/obo/ENVO_03000075
+http://purl.obolibrary.org/obo/ENVO_03000046
+``` 
+the desired ('frazil ice' or shuga or 'slush ice')
+
+this happens from the most important line ``?value owl:unionOf/rdf:rest*/rdf:first ?o .`` which goes to the unionOf class and iterates through 0 or more rdf:rest's (from the * operator), takes their rdf:first's aka the values and puts them into ?o. OMG THIS IS BRILLIANT!!!!!! Thanks [Joshua Taylor](https://stackoverflow.com/users/1281433/joshua-taylor) for the pro tips!!!
+
