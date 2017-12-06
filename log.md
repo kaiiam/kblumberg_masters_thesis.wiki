@@ -2899,7 +2899,8 @@ for example the line:
 <http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:ub1bL65707C64 .
 ```
 leads to:
-```_:ub1bL65707C64 <http://www.w3.org/2002/07/owl#someValuesFrom> _:ub1bL65709C85 .
+```
+_:ub1bL65707C64 <http://www.w3.org/2002/07/owl#someValuesFrom> _:ub1bL65709C85 .
 ```
 leads to:
 ```
@@ -2910,11 +2911,13 @@ leads to:
 _:f7df0c95ff9804381bdb281d4c42fe8b3b1363 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1364 .
 ```
 leads to:
-```_:f7df0c95ff9804381bdb281d4c42fe8b3b1364 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1365 .
+```
+_:f7df0c95ff9804381bdb281d4c42fe8b3b1364 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1365 .
 ```
 leads to:
 
-```_:f7df0c95ff9804381bdb281d4c42fe8b3b1365 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000076> .
+```
+_:f7df0c95ff9804381bdb281d4c42fe8b3b1365 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000076> .
 ```
 
 where ``http://purl.obolibrary.org/obo/ENVO_03000076`` is 'slush ice' a subclass of new ice formation process. 
