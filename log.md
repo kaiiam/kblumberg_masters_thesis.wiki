@@ -3072,5 +3072,15 @@ nodeID://b43883683	http://www.w3.org/2002/07/owl#onProperty	http://purl.obolibra
 nodeID://b43832474	http://www.w3.org/2002/07/owl#someValuesFrom	http://purl.obolibrary.org/obo/ENVO_00002006
 nodeID://b43832475	http://www.w3.org/2002/07/owl#someValuesFrom	nodeID://b43832476
 ```
+In the class we have 4 blank nodes which are of type owl restriction. 
+
+The first: ``nodeID://b43832474`` has owl:onProperty [has input](http://purl.obolibrary.org/obo/RO_0002233) and owl:someValuesFrom [water](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+The second ``nodeID://b43832475`` has owl:onProperty [has output](http://purl.obolibrary.org/obo/RO_0002234) and owl:someValuesFrom a new node ``nodeID://b43832476`` which I believe is the union class. *figure out the exact type. 
+
+The third ``nodeID://b43883682`` has owl:onProperty [has input](http://purl.obolibrary.org/obo/RO_0002233) This node has type owl#restriction (so it's the owl restriction) which has owl:property [has input](http://purl.obolibrary.org/obo/RO_0002233) and has owl:someValuesFrom [water](http://purl.obolibrary.org/obo/ENVO_00002006). So this node is representing the same info as the first node. I'm not sure exactly why there are two different blank nodes here which are both of type owl restriction and which store the same info. I'm guessing it has to do with the nested nature of owl syntax but I'm not sure. 
+
+The fourth ``nodeID://b43883683`` has owl:onProperty [has output](http://purl.obolibrary.org/obo/RO_0002234) This node is of type owl:restriction on the property [has output](http://purl.obolibrary.org/obo/RO_0002234) with owl:someValuesFrom blank node ``nodeID://b43883684`` which is of type owl class, and is the owl#unionOf (in union with) the node ``nodeID://b43883687`` which is the first element of the union class's list. having ``<http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000046>`` first element frazil ice, and having ``<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <nodeID://b43883686>'' second element a pointer to the next node in the union class's rdf list. which has a pointer to the second element with first 'shuga' and rest next pointer to node with first 'slush ice' and rest nil (to end the list). 
 
 
+ 
