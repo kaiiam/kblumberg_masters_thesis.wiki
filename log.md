@@ -3324,11 +3324,11 @@ http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0
 http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006	
 http://purl.obolibrary.org/obo/ENVO_03000103	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_03000027	
 http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002234	http://purl.obolibrary.org/obo/ENVO_03000046	
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000076
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000075
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000046
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000076
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000075
-http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000046
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476			http://purl.obolibrary.org/obo/ENVO_03000076
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476			http://purl.obolibrary.org/obo/ENVO_03000075
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476			http://purl.obolibrary.org/obo/ENVO_03000046
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684			http://purl.obolibrary.org/obo/ENVO_03000076
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684			http://purl.obolibrary.org/obo/ENVO_03000075
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684			http://purl.obolibrary.org/obo/ENVO_03000046
 
 ```
