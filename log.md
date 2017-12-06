@@ -3076,7 +3076,7 @@ In the class we have 4 blank nodes which are of type owl restriction.
 
 The first: ``nodeID://b43832474`` has owl:onProperty [has input](http://purl.obolibrary.org/obo/RO_0002233) and owl:someValuesFrom [water](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-The second ``nodeID://b43832475`` has owl:onProperty [has output](http://purl.obolibrary.org/obo/RO_0002234) and owl:someValuesFrom a new node ``nodeID://b43832476`` which I believe is the union class. *figure out the exact type. 
+The second ``nodeID://b43832475`` has owl:onProperty [has output](http://purl.obolibrary.org/obo/RO_0002234) and owl:someValuesFrom a new node ``nodeID://b43832476`` which I believe is the union class. This node is of type owl:class and is the owl:unionOf ``nodeID://b43832479``, which has first 'frazil ice' and rest a pointer to ``nodeID://b43832478`` ... the nodes in the rdf list for the union class. These are also found from the 4th node. 
 
 The third ``nodeID://b43883682`` has owl:onProperty [has input](http://purl.obolibrary.org/obo/RO_0002233) This node has type owl#restriction (so it's the owl restriction) which has owl:property [has input](http://purl.obolibrary.org/obo/RO_0002233) and has owl:someValuesFrom [water](http://purl.obolibrary.org/obo/ENVO_00002006). So this node is representing the same info as the first node. I'm not sure exactly why there are two different blank nodes here which are both of type owl restriction and which store the same info. I'm guessing it has to do with the nested nature of owl syntax but I'm not sure. 
 
