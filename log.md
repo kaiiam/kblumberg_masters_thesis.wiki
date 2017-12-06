@@ -3082,5 +3082,49 @@ The third ``nodeID://b43883682`` has owl:onProperty [has input](http://purl.obol
 
 The fourth ``nodeID://b43883683`` has owl:onProperty [has output](http://purl.obolibrary.org/obo/RO_0002234) This node is of type owl:restriction on the property [has output](http://purl.obolibrary.org/obo/RO_0002234) with owl:someValuesFrom blank node ``nodeID://b43883684`` which is of type owl class, and is the owl#unionOf (in union with) the node ``nodeID://b43883687`` which is the first element of the union class's list. having ``<http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000046>`` first element frazil ice, and having ``<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <nodeID://b43883686>`` second element a pointer to the next node in the union class's rdf list. which has a pointer to the second element with first 'shuga' and rest next pointer to node with first 'slush ice' and rest nil (to end the list). 
 
+Since it looks like nodes 1 and 3 are the same and nodes 2 and 4 are the same I will check .
 
- 
+For 1 and 3 using a simple query inserting node1 and 3 in:
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?p ?o
+WHERE { 
+<nodeID://b43883682> ?p ?o . 
+}
+``` 
+I get exactly the same results. 
+
+For nodes 2 and 4: running the same queries. I get nearly identical results, the only difference being that. Node2 gives someValuesFrom ``nodeID://b43832476`` and Node 4 gives someValuesFrom ``nodeID://b43883684``.
+
+Now I'll check both of those nodes using the same query format as above: The results again being nearly identical but with different owl:unionOf blank nodes, which when followed through the union list are just duplicates resulting in the same thing. I'm not sure why this is duplicated into two sets of blank nodes representing the subclass:
+```
+'has output' some 
+    ('frazil ice' or shuga or 'slush ice')
+```
+
+In the end both subclass axioms (the output of above) and ``'has input' some water`` are both duplicated hence the 4 blank nodes. I presume using ``SELECT DISTINCT`` is the way to overcome this when querying for them. 
+
+Querying from the subclass axiom ``'has input' some water`` is relatively straight forward, but querying form a union class may be a bit trickier as we don't know how many classes are in the union, and I'm not sure how to write the sparql code to iteratively chase through the rdf list from pointer to pointer. perhaps something along the lines of ``http://www.w3.org/1999/02/22-rdf-syntax-ns#rest+``. 
+
+I'll start with the easy case: ``'has input' some water``
+
+This query get me half way there:
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?property ?value
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+}  
+```
+```
+property	                                 value
+http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476
+http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684
+```
