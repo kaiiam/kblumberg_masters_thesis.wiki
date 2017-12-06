@@ -3036,3 +3036,41 @@ WHERE {
 ?o2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?o3 .
 ?o3 ?p ?something
 }
+
+now to investigate ``nodeID://b43883684`` which is the other thing that 'new ice formation process' 'has output' some nodeID://b43883684 .
+
+``nodeID://b43883684 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class>``
+and 
+``nodeID://b43883684 <http://www.w3.org/2002/07/owl#unionOf> <nodeID://b43883687>``
+
+let's find out what this: ``nodeID://b43883687`` node is. it's the beginning of the union class's list. ``first frazil ice, next: node2``
+
+_____________________________________________________________________________________________________________
+Back to querying from the 'new ice formation process' the following query where we look for subclasses of new ice formation which are of type owl restriction. 
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT ?node ?p ?o
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node ?p ?o . 
+}
+```
+This gives us:
+
+```
+nodeID://b43832474	http://www.w3.org/1999/02/22-rdf-syntax-ns#type	http://www.w3.org/2002/07/owl#Restriction
+nodeID://b43832475	http://www.w3.org/1999/02/22-rdf-syntax-ns#type	http://www.w3.org/2002/07/owl#Restriction
+nodeID://b43883682	http://www.w3.org/1999/02/22-rdf-syntax-ns#type	http://www.w3.org/2002/07/owl#Restriction
+nodeID://b43883683	http://www.w3.org/1999/02/22-rdf-syntax-ns#type	http://www.w3.org/2002/07/owl#Restriction
+nodeID://b43832474	http://www.w3.org/2002/07/owl#onProperty	http://purl.obolibrary.org/obo/RO_0002233
+nodeID://b43832475	http://www.w3.org/2002/07/owl#onProperty	http://purl.obolibrary.org/obo/RO_0002234
+nodeID://b43883682	http://www.w3.org/2002/07/owl#onProperty	http://purl.obolibrary.org/obo/RO_0002233
+nodeID://b43883683	http://www.w3.org/2002/07/owl#onProperty	http://purl.obolibrary.org/obo/RO_0002234
+nodeID://b43832474	http://www.w3.org/2002/07/owl#someValuesFrom	http://purl.obolibrary.org/obo/ENVO_00002006
+nodeID://b43832475	http://www.w3.org/2002/07/owl#someValuesFrom	nodeID://b43832476
+```
+
+
