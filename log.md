@@ -3113,7 +3113,7 @@ This query get me half way there:
 ```
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 prefix owl: <http://www.w3.org/2002/07/owl#> 
-SELECT ?property ?value
+SELECT DISTINCT ?property ?value
 WHERE { 
 <http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
 ?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
@@ -3125,6 +3125,84 @@ WHERE {
 property	                                 value
 http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
 http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476
-http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
 http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684
+```
+
+To filter this to only get the ``'has input' some water`` use the query:
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+SELECT DISTINCT ?property ?value 
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+?value <http://www.w3.org/2000/01/rdf-schema#label> ?label
+}  
+```
+which returns 
+```
+property	                                value
+http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+```
+the 'has input' and water. What we want however in the ``query_for_classes_which_participate_in_input_processes.py`` example is pass in a list of subclasses including ``http://purl.obolibrary.org/obo/ENVO_03000056`` and a list of properties including: ``http://purl.obolibrary.org/obo/RO_0002233`` to get the water ``http://purl.obolibrary.org/obo/ENVO_00002006``. 
+
+I want to try passing in the value ``http://purl.obolibrary.org/obo/RO_0002233`` as part of a VALUES block. So that the code can do this over a list of inputs. 
+
+Got that to work here:
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?value 
+WHERE { 
+<http://purl.obolibrary.org/obo/ENVO_03000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+?value <http://www.w3.org/2000/01/rdf-schema#label> ?label
+VALUES(?property){(<http://purl.obolibrary.org/obo/RO_0002233>)}
+}  
+```
+
+I've expanded it a bit to take two VALUES arguments the first is a list of properties and the second a list of input purls. 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX html: <http://tools.ietf.org/html/>
+
+SELECT DISTINCT ?input_purl ?property ?value 
+WHERE { 
+?input_purl <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+?value <http://www.w3.org/2000/01/rdf-schema#label> ?label
+
+VALUES(?property){
+(<http://purl.obolibrary.org/obo/RO_0002233>)
+(<http://purl.obolibrary.org/obo/RO_0002234>)
+}
+
+VALUES(?input_purl){
+(<http://purl.obolibrary.org/obo/ENVO_03000056>)
+(<http://purl.obolibrary.org/obo/ENVO_03000103>)
+(<http://purl.obolibrary.org/obo/ENVO_03000047>)
+}}  
+```
+This works as expected giving:
+```
+input_purl	                                    property	                             value
+http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006
+http://purl.obolibrary.org/obo/ENVO_03000103	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_03000027
+http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002234	http://purl.obolibrary.org/obo/ENVO_03000046
 ```
