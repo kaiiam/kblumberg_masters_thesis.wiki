@@ -3211,3 +3211,47 @@ The first row is: 'frazil ice formation' has 'has input' water
 The second row is: 'new ice formation process' has 'has input' water
 The third row is: 'aeolian transport of snow' has 'has input' 'powdery snow'
 The fourth row is: 'frazil ice formation' has 'has output' 'frazil ice'
+
+Great, now I can pass in a list of PURLS and properties and query get the simple subclass axioms in the form: PURL has property some class. E.g. 'frazil ice formation' has 'has input' water
+
+Now I need to be able to handle the more complex subclass axioms which involve unions. ``'has output' some ('frazil ice' or shuga or 'slush ice')``
+
+This is a very first stab at it, it gets the data by does so only knowing that the union class list has length 3. 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?value_1 ?value_2 ?value_3 ?node4
+WHERE { 
+?input_purl <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+?value <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+?value <http://www.w3.org/2002/07/owl#unionOf> ?node1 .
+?node1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?value_1 .
+?node1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?node2 .
+?node2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?value_2 .
+?node2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?node3 .
+?node3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?value_3 .
+?node3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?node4 .
+
+VALUES(?property){
+(<http://purl.obolibrary.org/obo/RO_0002233>)
+(<http://purl.obolibrary.org/obo/RO_0002234>)
+}
+VALUES(?input_purl){
+(<http://purl.obolibrary.org/obo/ENVO_03000056>)
+(<http://purl.obolibrary.org/obo/ENVO_03000103>)
+(<http://purl.obolibrary.org/obo/ENVO_03000047>)
+}}
+```
+returning:
+
+```
+value_1	                                        value_2	                                           value_3	                                        node4
+http://purl.obolibrary.org/obo/ENVO_03000046	http://purl.obolibrary.org/obo/ENVO_03000075	http://purl.obolibrary.org/obo/ENVO_03000076	http://www.w3.org/1999/02/22-rdf-syntax-ns#nil
+```
