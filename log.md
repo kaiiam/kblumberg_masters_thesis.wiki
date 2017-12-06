@@ -2910,28 +2910,32 @@ leads to:
 _:f7df0c95ff9804381bdb281d4c42fe8b3b1363 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1364 .
 ```
 leads to:
-```_:f7df0c95ff9804381bdb281d4c42fe8b3b1364 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1365 .```
+```_:f7df0c95ff9804381bdb281d4c42fe8b3b1364 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b1365 .
+```
 leads to:
 
-```_:f7df0c95ff9804381bdb281d4c42fe8b3b1365 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000076> .```
+```_:f7df0c95ff9804381bdb281d4c42fe8b3b1365 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_03000076> .
+```
 
 where ``http://purl.obolibrary.org/obo/ENVO_03000076`` is 'slush ice' a subclass of new ice formation process. 
 _________________________________________________________________________________________________________
-
 
 I will try to get the path to 'has input' some water from 'new ice formation process' to keep this simpler.
 
 http://purl.obolibrary.org/obo/ENVO_03000056 rdf-schema#subClassOf: 2 blank nodes: _:ub1bL65707C64 and _:ub1bL65703C64. The former I tried last time, now the latter?
 
-```_:ub1bL65703C64 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0002233> .
+```
+_:ub1bL65703C64 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0002233> .
 ```
 where ``http://purl.obolibrary.org/obo/RO_0002233`` is 'has input'
 
 other lines from this blank node:
-```_:ub1bL65703C64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+```
+_:ub1bL65703C64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 ```
 
-```_:ub1bL65703C64 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002006> .
+```
+_:ub1bL65703C64 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002006> .
 ```
 where ``http://purl.obolibrary.org/obo/ENVO_00002006`` is water. So now I know that the blank node ``_:ub1bL65703C64`` corresponds to the owl clause ``'has input' some water`` and is subclass of 'new ice formation process'
 
@@ -2941,4 +2945,4 @@ lines of interest:
 _:ub1bL65703C64 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0002233> .
 _:ub1bL65703C64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:ub1bL65703C64 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002006> .
-
+```
