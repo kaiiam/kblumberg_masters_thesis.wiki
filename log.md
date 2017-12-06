@@ -3206,3 +3206,8 @@ http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0
 http://purl.obolibrary.org/obo/ENVO_03000103	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_03000027
 http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002234	http://purl.obolibrary.org/obo/ENVO_03000046
 ```
+where:
+The first row is: 'frazil ice formation' has 'has input' water
+The second row is: 'new ice formation process' has 'has input' water
+The third row is: 'aeolian transport of snow' has 'has input' 'powdery snow'
+The fourth row is: 'frazil ice formation' has 'has output' 'frazil ice'
