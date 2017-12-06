@@ -3282,3 +3282,53 @@ the desired ('frazil ice' or shuga or 'slush ice')
 
 this happens from the most important line ``?value owl:unionOf/rdf:rest*/rdf:first ?o .`` which goes to the unionOf class and iterates through 0 or more rdf:rest's (from the * operator), takes their rdf:first's aka the values and puts them into ?o. OMG THIS IS BRILLIANT!!!!!! Thanks [Joshua Taylor](https://stackoverflow.com/users/1281433/joshua-taylor) for the pro tips!!!
 
+When I merged the two working cases with a union IT's SUPER CLOSE to working just not quite there
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?input_purl ?property ?value ?o
+WHERE { 
+?input_purl <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?node .
+?node <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+?node <http://www.w3.org/2002/07/owl#onProperty> ?property . 
+?node <http://www.w3.org/2002/07/owl#someValuesFrom> ?value .
+{
+#direct case
+?value <http://www.w3.org/2000/01/rdf-schema#label> ?label .
+}
+UNION 
+{
+#union class case:
+?value owl:unionOf/rdf:rest*/rdf:first ?o .
+}
+VALUES(?property){
+(<http://purl.obolibrary.org/obo/RO_0002233>)
+(<http://purl.obolibrary.org/obo/RO_0002234>)
+}
+VALUES(?input_purl){
+(<http://purl.obolibrary.org/obo/ENVO_03000056>)
+(<http://purl.obolibrary.org/obo/ENVO_03000103>)
+(<http://purl.obolibrary.org/obo/ENVO_03000047>)
+}
+}
+```
+This query doesn't work python I think because due to the union there is a column with values in some rows but not others not exactaly sure. But this does work against the ontobee endpoint yielding:
+
+```
+input_purl	                                    property	                                          value	                                o
+http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006	
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_00002006	
+http://purl.obolibrary.org/obo/ENVO_03000103	http://purl.obolibrary.org/obo/RO_0002233	http://purl.obolibrary.org/obo/ENVO_03000027	
+http://purl.obolibrary.org/obo/ENVO_03000047	http://purl.obolibrary.org/obo/RO_0002234	http://purl.obolibrary.org/obo/ENVO_03000046	
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000076
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000075
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43832476								http://purl.obolibrary.org/obo/ENVO_03000046
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000076
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000075
+http://purl.obolibrary.org/obo/ENVO_03000056	http://purl.obolibrary.org/obo/RO_0002234	nodeID://b43883684								http://purl.obolibrary.org/obo/ENVO_03000046
+
+```
