@@ -3036,7 +3036,7 @@ WHERE {
 ?o2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> ?o3 .
 ?o3 ?p ?something
 }
-
+```
 now to investigate ``nodeID://b43883684`` which is the other thing that 'new ice formation process' 'has output' some nodeID://b43883684 .
 
 ``nodeID://b43883684 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class>``
