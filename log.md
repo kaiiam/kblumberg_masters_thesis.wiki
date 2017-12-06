@@ -3381,4 +3381,4 @@ http://purl.obolibrary.org/obo/ENVO_03000056 http://purl.obolibrary.org/obo/RO_0
 ```
 This works perfectly using the test list of 3 input purls ('frazil ice formation', 'new ice formation process', and 'aeolian transport of snow') and 2 sub properties (has input and output). 
 
-Next step (which should be relatively easy) is to assemble a query like this which adds the PURLS in ``subclasses_of_ENVO_01000950.txt`` to the ?input_purl VALUES block, and the PURLS from ``subproperties_of_RO_0000057.txt`` to the ?property VALUES block. 
+Next step (which should be relatively easy) is to assemble a query like this which adds the PURLS in ``subclasses_of_ENVO_01000950.txt`` to the ?input_purl VALUES block, and the PURLS from ``subproperties_of_RO_0000057.txt`` to the ?property VALUES block, and runs such query against ontobee. So basically clean/finish up the ``query_for_classes_which_participate_in_input_processes.py`` script. 
