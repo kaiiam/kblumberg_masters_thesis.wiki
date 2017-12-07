@@ -3387,3 +3387,55 @@ Next step (which should be relatively easy) is to assemble a query like this whi
 # 07.12.17
 
 I finished the ``query_for_classes_which_participate_in_input_processes.py`` script, runs as expected and we can get lots of data!!!!
+
+Now to test the scripts: ``query_for_subclasses_of_input_purl.py``, ``query_for_subproperties_of_input_purl.py`` and ``query_for_classes_which_participate_in_input_processes.py`` and try to break them, see where the limitations are. Testing the 3 scripts in now folder ``/kblumberg_masters_thesis/testing/test_querying_for_classes_which_participate_in_input_processes`` Test this with chebi and [SDGIO](https://github.com/SDG-InterfaceOntology/sdgio) classes. 
+
+for CHEBI try using the PURL: http://purl.obolibrary.org/obo/CHEBI_84735 'algal metabolite' which doesn't make sense with the script as it's a role (specifically dependent continuant) not process. It looks to me like CHEBI doesn't have processes. SDGIO also doesn't have any processes, which is fine I'll just need to modify the script to two other types of inputs besides processes and properties. I'll try this later first I'll try this with other envo classes.
+
+Pier had suggested to make a similar script for [merotopologically related to](http://purl.obolibrary.org/obo/RO_0002323) to get subproperties like 'has part' 'part of' etc. In theory I should be able to run my script using [merotopologically related to](http://purl.obolibrary.org/obo/RO_0002323) as the property. Lets give it a go. I'll test it with ENVO:storm http://purl.obolibrary.org/obo/ENVO_01000876
+
+```
+./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_01000876
+```
+This works as expected. 
+
+```
+./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0002323
+```
+This breaks:
+
+error:
+```
+Traceback (most recent call last):
+  File "./query_for_subproperties_of_input_purl.py", line 72, in <module>
+    inverse_of_in_arg = inverse_list[0]
+IndexError: list index out of range
+```
+probably because merotopologically related to doesn't have an inverse. So I need to modify the script to make the searching for an inverse be an if. 
+
+commenting out the inverse of query for now I also notice the script doesn't work call on for subproperties of 
+http://purl.obolibrary.org/obo/RO_0002323 'merotopologically related to' nor does it work for http://purl.obolibrary.org/obo/RO_0002131 'overlaps'. the errors are:
+
+```
+Response:
+Virtuoso 42000 Error TN...: Exceeded 1000000000 bytes in transitive temp memory.  use t_distinct, t_max or more T_MAX_memory options to limit the search or increase the pool
+```
+
+I will deal with this later. First add an if statement to make sure it can work for PURLS that don't have an inverse. I will do this using the purl: http://purl.obolibrary.org/obo/RO_0002434 'interacts with' because it has sub properties but no inverse. and http://purl.obolibrary.org/obo/RO_0000057 which does. 
+
+Fixed that. Tried to run queries such as this 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?s
+WHERE {?s rdfs:subPropertyOf+ <http://purl.obolibrary.org/obo/BFO_0000051> . } 
+
+#WHERE {?s rdfs:subPropertyOf/rdfs:subPropertyOf <http://purl.obolibrary.org/obo/RO_0002323> . } 
+```
+to get subproperties + of RO properties such as http://purl.obolibrary.org/obo/RO_0002323 'mereotopologically related to' but for classes that are to high in the hierarchy we run into a virtuoso error, it works with classes that have shallower hierarchies. Pier says to include this in my discussion, and contact the ontobee team about this issue, and see if it can be improved to allow for such queries. 
+
+Check the RO properties for ones that don't work with the inverse of query. I think this happened for has input, input of something like that. If I can find even one of these it would be worth noting for RO. 
