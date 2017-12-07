@@ -3439,3 +3439,5 @@ WHERE {?s rdfs:subPropertyOf+ <http://purl.obolibrary.org/obo/BFO_0000051> . }
 to get subproperties + of RO properties such as http://purl.obolibrary.org/obo/RO_0002323 'mereotopologically related to' but for classes that are to high in the hierarchy we run into a virtuoso error, it works with classes that have shallower hierarchies. Pier says to include this in my discussion, and contact the ontobee team about this issue, and see if it can be improved to allow for such queries. 
 
 Check the RO properties for ones that don't work with the inverse of query. I think this happened for has input, input of something like that. If I can find even one of these it would be worth noting for RO. 
+
+I found it and posted the issue to the [ontobee tracker here](https://github.com/OntoZoo/ontobee/issues/124)
