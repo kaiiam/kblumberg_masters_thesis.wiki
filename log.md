@@ -3708,3 +3708,8 @@ in turtle the same thing is expressed:
                                                                      rdf:type owl:Class
                                                                    ] ;
 ```
+
+I've figured it out, it's currently on the board. 
+
+inside a blank node you only include the predicate and object so for example
+[ a owl:class]
