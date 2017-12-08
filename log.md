@@ -3672,7 +3672,7 @@ _:ub1bL20362C91 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibra
 _:ub1bL20362C91 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
 ```
 
-All together these lines specify the equivalence axiom  
+All together these lines specify the equivalence axiom within the class [grain of sea sand](http://purl.obolibrary.org/obo/ENVO_00000347)
 ```
 'grain of sand'
  and ('part of' some 'sea sand')
