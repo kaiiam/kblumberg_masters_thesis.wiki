@@ -3505,3 +3505,11 @@ http://environmentlive.unep.org/global/data/GL#maps|...
 ```
 Some of their maps are interesting, but none of it seems to be the SDGIO purl: [exposure process](http://purl.unep.org/sdg/SDGIO_00000014). As I suspect as of right now those purls aren't connected to anything we should fix that. 
 
+Next I will try testing the subproperties of script for subclasses of mereotopologically related to
+
+try it with 'overlaps' http://purl.obolibrary.org/obo/RO_0002131
+
+``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0002131``
+
+we get the 
+```
