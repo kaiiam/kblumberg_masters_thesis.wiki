@@ -3672,5 +3672,23 @@ _:ub1bL20362C91 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibra
 _:ub1bL20362C91 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
 ```
 
-Putting it all together 
+All together these lines specify the equivalence axiom  
+```
+'grain of sand'
+ and ('part of' some 'sea sand')
+```
 
+We do this by:
+
+```
+<Some thing> <http://www.w3.org/2002/07/owl#equivalentClass> _:blankNodeForOwlClass .
+_:blankNodeForOwlClass <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:blankNodeForOwlClass <http://www.w3.org/2002/07/owl#intersectionOf> _:blankNodeForSubjectOfRDFList .
+_:f7df0c95ff9804381bdb281d4c42fe8b3b122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_00000340> .
+_:blankNodeForSubjectOfRDFList <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:blankNodeForPointerToOwlRestriction .
+_:blankNodeForPointerToOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:blankNodeForOwlRestriction .
+_:blankNodeForPointerToOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:blankNodeForOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:blankNodeForOwlRestriction <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000050> .
+_:blankNodeForOwlRestriction <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
+```
