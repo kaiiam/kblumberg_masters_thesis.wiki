@@ -3467,7 +3467,9 @@ With the quick fix, the script executes, but doesn't return anything. I believe 
 
 for example when I search in their portal for ``exposure lead africa`` 
 
-the first result is an article about the NHS (national hockey league) [here](http://markets.post-gazette.com/postgazette/news/read?GUID=35425825&Symbol=985%3A1800003352)
+the first result is an article about the NHL (national hockey league) [here](http://markets.post-gazette.com/postgazette/news/read?GUID=35425825&Symbol=985%3A1800003352)
+
+When I search the portal for ``exposure process`` I only get journal articles.
 
 When I search the [un environment program main page](http://uneplive.unep.org/) for ``exposure process``
 the results are:
