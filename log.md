@@ -3721,7 +3721,8 @@ Now my question for Pier, would it be better to post com-positionally annotate c
 def: ``Chlorophyll a which is part of some Coccolithales.``
 
 Should the axiom be: 
-``subclassOf 'chlorophyll a' 'part of' some 'Coccolithales'``
+
+``rdfs:subclassOf 'chlorophyll a' 'part of' some 'Coccolithales'``
 
 or 
 
