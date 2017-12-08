@@ -3579,3 +3579,30 @@ test with:
 ``./query_for_classes_linked_by_input_classes_and_input_properties.py subclasses_of_ENVO_01000950.txt subproperties_of_RO_0000057.txt``
 
 Revisions made. 
+
+I'm satisfied with these scripts for now. The next step is to retrieve data about any of these classes related to properties. To do this I'm going to need to to have annotated data to query for. I would like to annotate the data in an owl compliant way. So that querying it would be the same against ontobee. Which means I need to learn how to post compose classes in mock owl in either n3 or turtle format. Once I figure out how to do this I can annotate all the data in my datastore this way, which is an important milestone. 
+
+I will refer to the folder ``/kblumberg_masters_thesis/testing/test_sparql_on_owl`` where I have the .nt and .ttl versions of envo. I'll examine some simple classes like those in the ENVO:[snow](http://purl.obolibrary.org/obo/ENVO_01000406) hierarchy. 
+
+Staring with a bare bones class: [powdery snow](http://purl.obolibrary.org/obo/ENVO_03000027)
+
+in ttl owl this is the entire code block for the class:
+```
+###  http://purl.obolibrary.org/obo/ENVO_03000027
+<http://purl.obolibrary.org/obo/ENVO_03000027> rdf:type owl:Class ;
+                                               rdfs:subClassOf <http://purl.obolibrary.org/obo/ENVO_01000406> ;
+                                               <http://purl.obolibrary.org/obo/IAO_0000115> "Uncompacted snow containing trapped atmospheric gases." ;
+                                               <http://purl.obolibrary.org/obo/IAO_0000117> "http://orcid.org/0000-0002-3410-4655" ,
+                                                                                            "http://orcid.org/0000-0002-4366-3088" ;
+                                               <http://www.geneontology.org/formats/oboInOwl#inSubset> "envoPolar" ;
+                                               rdfs:comment "Described as having a fluffy appearance." ;
+                                               rdfs:label "powdery snow"@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <http://purl.obolibrary.org/obo/ENVO_03000027> ;
+   owl:annotatedProperty <http://purl.obolibrary.org/obo/IAO_0000115> ;
+   owl:annotatedTarget "Uncompacted snow containing trapped atmospheric gases." ;
+   <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://en.wikipedia.org/wiki/Types_of_snow" ,
+                                                            "https://nsidc.org/cryosphere/snow/science/characteristics.html"
+ ] .
+```
