@@ -3511,5 +3511,55 @@ try it with 'overlaps' http://purl.obolibrary.org/obo/RO_0002131
 
 ``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/RO_0002131``
 
-we get the 
+we get the ``Virtuoso 42000 Error``
+
+try it with 'has part' http://purl.obolibrary.org/obo/BFO_0000051
+
+``./query_for_subproperties_of_input_purl.py http://purl.obolibrary.org/obo/BFO_0000051``
+
+get the error
 ```
+Traceback (most recent call last):
+  File "./query_for_subproperties_of_input_purl.py", line 78, in <module>
+    query_for_subproperty = subproperty_query_function(inverse_of_in_arg)
+NameError: name 'inverse_of_in_arg' is not defined
+``` 
+same when I run it with 'participates in' Found the error and fixed it. Now try 'has part' again. It executes and returns. I notice however there are purls which are of a different format, for example ``http://purl.obolibrary.org/obo/tao#integral_part_of`` or ``http://purl.obolibrary.org/obo/omp#member_of`` I wonder if using this list of subproperties to run the ``query_for_classes_which_participate_in_input_processes.py`` script will cause an error. Also I need to change the name of that one. As it's not just for processes and participates in, but for classes and properties in general (I'm pretty sure, I should check that as well). 
+
+```
+./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000950.txt subproperties_of_BFO_0000051.txt
+```
+I get the error:
+```
+Traceback (most recent call last):
+  File "./query_for_classes_which_participate_in_input_processes.py", line 82, in <module>
+    results = endpoint.query().convert()
+  File "/home/kai/.local/lib/python2.7/site-packages/SPARQLWrapper/Wrapper.py", line 601, in query
+    return QueryResult(self._query())
+  File "/home/kai/.local/lib/python2.7/site-packages/SPARQLWrapper/Wrapper.py", line 581, in _query
+    raise e
+urllib2.HTTPError: HTTP Error 414: Request-URI Too Large
+```
+I'm not sure if this is due to the #'s in the purls or because the query it large, I suspect the latter. I will try a couple things 1) query with a much smaller list of subproperties (not including #'s) 2) then query with the small list including #'s. 
+
+I'll use the mock file: subproperties_of_RO_0002131 for [overlaps](http://purl.obolibrary.org/obo/RO_0002131) which I currently can't generate however I can manually make it to test if properties like 'has part' 'part of' can be found within subclasses of the ENVO [sand](http://purl.obolibrary.org/obo/ENVO_01000017) which has subclasses which use the 'part of' relation. 
+
+which I will do here ``/kblumberg_masters_thesis/testing/test_querying_for_classes_which_participate_in_input_processes``
+
+subproperties_of_RO_0002131.txt will include: 
+```
+http://purl.obolibrary.org/obo/BFO_0000050
+http://purl.obolibrary.org/obo/BFO_0000051
+http://purl.obolibrary.org/obo/RO_0002473
+http://purl.obolibrary.org/obo/RO_0002229
+```
+
+``./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_01000017``
+
+``./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000017.txt subproperties_of_RO_0002131.txt`` This works and returns as hoped for 
+
+Process|Property |Participant Class
+---|---|---|
+desert sand | part of | desert
+acid dune sand | part of | dune
+beach sand | part of | sandy beach
