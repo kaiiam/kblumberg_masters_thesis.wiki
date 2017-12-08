@@ -3681,14 +3681,18 @@ All together these lines specify the equivalence axiom
 We do this by:
 
 ```
-<Some thing> <http://www.w3.org/2002/07/owl#equivalentClass> _:blankNodeForOwlClass .
-_:blankNodeForOwlClass <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:blankNodeForOwlClass <http://www.w3.org/2002/07/owl#intersectionOf> _:blankNodeForSubjectOfRDFList .
-_:f7df0c95ff9804381bdb281d4c42fe8b3b122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_00000340> .
-_:blankNodeForSubjectOfRDFList <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:blankNodeForPointerToOwlRestriction .
-_:blankNodeForPointerToOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:blankNodeForOwlRestriction .
-_:blankNodeForPointerToOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:blankNodeForOwlRestriction <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:blankNodeForOwlRestriction <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000050> .
-_:blankNodeForOwlRestriction <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
+<Some thing> owl:equivalentClass _:blankNodeForOwlClass .
+
+_:blankNodeForOwlClass rdf:type owl:Class .
+_:blankNodeForOwlClass owl:intersectionOf _:blankNodeForSubjectOfRDFList .
+
+_:blankNodeForSubjectOfRDFList rdf:first <http://purl.obolibrary.org/obo/ENVO_00000340> .
+_:blankNodeForSubjectOfRDFList rdf:rest _:blankNodeForPointerToOwlRestriction .
+
+_:blankNodeForPointerToOwlRestriction rdf:first _:blankNodeForOwlRestriction .
+_:blankNodeForPointerToOwlRestriction rdf:rest rdf:nil .
+
+_:blankNodeForOwlRestriction rdftype owl:Restriction .
+_:blankNodeForOwlRestriction owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> .
+_:blankNodeForOwlRestriction owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002118> .
 ```
