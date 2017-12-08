@@ -3606,3 +3606,71 @@ in ttl owl this is the entire code block for the class:
                                                             "https://nsidc.org/cryosphere/snow/science/characteristics.html"
  ] .
 ```
+
+Examing the owl axiom for what appears to be the definition: [rdf:type owl:axiom; ... part
+
+```
+_:ub1bL64977C1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:ub1bL64977C1 <http://www.w3.org/2002/07/owl#annotatedSource> <http://purl.obolibrary.org/obo/ENVO_03000027> .
+_:ub1bL64977C1 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://purl.obolibrary.org/obo/IAO_0000115> .
+_:ub1bL64977C1 <http://www.w3.org/2002/07/owl#annotatedTarget> "Uncompacted snow containing trapped atmospheric gases." .
+_:ub1bL64977C1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://en.wikipedia.org/wiki/Types_of_snow" .
+_:ub1bL64977C1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://nsidc.org/cryosphere/snow/science/characteristics.html" .
+
+```
+
+I wonder what this http://www.w3.org/2002/07/owl#annotatedTarget is. 
+```
+owl:annotatedTarget a rdf:Property ;
+     rdfs:label "annotatedTarget" ;
+     rdfs:comment "The property that determines the object of an annotated axiom or annotated annotation." ;
+     rdfs:domain rdfs:Resource ;
+     rdfs:isDefinedBy <http://www.w3.org/2002/07/owl#> ;
+     rdfs:range rdfs:Resource . 
+```
+My understading it it's owl way of saying we've targeted this thing (axiom or annotation) to be annotated. 
+
+This axiom (the blank node _:ub1bL64977C1) has target "Uncompacted snow containing trapped atmospheric gases." which is the definition. I bet this has to do with the way we add a database cross ref axiom to the definition. I'll quickly check this with another simple class whose definition isn't annotated. [sea sand](http://purl.obolibrary.org/obo/ENVO_00002118)
+
+There was only one blank node for 'sea sand' which which I figured out how an equivalence axiom is programed in owl. 
+
+Starting from the line:
+```
+_:ub1bL20362C91 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
+```
+_:ub1bL20362C91 is sea sand's only blank node, and it's an owl restriction on property part of some 'sea sand' But where is it from?
+
+After a bit of triple sorting I managed to make sense of the following: this blank node is part of the axiom on the class [grain of sea sand](http://purl.obolibrary.org/obo/ENVO_00000347):
+```
+'grain of sand'
+ and ('part of' some 'sea sand')
+```
+
+This line indicates that grain of sand has the equivalence class _:ub1bL20361C68
+```
+<http://purl.obolibrary.org/obo/ENVO_00000347> <http://www.w3.org/2002/07/owl#equivalentClass> _:ub1bL20361C68 .
+```
+These lines indicate that _:ub1bL20361C68 (the equivalence class) is of type owl class, as well as the fact that this equivalence class is in an AND relationship, (denoted by the owl#intersectionOf relation), with another blank node _:f7df0c95ff9804381bdb281d4c42fe8b3b122.
+```
+_:ub1bL20361C68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:ub1bL20361C68 <http://www.w3.org/2002/07/owl#intersectionOf> _:f7df0c95ff9804381bdb281d4c42fe8b3b122 .
+```
+Although I can't find the line stating this (hence it's probably not stated) the node _:f7df0c95ff9804381bdb281d4c42fe8b3b122 is the subject of an `rdf list`, which I encountered previously when parsing the union subclass class in 'new ice formation process'. This example of an rdf list has as first element ENVO:'grain of sand' and rest a pointer to _:f7df0c95ff9804381bdb281d4c42fe8b3b123.
+```
+_:f7df0c95ff9804381bdb281d4c42fe8b3b122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/ENVO_00000340> .
+_:f7df0c95ff9804381bdb281d4c42fe8b3b122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:f7df0c95ff9804381bdb281d4c42fe8b3b123 .
+```
+The _:f7df0c95ff9804381bdb281d4c42fe8b3b123 has subject _:ub1bL20362C91 aka a pointer to another object and has rdf:rest nil as in this ends this rdf list. 
+```
+_:f7df0c95ff9804381bdb281d4c42fe8b3b123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:ub1bL20362C91 .
+_:f7df0c95ff9804381bdb281d4c42fe8b3b123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+```
+The _:ub1bL20362C91 node from which we were pointed before is an owl:restriction, which is restricted on the property 'part of' by someValues from 'sea sand', i.e. this node is the axiom part: ``('part of' some 'sea sand')``
+```
+_:ub1bL20362C91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:ub1bL20362C91 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000050> .
+_:ub1bL20362C91 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/ENVO_00002118> .
+```
+
+Putting it all together 
+
