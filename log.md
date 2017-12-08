@@ -78,6 +78,7 @@
 [05.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#051217),
 [06.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061217),
 [07.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071217),
+[08.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081217),
 
 # 19.09.17
 
@@ -3441,3 +3442,64 @@ to get subproperties + of RO properties such as http://purl.obolibrary.org/obo/R
 Check the RO properties for ones that don't work with the inverse of query. I think this happened for has input, input of something like that. If I can find even one of these it would be worth noting for RO. 
 
 I found it and posted the issue to the [ontobee tracker here](https://github.com/OntoZoo/ontobee/issues/124)
+
+
+# 08.12.17
+
+in the script ``query_for_subproperties_of_input_purl.py`` I filter for obo PURLS, I don't however in the subclasses script, which I believe is logical as subproperties should only come from RO, or another OBO ontology. The Subclasses script: ``query_for_subclasses_of_input_purl.py`` could/should be from wherever CHEBI (I got to run now I'll try SDGIO). 
+
+try it with SDGIO:[exposure process](http://purl.unep.org/sdg/SDGIO_00000014)
+```
+./query_for_subclasses_of_input_purl.py http://purl.unep.org/sdg/SDGIO_00000014
+```
+
+I get the error (kindof as expected)
+```
+Traceback (most recent call last):
+  File "./query_for_subclasses_of_input_purl.py", line 68, in <module>
+    f = open(outstring, 'w')
+IOError: [Errno 2] No such file or directory: 'subclasses_of_http://purl.unep.org/sdg/SDGIO_00000014.txt'
+```
+
+it can't write to a file 'subclasses_of_http://purl.unep.org/sdg/SDGIO_00000014.txt' because it has slashes in the path which weren't removed in the regex substitution line as it was directed only for ontobee purls. The quick fix is to the line ``namestring = re.sub('http://purl.unep.org/sdg/', '', namestring)`` A better long term fix is to make a regular expression which strips out the leading part of the PURL for any relevant purls we may face. ebi unep ... whatever compensating for format etc. Alternatively it could only take the SDGIO_######## part. That's more easily doable using regex. I could do this later perhaps. 
+
+With the quick fix, the script executes, but doesn't return anything. I believe this is because the SDGIO is not hosted on ontobee where we are querying so obviously we won't get back any results. I'll check if http://uneplive.unep.org has a sparql endpoint. It doesn't look like it. I have the impression that the current [UNEP live web intelligence](https://unep.ecoresearch.net/weblyzard/) portal isn't really that useful or semantically connected. It seems to me it's just doing text based searches on keywords mostly in journal articles. Perhaps my work could serve as a demonstration of how a sparql endpoint could help this portal? 
+
+for example when I search in their portal for ``exposure lead africa`` 
+
+the first result is an article about the NHS (national hockey league) [here](http://markets.post-gazette.com/postgazette/news/read?GUID=35425825&Symbol=985%3A1800003352)
+
+When I search the [un environment program main page](http://uneplive.unep.org/) for ``exposure process``
+the results are:
+
+```
+Publications
+Total results 182
+Air quality in Europe: 2015 report - publication
+https://wedocs.unep.org/bitstream/handle/20.500.1182...
+
+Minimum Specifications for Health Care Waste Incineration - publication
+https://wedocs.unep.org/bitstream/handle/20.500.1182...
+
+Africa Environment Outlook 3: our environment, our health - publication
+https://wedocs.unep.org/bitstream/handle/20.500.1182...
+
+Health effects of black carbon - publication
+https://wedocs.unep.org/bitstream/handle/20.500.1182...
+
+Maps
+Total results 4
+Disasters - Population Exposure (PREVIEW) - - map
+http://environmentlive.unep.org/global/data/GL#maps|...
+
+Disasters - Past Events (PREVIEW) - - map
+http://environmentlive.unep.org/global/data/GL#maps|...
+
+Disaster Risk (PREVIEW) - - map
+http://environmentlive.unep.org/global/data/GL#maps|...
+
+Disasters (PREVIEW) - - map
+http://environmentlive.unep.org/global/data/GL#maps|... 
+```
+Some of their maps are interesting, but none of it seems to be the SDGIO purl: [exposure process](http://purl.unep.org/sdg/SDGIO_00000014). As I suspect as of right now those purls aren't connected to anything we should fix that. 
+
