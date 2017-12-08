@@ -3556,10 +3556,26 @@ http://purl.obolibrary.org/obo/RO_0002229
 
 ``./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_01000017``
 
-``./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000017.txt subproperties_of_RO_0002131.txt`` This works and returns as hoped for 
+``./query_for_classes_which_participate_in_input_processes.py subclasses_of_ENVO_01000017.txt subproperties_of_RO_0002131.txt`` This works and returns as hoped for (the purl version of):
 
 Process|Property |Participant Class
 ---|---|---|
 desert sand | part of | desert
 acid dune sand | part of | dune
 beach sand | part of | sandy beach
+
+Now I know that the ``query_for_classes_which_participate_in_input_processes.py`` works generally with class and property as I expected, so I should change the name of the script.
+
+Now I will try it again but add some of the weird purls which were subproperties of 'has part' to ``subproperties_of_RO_0002131.txt``
+```
+http://purl.obolibrary.org/obo/tao#integral_part_of
+http://purl.obolibrary.org/obo/omp#member_of
+```
+the weird purls don't cause it to break, so I think were ok for now. I will modify the ``./query_for_classes_which_participate_in_input_processes.py`` script to reflect the fact that it works for any class or property. Rename it:
+
+``query_for_classes_linked_by_input_classes_and_input_properties`` 
+
+test with:
+``./query_for_classes_linked_by_input_classes_and_input_properties.py subclasses_of_ENVO_01000950.txt subproperties_of_RO_0000057.txt``
+
+Revisions made. 
