@@ -3677,22 +3677,20 @@ All together these lines specify the equivalence axiom
 'grain of sand'
  and ('part of' some 'sea sand')
 ```
-
-We do this by:
-
+Which can be written out in mock rdf .ntriple format as follows:
 ```
 <Some thing> owl:equivalentClass _:blankNodeForOwlClass .
 
 _:blankNodeForOwlClass rdf:type owl:Class .
 _:blankNodeForOwlClass owl:intersectionOf _:blankNodeForSubjectOfRDFList .
 
-_:blankNodeForSubjectOfRDFList rdf:first <http://purl.obolibrary.org/obo/ENVO_00000340> .
+_:blankNodeForSubjectOfRDFList rdf:first obo:ENVO_00000340 .
 _:blankNodeForSubjectOfRDFList rdf:rest _:blankNodeForPointerToOwlRestriction .
 
 _:blankNodeForPointerToOwlRestriction rdf:first _:blankNodeForOwlRestriction .
 _:blankNodeForPointerToOwlRestriction rdf:rest rdf:nil .
 
 _:blankNodeForOwlRestriction rdftype owl:Restriction .
-_:blankNodeForOwlRestriction owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> .
-_:blankNodeForOwlRestriction owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002118> .
+_:blankNodeForOwlRestriction owl:onProperty obo:BFO_0000050 .
+_:blankNodeForOwlRestriction owl:someValuesFrom obo:ENVO_00002118 .
 ```
