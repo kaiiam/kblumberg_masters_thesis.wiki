@@ -3713,3 +3713,18 @@ I've figured it out, it's currently on the board.
 
 inside a blank node you only include the predicate and object so for example
 [ a owl:class]
+
+Now my question for Pier, would it be better to post com-positionally annotate classes with subclass axioms or with equivalence axioms. For example 
+
+### coccolithophore chlorophyll a
+
+def: ``Chlorophyll a which is part of some Coccolithales.``
+
+Should the axiom be: 
+``subclassOf 'chlorophyll a' 'part of' some 'Coccolithales'``
+
+or 
+
+``owl:equivalentClass 'chlorophyll a' 'part of' some 'Coccolithales'``
+
+or perhaps I should do some examples of both?
