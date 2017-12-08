@@ -3694,3 +3694,17 @@ _:blankNodeForOwlRestriction rdftype owl:Restriction .
 _:blankNodeForOwlRestriction owl:onProperty obo:BFO_0000050 .
 _:blankNodeForOwlRestriction owl:someValuesFrom obo:ENVO_00002118 .
 ```
+
+in turtle the same thing is expressed:
+
+```
+<http://purl.obolibrary.org/obo/ENVO_00000347> rdf:type owl:Class ;
+                                               owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/ENVO_00000340>
+                                                                                          [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+                                                                                            owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002118>
+                                                                                          ]
+                                                                                        ) ;
+                                                                     rdf:type owl:Class
+                                                                   ] ;
+```
