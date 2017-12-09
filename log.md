@@ -3754,7 +3754,15 @@ For my purposes I will put a blank node in the ``<class instantiated from>`` par
 and ('is about' some seawater)
 ```
 
-I need to work out how to describe a data item about something which should itself be described using an equivalence class. For example, the [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a) data set, should be annotated by an equivalence class such as ``chlorophyll A in a marine waterbody``. The equivalence axiom being:
+I can find the owl code similar to this in the envo_rdf.owl file in the class: [grain of sea sand](http://purl.obolibrary.org/obo/ENVO_00000347)
+
+I've created the folder ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files`` in which to test this with the ``global_chlorophyll_a.csv`` data. 
+
+
+
+
+
+Additionally I need to work out how to describe a data item about something which should itself be described using an equivalence class. For example, the [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a) data set, should be annotated by an equivalence class such as ``chlorophyll A in a marine waterbody``. The equivalence axiom being:
 ```
 'chlorophyll a' 
 and ('part of' some 'marine water body')
@@ -3768,4 +3776,4 @@ The joint equivalence class would presumably be something like:
     ('chlorophyll a' 
      and ('part of' some 'marine water body')))
 ```
-I can find similar owl code to this from an ENVO class such as 'concentration of ammonium in soil'.
+I can find the owl code similar to this in the envo_rdf.owl file in the class: 'concentration of ammonium in soil'.
