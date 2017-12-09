@@ -79,6 +79,7 @@
 [06.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#061217),
 [07.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071217),
 [08.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081217),
+[09.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091217),
 
 # 19.09.17
 
@@ -3729,3 +3730,42 @@ or
 ``owl:equivalentClass 'chlorophyll a' 'part of' some 'Coccolithales'``
 
 or perhaps I should do some examples of both?
+
+# 09.12.17
+
+I may want to express the csv files as instances of a [data matrix](http://purl.obolibrary.org/obo/OBCS_0000120). To see how owl handle's instances I'm going to export MESO as owl/rdf, and look at some of the instance classes we created during my lab rotation. I could also look for some instances in ENVO. 
+
+For example MESO:(http://purl.obolibrary.org/obo/MESO_00000018) has the instance class: MESO:(http://purl.obolibrary.org/obo/MESO_00000019) examining the latter we have:
+
+```
+###  http://purl.obolibrary.org/obo/MESO_00000019
+<http://purl.obolibrary.org/obo/MESO_00000019> rdf:type owl:NamedIndividual ,
+                                                        <http://purl.obolibrary.org/obo/MESO_00000018> ;
+                                               <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://github.com/EnvironmentOntology/meso/wiki/FixO3-Best-Practices#nitrate-calibration" ;
+                                               rdfs:label "FixO3 best practice specification for calibrating nitrate sensors"@en .
+```
+
+Owl makes an instance class with the relation ``<instance class> rdf:type owl:NamedIndividual`` as well as ``<instance class> rdf:type <class instantiated from>``
+
+For my purposes I will put a blank node in the ``<class instantiated from>`` part of the triple. Which will be an equivalence class such as:
+
+```
+'data matrix' 
+and ('is about' some seawater)
+```
+
+I need to work out how to describe a data item about something which should itself be described using an equivalence class. For example, the [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a) data set, should be annotated by an equivalence class such as ``chlorophyll A in a marine waterbody``. The equivalence axiom being:
+```
+'chlorophyll a' 
+and ('part of' some 'marine water body')
+```
+
+The joint equivalence class would presumably be something like:
+
+```
+'data matrix' 
+ and ('is about' some 
+    ('chlorophyll a' 
+     and ('part of' some 'marine water body')))
+```
+I can find similar owl code to this from an ENVO class such as 'concentration of ammonium in soil'.
