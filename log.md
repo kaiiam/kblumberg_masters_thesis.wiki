@@ -3825,8 +3825,17 @@ Something like
 
 _blankNodeForColumn -> owl:equivalentClass [ owl:intersectionOf ( concentration of chl A in seawater )
 ```
+Except I realize this won't work as towards is suppose to be used with quality towards entity. Perhaps we could use the 'is about' relation? but to be consisitent with the pattern used in the annotation of the csv file, the is about would need to be nested within the blank node equivalence class. 
 
 
+Perhaps something along these lines?
+```
+<Data Colum About CHLA Concenration> a owl:NamedIndividual ;
+                                     a _blankNodeForColumn .
+
+_blankNodeForColumn -> owl: equivlance class: ``'data matrix column' and ('is about' some 'concentration of chla in seawater')
+```
+Which I would do probably with a series of blank nodes as not to get super confused. (apologies for mixing sudo turtle with sudo protege owl). Where we'd need a new OBCS class for 'data matrix column' or something to that effect. 
 
 Additionally I need to work out how to describe a data item about something which should itself be described using an equivalence class. For example, the [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a) data set, should be annotated by an equivalence class such as ``chlorophyll A in a marine waterbody``. The equivalence axiom being:
 ```
