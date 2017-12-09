@@ -3758,7 +3758,73 @@ I can find the owl code similar to this in the envo_rdf.owl file in the class: [
 
 I've created the folder ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files`` in which to test this with the ``global_chlorophyll_a.csv`` data. 
 
+In the supplemental ttl file we annotate the csv file:
 
+```
+#the csv file is a data item.
+path:global_chlorophyll_a.csv a owl:NamedIndividual;
+							  a _:blankNodeForOwlClass .
+
+
+_:blankNodeForOwlClass rdf:type owl:Class ;
+                                               owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/OBCS_0000120>
+                                                                                          [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/IAO_0000136> ;
+                                                                                            owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002149>
+                                                                                          ]
+                                                                                        ) ;
+                                                                     rdf:type owl:Class
+                                                                   ] .
+```
+
+All told this annotation expressed in english is: The csv file is an instance of an owl class, which is an owl equivalence class, which is the intersection between a "data matrix", and the owl restriction, "is about some seawater".
+
+The annotation file along with the triple version of the csv's data parsed in a python script and into a graph is printed out in turtle as:
+
+```
+path:global_chlorophyll_a.csv a [ a owl:Class ;
+            owl:equivalentClass [ a owl:Class ;
+                    owl:intersectionOf ( obo:OBCS_0000120 [ a owl:Restriction ;
+                                owl:onProperty obo:IAO_0000136 ;
+                                owl:someValuesFrom obo:ENVO_00002149 ] ) ] ],
+        owl:NamedIndividual ;
+    ns1:rfc4180numberOfColumns 9 ;
+    ns1:rfc4180numberOfRows 2 ;
+    ns1:rfc4180row <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvrow/0>,
+        <file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvrow/1> .
+```
+Which as far as I can tell maintains the owl structure. The parser read that the csv has a blank node, and that that blank node specifies the desired equivalence class for annotation, and joined the equivalance class in the csv's triples. An advantage to doing it this way specifying on one line ``csv a _blanknode.`` and in another set of lines: ``_blanknode owl:equivalentClass [...].`` is that it will make it easier for me to manually annotate the data, and perhaps automatically annotate it in the future. 
+
+In principle I should make use of a similar owl-complaint structure to annotate the columns. From a previews discussion Pier had suggested the columns be modeled as qualities. I think this follows along the lines of how the concentration of classes such as ``concentration of ammonium in soil`` are qualities. This definitely work for at least some of the columns from some of the datasets, for example from the ``global_chlorophyll_a`` dataset there are columns such as ``Chlorophyll a, total`` with the units ``µg/l``. Thus a quality class such as ``concentration of chlorophyll a in seawater`` would be appropriate here. 
+
+The equivalence axiom for such a class would be:
+```
+'concentration of'
+ and ('inheres in' some 
+    ('chlorophyll a'
+     and ('part of' some 'sea water')))
+```
+
+However I need to figure out the structure by which to add this. I need the right relationship between the column about chl A concentration and the quality class ``concentration of chlorophyll a in seawater``. 
+
+Perhaps I need to use the relation 'inheres in' 
+
+> a relation between a specifically dependent continuant (the dependent) and an independent continuant (the bearer), in which the dependent specifically depends on the bearer for its existence
+
+
+The quality column being the specifically dependent continuant, and the independent continuant would be a class along the lines of measured data item or measured value. 
+
+There is also the property [towards](http://purl.obolibrary.org/obo/RO_0002503) which Pier has also previously mentioned which may solve the problem, It has the editors note:
+
+> This relation is provided in order to support the use of relational qualities such as 'concentration of'; for example, the concentration of C in V is a quality that inheres in V, but pertains to C.
+
+Something like
+```
+<Data Colum About CHLA Concenration> a owl:NamedIndividual ; //an instance of
+                                     towards _blankNodeForColumn .
+
+_blankNodeForColumn -> owl:equivalentClass [ owl:intersectionOf ( concentration of chl A in seawater )
+```
 
 
 
