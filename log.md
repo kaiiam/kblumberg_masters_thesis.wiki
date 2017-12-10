@@ -3889,6 +3889,33 @@ in file ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/test_c
 
 I've played around with it a bit and I'm convinced this now makes it easier to access the data matrix's columns, and the filter them for one's annotated with a list of terms of interest. 
 
+Now to figure out the query pattern to get just the data item that is about a thing of interested (in this case there is only one data matrix but I can still set up the tests where I do and do not get this data matrix which is about some ENVO_00002149 (sea water). 
 
+in file ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/test_query_for_equivlance_class_about.rq``
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+
+SELECT ?s ?value
+FROM <datastore.ttl>
+WHERE {
+
+?s rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first obo:OBCS_0000120 ; 
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?value.
+```
+This works to query the data as I have it to get the csv file and the class that it 'is about'. 
+```
+--------------------------------------------------
+| s                          | value             |
+==================================================
+| <global_chlorophyll_a.csv> | obo:ENVO_00002149 |
+--------------------------------------------------
+```
+
+I probably need to adapt this to deal with cases where is not just ``'is about' some seawater`` but a case such as ``'is about' some 'concentration of chla in seawater'``. However for now I can now filter for csv's about given input targets. 
 
 
