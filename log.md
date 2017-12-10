@@ -3947,3 +3947,36 @@ When I run it, it returns to me the ``file:/home/kai/Desktop/grad_school/marmic/
 Now to attempt to annotate a column. As an example I will try to annotate the column ...
 
 with the owl equivalence class: ``('part of' some 'data matrix') and ('is about' some 'concentration of ammonium in soil')`` Because that's a concentration class that already exists. Later I can try to change the annotation to a blank node which is the  post compositional creation of a class 'concentration of chla in seawater'
+
+Do this in file ``column_query_annotated.rq``
+
+Got it to work:
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+
+SELECT ?c ?value
+FROM <datastore.ttl>
+WHERE {
+
+#get me some thing which is a data matrix about seawater
+#could put a ?filterValue in place of obo:IAO_0000136 to screen for input values. 
+?s rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first obo:OBCS_0000120 ; 
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom obo:ENVO_00002149 ;
+   obo:BFO_0000051 ?c .
+
+#get me a something (a column) which is part of some data matrix and is about some value, and return me that value
+#could put a ?filterValue for ?value to screen for input values. 
+?c rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:onProperty obo:BFO_0000050 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:someValuesFrom obo:OBCS_0000120 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?value .
+}
+```
+returns 
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
+```
