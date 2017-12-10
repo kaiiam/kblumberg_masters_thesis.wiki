@@ -3943,3 +3943,7 @@ VALUES (?filterValue) {
 ```
 
 When I run it, it returns to me the ``file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv`` when I run it without the line ``(<http://purl.obolibrary.org/obo/ENVO_00002149>)`` it returns nothing. Hence it is finding only the csv of interest based on an input list of PURL's of interest. Thus I can use this to find data which is about a list of input purls, (once I have a datastore annotated in this way). 
+
+Now to attempt to annotate a column. As an example I will try to annotate the column ...
+
+with the owl equivalence class: ``('part of' some 'data matrix') and ('is about' some 'concentration of ammonium in soil')`` Because that's a concentration class that already exists. Later I can try to change the annotation to a blank node which is the  post compositional creation of a class 'concentration of chla in seawater'
