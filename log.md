@@ -80,6 +80,7 @@
 [07.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#071217),
 [08.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081217),
 [09.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091217),
+[10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217),
 
 # 19.09.17
 
@@ -3852,3 +3853,42 @@ The joint equivalence class would presumably be something like:
      and ('part of' some 'marine water body')))
 ```
 I can find the owl code similar to this in the envo_rdf.owl file in the class: 'concentration of ammonium in soil'.
+
+# 10.12.17
+
+I have an idea about how to solve the column issue: As there doesn't currently exist a term like OBCS:'data matrix column', we could instead express it as ``('part of' some 'data matrix')``
+
+And we could express a data column as for example:
+
+```
+<Data Colum About CHLA Concenration> a owl:NamedIndividual ;
+                                     a _blankNodeForColumn .
+
+_blankNodeForColumn -> owl: equivlance class: ``('part of' some 'data matrix') and ('is about' some 'concentration of chla in seawater')
+ ```
+
+This way were saying the ``Data Colum About CHLA Concenration`` is an instance of an equivalence class which intersect a part of a 'data matrix' and is about a 'concentration of chla in seawater'
+
+I going off the logic that a data column from a csv file, is part of that csv file. 
+
+So we could add triples (written in sudocode) such as:
+```
+global_chlorophyll_a.csv obo:haspart global_chlorophyll_a.csvTotalChlA
+global_chlorophyll_a.csv obo:haspart global_chlorophyll_a.csvProkChlA
+```
+
+Currently any23 doesn't add a relation which links a csv file to it's columns. It sort of does this in a way with the naming scheme: csv file: ``global_chlorophyll_a.csv`` column from that csv file: ``global_chlorophyll_a.csvProkChlA``. I've previously managed to query triples using the triple patern where any23 doesn't explicitly link columns to their csv. 
+
+I was able to do so in a long workaround way where I looked for csv's annotated as a 'data matrix' then looked at their rows, filtered for ones matching an input list of PURLS, then fetched the columns and their associated values from such rows, cleaning and filtering along the way to get rid of unnecessary info. I don't know but I suspect this complex query strategy probably has pretty bad runtime. Because it needs to look at all csv's that are data matrix's and then look at all their rows see if any of them have columns we are interested in, then bring back that column and it's data.
+
+I think a better query would look for data matrices which have columns which match desired inputs, then for only those data matrices and columns fetch their rows. I'm hoping this would improve the runtime, and make it easier to ask a query for data from a csv file which is either about some desired input class or has columns which are about such desired input classes. Perhaps later I could test the runtime of both strageties, but for now I want to try and get the latter (which I think a better strategy to work). Thus to the file ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.ttl`` I'll add the has part relations between the csv and their columns. 
+
+Now to test if I can use this 'has part' column to get columns with a given annotation, they currently have rdf lables, so I will try to query for those labels. 
+
+in file ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/test_column_query.rq``
+
+I've played around with it a bit and I'm convinced this now makes it easier to access the data matrix's columns, and the filter them for one's annotated with a list of terms of interest. 
+
+
+
+
