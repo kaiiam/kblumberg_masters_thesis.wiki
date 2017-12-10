@@ -3906,6 +3906,7 @@ WHERE {
 ?s rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first obo:OBCS_0000120 ; 
    rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 ;
    rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?value.
+}
 ```
 This works to query the data as I have it to get the csv file and the class that it 'is about'. 
 ```
@@ -3916,6 +3917,29 @@ This works to query the data as I have it to get the csv file and the class that
 --------------------------------------------------
 ```
 
-I probably need to adapt this to deal with cases where is not just ``'is about' some seawater`` but a case such as ``'is about' some 'concentration of chla in seawater'``. However for now I can now filter for csv's about given input targets. 
+I probably need to adapt this to deal with cases where is not just ``'is about' some seawater`` but a case such as ``'is about' some 'concentration of chla in seawater'``. However for now I can now filter for csv's about given input targets. Done in the file: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/test_query_for_input_equivalence_class_about.rq``
 
+Finally got this script to work. I forgot that I can't use arq jena to properly interact with the local queries about csv files, (hence why I switched to python in the first place). 
 
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+
+SELECT ?s 
+FROM <datastore.ttl>
+WHERE {
+
+?s rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first obo:OBCS_0000120 ; 
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?filterValue.
+
+VALUES (?filterValue) {
+(<http://purl.obolibrary.org/obo/ENVO_00002149>)
+(<http://purl.obolibrary.org/obo/ENVO_01001037>)
+}
+}
+```
+
+When I run it, it returns to me the ``file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv`` when I run it without the line ``(<http://purl.obolibrary.org/obo/ENVO_00002149>)`` it returns nothing. Hence it is finding only the csv of interest based on an input list of PURL's of interest. Thus I can use this to find data which is about a list of input purls, (once I have a datastore annotated in this way). 
