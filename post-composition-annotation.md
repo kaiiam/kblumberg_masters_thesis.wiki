@@ -28,3 +28,5 @@ I need to check if I can query for a data about this column using the blank node
 What I'd like to do is post-compositionally annotate classes to be in the same format as is done by owl to add annotation properties to it's classes. This way querying against ontology and querying post-compositionally annotated data can be done in the same way, which makes my scripts more standard and powerful. 
 
 worked on this see log from [08.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#081217)
+
+Also worked on it this weekend see logs from: [09.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091217), and [10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217)
