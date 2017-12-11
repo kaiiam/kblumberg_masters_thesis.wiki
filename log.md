@@ -82,6 +82,10 @@
 [09.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#091217),
 [10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217),
 
+**week 13:**
+[10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217),
+
+
 # 19.09.17
 
 Notes from 18.09.17 meeting with Pier:
@@ -4026,3 +4030,60 @@ None | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters
 ```
 
 When I uncomment the line ``#(<http://purl.obolibrary.org/obo/PATO_0001595>)`` the query will return that column as well. 
+
+# 10.12.17
+
+Now I will try to post-compositionally annotate a column with a more complex class annotation and query for it. 
+
+Currently I have the global_chlorophyll_A csv's TotalChlA column annotated as the equivlance class: ``('part of' some 'data matrix') and ('is about' 'concentration of ammonium in soil')``. This would work if we had a class ``'concentration of chlorophyll A in seawater'``, but as we don't I want to try post composing this. 
+
+```
+('part of' some 'data matrix') 
+  and ('is about' some
+
+   'concentration of'
+    and ('inheres in' some 
+          ('chlorophyll a'
+           and ('part of' some 'sea water')))
+      )
+```
+
+Unfortunately the envo owl file I exported as turtle doesn't have the concentration of ammonium in soil classes or the specifically dependent continuant hierarchy,  but I found similar axioms in the class [acidification of an aquatic environment](http://purl.obolibrary.org/obo/ENVO_01000630) to examine it's substantially complex 'has output' axiom. Using this I was able to learn how the axiom algebra works in pieces and assemble the above axiom. Then I used this massive and deep axiom to annotate the ``global_chlorophyll_a.csvDiatomChlA`` column:
+
+```
+path:global_chlorophyll_a.csvDiatomChlA a owl:NamedIndividual ;
+                                        a _:blankNodeForglobal_chlorophyll_a.csvDiatomChlA .
+
+
+_:blankNodeForglobal_chlorophyll_a.csvDiatomChlA rdf:type owl:Class ;
+                                               owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+                                                                                            owl:someValuesFrom <http://purl.obolibrary.org/obo/OBCS_0000120>
+                                                                                          ]
+                                                                                          
+
+                                                                                          [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/IAO_0000136> ;
+                                                                                            owl:someValuesFrom  [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/PATO_0000033>
+                                                                                                                                        [ rdf:type owl:Restriction ;
+                                                                                                                                         owl:onProperty <http://purl.obolibrary.org/obo/RO_0000052> ;
+                                                                                                                                         owl:someValuesFrom [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/CHEBI_18230>
+                                                                                                                                                                                    [ rdf:type owl:Restriction ;
+                                                                                                                                                                                      owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+                                                                                                                                                                                      owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00002149>
+                                                                                                                                                                                    ]
+                                                                                                                                                                                  ) ;
+                                                                                                                                                               rdf:type owl:Class
+                                                                                                                                                            ]
+                                                                                                                                        ]
+                                                                                                                                      ) ;
+                                                                                                                    rdf:type owl:Class
+                                                                                                                ]
+                                                                                          ]
+                                                                                        ) ;
+                                                                     rdf:type owl:Class
+                                                                   ] .
+```
+
+
+ 
