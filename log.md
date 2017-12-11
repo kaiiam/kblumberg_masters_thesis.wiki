@@ -4115,3 +4115,39 @@ Removed unnecessary blank nodes from the annotations I have.
 
 Now to query this monster. doing it in file: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_filesquery_deeply_annotated_column.rq``
 
+I've gotten it to work preliminarily 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+
+SELECT ?c ?value
+FROM <datastore.ttl>
+WHERE {
+#get me a something (a column) which is part of some data matrix and is about some value, and return me that value
+?c rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:onProperty obo:BFO_0000050 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:someValuesFrom obo:OBCS_0000120 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 .
+{
+?c rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first ?value .
+}
+UNION
+{
+?c rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom ?value.
+}
+}
+```
+
+which returns:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | ub2bL52C98
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | http://purl.obolibrary.org/obo/ENVO_00002149
+```
+For which I'd need to clean in python to remove the blank node: ``ub2bL52C98`` but otherwise tells us that this column is about chl a, and seawater. 
+
+As of now I'm able to union together these queries which search annotations for PURLS of interest which are at different depths, but it's done in a very directed way, as in I know the structure of the annotation before hand and am writing a query which gets specifically that. What I'd really like to do is find a way to be able to have the query recursively go through a path without any prior knowledge of the structure of the data. 
+
+Something like ``?c ./.* <FILTER PURL of INTEREST>``
