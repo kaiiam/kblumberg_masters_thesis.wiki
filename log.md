@@ -4151,3 +4151,15 @@ For which I'd need to clean in python to remove the blank node: ``ub2bL52C98`` b
 As of now I'm able to union together these queries which search annotations for PURLS of interest which are at different depths, but it's done in a very directed way, as in I know the structure of the annotation before hand and am writing a query which gets specifically that. What I'd really like to do is find a way to be able to have the query recursively go through a path without any prior knowledge of the structure of the data. 
 
 Something like ``?c ./.* <FILTER PURL of INTEREST>``
+
+This stackoverflow page [how to use Union/or in sparql path with arbitrary length](https://stackoverflow.com/questions/29233652/how-to-use-union-or-in-sparql-path-with-arbitrary-length#29233834) also answered by [Joshua Taylor](https://stackoverflow.com/users/1281433/joshua-taylor), May offer some hints. It may help, but I'm not understanding it yet. 
+
+The [sparql 1.1 docs on property paths](https://www.w3.org/TR/sparql11-property-paths/) also kindof useful. You can use | as or in the path apparently, so some |'s with some *'s may do it. 
+
+The other idea is that rdfs:subclassOf+ gives us transitivity for free, perhaps making use of everything being linked as having subclass. I think Pier mentioned this in terms of developing an ontology it would make querying easier if everything in a complex axiom was just a subclass. We don't want to dumb down the ontologies, however perhaps annotation with subclass instead of equivalence classes would simply things. 
+
+Another page [on lenth of query paths in protege](https://stackoverflow.com/questions/47008072/protege-using-length-path), (looks like protege has a plugin for sparql), says:
+
+>  For more complex cases that involve choices e.g. the lack of property path expressions imposes some inconvenience and queries such as { ?x rdfs:label | dce:title ?y }, will need to be written by the user, if possible.
+
+Perhaps I could redo the annotation exercise using rdfs:subClassOf instead of owl:equivalentClass but depth here isn't the issue. I guess that's more for subclass of subclass etc. I wonder if querying triplestores annotated in owl with ontology terms is how it is even done. I'd be really nice to get some industry insider knowledge here, to bad the rich control everything and public science receives very little funding. 
