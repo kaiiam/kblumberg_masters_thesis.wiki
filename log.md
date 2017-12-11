@@ -4168,7 +4168,7 @@ You can use ()'s and |'s and *'s (similar to regex). Perhaps I can build somethi
 
 ``?c rdf:type/owl:equivalentClass/((owl:intersectionOf | owl:someValuesFrom)/(rdf:rest | rdf:first))* ?value``
 
-It is actually possible to do something like this. I played around with it a bit on the 
+It is actually possible to do something like this. I played around with it a bit on the ontobee sparql endpoint
 
 with the query:
 
