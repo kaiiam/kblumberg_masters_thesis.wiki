@@ -4110,6 +4110,8 @@ path:global_chlorophyll_a.csvWaterDepth a owl:NamedIndividual ;
                                                                    rdf:type owl:Class
                                                                 ]
                                           ].
-
-
 ```
+Removed unnecessary blank nodes from the annotations I have. 
+
+Now to query this monster. doing it in file: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_filesquery_deeply_annotated_column.rq``
+
