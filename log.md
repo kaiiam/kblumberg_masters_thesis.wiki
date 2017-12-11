@@ -4084,6 +4084,32 @@ _:blankNodeForglobal_chlorophyll_a.csvDiatomChlA rdf:type owl:Class ;
                                                                      rdf:type owl:Class
                                                                    ] .
 ```
+The rdflib graph object seems to have successfully parsed this column's annotation.
+
+Now I want to see if I can get rid of the blank node which I was previously using as:
+
+```
+path:global_chlorophyll_a.csvWaterDepth a owl:NamedIndividual ;
+                                        a _:blankNodeForglobal_chlorophyll_a.csvWaterDepth .
+```
+Yes I was successful just replace it with: ``a [ <REST INSIDE HERE> ].``
+
+```
+path:global_chlorophyll_a.csvWaterDepth a owl:NamedIndividual ;
+                                        a [ rdf:type owl:Class ;
+                                            owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000050> ;
+                                                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/OBCS_0000120>
+                                                                                       ]                                           
+
+                                                                                       [ rdf:type owl:Restriction ;
+                                                                                         owl:onProperty <http://purl.obolibrary.org/obo/IAO_0000136> ;
+                                                                                         owl:someValuesFrom <http://purl.obolibrary.org/obo/PATO_0001595>
+                                                                                       ]
+                                                                                      ) ;
+                                                                   rdf:type owl:Class
+                                                                ]
+                                          ].
 
 
- 
+```
