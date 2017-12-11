@@ -4166,4 +4166,47 @@ The [sparql 1.1 docs on property paths](https://www.w3.org/TR/sparql11-property-
 
 You can use ()'s and |'s and *'s (similar to regex). Perhaps I can build something like
 
-``?c rdf:type/owl:equivalentClass/((owl:intersectionOf | owl:someValuesFrom)/(rdf:rest | rdf:first))*``
+``?c rdf:type/owl:equivalentClass/((owl:intersectionOf | owl:someValuesFrom)/(rdf:rest | rdf:first))* ?value``
+
+It is actually possible to do something like this. I played around with it a bit on the 
+
+with the query:
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+
+SELECT ?o2 #?p ?o3
+WHERE { 
+obo:ENVO_01000630 rdfs:subClassOf/owl:someValuesFrom/( owl:unionOf | owl:intersectionOf )/( (rdf:first) | (owl:unionOf) | (rdf:rest)* )* ?o2. 
+}
+```
+
+Something along these lines could work it just gets a little messy trying to tackle to many cases at once. I feel like some concise code for this would require dealing with a lot of annotation examples and making different sub-cases for the different common possibilities. 
+
+Returning to [this stackoverflow page on unions and values](https://stackoverflow.com/questions/29233652/how-to-use-union-or-in-sparql-path-with-arbitrary-length#29233834) You can't use property paths as variables so you can't pass in paths via a VALUES. which I found out trying the following and from [here](https://stackoverflow.com/questions/19587520/path-between-two-resources)
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX :path1 <rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first>
+PREFIX :path2 <rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom>
+SELECT ?c ?value
+FROM <datastore.ttl>
+WHERE {
+#get me a something (a column) which is part of some data matrix and is about some value, and return me that value
+?c rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:onProperty obo:BFO_0000050 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:first/owl:someValuesFrom obo:OBCS_0000120 ;
+   rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo:IAO_0000136 .
+?c ?paths ?value .
+VALUES(?paths){
+(:path1)
+(:path2)
+} 
+}
+```
+This doesn't work. 
