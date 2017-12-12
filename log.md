@@ -83,7 +83,8 @@
 [10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217),
 
 **week 13:**
-[10.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#101217),
+[11.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111217),
+[12.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121217),
 
 
 # 19.09.17
@@ -4031,7 +4032,7 @@ None | file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters
 
 When I uncomment the line ``#(<http://purl.obolibrary.org/obo/PATO_0001595>)`` the query will return that column as well. 
 
-# 10.12.17
+# 11.12.17
 
 Now I will try to post-compositionally annotate a column with a more complex class annotation and query for it. 
 
@@ -4253,3 +4254,7 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | http://purl.obolibrary.org/obo/ENVO_00002149
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
 ```
+
+# 12.12.17
+
+Nearly all the datasets I'm interested in representing are probably to be annotated with a single term. Perhaps [ice_algal_chlorophyll ](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) is to be annotated with an or: ``'snow depth' or 'ice depth'``
