@@ -49,8 +49,8 @@ Event | | not sure what to do with this.
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
+Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and ('inheres in' some 'marine water body' )
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
 Nitrate | concentration of nitrate in seawater | 'concentration of' and ('inheres in' some (nitrate and ('part of' some 'sea water')))
 Nitrite | concentration of nitrite in seawater | 'concentration of' and ('inheres in' some (nitrite and ('part of' some 'sea water')))
 Silicate | concentration of silicate in seawater | 'concentration of' and ('inheres in' some ('silicic acid' and ('part of' some 'sea water')))
