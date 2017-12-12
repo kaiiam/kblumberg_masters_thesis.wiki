@@ -4274,10 +4274,9 @@ I want to try and clean this up by using or statements "|" to deal with the diff
 Do this in file: ``query_for_data_about_csv_and_columns_2.rq`` It works, and uses much less code and only one union between the csv files and csv columns cases. 
 
 Trying it (in same file as above) with a values filtering block results are:
-
 ```
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv | http://purl.obolibrary.org/obo/ENVO_00002149
-file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | ub2bL48C52 , http://purl.obolibrary.org/obo/PATO_0000033 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL52C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | http://purl.obolibrary.org/obo/ENVO_00002149
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvWaterDepth | http://purl.obolibrary.org/obo/PATO_0001595
 ```
