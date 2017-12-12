@@ -4298,3 +4298,11 @@ or ``is about some:``
       )
 ```
 
+Thus I need to add the case:
+```
+'X'
+ and ('any property' some 
+       ('Y ')
+     )
+```
+
