@@ -43,7 +43,7 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 
 **Parameters:**
 
-column | annotation | need to create class
+column | single term annotation | post compositional annotation: 
 ---|---| ---|
 Event | | not sure what to do with this. 
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
@@ -51,11 +51,11 @@ Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.or
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
 Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | 
 Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Nitrate | concentration of nitrate in seawater | yes
-Nitrite | concentration of nitrite in seawater | yes
-Silicate | concentration of silicate in seawater | yes
-Phosphate | concentration of phosphate in seawater | yes
-Ammonium | concentration of ammonium in seawater | yes
+Nitrate | concentration of nitrate in seawater | 'concentration of' and ('inheres in' some (nitrate and ('part of' some 'sea water')))
+Nitrite | concentration of nitrite in seawater | 'concentration of' and ('inheres in' some (nitrite and ('part of' some 'sea water')))
+Silicate | concentration of silicate in seawater | 'concentration of' and ('inheres in' some ('silicic acid' and ('part of' some 'sea water')))
+Phosphate | concentration of phosphate in seawater | 'concentration of' and ('inheres in' some (phosphate and ('part of' some 'sea water')))
+Ammonium | concentration of ammonium in seawater | 'concentration of' and ('inheres in' some (ammonium and ('part of' some 'sea water')))
 
 
 
