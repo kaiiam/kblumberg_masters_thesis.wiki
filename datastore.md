@@ -72,19 +72,19 @@ The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine curren
 
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
 
-column | annotation | need to create class
----|---| ---|
+column | annotation | need to create class | post compositional annotation: 
+---|---|---| ---|
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Gear ID | | not sure what to do with this
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Pressure | PATO:[pressure](http://purl.obolibrary.org/obo/PATO_0001025)
-Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146)
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
+Pressure | PATO:[pressure](http://purl.obolibrary.org/obo/PATO_0001025) | pressure and ('inheres in' some 'sea water' )
+Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | temperature and ('inheres in' some 'sea water' )
 Salinity | [salinity] | yes part of my PR 
-Horizontal Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for horizontal velocity
+Horizontal Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for horizontal velocity | velocity and ('inheres in' some 'marine current' )
 Current Direction | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847) | could make new cardinal direction class not in NCIT
-East-west Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction
-North-south Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction
-Oxygen | concentration of oxygen in seawater | yes
+East-west Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction | velocity and ('inheres in' some 'marine current' )
+North-south Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction | velocity and ('inheres in' some 'marine current' )
+Oxygen | concentration of oxygen in seawater | 'concentration of' and ('inheres in' some (oxygen and ('part of' some 'sea water')))
 
 
 ### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
