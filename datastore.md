@@ -95,15 +95,15 @@ any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
 
-column | annotation |
----|---| 
+column | annotation | post compositional annotation: 
+---|---| ---| 
 Event | | not sure what to do with this. 
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
+Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
-Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) 
-Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)
+Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and ('inheres in' some 'marine water body' )
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
+Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some 'sea water')))
 
 ### [global_chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.875879)
 
