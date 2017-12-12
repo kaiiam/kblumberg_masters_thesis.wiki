@@ -174,7 +174,7 @@ Snow Height Sensor 4 | snow thickness | Part of MIxS PR | thickness and ('inhere
 Snow Height Mean | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Atmospheric Pressure | atmospheric pressure | Part of MIxS PR | pressure and ('inheres in' some atmosphere )
 Air Temperature | ENVO:[temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) 
-Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | temperature and ([inheres in](http://purl.obolibrary.org/obo/RO_0000052) some [sea ice](http://purl.obolibrary.org/obo/ENVO_00002200))
+Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | temperature and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
 
 
 
