@@ -4311,4 +4311,34 @@ To be able to create an annotation such as:
 
 I will test this by annotating the ``global_chlorophyll_a`` csv's ``global_chlorophyll_a.csvLongitude`` column 
 
-with ``longitude and ('inheres in' some 'water body')``
+with ``longitude and ('inheres in' some 'water body')`` 
+
+Got it to work, the modified ``query_for_data_about_csv_and_columns_2.rq`` returns (without the values filtering):
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv | http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvLongitude | ub2bL71C52 , http://purl.obolibrary.org/obo/OBI_0001620 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | ub2bL48C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL51C72 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL52C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvWaterDepth | http://purl.obolibrary.org/obo/PATO_0001595
+```
+Which are all the correct values for all three cases. Now I have the ability to annotate data and query for it in the following forms 
+
+``is about some:``
+```
+'X'
+```
+```
+'X'
+ and ('any property' some 
+       ('Y ')
+     )
+```
+```
+ 'X'
+ and ('any property' some 
+       ('Y '
+          and ('any property' some 'Z')
+        )
+      )
+```
