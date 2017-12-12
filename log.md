@@ -4342,3 +4342,25 @@ Which are all the correct values for all three cases. Now I have the ability to 
         )
       )
 ```
+
+I made a file: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/example_annotations/example_annotations.ttl`` to use as a template to annotate data using these design patterns. 
+
+
+The annotations for the csv files being about a single class works for nearly all of the cases I want to use in my datastore except for the dataset: [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) which ``is about ('snow depth' or 'ice depth')
+Thus I will figure out how to annotate a csv file with an 'OR' (owl:unionOf) two classes, and figure out how to query for it. 
+
+Doing this in the same folder ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files`` and adding another csv dataset: ``snow_height.csv`` a very reduced 2 column 2 row version of the original dataset, to be annotated with the axiom: (['firn'](http://purl.obolibrary.org/obo/ENVO_03000002) or ['neve'](http://purl.obolibrary.org/obo/ENVO_03000000)). I was successfully able to annotate with a union class, and to query it. 
+
+Output is:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/snow_height.csv | ub2bL43C52 , http://purl.obolibrary.org/obo/ENVO_03000002 , http://purl.obolibrary.org/obo/ENVO_03000000
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv | http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/snow_height.csvSnowHeightMean | http://purl.obolibrary.org/obo/PATO_0000915
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvLongitude | ub2bL85C52 , http://purl.obolibrary.org/obo/OBI_0001620 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/snow_height.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000021
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | ub2bL62C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL65C72 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL66C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvWaterDepth | http://purl.obolibrary.org/obo/PATO_0001595
+```
+
+
