@@ -4258,3 +4258,13 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 # 12.12.17
 
 Nearly all the datasets I'm interested in representing are probably to be annotated with a single term. Perhaps [ice_algal_chlorophyll ](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) is to be annotated with an or: ``'snow depth' or 'ice depth'``
+
+in the file: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/query_for_data_about_csv_and_columns.rq`` I was able to use unions, group by and group concat to condense the results down to 2 columns, the first for which csv file or csv file column the results come from and the second, a list of the terms which are used in for annotation. 
+
+The results are:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csv | http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvDiatomChlA | ub2bL48C52 , http://purl.obolibrary.org/obo/PATO_0000033 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL52C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvTotalChlA | http://purl.obolibrary.org/obo/ENVO_09200006
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/global_chlorophyll_a.csvWaterDepth | http://purl.obolibrary.org/obo/PATO_0001595
+```
