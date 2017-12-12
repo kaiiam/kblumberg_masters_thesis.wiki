@@ -4307,4 +4307,8 @@ Thus I need to add the case:
 ```
 To be able to create an annotation such as:
 
-``depth and ('inheres in' some 'water body')
+``depth and ('inheres in' some 'water body')``
+
+I will test this by annotating the ``global_chlorophyll_a`` csv's ``global_chlorophyll_a.csvLongitude`` column 
+
+with ``longitude and ('inheres in' some 'water body')``
