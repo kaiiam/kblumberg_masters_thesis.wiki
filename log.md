@@ -4283,3 +4283,18 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 
 This is great because this tells me what I get back when I pass in args via the filtering block, this can be used to get csv's or csv columns about an input list of terms, and retrieve the data. 
 
+The query patterns I currently have, for a csv's data columns allow me to get from an equivalence class which is part of a data matrix, and ``is about some:``
+```
+ X
+```
+
+or ``is about some:``
+```
+ 'X'
+ and ('any property' some 
+       ('Y '
+          and ('any property' some 'Z')
+        )
+      )
+```
+
