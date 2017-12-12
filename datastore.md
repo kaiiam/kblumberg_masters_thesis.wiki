@@ -119,17 +119,17 @@ from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sent
 
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
 
-column | annotation |   add axiom
+column | annotation | post compositional annotation:
 ---|---| ---|
 Ord No	
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | 
-Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |
-Diatom Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
-Haptophyta Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)| ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917)
-Prok Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117)
+Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
+Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some 'sea water')))
+Diatom Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |  'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
+Haptophyta Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)| 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
+Prok Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
 
 ### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
 
