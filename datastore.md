@@ -189,15 +189,15 @@ From data collection: [Influence of snow depth and surface flooding on light tra
 any23 rover -t -p -f ntriples -o influence_snow_depth.nt influence_snow_depth.csv
 ```
 
-column | annotation | need to create class 
----|---| ---|
+column | annotation | need to create class | post compositional annotation:
+---|---| ---| ---|
 Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) |
 Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) |
 Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) |
-Relative Distance X | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040)
-Relative Distance Y | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040)
-Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR
-Signal Strength | PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
+Relative Distance X | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040) | | distance and ('inheres in' some 'sea ice')
+Relative Distance Y | PATO:[distance](http://purl.obolibrary.org/obo/PATO_0000040) | | distance and ('inheres in' some 'sea ice')
+Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR | thickness and ('inheres in' some 'sea ice')
+Signal Strength | PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013) | | 'degree of illumination' and ('inheres in' some 'sea ice')
 
 
 the signal strength is about under-ice optical measurements, also described as Under-ice solar radiation, downwelling planar under-ice spectral irradiance (320–950 nm). So I'm pretty sure this column is about PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
