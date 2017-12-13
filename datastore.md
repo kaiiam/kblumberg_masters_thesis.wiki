@@ -37,9 +37,9 @@ Example in datastore as ``inorganic_nutrients.csv``
 ```
 any23 rover -t -p -f ntriples -o inorganic_nutrients.nt inorganic_nutrients.csv
 ```
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a: ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999)
 
-The Date Time column's values were changed to match the ones in the ``physical_oceanography``. 
+The Date Time column's values were changed to match the ones in the ``physical_oceanography``, for the example in ``/kblumberg_masters_thesis/testing/test_inorganic_chem``
 
 **Parameters:**
 
@@ -66,7 +66,9 @@ Example in datastore as ``physical_oceanography.csv``
 any23 rover -t -p -f ntriples -o physical_oceanography.nt physical_oceanography.csv
 ```
 
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current flow](part of phytoplankton PR). Pending the release of such class. I will for now use: [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current](http://purl.obolibrary.org/obo/ENVO_01000067)
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current flow](part of phytoplankton PR). Pending the release of such class. 
+
+For now I will for now use: [is about](http://purl.obolibrary.org/obo/IAO_0000136) a: ['marine current'](http://purl.obolibrary.org/obo/ENVO_01000067)
 
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
 
@@ -91,7 +93,9 @@ Oxygen | concentration of oxygen in seawater | | 'concentration of' and ('inhere
 any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 ```
 
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999). I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999). 
+
+I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | annotation | post compositional annotation: 
 ---|---| ---| 
@@ -114,8 +118,9 @@ see log from [24.11.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/
 
 from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sentinel Measurements to Determine Phytoplankton Functional Types (SynSenPFT)](https://www.frontiersin.org/articles/10.3389/fmars.2017.00203/full)
 
-
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
+
+I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | annotation | post compositional annotation:
 ---|---| ---|
@@ -137,6 +142,8 @@ any23 rover -t -p -f ntriples -o biogenic_particle_flux.nt biogenic_particle_flu
 need to add lat and long to annotation file
 
 data is about 'marine particle sinking process' //part of plankton ecology PR
+
+For now I will go with is about: ['material transport process'](http://purl.obolibrary.org/obo/ENVO_03000010) and (['has input'](http://purl.obolibrary.org/obo/RO_0002233) some ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158))
 
 column | annotation | post compositional annotation:
 ---|---| ---| 
@@ -160,7 +167,7 @@ any23 rover -t -p -f ntriples -o snow_height.nt snow_height.csv
 
 link to [awi epic for the data](http://epic.awi.de/41615/)
 
-data is about first year ice 
+data is about: ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071)
 
 column | annotation | need to create class | post compositional annotation:
 ---|---| ---| ---| 
@@ -175,11 +182,6 @@ Snow Height Mean | snow thickness | Part of MIxS PR | thickness and ('inheres in
 Atmospheric Pressure | atmospheric pressure | Part of MIxS PR | pressure and ('inheres in' some atmosphere )
 Air Temperature | ENVO:[temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) 
 Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | temperature and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
-
-
-
-
-
 
 ### [influence_snow_depth](https://doi.pangaea.de/10.1594/PANGAEA.870689)
 
@@ -199,7 +201,6 @@ Relative Distance Y | PATO:[distance](http://purl.obolibrary.org/obo/PATO_000004
 Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR | thickness and ('inheres in' some 'sea ice')
 Signal Strength | PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013) | | 'degree of illumination' and ('inheres in' some 'sea ice')
 
-
 the signal strength is about under-ice optical measurements, also described as Under-ice solar radiation, downwelling planar under-ice spectral irradiance (320–950 nm). So I'm pretty sure this column is about PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
 
 We could try to make a class referring to a sub-sea ice environment, which would probably link to the class **environment determined by seawater beneath sea ice** which is under consideration in the cryoMIxS PR. 
@@ -210,6 +211,9 @@ from the [wiki on arctic ice pack](https://en.wikipedia.org/wiki/Arctic_ice_pack
 
 Or this data could be about an ice sheet, a class whose definition could use some cleaning up. 
 
+Pending the release of the cryoMIxS PR I can use the following post-composition for now:
+
+['physical quality'](http://purl.obolibrary.org/obo/PATO_0001018) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) and (['adjacent to'](http://purl.obolibrary.org/obo/RO_0002220) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))))
 
 ### [ice_algal_chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
 
@@ -218,6 +222,9 @@ Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Ye
 ```
 any23 rover -t -p -f ntriples -o ice_algal_chlorophyll.nt ice_algal_chlorophyll.csv
 ```
+
+Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)) * I will have to add a case for this to the query script. 
+
 
 //the column **Depth ice/snow [m]** is probably about snow depth or ice depth. I'll have to figure out to to post compose an annotation using or. Maybe with an equivalence class see ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/working/envo_rdf.owl`` 
 
