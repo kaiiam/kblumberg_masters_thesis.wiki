@@ -4429,3 +4429,5 @@ X and
       )
    )
 ```
+
+Pick this up tomorrow, as well as update the column names for the global_chl csv (which I changed) on the datastore page. Once I have all annotation axioms for all columns of all csv's plus annotations of the csv's, I could make template annotation.ttl files for each dataset, so this can be optimized to be fit over multiple instances of a dataset. I could write a python script to do some wgets on a list of datasets. Parse each one with sed or something like that to get rid of the header lines and add my header lines. Print out a clean csv version of each. template: some_file.csv, files: some_file1.csv, some_file2.csv etc. Have a ttl some_file.ttl template, and use this to produce some_file1.ttl, some_file2.ttl, etc. Then pipe all those to a folder to call the merge_triple files script to build a massive datastore. 
