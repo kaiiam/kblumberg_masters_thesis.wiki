@@ -66,7 +66,7 @@ Example in datastore as ``physical_oceanography.csv``
 any23 rover -t -p -f ntriples -o physical_oceanography.nt physical_oceanography.csv
 ```
 
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current flow](part of phytoplankton PR)
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current flow](part of phytoplankton PR). Pending the release of such class. I will for now use: [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine current](http://purl.obolibrary.org/obo/ENVO_01000067)
 
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
 
@@ -91,7 +91,7 @@ Oxygen | concentration of oxygen in seawater | | 'concentration of' and ('inhere
 any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 ```
 
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
+The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999). I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | annotation | post compositional annotation: 
 ---|---| ---| 
