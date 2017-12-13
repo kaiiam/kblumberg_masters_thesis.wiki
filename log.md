@@ -4403,5 +4403,29 @@ Now to do the ``X and ('any property' some Y)`` case. Should mirror the similar 
 
 Now for ``X and ('any property' some (Y and ('any property' some Z)))`` Same as the code I had before, should have realized that earlier. 
 
+Next I need to deal with some new column annotation cases from the [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) dataset. 
 
+1) depth and ('inheres in' some ('sea ice' or 'snow'))
 
+```
+X and ('any property' some ( Y or ...)
+```
+
+2) 'part of' some 'sea ice'
+
+```
+'any property' some X
+```
+
+3) 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some ('sea water' and 'part of' some 'water-based planetary surface'))))
+
+```
+X and 
+   ('any property' some 
+      (Y and 
+         ('any property' some 
+            (Z and 'any property' some W)
+         )
+      )
+   )
+```
