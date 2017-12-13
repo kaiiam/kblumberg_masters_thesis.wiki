@@ -4399,5 +4399,9 @@ For this case I want to see if only specifying one of X or Y in a values query w
 
 To test this case (X and Y) I will add a ice_algal_chlorophyll.csv to ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files`` and annotate with ('chlorophyll a' and 'sea ice'). It works. If we only pass it one of X or Y, it still returns the csv. Becuase I used the ``rdf:rest*/rdf:first/owl:someValuesFrom`` it gets everying in the and statment. *for 0 or more elements. Thus this is for the case: ``(X and Y and Z and ...)``
 
-Now to do the ``X and ('any property' some Y)`` case. Should mirror the similar case for the column. 
+Now to do the ``X and ('any property' some Y)`` case. Should mirror the similar case for the column. Got it.
+
+Now for ``X and ('any property' some (Y and ('any property' some Z)))`` Same as the code I had before, should have realized that earlier. 
+
+
 
