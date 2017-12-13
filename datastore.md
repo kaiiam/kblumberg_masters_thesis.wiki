@@ -229,3 +229,25 @@ Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) an
 //the column **Depth ice/snow [m]** is probably about snow depth or ice depth. I'll have to figure out to to post compose an annotation using or. Maybe with an equivalence class see ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/working/envo_rdf.owl`` 
 
 could also make classes for the **sea ice texture class** mentioned in the paper in table 2. 
+
+column | post compositional annotation: 
+---|---| 
+ID |
+Site |
+Sea Ice Type | ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+Ice Or Snow Depth |  depth and ('inheres in' some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Minimum Ice Or Snow Depth |
+Maximum Ice Or Snow Depth |
+Chlorophyll A Concentration |  'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some 'sea water')))
+Areal Chlorophyll A |  'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some ('sea water' and 'part of' some ['water-based planetary surface'](http://purl.obolibrary.org/obo/ENVO_01001193)))))
+Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and ('inheres in' some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and ('part of' some 'sea water')))
+Ice Or Snow Temperature | [temperate](http://purl.obolibrary.org/obo/ENVO_01000206) and ('inheres in' some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and ('inheres in' some ['brine'](http://purl.obolibrary.org/obo/ENVO_00003044) )
+Texture |
+Sea Ice Type Portion |  'part of' some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+
+For the column: ``Areal Chlorophyll A``:
+```
+'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some ('sea water' and 'part of' some 'water-based planetary surface'))))
+```
+For which I will have to write another clause to the or statement of my query function. 
