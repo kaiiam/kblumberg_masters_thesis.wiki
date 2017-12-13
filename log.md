@@ -4371,3 +4371,33 @@ I've updated
 
 added some suggestions from Masi for seawater types in ENVO to the cryomix ontology page. 
 
+To annotate the csv's going into the datastore I have some new axiom properties to deal with:
+
+for [chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a) and [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
+
+I have the case: 'chlorophyll a' and ('part of' some 'marine water body')
+
+More generally: 
+```
+X and ('any property' some Y)
+```
+
+For the [influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth) I have: 'physical quality' and ('inheres in' some ('marine water body' and ('adjacent to' some 'sea ice')))
+
+More generally:
+```
+X and ('any property' some (Y and ('any property' some Z)))
+```
+
+for [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) we have: ('chlorophyll a' and 'sea ice')
+
+More generally:
+```
+(X and Y)
+```
+For this case I want to see if only specifying one of X or Y in a values query will still return this result. Because I want this to be and/or not strict and. If so I will simply use ``(X and Y)``
+
+To test this case (X and Y) I will add a ice_algal_chlorophyll.csv to ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files`` and annotate with ('chlorophyll a' and 'sea ice'). It works. If we only pass it one of X or Y, it still returns the csv. Becuase I used the ``rdf:rest*/rdf:first/owl:someValuesFrom`` it gets everying in the and statment. *for 0 or more elements. Thus this is for the case: ``(X and Y and Z and ...)``
+
+Now to do the ``X and ('any property' some Y)`` case. Should mirror the similar case for the column. 
+
