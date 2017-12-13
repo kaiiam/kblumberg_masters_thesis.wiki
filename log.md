@@ -85,6 +85,7 @@
 **week 13:**
 [11.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111217),
 [12.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121217),
+[13.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131217),
 
 
 # 19.09.17
@@ -4365,3 +4366,8 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 I've updated 
 
 ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/example_annotations/example_annotations.ttl`` for the union of csv case. 
+
+# 13.12.17
+
+added some suggestions from Masi for seawater types in ENVO to the cryomix ontology page. 
+
