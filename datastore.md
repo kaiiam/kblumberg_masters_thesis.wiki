@@ -173,19 +173,19 @@ link to [awi epic for the data](http://epic.awi.de/41615/)
 
 data is about: ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071)
 
-column | annotation | need to create class | post compositional annotation:
+column | single term annotation | need to create class | post compositional annotation:
 ---|---| ---| ---| 
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
+Date Time | | |['temporal instant'](http://purl.obolibrary.org/obo/BFO_0000021)
+Latitude ||| ['latitude coordinate measurement datum'](http://purl.obolibrary.org/obo/OBI_0001620) 
+Longitude ||| ['longitude coordinate measurement datum'](http://purl.obolibrary.org/obo/OBI_0001621) 
 Snow Height Sensor 1 | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Snow Height Sensor 2 | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Snow Height Sensor 3 | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Snow Height Sensor 4 | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Snow Height Mean | snow thickness | Part of MIxS PR | thickness and ('inheres in' some snow )
 Atmospheric Pressure | atmospheric pressure | Part of MIxS PR | pressure and ('inheres in' some atmosphere )
-Air Temperature | ENVO:[temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) 
-Ice Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | temperature and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
+Air Temperature | [temperature of air](http://purl.obolibrary.org/obo/ENVO_09200001) 
+Ice Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
 
 ### [influence_snow_depth](https://doi.pangaea.de/10.1594/PANGAEA.870689)
 
