@@ -132,7 +132,11 @@ Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres
 Total Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some 'sea water')))
 Diatom Chl A |   'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
 Haptophyta Chl A | 'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
-Prok Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
+Prok Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ([Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2) or [Archaea](http://purl.obolibrary.org/obo/NCBITaxon_2157)))))
+
+
+The paper mentions that the cyanobacterial chlorophyll a fraction is actually all prokaryotes. Thus the column ``Prok Chl A`` is not 'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
+
 
 ### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
 
