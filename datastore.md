@@ -122,17 +122,17 @@ The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water 
 
 I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
-column | annotation | post compositional annotation:
----|---| ---|
+column | post compositional annotation:
+---|---| 
 Ord No	
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
-Total Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some 'sea water')))
-Diatom Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) |  'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
-Haptophyta Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230)| 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
-Prok Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
+Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
+Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
+Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
+Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
+Total Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some 'sea water')))
+Diatom Chl A |   'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
+Haptophyta Chl A | 'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
+Prok Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
 
 ### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
 
