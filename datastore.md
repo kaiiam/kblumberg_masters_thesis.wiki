@@ -51,11 +51,11 @@ Latitude | | [latitude coordinate measurement datum](http://purl.obolibrary.org/
 Longitude | | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
 Elevation | |[elevation](http://purl.obolibrary.org/obo/PATO_0001687) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
 Water Depth | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
-Nitrate | concentration of nitrate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrate and ('part of' some 'sea water')))
-Nitrite | concentration of nitrite in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrite and ('part of' some 'sea water')))
-Silicate | concentration of silicate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('silicic acid' and ('part of' some 'sea water')))
-Phosphate | concentration of phosphate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (phosphate and ('part of' some 'sea water')))
-Ammonium | concentration of ammonium in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (ammonium and ('part of' some 'sea water')))
+Nitrate | concentration of nitrate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrate and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Nitrite | concentration of nitrite in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrite and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Silicate | concentration of silicate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('silicic acid' and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Phosphate | concentration of phosphate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (phosphate and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Ammonium | concentration of ammonium in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (ammonium and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 
 
 ### [physical_oceanography](https://doi.pangaea.de/10.1594/PANGAEA.861860) 
@@ -79,12 +79,12 @@ Gear ID |
 Water Depth | | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
 Pressure |  | | [pressure](http://purl.obolibrary.org/obo/PATO_0001025) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'sea water' )
 Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'sea water' )
-Salinity | [salinity] | yes part of my PR | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and ('part of' some 'sea water')))
+Salinity | [salinity] | yes part of my PR | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 Horizontal Current Velocity |  | could instead be a new class for horizontal velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'marine current' )
 Current Direction |  | could make new cardinal direction class not in NCIT | [Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847)
 East-west Current Velocity |  | could instead be a new class for velocity in eastern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'marine current' )
 North-south Current Velocity |  | could instead be a new class for velocity in northern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'marine current' )
-Oxygen | concentration of oxygen in seawater | | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (oxygen and ('part of' some 'sea water')))
+Oxygen | concentration of oxygen in seawater | | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (oxygen and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 
 
 ### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
@@ -95,7 +95,7 @@ any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
 
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999). 
 
-I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
+I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | post compositional annotation: 
 ---|---|
@@ -105,7 +105,7 @@ Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/ob
 Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
 Elevation | [elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
 Water Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
-Chl A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some 'sea water')))
+Chl A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 
 ### [global_chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.875879)
 
@@ -120,7 +120,7 @@ from paper [Synergistic Exploitation of Hyper- and Multi-Spectral Precursor Sent
 
 The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999)
 
-I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
+I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | post compositional annotation:
 ---|---| 
@@ -129,13 +129,13 @@ Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
 Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
-Total Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some 'sea water')))
-Diatom Chlorophyll A |   ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
-Haptophyte Chlorophyll A | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
-Prokaryote Chlorophyll A  |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ([Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2) or [Archaea](http://purl.obolibrary.org/obo/NCBITaxon_2157)))))
+Total Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Diatom Chlorophyll A |   ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
+Haptophyte Chlorophyll A | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
+Prokaryote Chlorophyll A  |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ([Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2) or [Archaea](http://purl.obolibrary.org/obo/NCBITaxon_2157)))))
 
 
-The paper mentions that the cyanobacterial chlorophyll a fraction is actually all prokaryotes. Thus the column ``Prok Chl A`` is not ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
+The paper mentions that the cyanobacterial chlorophyll a fraction is actually all prokaryotes. Thus the column ``Prok Chl A`` is not ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
 
 
 ### [biogenic_particle_flux](https://doi.pangaea.de/10.1594/PANGAEA.714844)
@@ -242,16 +242,16 @@ Sea Ice Type | ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 Ice Or Snow Depth |  depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Minimum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Maximum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
-Chlorophyll A Concentration |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and ('part of' some 'sea water')))
-Areal Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and ('part of' some ('sea water' and 'part of' some ['water-based planetary surface'](http://purl.obolibrary.org/obo/ENVO_01001193)))))
-Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and ('part of' some 'sea water')))
+Chlorophyll A Concentration |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
+Areal Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ('sea water' and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['water-based planetary surface'](http://purl.obolibrary.org/obo/ENVO_01001193)))))
+Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 Ice Or Snow Temperature | [temperate](http://purl.obolibrary.org/obo/ENVO_01000206) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['brine'](http://purl.obolibrary.org/obo/ENVO_00003044) )
 Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) )
-Sea Ice Type Portion |  'part of' some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+Sea Ice Type Portion |  ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 
 For the column: ``Areal Chlorophyll A``:
 ```
-'concentration of' and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and ('part of' some ('sea water' and 'part of' some 'water-based planetary surface'))))
+'concentration of' and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ('sea water' and 'part of' some 'water-based planetary surface'))))
 ```
 For which I will have to write another clause to the or statement of my query function. 
