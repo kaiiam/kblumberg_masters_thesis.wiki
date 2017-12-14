@@ -72,18 +72,18 @@ For now I will for now use: [is about](http://purl.obolibrary.org/obo/IAO_000013
 
 Latitude and longitude metadata was changed to match certain values from ``inorganic_nutrients``
 
-column | annotation | need to create class | post compositional annotation: 
+column | single term annotation | need to create class | post compositional annotation: 
 ---|---|---| ---|
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Gear ID | | not sure what to do with this
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | | depth and ('inheres in' some 'marine water body' )
-Pressure | PATO:[pressure](http://purl.obolibrary.org/obo/PATO_0001025) | | pressure and ('inheres in' some 'sea water' )
-Temperature | PATO:[temperature](http://purl.obolibrary.org/obo/PATO_0000146) | | temperature and ('inheres in' some 'sea water' )
-Salinity | [salinity] | yes part of my PR 
-Horizontal Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for horizontal velocity | velocity and ('inheres in' some 'marine current' )
-Current Direction | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847) | could make new cardinal direction class not in NCIT
-East-west Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in eastern direction | velocity and ('inheres in' some 'marine current' )
-North-south Current Velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) | could instead be a new class for velocity in northern direction | velocity and ('inheres in' some 'marine current' )
+Date Time | | | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
+Gear ID | 
+Water Depth | | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
+Pressure |  | | [pressure](http://purl.obolibrary.org/obo/PATO_0001025) and ('inheres in' some 'sea water' )
+Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and ('inheres in' some 'sea water' )
+Salinity | [salinity] | yes part of my PR | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and ('inheres in' some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and ('part of' some 'sea water')))
+Horizontal Current Velocity |  | could instead be a new class for horizontal velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
+Current Direction |  | could make new cardinal direction class not in NCIT | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847)
+East-west Current Velocity |  | could instead be a new class for velocity in eastern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
+North-south Current Velocity |  | could instead be a new class for velocity in northern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
 Oxygen | concentration of oxygen in seawater | | 'concentration of' and ('inheres in' some (oxygen and ('part of' some 'sea water')))
 
 
