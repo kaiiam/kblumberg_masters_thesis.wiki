@@ -149,18 +149,18 @@ data is about 'marine particle sinking process' //part of plankton ecology PR
 
 For now I will go with is about: ['material transport process'](http://purl.obolibrary.org/obo/ENVO_03000010) and (['has input'](http://purl.obolibrary.org/obo/RO_0002233) some ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158))
 
-column | annotation | post compositional annotation:
----|---| ---| 
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body')
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Date Time End | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Duration | BFO:[temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) |
+column | post compositional annotation:
+---|---| 
+Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body')
+Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
+Date Time End | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
+Duration | [temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) 
 Sample Label
-Seston Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
-Calcium Carbonate Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 
-Particulate Organic Carbon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 'marine snow' and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['organic molecular entity'](http://purl.obolibrary.org/obo/CHEBI_50860))
-Particulate Organic Nitrogen Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 'marine snow' and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['nitrogen molecular entity'](http://purl.obolibrary.org/obo/CHEBI_51143))
-Particulate Silicon Flux | ENVO:[marine snow](http://purl.obolibrary.org/obo/ENVO_01000158) | 'marine snow' and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['silicon molecular entity'](http://purl.obolibrary.org/obo/CHEBI_26677))
+Seston Flux | [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
+Calcium Carbonate Flux |  ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['calcium carbonate'](http://purl.obolibrary.org/obo/CHEBI_3311))
+Particulate Organic Carbon Flux | ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['organic molecular entity'](http://purl.obolibrary.org/obo/CHEBI_50860))
+Particulate Organic Nitrogen Flux | ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['nitrogen molecular entity'](http://purl.obolibrary.org/obo/CHEBI_51143))
+Particulate Silicon Flux | ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['silicon molecular entity'](http://purl.obolibrary.org/obo/CHEBI_26677))
 
 
 ### [snow_height](https://doi.pangaea.de/10.1594/PANGAEA.846861)
