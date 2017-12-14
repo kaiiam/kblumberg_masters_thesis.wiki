@@ -51,11 +51,11 @@ Latitude | | [latitude coordinate measurement datum](http://purl.obolibrary.org/
 Longitude | | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
 Elevation | |[elevation](http://purl.obolibrary.org/obo/PATO_0001687) and ('inheres in' some 'marine water body' )
 Water Depth | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
-Nitrate | concentration of nitrate in seawater | 'concentration of' and ('inheres in' some (nitrate and ('part of' some 'sea water')))
-Nitrite | concentration of nitrite in seawater | 'concentration of' and ('inheres in' some (nitrite and ('part of' some 'sea water')))
-Silicate | concentration of silicate in seawater | 'concentration of' and ('inheres in' some ('silicic acid' and ('part of' some 'sea water')))
-Phosphate | concentration of phosphate in seawater | 'concentration of' and ('inheres in' some (phosphate and ('part of' some 'sea water')))
-Ammonium | concentration of ammonium in seawater | 'concentration of' and ('inheres in' some (ammonium and ('part of' some 'sea water')))
+Nitrate | concentration of nitrate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and ('inheres in' some (nitrate and ('part of' some 'sea water')))
+Nitrite | concentration of nitrite in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and ('inheres in' some (nitrite and ('part of' some 'sea water')))
+Silicate | concentration of silicate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and ('inheres in' some ('silicic acid' and ('part of' some 'sea water')))
+Phosphate | concentration of phosphate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and ('inheres in' some (phosphate and ('part of' some 'sea water')))
+Ammonium | concentration of ammonium in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and ('inheres in' some (ammonium and ('part of' some 'sea water')))
 
 
 ### [physical_oceanography](https://doi.pangaea.de/10.1594/PANGAEA.861860) 
