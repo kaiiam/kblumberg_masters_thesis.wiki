@@ -4438,3 +4438,46 @@ Pick this up tomorrow, as well as update the column names for the global_chl csv
 For the ``EVENT ID`` fields: is a [centrally registered identifier](http://purl.obolibrary.org/obo/IAO_0000578) and 'is about' some ([observing process](http://purl.obolibrary.org/obo/BCO_0000003) or [specimen collection process](http://purl.obolibrary.org/obo/OBI_0000659) )
 
 Then I can use this to differentiate between actual samples and just data about something, and answer a competency question about if someone can use this to check if anyone has a a specimen about something they are interested in. 
+
+[silicate(4-)](http://purl.obolibrary.org/obo/CHEBI_29241)
+
+
+velocity and ('inheres in' some ('marine current' and  'has quality' some PATO:horizontal )
+
+
+Flux classes:
+
+``Seston Flux``
+```
+flux and ('inheres in' some 'marine snow')
+
+``Calcium Carbonate Flux``
+```
+flux and ('inheres in' some 'marine snow' and ('composed primarily of' some ('calcium carbonate' and part of some 'organic molecular entity') ))
+```
+``Particulate Organic Carbon Flux`` 
+```
+flux and ('inheres in' some 'marine snow' and ('composed primarily of' some ('carbon atom' and part of some 'organic molecular entity') ))
+```
+
+``Particulate Organic Nitrogen Flux`` THIS ONE IS CORRECT FIX THE OTHERS. 
+```
+flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('nitrogen atom' and 'part of' some 'organic molecular entity') ))
+```
+
+Snow Height Mean:
+'expected value' and 'is about' min 2 'data item' about (thickness and inheres in some snow)  
+if I can't query the min 2, use some. note handling cardinality in queries. 
+
+
+sea ice type:
+
+'categorical label' is about 'sea ice'
+
+
+Sea Ice Type Portion:
+```
+fiat object part and 'part of' some 'sea ice'
+```
+
+add another dummy dataset which is an OTU table and label it something like (is about a microbial community part of sea ice) ask Mariana if she has such a thing I can use, preferably also some functional genomic data to link to processes from GO terms. 
