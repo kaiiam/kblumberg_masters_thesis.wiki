@@ -43,14 +43,14 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 
 **Parameters:**
 
-column | single term annotation | post compositional annotation: 
----|---| ---|
-Event | | not sure what to do with this. 
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)|  
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) | 
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) | 
-Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and ('inheres in' some 'marine water body' )
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
+column | pending term | post compositional annotation: 
+---|---|---|
+Event | 
+Date Time | | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
+Latitude | | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) 
+Longitude | |OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
+Elevation | |[elevation](http://purl.obolibrary.org/obo/PATO_0001687) and ('inheres in' some 'marine water body' )
+Water Depth | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
 Nitrate | concentration of nitrate in seawater | 'concentration of' and ('inheres in' some (nitrate and ('part of' some 'sea water')))
 Nitrite | concentration of nitrite in seawater | 'concentration of' and ('inheres in' some (nitrite and ('part of' some 'sea water')))
 Silicate | concentration of silicate in seawater | 'concentration of' and ('inheres in' some ('silicic acid' and ('part of' some 'sea water')))
