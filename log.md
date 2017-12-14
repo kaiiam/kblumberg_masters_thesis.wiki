@@ -4435,49 +4435,85 @@ Pick this up tomorrow, as well as update the column names for the global_chl csv
 
 # 14.12.17
 
-For the ``EVENT ID`` fields: is a [centrally registered identifier](http://purl.obolibrary.org/obo/IAO_0000578) and 'is about' some ([observing process](http://purl.obolibrary.org/obo/BCO_0000003) or [specimen collection process](http://purl.obolibrary.org/obo/OBI_0000659) )
+For the ``EVENT ID`` fields: is a ['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO_0000578) and 'is about' some ([observing process](http://purl.obolibrary.org/obo/BCO_0000003) or [specimen collection process](http://purl.obolibrary.org/obo/OBI_0000659) )
 
-Then I can use this to differentiate between actual samples and just data about something, and answer a competency question about if someone can use this to check if anyone has a a specimen about something they are interested in. 
+could be either or observing process specimen collection process depending on if the data has saved specimens. That way we use this to differentiate between actual samples and just data about something, and answer a competency question about if someone can use this to check if anyone has a a specimen about something they are interested in. Could later connect this to sample and data managment systems -> outlook. 
 
 [silicate(4-)](http://purl.obolibrary.org/obo/CHEBI_29241)
 
 
-velocity and ('inheres in' some ('marine current' and  'has quality' some PATO:horizontal )
+velocity and ('inheres in' some ('marine current' and 'has quality' some PATO:horizontal )
 
 
 Flux classes:
 
-``Seston Flux``
+Seston Flux
 ```
 flux and ('inheres in' some 'marine snow')
+```
 
 ``Calcium Carbonate Flux``
 ```
-flux and ('inheres in' some 'marine snow' and ('composed primarily of' some ('calcium carbonate' and part of some 'organic molecular entity') ))
+flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('calcium carbonate' and part of some 'organic molecular entity') ))
 ```
 ``Particulate Organic Carbon Flux`` 
 ```
-flux and ('inheres in' some 'marine snow' and ('composed primarily of' some ('carbon atom' and part of some 'organic molecular entity') ))
+flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('carbon atom' and part of some 'organic molecular entity') ))
 ```
 
-``Particulate Organic Nitrogen Flux`` THIS ONE IS CORRECT FIX THE OTHERS. 
+``Particulate Organic Nitrogen Flux`` THIS ONE IS CORRECT FIX THE OTHER Flux classes:. 
 ```
 flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('nitrogen atom' and 'part of' some 'organic molecular entity') ))
 ```
 
-Snow Height Mean:
-'expected value' and 'is about' min 2 'data item' about (thickness and inheres in some snow)  
-if I can't query the min 2, use some. note handling cardinality in queries. 
+Particulate Silicon Flux
+```
+flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('silicon atom' and 'part of' some 'organic molecular entity') ))
+```
 
+Snow Height Mean:
+```
+'expected value' and 'is about' min 2 'data item' about (thickness and inheres in some snow)  
+```
+if I can't query the min 2, use some. note handling cardinality in queries. 
+may need a synonym for 'data item'
 
 sea ice type:
-
+```
 'categorical label' is about 'sea ice'
-
+```
 
 Sea Ice Type Portion:
 ```
-fiat object part and 'part of' some 'sea ice'
+'fiat object part' and 'part of' some 'sea ice'
 ```
 
 add another dummy dataset which is an OTU table and label it something like (is about a microbial community part of sea ice) ask Mariana if she has such a thing I can use, preferably also some functional genomic data to link to processes from GO terms. 
+
+
+Notes from conversation with pier. P.H.D proposal being that I can create this data interlinking system within in the context of the FRAM research projects to help bridge knowledge between projects, and make use of multiple datasets of various types to report on a given phenomena/process. 
+
+for the [inorganic_nutrients] csv:
+
+Elevation and Water Depth columns. 
+```
+(elevation or depth) and ('inheres in' some 'marine water body' )
+
+
+Make a issue in the ENVO tracker about HYDROFORMS vs waterbody located in vs part of. 
+
+the Column:
+GEAR ID
+'centrally registered identifier' and 'manufactured product'
+
+Add comment to PATO cardinal directions issue about expressing the current velocities and cross reference the NCIT cardinal directions. 
+
+check if archaea have chlorophyll a, if not prokaryote Chl A is only about bacteria. 
+
+Check for envo issue about start time and end time for the ``Date Time End`` and Duration columns in ``biogenic_particle_flux``
+
+Look in IAO for a class like sample label use this for local labels, use 'centrally registered identifier'
+
+for ``ice_algal_chlorophyll`` ``site`` use BFO: site
+
+for the ``salinity`` columns, check if the data is only about seawater, if so use the annotation seawater otherwise if it's potentially 'fresh water' or 'melt water' check and use an or statement for all of them. Check the salinity value's if ~30% then seawater. 
