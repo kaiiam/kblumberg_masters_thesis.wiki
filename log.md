@@ -86,6 +86,7 @@
 [11.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#111217),
 [12.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#121217),
 [13.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131217),
+[14.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141217),
 
 
 # 19.09.17
@@ -4431,3 +4432,9 @@ X and
 ```
 
 Pick this up tomorrow, as well as update the column names for the global_chl csv (which I changed) on the datastore page. Once I have all annotation axioms for all columns of all csv's plus annotations of the csv's, I could make template annotation.ttl files for each dataset, so this can be optimized to be fit over multiple instances of a dataset. I could write a python script to do some wgets on a list of datasets. Parse each one with sed or something like that to get rid of the header lines and add my header lines. Print out a clean csv version of each. template: some_file.csv, files: some_file1.csv, some_file2.csv etc. Have a ttl some_file.ttl template, and use this to produce some_file1.ttl, some_file2.ttl, etc. Then pipe all those to a folder to call the merge_triple files script to build a massive datastore. 
+
+# 14.12.17
+
+For the ``EVENT ID`` fields: is a [centrally registered identifier](http://purl.obolibrary.org/obo/IAO_0000578) and 'is about' some ([observing process](http://purl.obolibrary.org/obo/BCO_0000003) or [specimen collection process](http://purl.obolibrary.org/obo/OBI_0000659) )
+
+Then I can use this to differentiate between actual samples and just data about something, and answer a competency question about if someone can use this to check if anyone has a a specimen about something they are interested in. 
