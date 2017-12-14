@@ -46,9 +46,9 @@ The Date Time column's values were changed to match the ones in the ``physical_o
 column | pending term | post compositional annotation: 
 ---|---|---|
 Event | 
-Date Time | | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
-Latitude | | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) 
-Longitude | |OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
+Date Time | | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
+Latitude | | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) 
+Longitude | | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
 Elevation | |[elevation](http://purl.obolibrary.org/obo/PATO_0001687) and ('inheres in' some 'marine water body' )
 Water Depth | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
 Nitrate | concentration of nitrate in seawater | 'concentration of' and ('inheres in' some (nitrate and ('part of' some 'sea water')))
@@ -81,7 +81,7 @@ Pressure |  | | [pressure](http://purl.obolibrary.org/obo/PATO_0001025) and ('in
 Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and ('inheres in' some 'sea water' )
 Salinity | [salinity] | yes part of my PR | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and ('inheres in' some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and ('part of' some 'sea water')))
 Horizontal Current Velocity |  | could instead be a new class for horizontal velocity | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
-Current Direction |  | could make new cardinal direction class not in NCIT | NCIT:[Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847)
+Current Direction |  | could make new cardinal direction class not in NCIT | [Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847)
 East-west Current Velocity |  | could instead be a new class for velocity in eastern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
 North-south Current Velocity |  | could instead be a new class for velocity in northern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and ('inheres in' some 'marine current' )
 Oxygen | concentration of oxygen in seawater | | 'concentration of' and ('inheres in' some (oxygen and ('part of' some 'sea water')))
@@ -97,15 +97,15 @@ The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water 
 
 I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
-column | annotation | post compositional annotation: 
----|---| ---| 
+column | post compositional annotation: 
+---|---|
 Event | | not sure what to do with this. 
-Date Time | BFO:[temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
-Latitude | OBI:[latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
-Longitude | OBI:[longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
-Elevation | PATO:[elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and ('inheres in' some 'marine water body' )
-Water Depth | PATO:[depth](http://purl.obolibrary.org/obo/PATO_0001595) | depth and ('inheres in' some 'marine water body' )
-Chl A | CHEBI:[chlorophyll a](http://purl.obolibrary.org/obo/CHEBI_18230) | 'concentration of' and ('inheres in' some ('chlorophyll a' and ('part of' some 'sea water')))
+Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
+Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
+Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
+Elevation | [elevation](http://purl.obolibrary.org/obo/PATO_0001687) | elevation and ('inheres in' some 'marine water body' )
+Water Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and ('inheres in' some 'marine water body' )
+Chl A |  'concentration of' and ('inheres in' some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ('part of' some 'sea water')))
 
 ### [global_chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.875879)
 
