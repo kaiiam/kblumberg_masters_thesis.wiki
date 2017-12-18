@@ -75,7 +75,7 @@ Latitude and longitude metadata was changed to match certain values from ``inorg
 column | single term annotation | need to create class | post compositional annotation: 
 ---|---|---| ---|
 Date Time | | | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
-Gear ID | 
+Gear ID | | | (['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO_0000578) and ['manufactured product'](http://purl.obolibrary.org/obo/ENVO_00003074))
 Water Depth | | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
 Pressure |  | | [pressure](http://purl.obolibrary.org/obo/PATO_0001025) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'sea water' )
 Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'sea water' )
