@@ -49,8 +49,8 @@ Event | | ['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO
 Date Time | | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
 Latitude | | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620) 
 Longitude | | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621)  
-Elevation | |[elevation](http://purl.obolibrary.org/obo/PATO_0001687) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
-Water Depth | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
+Elevation | | ([elevation](http://purl.obolibrary.org/obo/PATO_0001687) or [depth](http://purl.obolibrary.org/obo/PATO_0001595)) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
+Water Depth | | ([elevation](http://purl.obolibrary.org/obo/PATO_0001687) or [depth](http://purl.obolibrary.org/obo/PATO_0001595)) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 Nitrate | concentration of nitrate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrate and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 Nitrite | concentration of nitrite in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (nitrite and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
 Silicate | concentration of silicate in seawater | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['silicate(4-)'](http://purl.obolibrary.org/obo/CHEBI_29241) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some 'sea water')))
@@ -238,7 +238,7 @@ column | post compositional annotation:
 ---|---| 
 ID |
 Site |
-Sea Ice Type | ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 Ice Or Snow Depth |  depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Minimum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Maximum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
@@ -248,6 +248,7 @@ Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inhe
 Ice Or Snow Temperature | [temperate](http://purl.obolibrary.org/obo/ENVO_01000206) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['brine'](http://purl.obolibrary.org/obo/ENVO_00003044) )
 Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) )
-Sea Ice Type Portion |  ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+
 
 For the column: ``Areal Chlorophyll A``: I will have to write another clause to the or statement of my query function. 
