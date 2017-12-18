@@ -4528,3 +4528,12 @@ Add and test annotation patterns for remaining column data.
 
 Try to condense the code in ``query_for_data_about_csv_and_columns_2.rq``
 
+owl code to handle min 1:
+
+```
+[ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                                                 owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                 owl:onClass <http://purl.obolibrary.org/obo/ENVO_01000760>
+                                                               ] ;
+```
