@@ -152,9 +152,9 @@ For now I will go with is about: ['material transport process'](http://purl.obol
 column | post compositional annotation:
 ---|---| 
 Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'marine water body')
-Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)  
-Date Time End | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
-Duration | [temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) 
+Date Time | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
+Date Time End | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
+Duration | ['one-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000038)
 Sample Label
 Seston Flux | [flux](http://purl.obolibrary.org/obo/PATO_0001030) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158))
 Calcium Carbonate Flux | flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some (['calcium carbonate'](http://purl.obolibrary.org/obo/CHEBI_3311) and part of some 'organic molecular entity')))
