@@ -84,7 +84,7 @@ Horizontal Current Velocity |  | could instead be a new class for horizontal vel
 Current Direction |  | could make new cardinal direction class not in NCIT | [Cardinal Direction](http://purl.obolibrary.org/obo/NCIT_C45847)
 East-west Current Velocity |  | could instead be a new class for velocity in eastern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine current'](http://purl.obolibrary.org/obo/ENVO_01000067))
 North-south Current Velocity |  | could instead be a new class for velocity in northern direction | [velocity](http://purl.obolibrary.org/obo/PATO_0002242) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine current'](http://purl.obolibrary.org/obo/ENVO_01000067))
-Oxygen | concentration of oxygen in seawater | | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (oxygen and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))
+Oxygen | concentration of oxygen in seawater | | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ([dioxygen](http://purl.obolibrary.org/obo/CHEBI_15379) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))
 
 
 ### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
