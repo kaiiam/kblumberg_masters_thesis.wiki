@@ -4524,7 +4524,11 @@ for the ``salinity`` columns, check if the data is only about seawater, if so us
 
 # 18.12.17
 
-Add and test annotation patterns for remaining column data. 
+Add and test annotation patterns for remaining column data. I coudln't find any envo issue about start time and end time. So I went with
+
+for ``Date Time`` and ``Date Time End`` ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
+
+and for ``Duration`` ['one-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000038)
 
 Try to condense the code in ``query_for_data_about_csv_and_columns_2.rq``
 
