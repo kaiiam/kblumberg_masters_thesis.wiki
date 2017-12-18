@@ -124,7 +124,7 @@ I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['
 
 column | post compositional annotation:
 ---|---| 
-Ord No	
+Ord No | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
