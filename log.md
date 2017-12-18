@@ -88,6 +88,10 @@
 [13.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#131217),
 [14.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#141217),
 
+**week 14:**
+[18.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181217),
+
+
 
 # 19.09.17
 
@@ -4517,3 +4521,10 @@ Look in IAO for a class like sample label use this for local labels, use 'centra
 for ``ice_algal_chlorophyll`` ``site`` use BFO: site
 
 for the ``salinity`` columns, check if the data is only about seawater, if so use the annotation seawater otherwise if it's potentially 'fresh water' or 'melt water' check and use an or statement for all of them. Check the salinity value's if ~30% then seawater. 
+
+# 18.12.17
+
+Add and test annotation patterns for remaining column data. 
+
+Try to condense the code in ``query_for_data_about_csv_and_columns_2.rq``
+
