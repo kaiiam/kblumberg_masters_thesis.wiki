@@ -156,7 +156,7 @@ Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Date Time End | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Duration | [temporal interval](http://purl.obolibrary.org/obo/BFO_0000038) 
 Sample Label
-Seston Flux | [marine snow](http://purl.obolibrary.org/obo/ENVO_01000158)
+Seston Flux | [flux](http://purl.obolibrary.org/obo/PATO_0001030) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158))
 Calcium Carbonate Flux |  ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['calcium carbonate'](http://purl.obolibrary.org/obo/CHEBI_3311))
 Particulate Organic Carbon Flux | ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['organic molecular entity'](http://purl.obolibrary.org/obo/CHEBI_50860))
 Particulate Organic Nitrogen Flux | ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158) and (['composed primarily of'](http://purl.obolibrary.org/obo/RO_0002473) some ['nitrogen molecular entity'](http://purl.obolibrary.org/obo/CHEBI_51143))
