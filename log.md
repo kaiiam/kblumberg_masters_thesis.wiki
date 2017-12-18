@@ -4530,6 +4530,10 @@ for ``Date Time`` and ``Date Time End`` ['zero-dimensional temporal region'](htt
 
 and for ``Duration`` ['one-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000038)
 
+I couldn't find any IAO or related class such as sample label, thus I will post compose it using: 
+
+['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+
 Try to condense the code in ``query_for_data_about_csv_and_columns_2.rq``
 
 owl code to handle min 1:
