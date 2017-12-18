@@ -99,7 +99,7 @@ I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['
 
 column | post compositional annotation: 
 ---|---|
-Event | | ['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO_0000578) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['observing process'](http://purl.obolibrary.org/obo/BCO_0000003) or ['specimen collection process'](http://purl.obolibrary.org/obo/OBI_0000659))
+Event | ['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO_0000578) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['observing process'](http://purl.obolibrary.org/obo/BCO_0000003) or ['specimen collection process'](http://purl.obolibrary.org/obo/OBI_0000659))
 Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021) 
 Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
