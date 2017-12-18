@@ -124,7 +124,7 @@ I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['
 
 column | post compositional annotation:
 ---|---| 
-Ord No | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+Ord No | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Date Time | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Latitude | [latitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001620)  
 Longitude | [longitude coordinate measurement datum](http://purl.obolibrary.org/obo/OBI_0001621) 
@@ -155,7 +155,7 @@ Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inhere
 Date Time | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
 Date Time End | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
 Duration | ['one-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000038)
-Sample Label | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+Sample Label | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Seston Flux | [flux](http://purl.obolibrary.org/obo/PATO_0001030) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine snow'](http://purl.obolibrary.org/obo/ENVO_01000158))
 Calcium Carbonate Flux | flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some (['calcium carbonate'](http://purl.obolibrary.org/obo/CHEBI_3311) and part of some 'organic molecular entity')))
 Particulate Organic Carbon Flux | flux and ('inheres in' some ('part of' some 'marine snow') and ('composed primarily of' some ('carbon atom' and part of some ['organic molecular entity'](http://purl.obolibrary.org/obo/CHEBI_50860))))
@@ -236,9 +236,9 @@ could also make classes for the **sea ice texture class** mentioned in the paper
 
 column | post compositional annotation: 
 ---|---| 
-ID | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+ID | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Site | [site](http://purl.obolibrary.org/obo/BFO_0000029)
-Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
+Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and 'is about' some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 Ice Or Snow Depth |  depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Minimum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Maximum Ice Or Snow Depth | depth and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
