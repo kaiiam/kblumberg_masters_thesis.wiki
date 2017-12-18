@@ -4534,6 +4534,10 @@ I couldn't find any IAO or related class such as sample label, thus I will post 
 
 ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) 'is about' some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 
+changed the Salinity column for the [ice_algal_chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359) dataset to be about meltwater instead of seawater after having looked at the values which were much lower than 30-35% as would be expected for seawater axiom:
+
+[osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [meltwater](http://purl.obolibrary.org/obo/ENVO_01000722))))
+
 Try to condense the code in ``query_for_data_about_csv_and_columns_2.rq``
 
 owl code to handle min 1:
