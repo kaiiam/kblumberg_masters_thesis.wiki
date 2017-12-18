@@ -250,8 +250,4 @@ Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and (['in
 Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) )
 Sea Ice Type Portion |  ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 
-For the column: ``Areal Chlorophyll A``:
-```
-'concentration of' and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ('chlorophyll a' and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ('sea water' and 'part of' some 'water-based planetary surface'))))
-```
-For which I will have to write another clause to the or statement of my query function. 
+For the column: ``Areal Chlorophyll A``: I will have to write another clause to the or statement of my query function. 
