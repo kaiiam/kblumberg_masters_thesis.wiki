@@ -4573,7 +4573,7 @@ a [ rdf:type owl:Class ;
    owl:equivalentClass [ ...
 ```
 
-I've successfully annotated the ``inorganic_nutrients`` data in the file: ``inorganic_nutrients.ttl``
+I've successfully annotated the ``inorganic_nutrients`` data in the file: ``inorganic_nutrients.ttl`` and can query for all classes used in annotation using the query: ``query_annotation_of_data_files.rq``
 
 ```
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvPhosphate | ub2bL195C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL196C79 , ub2bL198C72 , http://purl.obolibrary.org/obo/CHEBI_26020 , ub2bL199C98 , http://purl.obolibrary.org/obo/ENVO_00002149
