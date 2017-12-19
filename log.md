@@ -4608,3 +4608,18 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvCurrentDirection | http://purl.obolibrary.org/obo/PATO_0000039
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvSalinity | ub2bL126C52 , http://purl.obolibrary.org/obo/PATO_0001655 , ub2bL127C79 , ub2bL129C72 , http://purl.obolibrary.org/obo/CHEBI_24866 , ub2bL130C98 , http://purl.obolibrary.org/obo/ENVO_00002149
 ```
+
+got ``chlorophyll_a`` to work. 
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvElevation | ub2bL55C52 , ub2bL56C62 , ub2bL57C105 , http://purl.obolibrary.org/obo/PATO_0001687 , http://purl.obolibrary.org/obo/PATO_0001595 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csv | ub2bL12C52 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL13C78 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvLatitude | http://purl.obolibrary.org/obo/OBI_0001620
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000021
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvLongitude | http://purl.obolibrary.org/obo/OBI_0001621
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvChlorophyllA | ub2bL31C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL32C79 , ub2bL34C72 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL35C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvWaterDepth | ub2bL99C52 , ub2bL100C62 , ub2bL101C105 , http://purl.obolibrary.org/obo/PATO_0001687 , http://purl.obolibrary.org/obo/PATO_0001595 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvEvent | ub2bL68C52 , http://purl.obolibrary.org/obo/IAO_0000578 , ub2bL69C78 , ub2bL71C72 , http://purl.obolibrary.org/obo/BCO_0000003 , http://purl.obolibrary.org/obo/OBI_0000659
+```
+
+and fixed the ``Water Depth`` column in ``physical_oceanography`` to be ``(elevation or depth) and ('inheres in' some 'marine water body')``
