@@ -4640,6 +4640,8 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000021
 ```
 
+Finished ``influence_snow_depth.ttl``
+
 ```
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/influence_snow_depth.csvLongitude | http://purl.obolibrary.org/obo/OBI_0001621
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/influence_snow_depth.csvRelativeDistanceX | ub2bL61C52 , http://purl.obolibrary.org/obo/PATO_0000040 , ub2bL62C79 , http://purl.obolibrary.org/obo/ENVO_00002200
