@@ -4591,3 +4591,20 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 ```
 
 Finished .ttl files put into the folder: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/completed_annotation_files``
+
+Finished ``physical_oceanography.ttl``
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvNorth-southCurrentVelocity | ub2bL87C52 , http://purl.obolibrary.org/obo/PATO_0002242 , ub2bL88C79 , http://purl.obolibrary.org/obo/ENVO_01000067
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvHorizontalCurrentVelocity | ub2bL72C52 , http://purl.obolibrary.org/obo/PATO_0002242 , ub2bL73C79 , http://purl.obolibrary.org/obo/ENVO_01000067 , http://purl.obolibrary.org/obo/PATO_0001855
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000021
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvGearIdentificationNumber | ub2bL62C52 , http://purl.obolibrary.org/obo/IAO_0000578 , http://purl.obolibrary.org/obo/ENVO_00003074
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvPressure | ub2bL114C52 , http://purl.obolibrary.org/obo/PATO_0001025 , ub2bL115C79 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvWaterDepth | ub2bL153C52 , http://purl.obolibrary.org/obo/PATO_0001595 , ub2bL154C79 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvEast-westCurrentVelocity | ub2bL50C52 , http://purl.obolibrary.org/obo/PATO_0002242 , ub2bL51C79 , http://purl.obolibrary.org/obo/ENVO_01000067
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvOxygen | ub2bL99C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL100C79 , ub2bL102C72 , http://purl.obolibrary.org/obo/CHEBI_15379 , ub2bL103C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvTemperature | ub2bL141C52 , http://purl.obolibrary.org/obo/PATO_0000146 , ub2bL142C79 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csv | http://purl.obolibrary.org/obo/ENVO_01000067
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvCurrentDirection | http://purl.obolibrary.org/obo/PATO_0000039
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/physical_oceanography.csvSalinity | ub2bL126C52 , http://purl.obolibrary.org/obo/PATO_0001655 , ub2bL127C79 , ub2bL129C72 , http://purl.obolibrary.org/obo/CHEBI_24866 , ub2bL130C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+```
