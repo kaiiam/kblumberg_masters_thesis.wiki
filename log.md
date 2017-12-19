@@ -90,6 +90,7 @@
 
 **week 14:**
 [18.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181217),
+[19.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191217),
 
 
 
@@ -4524,7 +4525,7 @@ for the ``salinity`` columns, check if the data is only about seawater, if so us
 
 # 18.12.17
 
-Add and test annotation patterns for remaining column data. I coudln't find any envo issue about start time and end time. So I went with
+Goal to: add and test annotation patterns for remaining column data. I coudln't find any envo issue about start time and end time. So I went with
 
 for ``Date Time`` and ``Date Time End`` ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
 
@@ -4549,3 +4550,18 @@ owl code to handle min 1:
                                                                  owl:onClass <http://purl.obolibrary.org/obo/ENVO_01000760>
                                                                ] ;
 ```
+
+
+# 19.12.17
+
+Yesterday I added all the notes except to email Mariana about omics data. 
+
+Working on new annotation/querying cases for columns in the datastore. I double checked and I have all necessary cases for annotations of csv files, now I just need to get the column cases.
+
+I've decided I will iteratively (for each dataset) make the annotation.ttl file while testing the annotations/querying so that I don't do double work, and can use the actual annotations as the test cases to make sure I annotate and query properly for those cases. 
+
+I will do this in the folder ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries``
+
+with script: ``annotation_of_data_files.py`` and query ``query_annotation_of_data_files.rq``
+
+In doing so I found some bugs in the ``merge_triples_to_datastore.py`` script so I need to debug this. 
