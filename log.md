@@ -4624,6 +4624,8 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 
 and fixed the ``Water Depth`` column in ``physical_oceanography`` to be ``(elevation or depth) and ('inheres in' some 'marine water body')``
 
+Finished ``global_chlorophyll_a.ttl``
+
 ```
 data_files.py 
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvHaptophyteChlorophyllA | ub2bL57C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL58C79 , ub2bL60C72 , http://purl.obolibrary.org/obo/CHEBI_18230 , ub2bL61C98 , http://purl.obolibrary.org/obo/NCBITaxon_418917
