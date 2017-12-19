@@ -4565,3 +4565,27 @@ I will do this in the folder ``/kblumberg_masters_thesis/testing/test_annotation
 with script: ``annotation_of_data_files.py`` and query ``query_annotation_of_data_files.rq``
 
 In doing so I found some bugs in the ``merge_triples_to_datastore.py`` script so I need to debug this. It had two bugs: 1) it wasn't filtering for .csv files fixed with the addition of ``[.]``. Second bug I wasn't deleting datastore.tll files properly, fixed with if statement using lines from the os module. the os module is python 3 stuff, so make sure to keep track of the versions of python I'm using if make a demo for people to use this. 
+
+I've decided to always put the ``rdf:type owl:Class`` line above the ``owl:...`` line to keep it consistent easy to read and hopefully in the future easier to automate. 
+
+```
+a [ rdf:type owl:Class ;
+   owl:equivalentClass [ ...
+```
+
+I've successfully annotated the ``inorganic_nutrients`` data in the file: ``inorganic_nutrients.ttl``
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvPhosphate | ub2bL195C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL196C79 , ub2bL198C72 , http://purl.obolibrary.org/obo/CHEBI_26020 , ub2bL199C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvEvent | ub2bL124C52 , http://purl.obolibrary.org/obo/IAO_0000578 , ub2bL125C78 , ub2bL127C72 , http://purl.obolibrary.org/obo/BCO_0000003 , http://purl.obolibrary.org/obo/OBI_0000659
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvNitrate | ub2bL161C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL162C79 , ub2bL164C72 , http://purl.obolibrary.org/obo/CHEBI_17632 , ub2bL165C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvLongitude | http://purl.obolibrary.org/obo/OBI_0001621
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csv | http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvNitrite | ub2bL178C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL179C79 , ub2bL181C72 , http://purl.obolibrary.org/obo/CHEBI_16301 , ub2bL182C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvLatitude | http://purl.obolibrary.org/obo/OBI_0001620
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvAmmonium | ub2bL81C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL82C79 , ub2bL84C72 , http://purl.obolibrary.org/obo/CHEBI_28938 , ub2bL85C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvSilicate | ub2bL212C52 , http://purl.obolibrary.org/obo/PATO_0000033 , ub2bL213C79 , ub2bL215C72 , http://purl.obolibrary.org/obo/CHEBI_29241 , ub2bL216C98 , http://purl.obolibrary.org/obo/ENVO_00002149
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvElevation | ub2bL109C52 , ub2bL110C62 , ub2bL111C105 , http://purl.obolibrary.org/obo/PATO_0001687 , http://purl.obolibrary.org/obo/PATO_0001595 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000021
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/inorganic_nutrients.csvWaterDepth | ub2bL229C52 , ub2bL230C62 , ub2bL231C105 , http://purl.obolibrary.org/obo/PATO_0001687 , http://purl.obolibrary.org/obo/PATO_0001595 , http://purl.obolibrary.org/obo/ENVO_00001999
+```
