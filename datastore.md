@@ -236,7 +236,7 @@ could also make classes for the **sea ice texture class** mentioned in the paper
 
 column | post compositional annotation: 
 ---|---| 
-ID | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+Identification | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Site | [site](http://purl.obolibrary.org/obo/BFO_0000029)
 Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 Ice Or Snow Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
