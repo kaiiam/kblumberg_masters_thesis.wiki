@@ -4564,4 +4564,4 @@ I will do this in the folder ``/kblumberg_masters_thesis/testing/test_annotation
 
 with script: ``annotation_of_data_files.py`` and query ``query_annotation_of_data_files.rq``
 
-In doing so I found some bugs in the ``merge_triples_to_datastore.py`` script so I need to debug this. 
+In doing so I found some bugs in the ``merge_triples_to_datastore.py`` script so I need to debug this. It had two bugs: 1) it wasn't filtering for .csv files fixed with the addition of ``[.]``. Second bug I wasn't deleting datastore.tll files properly, fixed with if statement using lines from the os module. the os module is python 3 stuff, so make sure to keep track of the versions of python I'm using if make a demo for people to use this. 
