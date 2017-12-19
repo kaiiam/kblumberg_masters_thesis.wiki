@@ -76,7 +76,7 @@ column | single term annotation | need to create class | post compositional anno
 ---|---|---| ---|
 Date Time | | | [temporal instant](http://purl.obolibrary.org/obo/BFO_0000021)
 Gear Identification Number | | | (['centrally registered identifier'](http://purl.obolibrary.org/obo/IAO_0000578) and ['manufactured product'](http://purl.obolibrary.org/obo/ENVO_00003074))
-Water Depth | | | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) )
+Water Depth | | | ([elevation](http://purl.obolibrary.org/obo/PATO_0001687) or [depth](http://purl.obolibrary.org/obo/PATO_0001595)) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 Pressure |  | | [pressure](http://purl.obolibrary.org/obo/PATO_0001025) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))
 Temperature | | | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))
 Salinity | [salinity] | yes part of my PR | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))
