@@ -4664,3 +4664,10 @@ Here's a link it's not as obvious as anything that has part silicon, but that's 
 
 we have [silicon molecular entity](http://purl.obolibrary.org/obo/CHEBI_26677) which ``has part some silicon atom``
 
+```
+silicon molecular entity    ->   has part some silicon atom
+  silicon coordination entity
+    silicon oxoanion
+      silicate ion
+        silicate(4-)
+```
