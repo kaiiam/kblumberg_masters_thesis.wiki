@@ -4671,3 +4671,30 @@ silicon molecular entity    ->   has part some silicon atom
       silicate ion
         silicate(4-)
 ```
+This query against the ontobee sparql endpoint:
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?s  
+WHERE { 
+?s rdfs:subClassOf/rdfs:subClassOf/rdfs:subClassOf/rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_26677> .
+}
+```
+yields:
+
+```
+s
+http://purl.obolibrary.org/obo/CHEBI_48125
+http://purl.obolibrary.org/obo/CHEBI_29241
+http://purl.obolibrary.org/obo/CHEBI_48122
+http://purl.obolibrary.org/obo/CHEBI_48124
+http://purl.obolibrary.org/obo/CHEBI_48137
+http://purl.obolibrary.org/obo/CHEBI_53333
+http://purl.obolibrary.org/obo/CHEBI_53334
+http://purl.obolibrary.org/obo/CHEBI_53565
+http://purl.obolibrary.org/obo/CHEBI_48137
+http://purl.obolibrary.org/obo/CHEBI_53333
+```
+where http://purl.obolibrary.org/obo/CHEBI_29241 is the desired [silicate(4−)](http://purl.obolibrary.org/obo/CHEBI_29241)
