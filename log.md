@@ -91,7 +91,7 @@
 **week 14:**
 [18.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181217),
 [19.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191217),
-
+[20.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201217),
 
 
 # 19.09.17
@@ -4652,3 +4652,15 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/influence_snow_depth.csv | ub2bL12C52 , http://purl.obolibrary.org/obo/PATO_0001018 , ub2bL13C79 , ub2bL15C72 , http://purl.obolibrary.org/obo/ENVO_00001999 , ub2bL16C100 , http://purl.obolibrary.org/obo/ENVO_00002200
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/influence_snow_depth.csvSignalStrength | ub2bL97C52 , http://purl.obolibrary.org/obo/PATO_0015013 , ub2bL98C79 , http://purl.obolibrary.org/obo/ENVO_00002200
 ```
+
+# 20.12.17
+
+I had the idea about a competency question involving querying the datastore about anything relevant to silicon biogeochemical cycling. If I could query ontobee for any thing that has some relation to silica, and retrieve both ['silicon atom'](http://purl.obolibrary.org/obo/CHEBI_27573) and ['silicate(4-)'](http://purl.obolibrary.org/obo/CHEBI_29241), I could then use those terms to query my datastore and retrieve the ``Silicate`` column from the ``inorganic_nutrients`` dataset and the column ``Particulate Silicon Flux``from the ``biogenic_particle_flux`` dataset. This would be a super cool question as I could actually try to do some basic real ecological analysis. As they both have a water depth, so I could relativize the units (z score or something like that) and see how these vary at either continuous depth, or categorical depth (surface and seafloor). Unfortunately I can't find any obvious axioms in either of the CHEBI classes which would all for us to query for both of them knowing they are about the element Silicon. 
+
+Here's a link it's not as obvious as anything that has part silicon, but that's currently how CHEBI is. 
+
+[silicate(4−)](http://purl.obolibrary.org/obo/CHEBI_29241) subClassOf{3} [silicon coordination entity](http://purl.obolibrary.org/obo/CHEBI_37190) subclassOf  [silicon molecular entity](http://purl.obolibrary.org/obo/CHEBI_26677)
+
+
+we have [silicon molecular entity](http://purl.obolibrary.org/obo/CHEBI_26677) which ``has part some silicon atom``
+
