@@ -4698,3 +4698,9 @@ http://purl.obolibrary.org/obo/CHEBI_48137
 http://purl.obolibrary.org/obo/CHEBI_53333
 ```
 where http://purl.obolibrary.org/obo/CHEBI_29241 is the desired [silicate(4−)](http://purl.obolibrary.org/obo/CHEBI_29241)
+
+curious when I run this query against ontobee with different values in side the {} I get different levels, but subclassOf+ which should be all subclasses and their subclasses doesn't result in the desired [silicate(4−)](http://purl.obolibrary.org/obo/CHEBI_29241)
+
+``?s rdfs:subClassOf{4} <http://purl.obolibrary.org/obo/CHEBI_26677> .`` does because it's at the 4th level of subclass downn from ``silicon molecular entity`` I wonder if I run it against the ``http://sparql.hegroup.org/sparql/`` proper (non-test sparql endpoint) if I will get different results with subclassOf+.
+
+Do this in folder: ``/kblumberg_masters_thesis/testing/script_prototyping/query_for_subclasses_of_input_purl``
