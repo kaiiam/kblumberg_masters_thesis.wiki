@@ -4704,3 +4704,32 @@ curious when I run this query against ontobee with different values in side the 
 ``?s rdfs:subClassOf{4} <http://purl.obolibrary.org/obo/CHEBI_26677> .`` does because it's at the 4th level of subclass downn from ``silicon molecular entity`` I wonder if I run it against the ``http://sparql.hegroup.org/sparql/`` proper (non-test sparql endpoint) if I will get different results with subclassOf+.
 
 Do this in folder: ``/kblumberg_masters_thesis/testing/script_prototyping/query_for_subclasses_of_input_purl``
+
+It does work. Pulling in values from each of the X levels in the rdfs:subClassOf{X}. I the front end [ontobee sparql endpoint](http://www.ontobee.org/sparql) limits these queries probably for efficiency reasons. 
+
+This still doesn't get us [silicon atom](http://purl.obolibrary.org/obo/CHEBI_27573) but we can make use of the relation in silicon molecular entity: ``subClassOf: has part silicon atom``
+
+I figure out how this could work:
+
+I notice that the subclasses of ``carbon group molecular entity`` all have ``has part X atom``
+
+To get the has part X atom (for example from silicon molecular CHEBI_26677) I can use the query:
+
+```
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix owl: <http://www.w3.org/2002/07/owl#> 
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix obo: <http://purl.obolibrary.org/obo/> 
+
+SELECT DISTINCT ?o
+WHERE { 
+obo:CHEBI_26677 rdfs:subClassOf/owl:onProperty obo:BFO_0000051. 
+obo:CHEBI_26677 rdfs:subClassOf/owl:someValuesFrom ?o.
+}
+```
+
+which returns ``http://purl.obolibrary.org/obo/CHEBI_27573`` (silicon atom) 
+
+I could make a version of the script: ``query_for_subclasses_of_input_purl.py`` for chebi purls which does a union between it's current subclass+ query and the above the get the desired atom of interest, which would return a list of all the subclasses of for example silicon molecular entity plus silicon atom. Which I could then use as the inputs in the script which gets any data about a list of input purls (which I was going to make next anyway). 
+
+Essentially I'll make a special CHEBI version of the ``query_for_subclasses_of_input_purl.py`` script which also gets the atom, then use that to pull data about silica and silicon and do a mini ecological analysis about the Si cycle from that as a model for how these semantics can help to study biogeochemical cycling. 
