@@ -4785,3 +4785,9 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 
 next: ``snow_height``
 
+make the annotation for ``Snow Height Mean`` 
+```
+'expected value' and 'is about' min 2 ('data item' and 'is about' some (thickness and 'inheres in' some 'snow'))
+```
+
+But I haven't yet been able to successfully query it... I'll come back to this later. 
