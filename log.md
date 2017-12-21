@@ -92,6 +92,7 @@
 [18.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#181217),
 [19.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#191217),
 [20.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201217),
+[21.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211217),
 
 
 # 19.09.17
@@ -4754,3 +4755,16 @@ obo:CHEBI_26677 rdfs:subClassOf/owl:someValuesFrom ?s.
 }
 }
 ```
+
+# 21.12.17
+
+Added page for [Vocamp](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Vocamp). 
+
+add more datasets annotations: Start with biogenic_particle_flux. 
+
+new case:
+```
+W and ('any property' some ('any property' some X) and ('any property' some (Y and 'any property' some Z)))
+```
+
+Finished ``biogenic_particle_flux.ttl``
