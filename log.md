@@ -4768,3 +4768,20 @@ W and ('any property' some ('any property' some X) and ('any property' some (Y a
 ```
 
 Finished ``biogenic_particle_flux.ttl``
+
+query results in all annotation classes:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvCalciumCarbonateFlux | ub2bL55C52 , http://purl.obolibrary.org/obo/PATO_0001030 , ub2bL56C79 , ub2bL58C72 , ub2bL59C82 , ub2bL61C112 , http://purl.obolibrary.org/obo/ENVO_01000158 , ub2bL63C92 , http://purl.obolibrary.org/obo/CHEBI_3311 , ub2bL64C117 , http://purl.obolibrary.org/obo/CHEBI_50860
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvSestonFlux | ub2bL175C52 , http://purl.obolibrary.org/obo/PATO_0001030 , ub2bL176C79 , http://purl.obolibrary.org/obo/ENVO_01000158
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csv | ub2bL13C52 , http://purl.obolibrary.org/obo/ENVO_03000010 , ub2bL14C80 , http://purl.obolibrary.org/obo/ENVO_01000158
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicCarbonFlux | ub2bL109C52 , http://purl.obolibrary.org/obo/PATO_0001030 , ub2bL110C79 , ub2bL112C72 , ub2bL113C82 , ub2bL115C112 , http://purl.obolibrary.org/obo/ENVO_01000158 , ub2bL117C92 , http://purl.obolibrary.org/obo/CHEBI_27594 , ub2bL118C118 , http://purl.obolibrary.org/obo/CHEBI_50860
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicNitrogenFlux | ub2bL130C52 , http://purl.obolibrary.org/obo/PATO_0001030 , ub2bL131C79 , ub2bL133C72 , ub2bL134C82 , ub2bL136C112 , http://purl.obolibrary.org/obo/ENVO_01000158 , ub2bL138C92 , http://purl.obolibrary.org/obo/CHEBI_25555 , ub2bL139C118 , http://purl.obolibrary.org/obo/CHEBI_50860
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvDateTimeEnd | http://purl.obolibrary.org/obo/BFO_0000148
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvDuration | http://purl.obolibrary.org/obo/BFO_0000038
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateSiliconFlux | ub2bL151C52 , http://purl.obolibrary.org/obo/PATO_0001030 , ub2bL152C79 , ub2bL154C72 , ub2bL155C82 , ub2bL157C112 , http://purl.obolibrary.org/obo/ENVO_01000158 , ub2bL159C92 , http://purl.obolibrary.org/obo/CHEBI_27573 , ub2bL160C118 , http://purl.obolibrary.org/obo/CHEBI_50860
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvWaterDepth | ub2bL189C52 , ub2bL190C62 , ub2bL191C105 , http://purl.obolibrary.org/obo/PATO_0001687 , http://purl.obolibrary.org/obo/PATO_0001595 , http://purl.obolibrary.org/obo/ENVO_00001999
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvDateTime | http://purl.obolibrary.org/obo/BFO_0000148
+```
+
+next: ``snow_height``
+
