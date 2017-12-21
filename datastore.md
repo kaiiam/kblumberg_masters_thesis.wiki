@@ -151,7 +151,7 @@ For now I will go with is about: ['material transport process'](http://purl.obol
 
 column | post compositional annotation:
 ---|---| 
-Water Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some 'marine water body')
+Water Depth | ([elevation](http://purl.obolibrary.org/obo/PATO_0001687) or [depth](http://purl.obolibrary.org/obo/PATO_0001595)) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 Date Time | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
 Date Time End | ['zero-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000148)
 Duration | ['one-dimensional temporal region'](http://purl.obolibrary.org/obo/BFO_0000038)
