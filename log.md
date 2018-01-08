@@ -4956,3 +4956,10 @@ I'm also installing the [academic package](https://atom.io/packages/academic) ho
 
 For citation style I'll go with my all time favorite: International Journal of Systematic and Evolutionary Microbiology. Styles available from the [Zotero style repository](https://www.zotero.org/styles)
 
+got the cls added: call the whole thing with:
+```
+pandoc -s example.md -o example.pdf --bibliography bib.bib --csl=international-journal-of-systematic-and-evolutionary-microbiology.csl
+```
+Now I'll make this a make file so it's easier to call. Take an input file type and output file type, example call: ```./make.sh md pdf```
+
+Master's thesis document and associated files in directory: ```/kblumberg_masters_thesis/thesis```
