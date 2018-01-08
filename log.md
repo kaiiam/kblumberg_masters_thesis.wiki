@@ -4874,7 +4874,7 @@ doi2bib ()
 }
 ```
 
-Seems to work returning from ``doi2bib 10.5751/ES-03180-140232`` it get:
+Seems to work returning from ``doi2bib 10.5751/ES-03180-140232`` I get:
 
 ```
 @article{Rockstr_m_2009,
@@ -4889,3 +4889,47 @@ Seems to work returning from ``doi2bib 10.5751/ES-03180-140232`` it get:
 	journal = {Ecology and Society}
 }
 ```
+
+For cases where we don't have a DOI. 
+
+can use the [bibutils tools](http://bibutils.refbase.org/) which can convert from a variety of formats to .bib. I could for example put an citation (a random pdf or website) into zotero, then use it to ``Export item`` to biblaTex or MODS or whatever, then use bibutils to get into to .bib format. Installed this added it to my .bashrc
+
+His function for pubmed to bib: 
+```
+pmid2bib ()
+{
+	curl -s "https://www.ncbi.nlm.nih.gov/pubmed/$1?report=xml&format=raw" | sed -e 's/&gt;/>/g' -e 's/&lt;/</g' | med2xml | xml2bib -nb -b >> bib.bib
+}
+```
+
+his version uses the -nb removes blank marking character, which the linux version doesn't seem to have so I'll remove it. 
+
+```
+pmid2bib ()
+{
+	curl -s "https://www.ncbi.nlm.nih.gov/pubmed/$1?report=xml&format=raw" | sed -e 's/&gt;/>/g' -e 's/&lt;/</g' | med2xml | xml2bib -b >> bib.bib
+}
+```
+works run example: ``pmid2bib 29299290`` results in:
+```
+@Article{Ben-Ami2017,
+author={Ben-Ami, Frida},
+title={The virulence-transmission relationship in an obligate killer holds under diverse epidemiological and ecological conditions, but where is the tradeoff?},
+journal={Ecol Evol},
+year={2017},
+month={Dec},
+day={17},
+volume={7},
+number={24},
+pages={11157--11166},
+abstract={Parasite virulence is a leading theme in evolutionary biology. Modeling the course of virulence evolution holds the promise of providing practical insights into the management of infectious diseases and the implementation of vaccination strategies. A key element of virulence modeling is a tradeoff between parasite transmission rate and host lifespan. This assumption is crucial for predicting the level of optimal virulence. Here, I test this assumption using the water flea Daphnia magna and its castrating and obligate-killing bacterium Pasteuria ramosa. I found that the virulence-transmission relationship holds under diverse epidemiological and ecological conditions. In particular, parasite genotype, absolute and relative parasite dose, and within-host competition in multiple infections did not significantly affect the observed trend. Interestingly, the relationship between virulence and parasite transmission in this system is best explained by a model that includes a cubic term. Under this relationship, parasite transmission initially peaks and saturates at an intermediate level of virulence, but then it further increases as virulence decreases, surpassing the previous peak. My findings also highlight the problem of using parasite-induced host mortality as a \&quot;one-size-fits-all\&quot; measure of virulence for horizontally transmitted parasites, without considering the onset and duration of parasite transmission as well as other equally virulent effects of parasites (e.g., host castration). Therefore, mathematical models may be required to predict whether these particular characteristics of horizontally transmitted parasites can direct virulence evolution into directions not envisaged by existing models.},
+issn={2045-7758},
+doi={10.1002/ece3.3532}
+}
+```
+
+The A in ``Article`` is upper case in stead of lower, which resulted from the doi2bib script, we'll see if that's a problem. 
+
+Now I'll make an example.md file with this bib.bib file with 2 citations and try compiling it. done in ``/kblumberg_masters_thesis/working/pandoc-test/example_md``
+
+I'll use atom to edit the .md file as it can serves as both a text editor and work processor. It can do spell check and auto complete. 
