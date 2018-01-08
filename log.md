@@ -4807,3 +4807,4 @@ Email from Beth Huffer
 
 I'm not quite ready to participate however, if once my thesis is completed it could serve as an example idea of a way in which to annotate data/metadata
 
+There is an interesting session at the esip winter meeting about [Realizing the socioeconomic Value of Data](https://2018esipwintermeeting.sched.com/event/D6oC) it is the the COR Community ontology resource development workshop, (ask pier if he's going). This links to the [2015 - 2020 ESIP Strategic Plan](http://wiki.esipfed.org/index.php/2015-2020_Strategic_Plan) which I could use in my introduction. 
