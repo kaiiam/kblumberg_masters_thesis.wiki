@@ -4808,3 +4808,9 @@ Email from Beth Huffer
 I'm not quite ready to participate however, if once my thesis is completed it could serve as an example idea of a way in which to annotate data/metadata
 
 There is an interesting session at the esip winter meeting about [Realizing the socioeconomic Value of Data](https://2018esipwintermeeting.sched.com/event/D6oC) it is the the COR Community ontology resource development workshop, (ask pier if he's going). This links to the [2015 - 2020 ESIP Strategic Plan](http://wiki.esipfed.org/index.php/2015-2020_Strategic_Plan) which I could use in my introduction. 
+
+Tasks:
+
+Datasore: Get back into annotation/querying the remaining data columns in the datastore. for the ``Snow Height Mean`` I may need to spend a bit more time make a separate script to test querying this. 
+
+Thesis: I've installed pandoc so that I can write the thesis in markdown and easily convert it to docs and pdf. Now I need to figure out how to manage citations and add images in markdown. 
