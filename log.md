@@ -94,6 +94,13 @@
 [20.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#201217),
 [21.12.17](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211217),
 
+**Holiday break**
+
+**week 14:**
+[08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211217),
+
+
+
 
 # 19.09.17
 
@@ -4791,3 +4798,12 @@ make the annotation for ``Snow Height Mean``
 ```
 
 But I haven't yet been able to successfully query it... I'll come back to this later. 
+
+# 08.01.18
+
+Email from Beth Huffer
+
+> The Metadata Enhancement Task Force, a sub-committee of the Research Data Alliance Data Discovery Paradigms Interest Group, is investigating methods for auto-generating structured metadata. Enhancing the metadata records associated with research data improves search and supports automation services such as data processing workflows. Reply to beth@lingualogica.net
+
+I'm not quite ready to participate however, if once my thesis is completed it could serve as an example idea of a way in which to annotate data/metadata
+
