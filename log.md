@@ -4821,3 +4821,71 @@ The documentation for [pandoc](http://pandoc.org/). In the demos example 24 ther
 pandoc -s --bibliography biblio.bib --filter pandoc-citeproc CITATIONS -o example24a.html
 ```
 and the [Citation rendering section of the user guide](http://pandoc.org/MANUAL.html#citation-rendering)
+
+good video on using [pandoc for citations](https://www.youtube.com/watch?v=nO4T8JDNYG0)
+
+Notes from this:
+``pdfinfo some_file.pdf`` gets doi (most of the time).
+
+crossref.org has a bibtex exporter
+
+he has a simple bash script to take a doi send it to the crossref api and get back the .bib info. I'll get that script.
+
+Otherwise if no doi, use bibutils (bibliography conversion utilities) 
+``cower -s bibutils`` 
+
+can convert pubmedXML to bibtex file. he also wrote a pubmed to bibtex function
+
+in markdown use:
+```
+% title
+% author
+
+# into
+
+## sub1
+
+## sub2
+
+# body
+
+# ref
+```
+
+The csl lets you use different citation styles. for example:
+
+```
+pandoc revelation.md --smart --standalone \
+--bibliography /Users/chris/Dropbox/writing/library.bib \
+--csl=/Users/chris/Dropbox/writing/chicago.csl -o revelation.docx
+```
+
+You get the csl from the zotero styles. [try this link to it](http://citationstylist.org/2011/10/19/abbreviations-for-zotero-test-release).)
+
+If I do all the citations in .bib I don't need pandoc-citeproc
+
+the doi2bib function, he made and added to his .bashrc:
+```
+doi2bib ()
+{
+	echo >> bib.bib;
+	curl -s "http://api.crossref.org/works/$1/transform/application/x-bibtex" >> bib.bib;
+	echo >> bib.bib;
+}
+```
+
+Seems to work returning from ``doi2bib 10.5751/ES-03180-140232`` it get:
+
+```
+@article{Rockstr_m_2009,
+	doi = {10.5751/es-03180-140232},
+	url = {https://doi.org/10.5751%2Fes-03180-140232},
+	year = 2009,
+	publisher = {Resilience Alliance, Inc.},
+	volume = {14},
+	number = {2},
+	author = {Johan Rockström and Will Steffen and Kevin Noone and {\AA}sa Persson and F. Stuart III Chapin and Eric Lambin and Timothy M. Lenton and Marten Scheffer and Carl Folke and Hans Joachim Schellnhuber and Björn Nykvist and Cynthia A. de Wit and Terry Hughes and Sander van der Leeuw and Henning Rodhe and Sverker Sörlin and Peter K. Snyder and Robert Costanza and Uno Svedin and Malin Falkenmark and Louise Karlberg and Robert W. Corell and Victoria J. Fabry and James Hansen and Brian Walker and Diana Liverman and Katherine Richardson and Paul Crutzen and Jonathan Foley},
+	title = {Planetary Boundaries:  Exploring the Safe Operating Space for Humanity},
+	journal = {Ecology and Society}
+}
+```
