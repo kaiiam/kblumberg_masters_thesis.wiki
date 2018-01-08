@@ -4933,3 +4933,5 @@ The A in ``Article`` is upper case in stead of lower, which resulted from the do
 Now I'll make an example.md file with this bib.bib file with 2 citations and try compiling it. done in ``/kblumberg_masters_thesis/working/pandoc-test/example_md``
 
 I'll use atom to edit the .md file as it can serves as both a text editor and work processor. It can do spell check and auto complete. 
+
+got it to compile with the bibliography: ```pandoc -s example.md -o example.pdf --bibliography bib.bib```
