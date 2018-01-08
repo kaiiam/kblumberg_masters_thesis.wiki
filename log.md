@@ -4953,3 +4953,6 @@ I got the line ``\usepackage[labelfont=bf]{caption}``
 To atom I'm adding the [autocomplete-bibtex package](https://atom.io/packages/autocomplete-bibtex)
 
 I'm also installing the [academic package](https://atom.io/packages/academic) hopefully that's useful. This gives automated work wraping adding a dash in a seemingly coherent place. I also installed the [markdown-preview-enhanced package](https://atom.io/packages/markdown-preview-enhanced)
+
+For citation style I'll go with my all time favorite: International Journal of Systematic and Evolutionary Microbiology. Styles available from the [Zotero style repository](https://www.zotero.org/styles)
+
