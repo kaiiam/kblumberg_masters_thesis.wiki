@@ -4814,3 +4814,10 @@ Tasks:
 Datasore: Get back into annotation/querying the remaining data columns in the datastore. for the ``Snow Height Mean`` I may need to spend a bit more time make a separate script to test querying this. 
 
 Thesis: I've installed pandoc so that I can write the thesis in markdown and easily convert it to docs and pdf. Now I need to figure out how to manage citations and add images in markdown. 
+
+The documentation for [pandoc](http://pandoc.org/). In the demos example 24 there are the example Markdown citations:
+
+```
+pandoc -s --bibliography biblio.bib --filter pandoc-citeproc CITATIONS -o example24a.html
+```
+and the [Citation rendering section of the user guide](http://pandoc.org/MANUAL.html#citation-rendering)
