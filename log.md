@@ -4951,3 +4951,5 @@ I got the line ``\usepackage[labelfont=bf]{caption}``
 [from here](https://tex.stackexchange.com/questions/32459/figure-how-to-have-figure-1-5-in-bold#32463) [documentation page for it](http://www.ctex.org/documents/packages/float/caption.pdf)
 
 To atom I'm adding the [autocomplete-bibtex package](https://atom.io/packages/autocomplete-bibtex)
+
+I'm also installing the [academic package](https://atom.io/packages/academic) hopefully that's useful. This gives automated work wraping adding a dash in a seemingly coherent place. 
