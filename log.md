@@ -4935,3 +4935,13 @@ Now I'll make an example.md file with this bib.bib file with 2 citations and try
 I'll use atom to edit the .md file as it can serves as both a text editor and work processor. It can do spell check and auto complete. 
 
 got it to compile with the bibliography: ```pandoc -s example.md -o example.pdf --bibliography bib.bib```
+
+[really useful post](http://tech.lauritz.me/easy-latex-with-markdown-pandoc/) about a simple way of including just load a single or few LaTeX packages, they say just add:the includes at the beginning of the document using YAML front matter.
+
+```
+---
+header-includes:
+  - \usepackage{cleveref}
+---
+``` 
+
