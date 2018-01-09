@@ -97,7 +97,8 @@
 **Holiday break**
 
 **week 14:**
-[08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#211217),
+[08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#080118),
+[09.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#090118),
 
 
 
@@ -4963,3 +4964,6 @@ pandoc -s example.md -o example.pdf --bibliography bib.bib --csl=international-j
 Now I'll make this a make file so it's easier to call. Take an input file type and output file type, example call: ```./make.sh md pdf```
 
 Master's thesis document and associated files in directory: ```/kblumberg_masters_thesis/thesis```
+
+# 09.01.18
+Worked on writing my thesis and an email to Prof. Dr. Anya Waite. 
