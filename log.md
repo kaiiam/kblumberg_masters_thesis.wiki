@@ -99,6 +99,7 @@
 **week 14:**
 [08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#080118),
 [09.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#090118),
+[10.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#100118),
 
 
 
@@ -4967,3 +4968,13 @@ Master's thesis document and associated files in directory: ```/kblumberg_master
 
 # 09.01.18
 Worked on writing my thesis and an email to Prof. Dr. Anya Waite. 
+
+# 10.01.18
+
+Checking out [Anya Waite's page](https://www.awi.de/en/about-us/organisation/staff/anya-waite.html) she is the section head of the [Polar Biological Oceanography](https://www.awi.de/en/science/biosciences/polar-biological-oceanography.html) section. 
+
+Of the groups within the section I've used the [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll) data from the [iceflux group](https://www.awi.de/en/science/junior-groups/iceflux.html), the [biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux) from the [Arctic phytoplankton and particle flux under climate change](https://www.awi.de/en/science/biosciences/polar-biological-oceanography/main-research-focus/phytoplankton-ecology-particle-flux-in-the-arctic-ocean.html) section
+
+and Nöthig, Eva-Maria's [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799) 
+
+
