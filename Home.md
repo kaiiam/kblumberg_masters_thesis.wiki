@@ -8,6 +8,16 @@ In this work I am researching Arctic and related oceanographic and biological se
 
 # Table of contents 
 
+## Pressing todo's
+
+* press to get the PCO terms submitted. 
+
+* Finish annotating the last 2 datasets for the datastore. 
+
+* finish writing the script which searches for data about a given list of input purls (results taken from the in the 3rd place column from the current example). 
+
+* Wait for reply from dbpedia team if offer accepted align some glacial semantics 
+
 ## Projects
 
 ### [plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology)
