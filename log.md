@@ -4990,3 +4990,5 @@ Investigating being a [wikipedia editor](https://www.wikihow.com/Become-a-Wikipe
 The dbpedia ontology has a [github issue tracker page](https://github.com/dbpedia/ontology-tracker/issues) for people to suggest changes. 
 
 I submitted an issue to to dpbedia tracker [here](https://github.com/dbpedia/ontology-tracker/issues/27) about allowing me to align with ENVO glacial terms. 
+
+I am now also a wikipedia editor see my [sandbox here](https://en.wikipedia.org/wiki/User:Kaiiam/sandbox). 
