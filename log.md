@@ -4988,3 +4988,5 @@ Investigating being a [wikipedia editor](https://www.wikihow.com/Become-a-Wikipe
 [get dbpedia editor rights](https://stackoverflow.com/questions/14456507/how-to-get-permission-to-edit-the-ontology#14466753) [instructions](http://mappings.dbpedia.org/index.php/Main_Page) and [how to edit the dbpedia ontology](http://mappings.dbpedia.org/index.php/How_to_edit_the_DBpedia_Ontology)
 
 The dbpedia ontology has a [github issue tracker page](https://github.com/dbpedia/ontology-tracker/issues) for people to suggest changes. 
+
+I submitted an issue to to dpbedia tracker [here](https://github.com/dbpedia/ontology-tracker/issues/27) about allowing me to align with ENVO glacial terms. 
