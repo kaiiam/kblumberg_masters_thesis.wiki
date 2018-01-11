@@ -4986,3 +4986,5 @@ Completed the first draft of my email to Anya Waite and send it to Pier.
 Investigating being a [wikipedia editor](https://www.wikihow.com/Become-a-Wikipedia-Editor), my goal would be to change the types of relevant classes such as for example glacier which you access via dbpedia like this: http://dbpedia.org/page/glacier. 
 
 [get dbpedia editor rights](https://stackoverflow.com/questions/14456507/how-to-get-permission-to-edit-the-ontology#14466753) [instructions](http://mappings.dbpedia.org/index.php/Main_Page) and [how to edit the dbpedia ontology](http://mappings.dbpedia.org/index.php/How_to_edit_the_DBpedia_Ontology)
+
+The dbpedia ontology has a [github issue tracker page](https://github.com/dbpedia/ontology-tracker/issues) for people to suggest changes. 
