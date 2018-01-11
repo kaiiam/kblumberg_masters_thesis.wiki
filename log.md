@@ -100,6 +100,7 @@
 [08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#080118),
 [09.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#090118),
 [10.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#100118),
+[11.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#110118),
 
 
 
@@ -4978,3 +4979,10 @@ Of the groups within the section I've used the [ice_algal_chlorophyll](https://g
 and Nöthig, Eva-Maria's [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799) 
 
 Completed the first draft of my email to Anya Waite and send it to Pier. 
+
+
+# 11.01.18
+
+Investigating being a [wikipedia editor](https://www.wikihow.com/Become-a-Wikipedia-Editor), my goal would be to change the types of relevant classes such as for example glacier which you access via dbpedia like this: http://dbpedia.org/page/glacier. 
+
+[get dbpedia editor rights](https://stackoverflow.com/questions/14456507/how-to-get-permission-to-edit-the-ontology#14466753) [instructions](http://mappings.dbpedia.org/index.php/Main_Page) and [how to edit the dbpedia ontology](http://mappings.dbpedia.org/index.php/How_to_edit_the_DBpedia_Ontology)
