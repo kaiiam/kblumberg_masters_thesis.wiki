@@ -5001,6 +5001,6 @@ change X to ontology_class or similar.
 
 Small notes strip the ^^<http://www.w3.org/2001/XMLSchema#string> from the labels so it is cleaner in the table. Either find a way to fix or make a note that the select distinct sometimes gives duplicate answers for a class which can have multiple labels. for example ``http://purl.obolibrary.org/obo/CHEBI_15756`` has labels: ``hexadecanoic acid`` and ``Hexadecanoic acid``
 
-really useful seeming post on [Pandoc: Markdown to PDF, without cutting off code block lines that are too long](https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long#179956)
+really useful seeming post on [Pandoc: Markdown to PDF, without cutting off code block lines that are too long](https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long#179956) used this to add ``--listings -H listings-setup.tex`` to my make file, I may want to re-examine this because the code number lines make copy/pasting the code difficult. 
 
 trying the css file from here [buttondown.css](https://gist.github.com/ryangray/1882525#file-buttondown-css)
