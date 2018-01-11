@@ -4992,3 +4992,11 @@ The dbpedia ontology has a [github issue tracker page](https://github.com/dbpedi
 I submitted an issue to to dpbedia tracker [here](https://github.com/dbpedia/ontology-tracker/issues/27) about allowing me to align with ENVO glacial terms. 
 
 I am now also a wikipedia editor see my [sandbox here](https://en.wikipedia.org/wiki/User:Kaiiam/sandbox). 
+
+really useful tool [Table Generator](http://www.tablesgenerator.com/markdown_tables) use it to paste in from excel/libreoffice and it auto generates a markdown table for us. 
+
+Used it to generate the table for the **What compounds play a role as algae metabolites?** question in my thesis. 
+
+change X to ontology_class or similar. 
+
+Small notes strip the ^^<http://www.w3.org/2001/XMLSchema#string> from the labels so it is cleaner in the table. Either find a way to fix or make a note that the select distinct sometimes gives duplicate answers for a class which can have multiple labels. for example ``http://purl.obolibrary.org/obo/CHEBI_15756`` has labels: ``hexadecanoic acid`` and ``Hexadecanoic acid``
