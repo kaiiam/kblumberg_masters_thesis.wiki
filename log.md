@@ -101,6 +101,7 @@
 [09.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#090118),
 [10.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#100118),
 [11.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#110118),
+[12.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#120118),
 
 
 
@@ -5004,3 +5005,10 @@ Small notes strip the ^^<http://www.w3.org/2001/XMLSchema#string> from the label
 really useful seeming post on [Pandoc: Markdown to PDF, without cutting off code block lines that are too long](https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long#179956) used this to add ``--listings -H listings-setup.tex`` to my make file, I may want to re-examine this because the code number lines make copy/pasting the code difficult. 
 
 trying the css file from here [buttondown.css](https://gist.github.com/ryangray/1882525#file-buttondown-css)
+
+
+# 12.01.18
+
+Found a way to use latex tables in md. Take the output of the http://www.tablesgenerator.com/latex_tables put that in a markdown then use pandoc to convert that to a tex, then put that code for the longtable into the master  md file. This allows for tex tables in the md which get put in the correct postion. 
+
+[This page](https://tex.stackexchange.com/questions/258098/how-do-i-change-the-style-of-a-longtable-caption) almost worked to make the Table x.x bold bud no cigar 
