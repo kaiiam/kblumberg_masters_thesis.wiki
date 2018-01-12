@@ -5012,3 +5012,5 @@ trying the css file from here [buttondown.css](https://gist.github.com/ryangray/
 Found a way to use latex tables in md. Take the output of the http://www.tablesgenerator.com/latex_tables put that in a markdown then use pandoc to convert that to a tex, then put that code for the longtable into the master  md file. This allows for tex tables in the md which get put in the correct postion. 
 
 [This page](https://tex.stackexchange.com/questions/258098/how-do-i-change-the-style-of-a-longtable-caption) almost worked to make the Table x.x bold bud no cigar 
+
+try this to have an seperate title page. https://superuser.com/questions/601654/generate-document-with-table-of-contents-containing-page-numbers-using-markdown
