@@ -103,6 +103,8 @@
 [11.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#110118),
 [12.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#120118),
 
+**week 15:**
+[15.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#150118),
 
 
 
@@ -5014,3 +5016,7 @@ Found a way to use latex tables in md. Take the output of the http://www.tablesg
 [This page](https://tex.stackexchange.com/questions/258098/how-do-i-change-the-style-of-a-longtable-caption) almost worked to make the Table x.x bold bud no cigar 
 
 try this to have an seperate title page. https://superuser.com/questions/601654/generate-document-with-table-of-contents-containing-page-numbers-using-markdown
+
+# 15.01.18
+
+Find example for anya email. 
