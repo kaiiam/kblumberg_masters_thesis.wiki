@@ -5019,4 +5019,25 @@ try this to have an seperate title page. https://superuser.com/questions/601654/
 
 # 15.01.18
 
-Find example for anya email. 
+Find example for anya email. To finish this section here: 
+
+> I will formulate a synthesis case study showing how knowledge guided data handling and analysis can reveal new insights.
+
+> For example...  ADD BETTER EXAMPLE like the knowledge layer would link local data sets a b c with external data sets d e , and perform show their relevance to questions about process p . I would then use the layer to prototype a system that  dynamically merges and analyses these data when new data are introduced.
+
+Step one find an interesting example process, relevant to her interests and preferably along the line of what I did in my [plankton ecology](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/plankton-ecology) ontology term development work. She's an author on the [Sea-ice retreat controls timing of summer plankton blooms in the Eastern Arctic Ocean](http://epic.awi.de/42466/) paper about retreating sea ice and plankton blooms, themes I was trying to get at in my ontology work. 
+
+Processes: 
+ * water body stratification
+ * vertical water mass mixing in a water body
+ * sea ice melting
+ * plankton blooms
+
+For example semantic representation of the causal linkages between sea ice melting increasing stratification which leads to decreased vertical mixing could be used to mobilize and integrate relevant data to better understand ice-melt associated phytoplankton blooms. The knowledge layer could be programmed to link AWI autonomous buoy sea ice thickness and physical oceanography temperature and salinity data, with external NASA earth observatory and National Snow and Ice Data Center satellite chlorophyll and sea ice cover data. Linking together such data into a machine readable knowledge would allow 
+
+
+ 
+
+and perform show their relevance to questions about about phytoplankton bloom process. 
+ 
+
