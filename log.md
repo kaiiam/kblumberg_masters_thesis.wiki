@@ -5042,3 +5042,5 @@ Emailed eddie about genomic data. Back to [this link](https://superuser.com/ques
 have the yaml meta data in a separate file to make it cleaner. simply add ``metadata.yaml`` to the make scipt.
 
 Now try to get the title page break. [try this post](https://stackoverflow.com/questions/25591517/pandoc-inserting-pages-before-generated-table-of-contents#39853290). Instead what I need to do is understand how to Pandoc Templates and setting variables work. 
+
+Another great resrouce for [writing academic papers in markdown](https://sylvaindeville.net/2015/07/17/writing-academic-papers-in-plain-text-with-markdown-and-jupyter-notebook/)
