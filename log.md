@@ -5044,3 +5044,28 @@ have the yaml meta data in a separate file to make it cleaner. simply add ``meta
 Now try to get the title page break. [try this post](https://stackoverflow.com/questions/25591517/pandoc-inserting-pages-before-generated-table-of-contents#39853290). Instead what I need to do is understand how to Pandoc Templates and setting variables work. 
 
 Another great resrouce for [writing academic papers in markdown](https://sylvaindeville.net/2015/07/17/writing-academic-papers-in-plain-text-with-markdown-and-jupyter-notebook/)
+
+ok figured it out. Based on [this post](https://tex.stackexchange.com/questions/139139/adding-headers-and-footers-using-pandoc) about adding headers and footers, I figured out what I've been trying to do all along is edit the latex template. 
+
+done in folder ``/kblumberg_masters_thesis/working/pandoc-test/header_footer_test``
+
+run with 
+```
+pandoc -s -N --template=template.latex doc.md -o doc.pdf --toc
+```
+I simply changed the place of the abstract code block
+```
+%-----------------------------------
+% Adding the abstract
+
+$if(abstract)$
+\begin{abstract}
+$abstract$
+\end{abstract}
+$endif$
+```
+putting it before the ``$if(toc)$``
+
+To be able to format to match the Marmic Specs, I can just modify the template and probably make use of the ``$for(include-before)$`` to be able to print the extra text for the institution name etc. Unfortunately this doesn't show up in the word docx, however it may suffice not to have this in the docx for reviewing. Either I can add it manually each time or just leave it out for reviewing.  
+
+use ``pandoc -D latex`` to generate the latex template code, save as file add with ``--template=template.latex``
