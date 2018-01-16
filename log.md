@@ -105,7 +105,7 @@
 
 **week 15:**
 [15.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#150118),
-
+[16.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#160118),
 
 
 # 19.09.17
@@ -5035,3 +5035,10 @@ Processes:
 
 For example semantic representation of the causal linkages between sea ice melting, increasing stratification and decreasing vertical mixing could be used to mobilize and integrate relevant data to better understand ice-melt associated phytoplankton blooms. The knowledge layer could be programmed to link AWI autonomous buoy sea ice thickness and physical oceanography temperature and salinity data, with external NASA earth observatory and National Snow and Ice Data Center satellite chlorophyll and sea ice cover data. Semantically linked into a machine readable knowledge graph, in-depth questions concerning the interplay between sea ice melting and phytoplankton bloom processes could be asked of these data. Additionally, this semantic layer could be used to prototype a system which dynamically merges and analyses these data, integrating new data as it is published. 
 
+# 16.01.18
+
+Emailed eddie about genomic data. Back to [this link](https://superuser.com/questions/601654/generate-document-with-table-of-contents-containing-page-numbers-using-markdown) about using multiple md inputs to generate a file in pandoc. 
+
+have the yaml meta data in a separate file to make it cleaner. simply add ``metadata.yaml`` to the make scipt.
+
+Now try to get the title page break. [try this post](https://stackoverflow.com/questions/25591517/pandoc-inserting-pages-before-generated-table-of-contents#39853290). Instead what I need to do is understand how to Pandoc Templates and setting variables work. 
