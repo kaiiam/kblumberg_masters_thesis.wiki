@@ -106,6 +106,7 @@
 **week 15:**
 [15.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#150118),
 [16.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#160118),
+[17.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#170118),
 
 
 # 19.09.17
@@ -5069,3 +5070,21 @@ putting it before the ``$if(toc)$``
 To be able to format to match the Marmic Specs, I can just modify the template and probably make use of the ``$for(include-before)$`` to be able to print the extra text for the institution name etc. Unfortunately this doesn't show up in the word docx, however it may suffice not to have this in the docx for reviewing. Either I can add it manually each time or just leave it out for reviewing.  
 
 use ``pandoc -D latex`` to generate the latex template code, save as file add with ``--template=template.latex``
+
+# 17.01.18
+
+Send the mail to Anya. Figure out how to edit the latex template for pandoc. [Jose's thesis](https://www.mpi-bremen.de/Binaries/Binary3056/Josephine-Rapp-MSc-Thesis.pdf) to serve as an example. 
+
+## Gene ontology and genomic data:
+
+Eddie's data isn't ready, he suggested asking Jose about functional and otu data which he thinks she may have.
+
+I checked out her papers: 
+
+reading the [Functional genomics](https://en.wikipedia.org/wiki/Functional_genomics) and [Gene set enrichment analysis](https://en.wikipedia.org/wiki/Gene_set_enrichment_analysis#AmiGO_2) wiki pages. 
+
+[AmiGO papaer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639003/)
+
+> web-based application that allows users to query, browse and visualize ontologies and gene product annotation data. In addition, it also has a BLAST tool, tools allowing analysis of larger data sets,and an interface to query the GO database directly.
+
+Also Blast2Go [wiki](https://en.wikipedia.org/wiki/Blast2GO) [Blast2go page](https://www.blast2go.com/) which is proprietary software (with free basic version).
