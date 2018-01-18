@@ -281,5 +281,7 @@ Biological Process Count |
 
 Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
 
+data is about '[operational taxonomic unit matrix](http://purl.obolibrary.org/obo/OBI_0001968)'  is about some microbial community part of ... envo biome terms
+
 column | post compositional annotation: 
 ---|---| 
