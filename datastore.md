@@ -1,5 +1,7 @@
 My working datastore of awi data compiled to simulate a pangaea sparql endpoint populated with relevant FRAM data. 
 
+for now the datasets are located in the directory: ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/temp_other_datasets``
+
 **conventions**
 
 All data files will be named using as simple a name as possible from the pangaea name preferably the first two words becoming lowercase with underscores for example: ``Inorganic nutrients measured on water bottle samples at AWI HAUSGARTEN during POLARSTERN cruise MSM29.`` will be named: ``inorganic_nutrients``
@@ -31,6 +33,8 @@ All .nt and .ttl files will be merged into a single ``datastore.ttl`` file by wh
 [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
 
 [functional_genomics](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#functional_genomics)
+
+[microbial_taxonomy](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#microbial_taxonomy)
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
@@ -257,3 +261,17 @@ For the column: ``Areal Chlorophyll A``: I will have to write another clause to 
 
 
 ### functional_genomics
+
+Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
+
+column | post compositional annotation: 
+---|---| 
+
+
+
+### microbial_taxonomy
+
+Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
+
+column | post compositional annotation: 
+---|---| 
