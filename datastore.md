@@ -30,6 +30,8 @@ All .nt and .ttl files will be merged into a single ``datastore.ttl`` file by wh
 
 [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
 
+[functional_genomics](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#functional_genomics)
+
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
 Example in datastore as ``inorganic_nutrients.csv``
@@ -252,3 +254,6 @@ Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_
 
 
 For the column: ``Areal Chlorophyll A``: I will have to write another clause to the or statement of my query function. 
+
+
+### functional_genomics
