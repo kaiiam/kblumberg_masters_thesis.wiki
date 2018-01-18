@@ -5119,3 +5119,8 @@ Jose's 4 metagenomes are all about muddy sediments, but it would be cool to have
 
 Either way I would next take the results of the pipeline: the OTU and or GO term tables , annotate them as another dataset and add that to my data store. Then in competency questions I could use the system to query for any genomic data about ... pull in the functional or otu data and do something like a PCA analysis on the go terms comparing the "samples" annotated with different ENVO terms. 
  
+Go terms: 
+
+[biological_process](http://purl.obolibrary.org/obo/GO_0008150)
+
+For the datastore's column's for counts of the go term types e.g. ``biological_process count``, we could use  'OBSC:[measured expression level](http://purl.obolibrary.org/obo/OBI_0000101)' and 'is about' some '[biological_process](http://purl.obolibrary.org/obo/GO_0008150)'
