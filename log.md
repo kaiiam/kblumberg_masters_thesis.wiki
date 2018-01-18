@@ -107,6 +107,7 @@
 [15.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#150118),
 [16.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#160118),
 [17.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#170118),
+[18.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#180118),
 
 
 # 19.09.17
@@ -5090,10 +5091,12 @@ reading the [Functional genomics](https://en.wikipedia.org/wiki/Functional_genom
 Also Blast2Go [wiki](https://en.wikipedia.org/wiki/Blast2GO) [Blast2go page](https://www.blast2go.com/) which is proprietary software (with free basic version).
 
 
-#
+# 18.01.18
 
 Got data from Jose, I don't know if it will work as I need, its all just from one environment: muddy deep sea sediment but it's otu and go terms output from a commonly used pipeline.
 
 She has another dataset which is only otu's which comes from a wider variety of environments that she just submitted, so I may want to ask her for that if need be.
 
-Also the cryoomics lab in alaska may have whole genome sequecning products from the artic. 
+Also the cryoomics lab in alaska may have whole genome sequencing products from the Arctic. 
+
+idea how to handle the omics info. Get some metagenomes (or metagenome fragments), each associated with a different ENVO term. Do a GO blast to get the go terms associated with an envo term. If this can be in an abundance table do a statistical test like PCA or a machine learning clustering approach to differentiate ENVO terms by their go terms. 
