@@ -5106,3 +5106,16 @@ For the OTU data which is dominated by a particular taxa for example epsilons we
 Could also be 'microbial community' primarily composed of some 'epsilonproteobacteria' part of some 'ENVO term'. 
 
 Try this idea: get Jose's otu data with multiple ENVO terms to do OTU's. and Find other data to do the functional analysis? 
+
+Examining the first file Jose gave me ``MetaG_R_output.xlsx`` which I understand to be 4 metagenomes from muddy sediments which have been run through a standard pipeline. The pipeline outputs a variety of things including OTU taxonomy with a counts table (sheet1), PFam counts table, and GO term frequency tables for GO: molecular_function, biological_process and cellular_components. 
+
+Here are my ideas about what I could do with this. The data structure of this is cool and interesting and I could annotate the OTU table and one (or more of some combination of) the GO counts tables.
+
+Jose's 4 metagenomes are all about muddy sediments, but it would be cool to have different environments, sea ice, permafrost melt-ponds etc. So I could do one of 2 things:
+
+1) To generate dummy data from the existing data I could randomize the values inside the columns, or take the existing template of the data and just assign it random vectors of integers, to simulate new data and just randomly assign these to being data about sea ice or cryoconite holes etc.  
+
+2) More work but more interesting idea: grab some existing metagenomes, for example from this paper [Metagenomic analysis of a permafrost microbial community reveals a rapid response to thaw.](https://www.ncbi.nlm.nih.gov/pubmed?Db=pubmed&DbFrom=bioproject&Cmd=Link&LinkName=bioproject_pubmed&LinkReadableName=PubMed&ordinalpos=1&IdsFromResult=72925) has permafrost metagenomes. So perhaps I could find a couple such metagenomes (Jose's the permafrost ones and perhaps one more) and run them through the same pipeline as Jose did.
+
+Either way I would next take the results of the pipeline: the OTU and or GO term tables , annotate them as another dataset and add that to my data store. Then in competency questions I could use the system to query for any genomic data about ... pull in the functional or otu data and do something like a PCA analysis on the go terms comparing the "samples" annotated with different ENVO terms. 
+ 
