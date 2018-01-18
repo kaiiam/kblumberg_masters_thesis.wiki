@@ -5088,3 +5088,12 @@ reading the [Functional genomics](https://en.wikipedia.org/wiki/Functional_genom
 > web-based application that allows users to query, browse and visualize ontologies and gene product annotation data. In addition, it also has a BLAST tool, tools allowing analysis of larger data sets,and an interface to query the GO database directly.
 
 Also Blast2Go [wiki](https://en.wikipedia.org/wiki/Blast2GO) [Blast2go page](https://www.blast2go.com/) which is proprietary software (with free basic version).
+
+
+#
+
+Got data from Jose, I don't know if it will work as I need, its all just from one environment: muddy deep sea sediment but it's otu and go terms output from a commonly used pipeline.
+
+She has another dataset which is only otu's which comes from a wider variety of environments that she just submitted, so I may want to ask her for that if need be.
+
+Also the cryoomics lab in alaska may have whole genome sequecning products from the artic. 
