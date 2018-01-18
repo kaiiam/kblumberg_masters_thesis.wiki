@@ -267,7 +267,7 @@ Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation
 column | post compositional annotation: 
 ---|---| 
 Molecular Function | '[data about an ontology part](http://purl.obolibrary.org/obo/IAO_0000102)' 'is about' some '[molecular_function](http://purl.obolibrary.org/obo/GO_0003674)
-Molecular Function Count| '[discrete random variable](http://purl.obolibrary.org/obo/OBCS_0000135)' and 'is about' some '[data about an ontology part](http://purl.obolibrary.org/obo/IAO_0000102)' 'is about' some '[molecular_function](http://purl.obolibrary.org/obo/GO_0003674)
+Molecular Function Count| '[discrete random variable](http://purl.obolibrary.org/obo/OBCS_0000135)' and 'is about' some ('[data about an ontology part](http://purl.obolibrary.org/obo/IAO_0000102)' and ('is about' some '[molecular_function](http://purl.obolibrary.org/obo/GO_0003674) ))
 Cellular Components | 
 Cellular Components Count | 
 Biological Process| 
