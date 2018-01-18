@@ -5100,3 +5100,9 @@ She has another dataset which is only otu's which comes from a wider variety of 
 Also the cryoomics lab in alaska may have whole genome sequencing products from the Arctic. 
 
 idea how to handle the omics info. Get some metagenomes (or metagenome fragments), each associated with a different ENVO term. Do a GO blast to get the go terms associated with an envo term. If this can be in an abundance table do a statistical test like PCA or a machine learning clustering approach to differentiate ENVO terms by their go terms. 
+
+For the OTU data which is dominated by a particular taxa for example epsilons we could annotate it with 'microbial community' primarily composed of some 'epsilonproteobacteria' or which ever. Get different samples from different environments and compare. 
+
+Could also be 'microbial community' primarily composed of some 'epsilonproteobacteria' part of some 'ENVO term'. 
+
+Try this idea: get Jose's otu data with multiple ENVO terms to do OTU's. and Find other data to do the functional analysis? 
