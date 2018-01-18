@@ -264,7 +264,7 @@ For the column: ``Areal Chlorophyll A``: I will have to write another clause to 
 
 Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
 
-data is about some '[DNA sequence data](http://purl.obolibrary.org/obo/OBI_0001573)'
+data is about some '[DNA sequence data](http://purl.obolibrary.org/obo/OBI_0001573)' part of microbial community part of ... envo biome terms
 
 column | post compositional annotation: 
 ---|---| 
