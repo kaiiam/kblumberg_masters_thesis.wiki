@@ -5124,3 +5124,7 @@ Go terms:
 [biological_process](http://purl.obolibrary.org/obo/GO_0008150)
 
 For the datastore's column's for counts of the go term types e.g. ``biological_process count``, we could use  'OBSC:[measured expression level](http://purl.obolibrary.org/obo/OBI_0000101)' and 'is about' some '[biological_process](http://purl.obolibrary.org/obo/GO_0008150)'
+
+There is also '[DNA sequence data](http://purl.obolibrary.org/obo/OBI_0001573)' and '[data about an ontology part](http://purl.obolibrary.org/obo/IAO_0000102)' defined as: *Data about an ontology part is a data item about a part of an ontology, for example a term*
+
+'[operational taxonomic unit matrix](http://purl.obolibrary.org/obo/OBI_0001968)'
