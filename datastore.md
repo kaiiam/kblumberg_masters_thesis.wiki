@@ -16,25 +16,24 @@ All .nt and .ttl files will be merged into a single ``datastore.ttl`` file by wh
 
 # Table of Contents:
 
-[inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients)
+### [inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients)
 
-[physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography)
+### [physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography)
 
-[chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
+### [chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
 
-[global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
+### [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
 
-[biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
+### [biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
 
-[snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
+### [snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
 
-[influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
+### [influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
 
-[ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
+### [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
 
-[functional_genomics](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#functional_genomics)
+## [genomic_data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#genomic_data)
 
-[microbial_taxonomy](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#microbial_taxonomy)
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
 
@@ -267,55 +266,72 @@ Samples 1 and 2 collected from depths of 1244m and 2403m which best correspond t
 Samples 3 and 4 collected from depths of 3531m and 5525m which best correspond to ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027)
 
 
-### molecular_function
+### molecular_function_bathyal
+
+data is about some: ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
 column | post compositional annotation: 
 ---|---| 
 Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
 
-#### molecular_function_bathyal
-
-data is about some: ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
-
-#### molecular_function_abyssal
+### molecular_function_abyssal
 
 data is about some: ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
 
-### cellular_components
+column | post compositional annotation: 
+---|---| 
+Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
+Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+
+
+
+
+### cellular_components_bathyal
+
+data is about some: ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
 column | post compositional annotation: 
 ---|---| 
 Cellular Components | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575)
 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
 
-#### cellular_components_bathyal
 
-data is about some: ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
-
-#### cellular_components_abyssal
+### cellular_components_abyssal
 
 data is about some: ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
 
-### biological_process
+column | post compositional annotation: 
+---|---| 
+Cellular Components | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575)
+Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+
+
+### biological_process_bathyal
+
+data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
 column | post compositional annotation: 
 ---|---| 
 Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
 
-#### biological_process_bathyal
 
-data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
-
-
-#### biological_process_abyssal
+### biological_process_abyssal
 
 data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
 
-### microbial_taxonomy
+column | post compositional annotation: 
+---|---| 
+Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
+Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+
+
+### microbial_taxonomy_bathyal
 
 *in the annotation have classes be an ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) (or part thereof) instead of a ['data matrix'](http://purl.obolibrary.org/obo/OBCS_0000120). Make sure to add query cases for these in the query script.
+
+data is about some: ['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
 column | post compositional annotation: 
 ---|---| 
@@ -327,10 +343,18 @@ Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
 Family | [family](http://purl.obolibrary.org/obo/NCBITaxon_family)
 Genus | [genus](http://purl.obolibrary.org/obo/NCBITaxon_genus)
 
-#### microbial_taxonomy_bathyal
+### microbial_taxonomy_abyssal
 
-data is about some: ['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
-
-#### microbial_taxonomy_abyssal
+*in the annotation have classes be an ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) (or part thereof) instead of a ['data matrix'](http://purl.obolibrary.org/obo/OBCS_0000120). Make sure to add query cases for these in the query script.
 
 data is about some: ['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
+
+column | post compositional annotation: 
+---|---| 
+Sample 1 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
+Sample 2 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
+Phylum | [phylum](http://purl.obolibrary.org/obo/NCBITaxon_phylum)
+Class | [class](http://purl.obolibrary.org/obo/NCBITaxon_class)
+Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
+Family | [family](http://purl.obolibrary.org/obo/NCBITaxon_family)
+Genus | [genus](http://purl.obolibrary.org/obo/NCBITaxon_genus)
