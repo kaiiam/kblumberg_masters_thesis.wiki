@@ -5138,3 +5138,7 @@ In trying to come up with the proper annotations for the metagenome biomes, I wa
 
 In the end it works out to having 2 samples from the ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026) and two from the ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027) according to the current definitions in envo which come from the book ISBN:044482619X Ecosystems of the deep oceans. The depth differentiation definitions Antje provided in her ``geomicrobiology_IV`` lecture are slightly different, there saying bathypelagic goes down to 4000m, where as in Ecosystems of the deep oceans they say the bathypelagic zone goes down to 3000m depth. Thus I've decided to follow the ENVO definitions and classify the station at 3531m as abyssal. which from the Ecosystems of the deep oceans ENVO sets the range between 2500-6000m. 
 
+I believe this is the citation for the NCBI_taxon ontology [Formalization of taxon-based constraints to detect inconsistencies in annotation and ontology development](http://dx.doi.org/10.1186/1471-2105-11-530)
+
+### thesis:
+I should add a section to the introduction talking about webdata/semantic web tech: rdf, rdfs, turtle, N3, owl near where I explain ontologies.  
