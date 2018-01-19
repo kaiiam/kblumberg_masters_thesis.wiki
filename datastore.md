@@ -16,23 +16,23 @@ All .nt and .ttl files will be merged into a single ``datastore.ttl`` file by wh
 
 # Table of Contents:
 
-### [inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients)
+[inorganic_nutrients](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#inorganic_nutrients)
 
-### [physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography)
+[physical_oceanography](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#physical_oceanography)
 
-### [chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
+[chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#chlorophyll_a)
 
-### [global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
+[global_chlorophyll_a](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#global_chlorophyll_a)
 
-### [biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
+[biogenic_particle_flux](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#biogenic_particle_flux)
 
-### [snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
+[snow_height](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#snow_height)
 
-### [influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
+[influence_snow_depth](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#influence_snow_depth)
 
-### [ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
+[ice_algal_chlorophyll](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#ice_algal_chlorophyll)
 
-## [genomic_data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#genomic_data)
+[genomic_data](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/datastore#genomic_data)
 
 
 ### [inorganic_nutrients](https://doi.pangaea.de/10.1594/PANGAEA.834685)
