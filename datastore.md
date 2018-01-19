@@ -267,11 +267,11 @@ Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation
 column | post compositional annotation: 
 ---|---| 
 Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
-Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135)' and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
 Cellular Components | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575)
-Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135)' and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
 Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
-Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135)' and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
 
 #### functional_genomics_hausgarten_bathyal
 
@@ -293,6 +293,13 @@ data is about '[operational taxonomic unit matrix](http://purl.obolibrary.org/ob
 
 column | post compositional annotation: 
 ---|---| 
+Sample 1 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
+Phylum | [phylum](http://purl.obolibrary.org/obo/NCBITaxon_phylum)
+Class | [class](http://purl.obolibrary.org/obo/NCBITaxon_class)
+Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
+Family | [family](http://purl.obolibrary.org/obo/NCBITaxon_family)
+Genus | [genus](http://purl.obolibrary.org/obo/NCBITaxon_genus)
+
 
 #### microbial_taxonomy_hausgarten_bathyal
 
