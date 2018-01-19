@@ -315,6 +315,8 @@ data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_000
 
 ### microbial_taxonomy
 
+*in the annotation have classes be an ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) (or part thereof) instead of a ['data matrix'](http://purl.obolibrary.org/obo/OBCS_0000120). Make sure to add query cases for these in the query script.
+
 column | post compositional annotation: 
 ---|---| 
 Sample 1 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
@@ -325,11 +327,10 @@ Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
 Family | [family](http://purl.obolibrary.org/obo/NCBITaxon_family)
 Genus | [genus](http://purl.obolibrary.org/obo/NCBITaxon_genus)
 
-
 #### microbial_taxonomy_bathyal
 
-data is about some: ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
+data is about some: ['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
 #### microbial_taxonomy_abyssal
 
-data is about some: ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
+data is about some: ['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
