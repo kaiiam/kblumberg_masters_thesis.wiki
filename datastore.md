@@ -264,7 +264,9 @@ For the column: ``Areal Chlorophyll A``: I will have to write another clause to 
 
 Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
 
-data is about some '[DNA sequence data](http://purl.obolibrary.org/obo/OBI_0001573)' part of microbial community part of ... envo biome terms
+data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some SUBCLASSOF:['marine benthic biome'](http://purl.obolibrary.org/obo/ENVO_01000024))))))
+
+envo biome terms
 
 column | post compositional annotation: 
 ---|---| 
