@@ -273,30 +273,17 @@ Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.
 Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135)' and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
 
-#### functional_genomics_hausgarten_1
+#### functional_genomics_hausgarten_bathyal
 
-Collected from a depth of 1244m ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026)
+Collected from a depths of 1244m and 2403m which best correspond to ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026)
 
-data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some SUBCLASSOF:['marine benthic biome'](http://purl.obolibrary.org/obo/ENVO_01000024))))))
+data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
-#### functional_genomics_hausgarten_2
+#### functional_genomics_hausgarten_abyssal
 
-Collected from a depth of 2403m ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026)
+Collected from a depths of 3531m and 5525m which best correspond to ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027)
 
-data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some SUBCLASSOF:['marine benthic biome'](http://purl.obolibrary.org/obo/ENVO_01000024))))))
-
-#### functional_genomics_hausgarten_3
-
-Collected from a depth of 3531m ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027)
-
-data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some SUBCLASSOF:['marine benthic biome'](http://purl.obolibrary.org/obo/ENVO_01000024))))))
-
-#### functional_genomics_hausgarten_4
-
-Collected from a depth of 5525m ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027)
-
-data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some SUBCLASSOF:['marine benthic biome'](http://purl.obolibrary.org/obo/ENVO_01000024))))))
-
+data is about some: ['DNA sequence data'](http://purl.obolibrary.org/obo/OBI_0001573) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
 
 ### microbial_taxonomy
 
@@ -307,10 +294,10 @@ data is about '[operational taxonomic unit matrix](http://purl.obolibrary.org/ob
 column | post compositional annotation: 
 ---|---| 
 
-#### microbial_taxonomy_hausgarten_1
+#### microbial_taxonomy_hausgarten_bathyal
 
-#### microbial_taxonomy_hausgarten_2
+data is about some: ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
 
-#### microbial_taxonomy_hausgarten_3
+#### microbial_taxonomy_hausgarten_abyssal
 
-#### microbial_taxonomy_hausgarten_4
+data is about some: ['operational taxonomic unit matrix'](http://purl.obolibrary.org/obo/OBI_0001968) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
