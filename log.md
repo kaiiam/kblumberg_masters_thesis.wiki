@@ -108,6 +108,7 @@
 [16.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#160118),
 [17.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#170118),
 [18.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#180118),
+[19.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190118),
 
 
 # 19.09.17
@@ -5128,3 +5129,7 @@ For the datastore's column's for counts of the go term types e.g. ``biological_p
 There is also '[DNA sequence data](http://purl.obolibrary.org/obo/OBI_0001573)' and '[data about an ontology part](http://purl.obolibrary.org/obo/IAO_0000102)' defined as: *Data about an ontology part is a data item about a part of an ontology, for example a term*
 
 '[operational taxonomic unit matrix](http://purl.obolibrary.org/obo/OBI_0001968)'
+
+# 19.01.18
+
+I'm really surprised that GO doesn't seem to make sure of the BFO upper level terms. The hierarchy is super shallow, it only has the classes: Molecular Function, Cellular Components, Biological Process, as subclasses of Thing. No entity, occurrent or contintuant classes. They claim to be aligned to BFO but are they really?
