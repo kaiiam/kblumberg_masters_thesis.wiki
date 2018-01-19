@@ -337,6 +337,7 @@ column | post compositional annotation:
 ---|---| 
 Sample 1 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
 Sample 2 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
+Domain | ([Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2) or [Archaea](http://purl.obolibrary.org/obo/NCBITaxon_2157) or [Eukaryota](http://purl.obolibrary.org/obo/NCBITaxon_2759))
 Phylum | [phylum](http://purl.obolibrary.org/obo/NCBITaxon_phylum)
 Class | [class](http://purl.obolibrary.org/obo/NCBITaxon_class)
 Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
@@ -353,7 +354,7 @@ column | post compositional annotation:
 ---|---| 
 Sample 1 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
 Sample 2 Operational Taxonomic Unit Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['community species diversity'](http://purl.obolibrary.org/obo/PCO_0000019) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004))))
-Domain | []()
+Domain | ([Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2) or [Archaea](http://purl.obolibrary.org/obo/NCBITaxon_2157) or [Eukaryota](http://purl.obolibrary.org/obo/NCBITaxon_2759))
 Phylum | [phylum](http://purl.obolibrary.org/obo/NCBITaxon_phylum)
 Class | [class](http://purl.obolibrary.org/obo/NCBITaxon_class)
 Order | [order](http://purl.obolibrary.org/obo/NCBITaxon_order)
