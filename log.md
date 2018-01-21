@@ -109,6 +109,7 @@
 [17.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#170118),
 [18.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#180118),
 [19.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190118),
+[21.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210118),
 
 
 # 19.09.17
@@ -5142,3 +5143,10 @@ I believe this is the citation for the NCBI_taxon ontology [Formalization of tax
 
 ### thesis:
 I should add a section to the introduction talking about webdata/semantic web tech: rdf, rdfs, turtle, N3, owl near where I explain ontologies.  
+
+# 21.01.18
+
+Useful pandoc/latex stuff:
+
+[page for yaml headers in pandoc](https://stackoverflow.com/questions/26395374/what-can-i-control-with-yaml-header-options-in-pandoc) [bold font in latex](https://tex.stackexchange.com/questions/41681/correct-way-to-bold-italicize-text#41718) [title size in template ](https://tex.stackexchange.com/questions/128153/how-can-i-change-the-font-size-of-the-title-and-the-font-size-of-the-authors-in#128154) [latex center](https://tex.stackexchange.com/questions/23650/when-should-we-use-begincenter-instead-of-centering#23653) [In Pandoc, how do I add a newline between authors through the YAML metablock without modifying the template?](https://stackoverflow.com/questions/32512790/in-pandoc-how-do-i-add-a-newline-between-authors-through-the-yaml-metablock-wit#32525849) but this didn't quite work as expected so I had to use a [minipage](https://www.tug.org/tutorials/latex2e/minipage.html) instead of a [parbox](https://www.tug.org/tutorials/latex2e/$5cparbox.html)
+
