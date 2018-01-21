@@ -5157,3 +5157,5 @@ for [fonts](https://tex.stackexchange.com/questions/234786/how-to-set-a-font-fam
 [page for pandoc tricks](https://github.com/jgm/pandoc/wiki/Pandoc-Tricks) maybe useful. 
 
 for the lstset it's the ``basicstyle=\ttfamily`` that makes the line numbers not play nice when copy pasting the code block. But it's not just this. Thus I'll keep using ``--listings --pdf-engine=xelatex`` with the lstset setting in the ``metadata.yaml`` file. [Really useful page to have multiple listings styles](https://tex.stackexchange.com/questions/25471/how-to-use-different-lstset-settings-for-listings#25472), I ended up going with removing this line ``\lstset{language=SPARQL}`` from the ``metadata.yaml`` and I just add this in the text before the text box, with language=Python or SPARQL to get the beautiful text box effects. This is further documented in the [listings docs](http://www.texdoc.net/texmf-dist/doc/latex/listings/listings.pdf), Language can also be ``R`` I'll include any R scripts like when I do the ecological analysis PCA on the go terms. 
+
+Finally another useful [latex template](http://www.latextemplates.com/template/arsclassica-article) example. 
