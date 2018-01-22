@@ -5174,4 +5174,6 @@ Also mabye useful [research in germany](www.research-in-germany.org/funding_phd)
 
 [POLMAR Helmholtz Graduate School for Polar and Marine Research](http://polmar.awi.de/) 
 
-[pandoc references before apendix](https://stackoverflow.com/questions/16427637/pandoc-insert-appendix-after-bibliography#16428699)
+[pandoc references before apendix](https://stackoverflow.com/questions/16427637/pandoc-insert-appendix-after-bibliography#16428699) Got it to work, theoretically I now have almost all the correct formating figured out. Minus the font, I'll have to figure out how to use a good font like Times New Roman. 
+
+[Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/). I'd like to make my own blog page, post some tech stuff such as sparql queries, doi2bib etc. Ideally I'd like to host my masters thesis code there for people to download and try for themselves, to use as an adversistment for myself as a data scientists. This would be following the advice of [David Robinson](http://varianceexplained.org/r/start-blog/) as suggested by Matt. I'd post my first page and ask David to re-tweet it for me as he said he would do for beginning data scientists. 
