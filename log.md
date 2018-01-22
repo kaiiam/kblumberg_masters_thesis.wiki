@@ -111,6 +111,9 @@
 [19.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#190118),
 [21.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#210118),
 
+**week 15:**
+[22.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220118),
+
 
 # 19.09.17
 
@@ -5159,3 +5162,16 @@ for [fonts](https://tex.stackexchange.com/questions/234786/how-to-set-a-font-fam
 for the lstset it's the ``basicstyle=\ttfamily`` that makes the line numbers not play nice when copy pasting the code block. But it's not just this. Thus I'll keep using ``--listings --pdf-engine=xelatex`` with the lstset setting in the ``metadata.yaml`` file. [Really useful page to have multiple listings styles](https://tex.stackexchange.com/questions/25471/how-to-use-different-lstset-settings-for-listings#25472), I ended up going with removing this line ``\lstset{language=SPARQL}`` from the ``metadata.yaml`` and I just add this in the text before the text box, with language=Python or SPARQL to get the beautiful text box effects. This is further documented in the [listings docs](http://www.texdoc.net/texmf-dist/doc/latex/listings/listings.pdf), Language can also be ``R`` I'll include any R scripts like when I do the ecological analysis PCA on the go terms. 
 
 Finally another useful [latex template](http://www.latextemplates.com/template/arsclassica-article) example. 
+
+
+# 22.01.18
+
+Funding, to potentially work on Anya's group. [DAAD scholarships](https://www.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=4&origin=44&subjectGrps=C&daad=1&q=&page=2&back=1)
+
+Also mabye useful [research in germany](www.research-in-germany.org/funding_phd)
+
+[Helmholtz Research Schools and Graduate Schools](http://www.research-in-germany.org/en/research-funding/funding-programmes/helmholtz-international-helmholtz-research-schools-and-graduate-schools.html) maybe we could write a phd proposal to the Helmholtz Research School or Graduate School, assuming AWI has one. 
+
+[POLMAR Helmholtz Graduate School for Polar and Marine Research](http://polmar.awi.de/) 
+
+[pandoc references before apendix](https://stackoverflow.com/questions/16427637/pandoc-insert-appendix-after-bibliography#16428699)
