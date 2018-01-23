@@ -5194,3 +5194,22 @@ Last night I basically finished the formating pandoc latex stuff, the only possi
 I emailed the dbpedia-discussion@lists.sourceforge.net, reposting the [message I put on the tracker](https://github.com/dbpedia/ontology-tracker/issues/27) 2 weeks ago, hopefully someone will notice. I say a masters student from the czech republic frantically begging for editor rights saying they didn't respond for a month so we'll see, hopefully it was on the ignored issue tracker for a month not a month long ignored email.
 
 Goal for today figure out the querying issue for the ``Snow Height Mean`` column. If successful annotate the rest of the ``snow_height`` and ``influence_snow_depth``.
+
+Querying the restriction ``(W1 and W2 ... and 'any property' min N (X1 and X2 ... and  'any property' some (Y1 and Y2 and ... 'any property' some Z)))``
+
+When I get into the owl class representing the ``min 2`` 
+
+```
+[ rdf:type owl:Restriction ;
+owl:onProperty <http://purl.obolibrary.org/obo/IAO_0000136> ;
+owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+owl:onClass [ ...
+```
+
+``/rdf:rest*/rdf:first/owl:onProperty`` gets the ``http://purl.obolibrary.org/obo/IAO_0000136``
+
+but ``/rdf:rest*/rdf:first/rdf:rest*/rdf:first/`` does not. My understanding (of the logic) is that  if I called rest/first/onProp then rest/first/rest/first should also get the onProp. 
+
+I just realized that in the ``some`` case ``/rdf:rest*/rdf:first`` doesn't get the ``owl:onProperty X`` I've been infact neglecting to query for these, doing so may actually be acceptable for my purposes. As when I mobilize data annotated with ``pressure and ('inheres in' some atmosphere)`` I strongly suspect (at least for now) that I'll only be querying for things that are pressure and atmosphere together, not necessarily the 'inheres in' part. Now I know that I'm not doing this. I'll make a [issue](https://github.com/kaiiam/kblumberg_masters_thesis/issues/24) here that I could address this if is seems pertinent but I will skip it for now. 
+
+The important thing to note about querying restrictions is that it replaces ``owl:someValuesFrom`` with ``owl:onClass``. I finished the query cases for the ``Snow Height Mean`` column. Now on to annotate the rest of the data set and then the ``influence_snow_depth`` dataset.  
