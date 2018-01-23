@@ -113,6 +113,7 @@
 
 **week 15:**
 [22.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220118),
+[23.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#230118),
 
 
 # 19.09.17
@@ -5185,3 +5186,11 @@ I tested both texgyreschola and texgyrepagella. I prefer texgyreschola. It does 
 Many fonts are available at the [latex FontCatalogue](http://www.tug.dk/FontCatalogue/) tried [latinmodernroman](http://www.tug.dk/FontCatalogue/latinmodernroman/) which is really similar to the default computer modern, it's a variation on it, which I kindof prefer to texgyreschola. 
 
 and tried [stix](http://www.tug.dk/FontCatalogue/stix/) which is suppose to be like Times. It really looks like times new roman, and I like it. I'm going to go with it. Acording this [](https://tex.stackexchange.com/questions/59702/suggest-a-nice-font-family-for-my-basic-latex-template-text-and-math#59706) it is used for the ``mathptmx`` latex package. Finally [how to access folders in yaml metadata](https://conda.io/docs/user-guide/tasks/build-packages/define-metadata.html)
+
+# 23.01.18
+
+Last night I basically finished the formating pandoc latex stuff, the only possible remaining thing would be to have the uneven left/right margins to print. 
+
+I emailed the dbpedia-discussion@lists.sourceforge.net, reposting the [message I put on the tracker](https://github.com/dbpedia/ontology-tracker/issues/27) 2 weeks ago, hopefully someone will notice. I say a masters student from the czech republic frantically begging for editor rights saying they didn't respond for a month so we'll see, hopefully it was on the ignored issue tracker for a month not a month long ignored email.
+
+Goal for today figure out the querying issue for the ``Snow Height Mean`` column. If successful annotate the rest of the ``snow_height`` and ``influence_snow_depth``.
