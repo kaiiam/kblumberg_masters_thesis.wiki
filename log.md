@@ -5177,3 +5177,11 @@ Also mabye useful [research in germany](www.research-in-germany.org/funding_phd)
 [pandoc references before apendix](https://stackoverflow.com/questions/16427637/pandoc-insert-appendix-after-bibliography#16428699) Got it to work, theoretically I now have almost all the correct formating figured out. Minus the font, I'll have to figure out how to use a good font like Times New Roman. 
 
 [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/). I'd like to make my own blog page, post some tech stuff such as sparql queries, doi2bib etc. Ideally I'd like to host my masters thesis code there for people to download and try for themselves, to use as an adversistment for myself as a data scientists. This would be following the advice of [David Robinson](http://varianceexplained.org/r/start-blog/) as suggested by Matt. I'd post my first page and ask David to re-tweet it for me as he said he would do for beginning data scientists. 
+
+Palatino is theoretically a nice font. Post on [Using Palatino and Euler Math](https://tex.stackexchange.com/questions/84770/using-palatino-and-euler-math#84853) suggests using [TeX Gyre Pagella](http://www.tug.dk/FontCatalogue/texgyrepagella/) as Palatino like font. Try it with this page on [setting a font family with pandoc](https://tex.stackexchange.com/questions/234786/how-to-set-a-font-family-with-pandoc#234796)
+
+I tested both texgyreschola and texgyrepagella. I prefer texgyreschola. It does a better job at bolding than texgyrepagella and the default latex font: Computer Modern. 
+
+Many fonts are available at the [latex FontCatalogue](http://www.tug.dk/FontCatalogue/) tried [latinmodernroman](http://www.tug.dk/FontCatalogue/latinmodernroman/) which is really similar to the default computer modern, it's a variation on it, which I kindof prefer to texgyreschola. 
+
+and tried [stix](http://www.tug.dk/FontCatalogue/stix/) which is suppose to be like Times. It really looks like times new roman, and I like it. I'm going to go with it. Acording this [](https://tex.stackexchange.com/questions/59702/suggest-a-nice-font-family-for-my-basic-latex-template-text-and-math#59706) it is used for the ``mathptmx`` latex package. Finally [how to access folders in yaml metadata](https://conda.io/docs/user-guide/tasks/build-packages/define-metadata.html)
