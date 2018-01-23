@@ -5219,3 +5219,5 @@ I finished the ttl files for those data with everything queryable (besides the `
 I suspected the problem was that the go terms in the ``Molecular Function`` column for example ``GO:0016887`` may be the issue with the ``:`` so I tried removing that column but the but persits. Hence I suspect the .ttl file's columns annotations. I previously had it working when it was just the csv's annotation. I'll redo that whole thing from scratch to try to fix the bug, because when I examined it I coudln't find any obvious error. 
 
 Next, once that's solved, I'll have to write a little script maybe a bash function to convert the go terms from the current ``GO:0016887`` format to ``http://purl.obolibrary.org/obo/GO_0016887`` should be fairly simple put the beginning of the purl in front and replace the ``:`` with ``_``. 
+
+Solved the issue above, I probably used the csv file annotation template instead of the column annotation template. Got all 3 columns working, just a silly error on my part earlier. Tomorrow finish the rest of the genomic data ttl files then fix the GO term formatting. 
