@@ -5274,4 +5274,6 @@ Next change the .ttl files to ``_annotation.ttl``
 
 I noticed in the change to ``create_rdf_triples_from_csv_files.py`` I didn't change from ntriples to turtle. Also fixed this in the original script. Doing so created nt formatted files which were only named .ttl. Doing so really reduces the size of the data files. for example physical_oceanography.nt is 273.8MB, 662415 lines long, whereas physical_oceanography.ttl is 176.3MB and 837765.
 
-trying to run ``merge_triples_to_datastore.py`` on all files started 27 after. It isn't slowing my computer down nearly as much as running it on the nt files. 
+trying to run ``merge_triples_to_datastore.py`` on all files started 27 after. It isn't slowing my computer down nearly as much as running it on the nt files. Finished 36 after. ~10 mins not to bad, however I notice the datastore.ttl was created at 35 after, which means reading and parsing and rewriting the entire datastore.ttl took a minute, whereas, writing out all the .ttl files to a ``temp_datastore.ttl`` file took the majority of the time. I can probably get a serious runtime improvement if instead of writing all lines of all ttl files to the tempfile, I called graph.parse() on the list of ttl files. skiping the writing out step. I call graph.serialize() afterward anywhere which is where the annotation files get matched up with their csv. 
+
+Final ``datastore.ttl`` is only 114.8 MB not bad considering I previously had .nt files which were larger. 
