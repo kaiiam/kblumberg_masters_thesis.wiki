@@ -5227,6 +5227,8 @@ Solved the issue above, I probably used the csv file annotation template instead
 
 Goal 1: finish annotation of genomic data sets (ttl files). **DONE**
 
-Goal 2: Deal with converting the GO purls. (I could do this in a python script to practice/figure out how to do the next steps with the ``annotation_of_data_files.py`` to make it take a input column number. 
+Goal 2: Deal with converting the GO purls. (I could do this in a python script to practice/figure out how to do the next steps with the ``annotation_of_data_files.py`` to make it take a input column number. **DONE** I just quickly did it find/replace with sublime text. 
 
-Goal 3: work on ``annotation_of_data_files.py`` 
+Goal 3: Get the proper csv data into the csv file (now that the headers and ttl's are complete). Bring it all together as a completed datastore. 
+
+Goal 4: work on ``annotation_of_data_files.py`` 
