@@ -235,7 +235,7 @@ Old idea could also make classes for the **sea ice texture class** mentioned in 
 For the column: ``Areal Chlorophyll A``: we intended to use the term: [water-based planetary surface](http://purl.obolibrary.org/obo/ENVO_01001193) however it isn't on ontobee, hence I guess it hasn't been released yet, so I will instead use ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)
 
 
-#### [ice_algal_chlorophyll_MYI](https://doi.pangaea.de/10.1594/PANGAEA.842359)
+#### [ice_algal_chlorophyll_myi](https://doi.pangaea.de/10.1594/PANGAEA.842359)
 
 Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073))
 
@@ -256,7 +256,7 @@ Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inh
 Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073)
 
 
-#### [ice_algal_chlorophyll_FYI](https://doi.org/10.1594/PANGAEA.842363)
+#### [ice_algal_chlorophyll_fyi](https://doi.org/10.1594/PANGAEA.842363)
 
 Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071))
 
