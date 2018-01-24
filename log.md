@@ -5235,3 +5235,11 @@ Goal 4: work on ``annotation_of_data_files.py``
 
 I noticed in the original global_chlorophyll_a csv file, there are columns for ``Reference (database/cruise)`` and ``Reference (paper or URL)``. I'll incorporate the latter in an extra column in the csv file ``Database Cross Reference`` with the annotation [hasDbXref](http://www.geneontology.org/formats/oboInOwl#hasDbXref), this way I can have a competency question about get me any data about 'chlorophyll a' and get me any reference doi's or links to database and or publications associated with the data. This way people's publications can be exposed in the machine 
 readable layer, just asking for data about 'chlorophyll a' and geting back a link to specific doi's. Could do this for a subset of the data to make the point because there are a lot of reference to datasets here. I will make these dbxrefs as space delimited lists within the csv file's last column. I'm not sure if this is the best idea but I'll try it for now can fix it later if need be. 
+
+While doing this I notice some errors in the metadata.
+
+1) There is no Peeken and Hoffmann (2014a) listed in the metadata, I went to pangeae and figured it out it should be [this pangaea publication](https://doi.org/10.1594/PANGAEA.869829)
+
+2) Some of the values had ``Peeken and Quack (1017)`` instead of 2017 (most were correct but the last couple were wrong. 
+
+3) The meta data only contained one Taylor et al. 2011, but has (2011a and 2011b). There are 51 Taylor et al 2011 datasets on pangaea.  hence I'm not sure data set is Taylor et al. (2011b). For my purposes I'll only use the one that's there and omit b but perhaps if we fix this later we can bring this up.  
