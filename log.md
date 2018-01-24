@@ -114,6 +114,7 @@
 **week 15:**
 [22.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220118),
 [23.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#230118),
+[24.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#240118),
 
 
 # 19.09.17
@@ -5221,3 +5222,11 @@ I suspected the problem was that the go terms in the ``Molecular Function`` colu
 Next, once that's solved, I'll have to write a little script maybe a bash function to convert the go terms from the current ``GO:0016887`` format to ``http://purl.obolibrary.org/obo/GO_0016887`` should be fairly simple put the beginning of the purl in front and replace the ``:`` with ``_``. 
 
 Solved the issue above, I probably used the csv file annotation template instead of the column annotation template. Got all 3 columns working, just a silly error on my part earlier. Tomorrow finish the rest of the genomic data ttl files then fix the GO term formatting. 
+
+# 24.01.18
+
+Goal 1: finish annotation of genomic data sets (ttl files). 
+
+Goal 2: Deal with converting the GO purls. (I could do this in a python script to practice/figure out how to do the next steps with the ``annotation_of_data_files.py`` to make it take a input column number. 
+
+Goal 3: work on ``annotation_of_data_files.py`` 
