@@ -5243,3 +5243,4 @@ While doing this I notice some errors in the metadata.
 2) Some of the values had ``Peeken and Quack (1017)`` instead of 2017 (most were correct but the last couple were wrong. 
 
 3) The meta data only contained one Taylor et al. 2011, but has (2011a and 2011b). There are 51 Taylor et al 2011 datasets on pangaea.  hence I'm not sure data set is Taylor et al. (2011b). For my purposes I'll only use the one that's there and omit b but perhaps if we fix this later we can bring this up.  
+
