@@ -138,7 +138,7 @@ Total Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_
 Diatom Chlorophyll A | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Bacillariophyta](http://purl.obolibrary.org/obo/NCBITaxon_2836))))
 Haptophyte Chlorophyll A | ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Coccolithales](http://purl.obolibrary.org/obo/NCBITaxon_418917))))
 Prokaryote Chlorophyll A  |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2))))
-
+Database Cross Reference | [hasDbXref](http://www.geneontology.org/formats/oboInOwl#hasDbXref)
 
 The paper mentions that the cyanobacterial chlorophyll a fraction is actually all prokaryotes. Thus the column ``Prok Chl A`` is not ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [Cyanobacteria](http://purl.obolibrary.org/obo/NCBITaxon_1117))))
 
