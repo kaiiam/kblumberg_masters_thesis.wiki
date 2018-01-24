@@ -5271,3 +5271,7 @@ This simple fix seems to work, I noticed a bug ``biogenic_particle_flux_annotati
 Made the change ``create_rdf_triples_from_csv_files.py`` in it's original working dir, so the original source copy is updated. 
 
 Next change the .ttl files to ``_annotation.ttl``
+
+I noticed in the change to ``create_rdf_triples_from_csv_files.py`` I didn't change from ntriples to turtle. Also fixed this in the original script. Doing so created nt formatted files which were only named .ttl. Doing so really reduces the size of the data files. for example physical_oceanography.nt is 273.8MB, 662415 lines long, whereas physical_oceanography.ttl is 176.3MB and 837765.
+
+trying to run ``merge_triples_to_datastore.py`` on all files started 27 after. It isn't slowing my computer down nearly as much as running it on the nt files. 
