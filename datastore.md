@@ -224,20 +224,21 @@ Pending the release of the cryoMIxS PR I can use the following post-composition 
 
 ['physical quality'](http://purl.obolibrary.org/obo/PATO_0001018) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999) and (['adjacent to'](http://purl.obolibrary.org/obo/RO_0002220) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))))
 
-### [ice_algal_chlorophyll](https://doi.pangaea.de/10.1594/PANGAEA.842359)
+### ice_algal_chlorophyll
 
 Comparing Springtime Ice-Algal Chlorophyll a and Physical Properties of Multi-Year and First-Year Sea Ice from the Lincoln Sea, Lange et al 2015 [collection of datasets here](https://doi.pangaea.de/10.1594/PANGAEA.842377) link to paper [here](https://doi.org/10.1371/journal.pone.0122418)
+
+I'll take two datasets out of this collection one about multi year ice and one about first year ice, so I can enhance my competency question to be data about subclasses of [sea ice](http://purl.obolibrary.org/obo/ENVO_00002200)
+
+Old idea could also make classes for the **sea ice texture class** mentioned in the paper in table 2. probaly won't get to this. 
 
 ```
 any23 rover -t -p -f ntriples -o ice_algal_chlorophyll.nt ice_algal_chlorophyll.csv
 ```
 
+#### [ice_algal_chlorophyll_MYI](https://doi.pangaea.de/10.1594/PANGAEA.842359)
+
 Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)) * I will have to add a case for this to the query script. 
-
-
-//the column **Depth ice/snow [m]** is probably about snow depth or ice depth. I'll have to figure out to to post compose an annotation using or. Maybe with an equivalence class see ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/working/envo_rdf.owl`` 
-
-could also make classes for the **sea ice texture class** mentioned in the paper in table 2. 
 
 column | post compositional annotation: 
 ---|---| 
@@ -256,6 +257,11 @@ Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inh
 Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
 
 For the column: ``Areal Chlorophyll A``: we intended to use the term: [water-based planetary surface](http://purl.obolibrary.org/obo/ENVO_01001193) however it isn't on ontobee, hence I guess it hasn't been released yet, so I will instead use ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)
+
+#### [ice_algal_chlorophyll_FYI](https://doi.org/10.1594/PANGAEA.842363)
+
+
+
 
 ## genomic_data
 
