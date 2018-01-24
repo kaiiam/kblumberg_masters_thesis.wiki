@@ -5246,6 +5246,22 @@ While doing this I notice some errors in the metadata.
 
 This competency question can be extended to ask how many papers have been published which use this data. Then talk about the importance of an institute like AWI being about to ask such questions, would go a long way toward answering questions like how many papers did AWI publish last year, recall Anjte asking Pier such a question recently. 
 
-The ``merge_triples_to_datastore.py`` runs pretty slowly with the ``global_chlorophyll_a.csv`` data as there are 91290 rows. I was worried it was going to throw a ram or memory error but it didn't my computer finally got a workout. I think it's interesting to note that for this global_chlorophyll example the .nt file is 79M while the datastore which is the .nt + the .ttl annotation file stored in the much more compact ttl format is only 17M. I can probably talk about this difference between storing files as .nt and .ttl. I may consider changing the .nt files to .ttl and rename the .ttl annotation files as to run the ``merge_triples_to_datastore.py`` faster or if it breaks when running on all the data. 
+The ``merge_triples_to_datastore.py`` runs pretty slowly with the ``global_chlorophyll_a.csv`` data as there are 91290 data points. I was worried it was going to throw a ram or memory error but it didn't my computer finally got a workout. I think it's interesting to note that for this global_chlorophyll example the .nt file is 79M while the datastore which is the .nt + the .ttl annotation file stored in the much more compact ttl format is only 17M. I can probably talk about this difference between storing files as .nt and .ttl. I may consider changing the .nt files to .ttl and rename the .ttl annotation files as to run the ``merge_triples_to_datastore.py`` faster or if it breaks when running on all the data. 
 
 running the ``annotation_of_data_files.py`` file on this datastore also takes a bit on my computer. 
+
+it takes about 2 minutes with the influence of snow depth dataset with 124320 data points. I think it would be best to modify the ``create_rdf_triples_from_csv_files.py`` script to output .ttl files instead of .nt files. The former are much more compact, and will take less time to process in the next script: ``merge_triples_to_datastore.py`` which has the line: ``f.write(''.join([line for line in fileinput.input(selected_files)]))``. Less lines in a ttl file will mean better runtime. 
+
+Hence in file: ``create_rdf_triples_from_csv_files.py`` Change 
+```
+#run any23 rover for all csv files
+for f in file_names :
+    run('any23 rover -t -p -f ntriples -o %s.nt %s.csv' % (f, f))
+```
+to:
+```
+#run any23 rover for all csv files
+for f in file_names :
+    run('any23 rover -t -p -f ntriples -o %s.ttl %s.csv' % (f, f))
+```
+I'll do this in a test environment with a couple small test files. to make sure this doesn't screw up because the annotation files are also .ttl, I think I'll have to rename all of them by adding ``_annotation.ttl`` so they don't overlap with the data.ttl files. 
