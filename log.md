@@ -5265,3 +5265,9 @@ for f in file_names :
     run('any23 rover -t -p -f ntriples -o %s.ttl %s.csv' % (f, f))
 ```
 I'll do this in a test environment with a couple small test files. to make sure this doesn't screw up because the annotation files are also .ttl, I think I'll have to rename all of them by adding ``_annotation.ttl`` so they don't overlap with the data.ttl files. 
+
+This simple fix seems to work, I noticed a bug ``biogenic_particle_flux_annotation.ttl`` is missing the annotation for ``Sample Label`` Fixed this.
+
+Made the change ``create_rdf_triples_from_csv_files.py`` in it's original working dir, so the original source copy is updated. 
+
+Next change the .ttl files to ``_annotation.ttl``
