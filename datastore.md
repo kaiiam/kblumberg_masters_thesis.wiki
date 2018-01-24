@@ -232,34 +232,49 @@ I'll take two datasets out of this collection one about multi year ice and one a
 
 Old idea could also make classes for the **sea ice texture class** mentioned in the paper in table 2. probaly won't get to this. 
 
-```
-any23 rover -t -p -f ntriples -o ice_algal_chlorophyll.nt ice_algal_chlorophyll.csv
-```
+For the column: ``Areal Chlorophyll A``: we intended to use the term: [water-based planetary surface](http://purl.obolibrary.org/obo/ENVO_01001193) however it isn't on ontobee, hence I guess it hasn't been released yet, so I will instead use ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)
+
 
 #### [ice_algal_chlorophyll_MYI](https://doi.pangaea.de/10.1594/PANGAEA.842359)
 
-Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)) * I will have to add a case for this to the query script. 
+Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073))
 
 column | post compositional annotation: 
 ---|---| 
 Identification | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
 Site | [site](http://purl.obolibrary.org/obo/BFO_0000029)
-Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
-Ice Or Snow Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
-Minimum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
-Maximum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073)
+Ice Or Snow Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Minimum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Maximum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Chlorophyll A Concentration |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))
+Areal Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)))))
+Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [meltwater](http://purl.obolibrary.org/obo/ENVO_01000722))))
+Ice Or Snow Temperature | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['brine'](http://purl.obolibrary.org/obo/ENVO_00003044) )
+Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073))
+Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['multiyear ice'](http://purl.obolibrary.org/obo/ENVO_03000073)
+
+
+#### [ice_algal_chlorophyll_FYI](https://doi.org/10.1594/PANGAEA.842363)
+
+Data is about: (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071))
+
+column | post compositional annotation: 
+---|---| 
+Identification | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some [specimen](http://purl.obolibrary.org/obo/OBI_0100051)
+Site | [site](http://purl.obolibrary.org/obo/BFO_0000029)
+Sea Ice Type | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071)
+Ice Or Snow Depth |  [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Minimum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
+Maximum Ice Or Snow Depth | [depth](http://purl.obolibrary.org/obo/PATO_0001595) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Chlorophyll A Concentration |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))
 Areal Chlorophyll A |  ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)))))
 Salinity | [osmolarity](http://purl.obolibrary.org/obo/PATO_0001655) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some [meltwater](http://purl.obolibrary.org/obo/ENVO_01000722))))
 Ice Or Snow Temperature | [temperature](http://purl.obolibrary.org/obo/PATO_0000146) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) or ['snow'](http://purl.obolibrary.org/obo/ENVO_01000406)))
 Brine Volume | ['volume'](http://purl.obolibrary.org/obo/PATO_0000918) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['brine'](http://purl.obolibrary.org/obo/ENVO_00003044) )
-Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) )
-Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200)
-
-For the column: ``Areal Chlorophyll A``: we intended to use the term: [water-based planetary surface](http://purl.obolibrary.org/obo/ENVO_01001193) however it isn't on ontobee, hence I guess it hasn't been released yet, so I will instead use ['liquid planetary surface'](http://purl.obolibrary.org/obo/ENVO_01000636)
-
-#### [ice_algal_chlorophyll_FYI](https://doi.org/10.1594/PANGAEA.842363)
-
+Texture | ['morphology'](http://purl.obolibrary.org/obo/PATO_0000051) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071))
+Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_0000024) and ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['first year ice'](http://purl.obolibrary.org/obo/ENVO_03000071)
 
 
 
