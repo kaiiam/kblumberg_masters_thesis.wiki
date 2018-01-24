@@ -5225,7 +5225,7 @@ Solved the issue above, I probably used the csv file annotation template instead
 
 # 24.01.18
 
-Goal 1: finish annotation of genomic data sets (ttl files). 
+Goal 1: finish annotation of genomic data sets (ttl files). **DONE**
 
 Goal 2: Deal with converting the GO purls. (I could do this in a python script to practice/figure out how to do the next steps with the ``annotation_of_data_files.py`` to make it take a input column number. 
 
