@@ -5244,3 +5244,4 @@ While doing this I notice some errors in the metadata.
 
 3) The meta data only contained one Taylor et al. 2011, but has (2011a and 2011b). There are 51 Taylor et al 2011 datasets on pangaea.  hence I'm not sure data set is Taylor et al. (2011b). For my purposes I'll only use the one that's there and omit b but perhaps if we fix this later we can bring this up.  
 
+This competency question can be extended to ask how many papers have been published which use this data. Then talk about the importance of an institute like AWI being about to ask such questions, would go a long way toward answering questions like how many papers did AWI publish last year, recall Anjte asking Pier such a question recently. 
