@@ -5232,3 +5232,6 @@ Goal 2: Deal with converting the GO purls. (I could do this in a python script t
 Goal 3: Get the proper csv data into the csv file (now that the headers and ttl's are complete). Bring it all together as a completed datastore. 
 
 Goal 4: work on ``annotation_of_data_files.py`` 
+
+I noticed in the original global_chlorophyll_a csv file, there are columns for ``Reference (database/cruise)`` and ``Reference (paper or URL)``. I'll incorporate the latter in an extra column in the csv file ``Database Cross Reference`` with the annotation [hasDbXref](http://www.geneontology.org/formats/oboInOwl#hasDbXref), this way I can have a competency question about get me any data about 'chlorophyll a' and get me any reference doi's or links to database and or publications associated with the data. This way people's publications can be exposed in the machine 
+readable layer, just asking for data about 'chlorophyll a' and geting back a link to specific doi's. Could do this for a subset of the data to make the point because there are a lot of reference to datasets here. I will make these dbxrefs as space delimited lists within the csv file's last column. I'm not sure if this is the best idea but I'll try it for now can fix it later if need be. 
