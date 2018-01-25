@@ -548,3 +548,5 @@ I could write a series of functions such as: "query for data about any of these 
 The third case could be cool for example querying for any data annotated with a grouping of two or more of these terms: 'chlorophyll a', 'sea water', 'multiyear ice' would yield data about ``Chlorophyll A Concentration`` from ``ice_algal_chlorophyll_myi``, ``Total Chlorophyll A`` from ``global_chlorophyll_a`` ... could be an interesting idea. 
 
 Separated the log into this new page as it was having trouble rendering on github. 
+
+I have saved this query as ``query_annotation_of_data_files_columns_logical_AND.rq``
