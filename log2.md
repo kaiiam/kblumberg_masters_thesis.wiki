@@ -1,3 +1,4 @@
+# Table of contents 
 **week 14:**
 [08.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#080118),
 [09.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090118),
@@ -545,3 +546,5 @@ which is about both.
 I could write a series of functions such as: "query for data about any of these input purls", "query for data about  all of these input purls" (the **logical and** case I just described), "query for data about any 2 of these terms being together in an annotation."
 
 The third case could be cool for example querying for any data annotated with a grouping of two or more of these terms: 'chlorophyll a', 'sea water', 'multiyear ice' would yield data about ``Chlorophyll A Concentration`` from ``ice_algal_chlorophyll_myi``, ``Total Chlorophyll A`` from ``global_chlorophyll_a`` ... could be an interesting idea. 
+
+Separated the log into this new page as it was having trouble rendering on github. 
