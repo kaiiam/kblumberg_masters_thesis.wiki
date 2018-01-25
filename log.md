@@ -5305,3 +5305,38 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_myi.csvArealChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_myi.csvChlorophyllAConcentration | http://purl.obolibrary.org/obo/CHEBI_18230
 ```
+
+working on querying the datastore, in query file ``query_annotation_of_data_files_working.rq``, the following lines allow us to grab all data in a given csvColumn:
+
+```
+?row a ns1:rfc4180Row ;
+  ?c ?x .
+```
+where ?c is the column. This says get me any thing which is a row which has such column and return its value. 
+
+also added``(group_concat(DISTINCT ?value; separator=", ") as ?value)`` to the select clause. 
+
+This done with a values block will get a column which is about the list of input values anded together. Which works for a query like "give me all data about sea ice, multiyear ice, first year ice or chlorophyll a"
+
+Unfortunately, this doesn't work for a query like "give me data about marine snow **AND** calcium carbonate?". Fortunately, however, I figured out a way to be able to ask such a query. by adding the line:
+
+```
+(group_concat(DISTINCT ?value; separator=", ") as ?value)
+```
+To the Select clause. I've added a third column to the SPARQL output which is a list of the purls passed into the VALUES block. for example passing in the VALUES 'marine snow' and 'calcium carbonate', and we get an output like:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvCalciumCarbonateFlux | 3.49, 14.43, 13.3, 1.99, 40.48, 3.28, 4.3, 5.15, 1.62, 6.85, 15.31, 3.01, 14.62, 1.41, 4.25, 24.2, 2.85, 44.9, 3.49, 14.43, 13.3, 1.99, 40.48, 3.28, 4.3, 5.15, 1.62, 6.85, 15.31, 3.01, 14.62, 1.41, 4.25, 24.2, 2.85, 44.9 | http://purl.obolibrary.org/obo/ENVO_01000158, http://purl.obolibrary.org/obo/CHEBI_3311
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateSiliconFlux | 0.19, 0.13, 0.39, 0.36, 0.06, 0.05, 1.03, 0.61, 0.06, 0.42, 1.15, 0.14, 16.92, 0.35, 5.51, 0.07, 0.63, 2.34 | http://purl.obolibrary.org/obo/ENVO_01000158
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvSestonFlux | 45.55, 17.89, 32.14, 11.29, 20.42, 12.8, 17.27, 292.88, 40.16, 69.33, 15.53, 7.99, 12.54, 29.89, 9.84, 23.1, 232.72, 30.53 | http://purl.obolibrary.org/obo/ENVO_01000158
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicNitrogenFlux | 0.37, 1.49, 0.36, 0.35, 0.36, 0.68, 0.18, 0.17, 0.43, 0.4, 7.1, 0.6, 0.67, 0.6, 0.7, 4.02, 0.23, 1.66 | http://purl.obolibrary.org/obo/ENVO_01000158
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicCarbonFlux | 7.18, 6.46, 1.14, 1.14, 3.05, 2.29, 41.97, 13.87, 4.82, 12.25, 49.37, 1.9, 3.75, 2.19, 7.61, 4.03, 6.55, 3.62 | http://purl.obolibrary.org/obo/ENVO_01000158
+```
+Which I can then parse in the python script to only return the 
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvCalciumCarbonateFlux | 3.49, 14.43, 13.3, 1.99, 40.48, 3.28, 4.3, 5.15, 1.62, 6.85, 15.31, 3.01, 14.62, 1.41, 4.25, 24.2, 2.85, 44.9, 3.49, 14.43, 13.3, 1.99, 40.48, 3.28, 4.3, 5.15, 1.62, 6.85, 15.31, 3.01, 14.62, 1.41, 4.25, 24.2, 2.85, 44.9 | http://purl.obolibrary.org/obo/ENVO_01000158, http://purl.obolibrary.org/obo/CHEBI_3311
+```
+which is about both. 
+
+I could write a series of functions such as: "query for data about any of these input purls", "query for data about  all of these input purls" (the **logical and** case I just described), "query for data about any 2 of these terms being together in an annotation."
+
+The third case could be cool for example querying for any data annotated with a grouping of two or more of these terms: 'chlorophyll a', 'sea water', 'multiyear ice' would yield data about ``Chlorophyll A Concentration`` from ``ice_algal_chlorophyll_myi``, ``Total Chlorophyll A`` from ``global_chlorophyll_a`` ... could be an interesting idea. 
