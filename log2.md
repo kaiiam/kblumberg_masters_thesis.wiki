@@ -592,3 +592,7 @@ Do we have any data about X if so what are included as its columns and what are 
 
 # data matching input purls from csv's about input purls 
 (moblize go terms which are subclasses of a higher go term from the csv about deep sediment from the bathypelagic) 
+
+Trimming down the datastore:
+
+files: snow_height.csv, physical_oceanography.csv, influence_snow_depth.csv, global_chlorophyll_a.csv were trimmed down. 
