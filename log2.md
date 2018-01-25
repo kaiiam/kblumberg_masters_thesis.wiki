@@ -563,6 +563,16 @@ I got this case to work:
 | column or csv | annotation purls list | if column list of data |
 
 named the query: ``query_annotation_of_data_files_data_or_columns_about_input.rq``
+example results:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvCalciumCarbonateFlux | http://purl.obolibrary.org/obo/ENVO_01000158, http://purl.obolibrary.org/obo/CHEBI_3311 | 44.9, 3.28, 1.62, 4.25, 2.85, 1.99, 1.41, 5.15, 13.3, 40.48, 6.85, 3.49, 24.2, 3.01, 4.3, 14.62, 14.43, 15.31, 44.9, 3.28, 1.62, 4.25, 2.85, 1.99, 1.41, 5.15, 13.3, 40.48, 6.85, 3.49, 24.2, 3.01, 4.3, 14.62, 14.43, 15.31
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvSestonFlux | http://purl.obolibrary.org/obo/ENVO_01000158 | 292.88, 17.89, 12.8, 40.16, 15.53, 17.27, 9.84, 11.29, 45.55, 232.72, 23.1, 12.54, 69.33, 20.42, 7.99, 30.53, 29.89, 32.14
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicCarbonFlux | http://purl.obolibrary.org/obo/ENVO_01000158 | 49.37, 7.18, 3.75, 4.03, 3.05, 6.55, 2.19, 2.29, 13.87, 41.97, 6.46, 1.9, 12.25, 1.14, 1.14, 4.82, 3.62, 7.61
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csv | http://purl.obolibrary.org/obo/ENVO_03000010, http://purl.obolibrary.org/obo/ENVO_01000158 | 
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateSiliconFlux | http://purl.obolibrary.org/obo/ENVO_01000158 | 16.92, 0.06, 0.42, 1.15, 0.63, 0.14, 0.39, 0.06, 0.19, 5.51, 0.35, 0.13, 2.34, 0.61, 0.05, 0.36, 1.03, 0.07
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/biogenic_particle_flux.csvParticulateOrganicNitrogenFlux | http://purl.obolibrary.org/obo/ENVO_01000158 | 7.1, 0.4, 0.35, 0.6, 0.36, 0.67, 0.36, 0.37, 1.49, 4.02, 0.68, 0.23, 1.66, 0.18, 0.17, 0.6, 0.43, 0.7
+```
+
 
 I'm thinking these query types should be organized as demonstration cases?
 
