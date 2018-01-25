@@ -596,3 +596,7 @@ Do we have any data about X if so what are included as its columns and what are 
 Trimming down the datastore:
 
 files: snow_height.csv, physical_oceanography.csv, influence_snow_depth.csv, global_chlorophyll_a.csv were trimmed down. 
+
+running ``time ./merge_triples_to_datastore.py`` to time how long it takes to assemble the datastore on my computer I got real (time) 0m13.577s. Much better than 10 minutes. 
+
+it took 38 seconds to run the query for data about input purls, so not too bad. We now have a rough but complete and queryable model, now time to structure the writing and the creation of querying scripts to answer questions. 
