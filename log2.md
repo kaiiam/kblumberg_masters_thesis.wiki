@@ -550,3 +550,35 @@ The third case could be cool for example querying for any data annotated with a 
 Separated the log into this new page as it was having trouble rendering on github. 
 
 I have saved this query as ``query_annotation_of_data_files_columns_logical_AND.rq``
+
+Now back in query file ``query_annotation_of_data_files_working.rq`` I want to be able to get all the data in columns which are part of a csv with a input annotation. 
+
+This is to be able to ask a question like: "Get me any data columns and their values from a data matrix about a list of input purls. 
+
+was able to get the query to output: |csv| csv annotations | csv's columns |
+
+saved it as ``query_annotation_of_data_files_csv_annotations_columns.rq`` in ``kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/queries``
+
+I got this case to work:
+| column or csv | annotation purls list | if column list of data |
+
+named the query: ``query_annotation_of_data_files_data_or_columns_about_input.rq``
+
+I'm thinking these query types should be organized as demonstration cases?
+
+# csv's or csv columns about input purls
+
+## query for data about any of these input purl
+Do we have any data or columns about X? could be really simple example, just showing a case like
+| column or csv | annotation purls list | if column list of data | see ``query_annotation_of_data_files_data_or_columns_about_input.rq``
+
+## query for data about all of these input purls
+(**logical and** case) for example data about marine snow and calcium carbonate v.s marine snow generally
+
+## query for data about any 2 of these terms being together in an annotation
+
+# columns from csv's about input purls
+Do we have any data about X if so what are included as its columns and what are the values of the columns?
+
+# data matching input purls from csv's about input purls 
+(moblize go terms which are subclasses of a higher go term from the csv about deep sediment from the bathypelagic) 
