@@ -115,6 +115,7 @@
 [22.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#220118),
 [23.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#230118),
 [24.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#240118),
+[25.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log#250118),
 
 
 # 19.09.17
@@ -5277,3 +5278,30 @@ I noticed in the change to ``create_rdf_triples_from_csv_files.py`` I didn't cha
 trying to run ``merge_triples_to_datastore.py`` on all files started 27 after. It isn't slowing my computer down nearly as much as running it on the nt files. Finished 36 after. ~10 mins not to bad, however I notice the datastore.ttl was created at 35 after, which means reading and parsing and rewriting the entire datastore.ttl took a minute, whereas, writing out all the .ttl files to a ``temp_datastore.ttl`` file took the majority of the time. I can probably get a serious runtime improvement if instead of writing all lines of all ttl files to the tempfile, I called graph.parse() on the list of ttl files. skiping the writing out step. I call graph.serialize() afterward anywhere which is where the annotation files get matched up with their csv. 
 
 Final ``datastore.ttl`` is only 114.8 MB not bad considering I previously had .nt files which were larger. 
+
+# 25.01.18
+
+HAPPY BIRTHDAY 2 ME!!!!
+
+Changed ``merge_triples_to_datastore.py`` to parse all the ttl files in the directory instead of first writing them all to a temp file (which in retrospect was quite a silly thing to do). Updated the changes in it's original folder. Trying it with all the data. started 19 after. Maxing out 1 cpu using 4-5G memory. finished ~26/27 after. Hence a bit faster runtime, not substantially but from my rough timing a bit faster by 1-2 mins. I wonder if this could be multi-threaded, as it was just using 1 core. Future problems. 
+
+Next steps, work on the ``query_annotation_of_data_files.rq`` add the option for data to be about an 'operational taxonomic unit matrix' (or part thereof) instead of a 'data matrix'. Make sure to add query cases for these in the query script. While I'm at it, try to get the script to use an OR instead of a UNION to get the data matrix or columns. That wold probably increase the runtime of the querying script. 
+
+I'm trying to run the ``annotation_of_data_files.py`` with the values block but only with 1 purl (chl a) it's definitely taking a while and making my computer work. I didn't time when I started it but I modified the .rq file at 1:42 so probably around then. If it always takes this long it'll be waiting around a ton, if modifying the query to remove the union doesn't seriously help the runtime, I may have to trim down some of the larger csv files in the datastore, or look into using virtuoso. I didn't time the ending but it was over 10 minutes. I'll probably have to do a combination of get rid of the union, and reduce the size of the datastore. 
+
+results:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_fyi.csvArealChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_fyi.csvChlorophyllAConcentration | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvHaptophyteChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_myi.csv | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvTotalChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csv | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/chlorophyll_a.csvChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvDiatomChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csvProkaryoteChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/global_chlorophyll_a.csv | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_fyi.csv | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_myi.csvArealChlorophyllA | http://purl.obolibrary.org/obo/CHEBI_18230
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/ice_algal_chlorophyll_myi.csvChlorophyllAConcentration | http://purl.obolibrary.org/obo/CHEBI_18230
+```
