@@ -19,6 +19,7 @@
 [23.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#230118),
 [24.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#240118),
 [25.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#250118),
+[26.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#260118),
 
 
 # 08.01.18
@@ -600,3 +601,21 @@ files: snow_height.csv, physical_oceanography.csv, influence_snow_depth.csv, glo
 running ``time ./merge_triples_to_datastore.py`` to time how long it takes to assemble the datastore on my computer I got real (time) 0m13.577s. Much better than 10 minutes. 
 
 it took 38 seconds to run the query for data about input purls, so not too bad. We now have a rough but complete and queryable model, now time to structure the writing and the creation of querying scripts to answer questions. 
+
+# 26.01.18
+
+Today goal, make the demo case/competency question: "Get me any data about subclasses of sea ice"
+
+to do this I'll weave the output of the query for subclasses script to the query annotations script, making it parse the list of the 3rd column. 
+
+``kblumberg_masters_thesis/testing/script_prototyping/query_for_subclasses_of_input_purl`` has the script for querying for subclasses 
+
+I have to think about how to really make an interesting example out of this question. When I run it as get me all data matrices and columns about subclasses of "water ice" or "sea ice", it dumps a lot of data. the columns like ``SeaIceType`` and ``SeaIceTypePortion`` really add a lot of output repeating purls or long strings like ``upper multi-year portion of MYI (MY)``. For an example like this it would probably be better presented with some additional constraints. 
+
+For a first question I could just ask do we have any data bout sea ice and just show that I can get all these csvs and csv columns.
+
+Then for a second question or I say do we have any data about the depth subclasses of sea ice. I'd have to make use of a **logical and** case filtering in python or sparql. 
+
+Then for a different question or I say do we have any data about the depth or temperature of subclasses of sea ice. I would have to make use of and cases: anding together the elements of the subclass list with one of the constraints and doing this for each constraint using python to filter the sparql output showing only sparql output rows which have columns with both temp and or depth in the labels. 
+
+Staring this first question: ``/kblumberg_masters_thesis/datastore/competency_questions/data_about_subclasses_of_sea_ice``
