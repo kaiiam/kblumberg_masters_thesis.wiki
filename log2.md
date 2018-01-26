@@ -619,3 +619,41 @@ Then for a second question or I say do we have any data about the depth subclass
 Then for a different question or I say do we have any data about the depth or temperature of subclasses of sea ice. I would have to make use of and cases: anding together the elements of the subclass list with one of the constraints and doing this for each constraint using python to filter the sparql output showing only sparql output rows which have columns with both temp and or depth in the labels. 
 
 Staring this first question: ``/kblumberg_masters_thesis/datastore/competency_questions/data_about_subclasses_of_sea_ice``
+
+Got it working, we can now query for subclasses of a given input class of interest such as ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200) with the script:
+
+```
+./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_00002200
+```
+
+generating the list:
+```
+http://purl.obolibrary.org/obo/ENVO_03000073
+http://purl.obolibrary.org/obo/ENVO_03000072
+http://purl.obolibrary.org/obo/ENVO_03000071
+```
+
+Next we use the list of subclasses file ``subclasses_of_ENVO_00002200.txt`` generated in the previous step, and query the datastore for data columns and matrices about any of these terms. 
+
+```
+./annotation_of_data_files.py subclasses_of_ENVO_00002200.txt
+```
+which outputs:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvTexture | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvIceOrSnowTemperature | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvMaximumIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvSeaIceTypePortion | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvSeaIceType | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvTexture | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csv | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csv | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/snow_height.csv | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvMaximumIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvMinimumIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000071
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvMinimumIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvSeaIceTypePortion | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_myi.csvIceOrSnowDepth | http://purl.obolibrary.org/obo/ENVO_03000073
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/ice_algal_chlorophyll_fyi.csvSeaIceType | http://purl.obolibrary.org/obo/ENVO_03000071
+```
