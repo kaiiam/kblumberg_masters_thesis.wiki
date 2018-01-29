@@ -802,3 +802,5 @@ Pier wants a list of tables/figures by the end of the week about what all's goin
 I need to have a narrative to communicate the strengths/ weaknesses of my model address if ontologies are fit for purpose. Try breaking the querying cases, perhaps the min 2 cardinality case. show how that's less intuitive.  
 
 email christiane about if it makes sense to have pier reviewing/grading my thesis seeing as he's the primary supervisor. 
+
+I Finished the ``query_for_parts_associated_with_input_class.py`` script located ``kblumberg_masters_thesis/datastore/scripts/query_for_parts_associated_with_input_class/`` It works for soil and ocean classes, it doesn't get all the cases which are present in some of the subclasses of ['environmental zone'](http://purl.obolibrary.org/obo/ENVO_01000408) such as: ``has part some (X1 OR X2 ...)`` maybe this is the kind of thing I could write about to get those fit for purpose question to test the model? I'm not sure yet. 
