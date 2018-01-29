@@ -711,3 +711,34 @@ WHERE {
    (owl:someValuesFrom) | (owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) ?v
 }
 ```
+
+
+Here is how to query for ['part of'](http://purl.obolibrary.org/obo/BFO_0000050) or ['has part'](http://purl.obolibrary.org/obo/BFO_0000051) some input class, in this example [soil](http://purl.obolibrary.org/obo/ENVO_00001998). 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?s
+WHERE {
+
+?s rdf:type owl:Class ;
+   rdfs:subClassOf ?subs.
+
+?subs owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00001998>;
+   owl:onProperty ?p . 
+
+VALUES (?p) {
+(<http://purl.obolibrary.org/obo/BFO_0000051>)
+(<http://purl.obolibrary.org/obo/BFO_0000050>)
+}
+}
+```
+yields: 
+```
+http://purl.obolibrary.org/obo/ENVO_01000910
+http://purl.obolibrary.org/obo/ENVO_01000000
+http://purl.obolibrary.org/obo/ENVO_01000001
+```
