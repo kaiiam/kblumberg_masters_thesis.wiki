@@ -22,7 +22,7 @@
 [26.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#260118),
 
 **week 17:**
-[29.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#270118),
+[29.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#290118),
 
 # 08.01.18
 
