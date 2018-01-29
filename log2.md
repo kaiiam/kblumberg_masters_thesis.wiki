@@ -687,6 +687,27 @@ I can do the AND filtering data about calcium carbonate and marine snow, in pyth
 
 Tasks:
 
-write the ``query_for_parts_associated_with_input_class.py``
+* write the ``query_for_parts_associated_with_input_class.py``
 
-figure out how to parse the query return data using python to handle and cases (e.g. filter for data about marine snow and calcium carbonate). 
+* figure out how to parse the query return data using python to handle and cases (e.g. filter for data about marine snow and calcium carbonate). 
+
+moved scripts in ``/kblumberg_masters_thesis/testing/script_prototyping`` to ``/kblumberg_masters_thesis/datastore/scripts``
+
+To query for the parts of a input. In this example querying the class [soil](http://purl.obolibrary.org/obo/ENVO_00001998) for any ['has part'](http://purl.obolibrary.org/obo/BFO_0000051) subclasses 
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX html: <http://tools.ietf.org/html/>
+SELECT DISTINCT ?v
+WHERE {
+
+<http://purl.obolibrary.org/obo/ENVO_00001998> rdf:type owl:Class ;
+   rdfs:subClassOf ?s .
+
+?s owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000051> ;
+   (owl:someValuesFrom) | (owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) ?v
+}
+```
