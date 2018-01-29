@@ -22,7 +22,7 @@
 [26.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#260118),
 
 **week 17:**
-[27.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#270118),
+[29.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#270118),
 
 # 08.01.18
 
@@ -669,7 +669,7 @@ object looks like:
 ```
 I could also try to parse it using the rdf specs (probably better) example [here](https://stackoverflow.com/questions/16829351/is-there-a-hello-world-example-for-sparql-with-rdflib#16846574)
 
-# 27.01.18
+# 29.01.18
 
 Paper from pier: [Introducing the Global Register of Introduced and Invasive Species](https://www.nature.com/articles/sdata2017202) maybe I could use it, but I'm leaning more toward no. 
 
