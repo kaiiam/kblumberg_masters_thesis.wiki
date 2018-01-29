@@ -684,3 +684,9 @@ outlook/discussion: This kind of system can work but the data needs to be consis
 has to deal with cases such as: classes part of X, X has part ... classes. 
 
 I can do the AND filtering data about calcium carbonate and marine snow, in python, I just need to note that the data must be annotated with is about ... and cannot use negations, For example data is about marine snow and not calcium carbonate, because that would in the python filtering step return the data about calcium carbonate and marine snow, when the data isn't about calcium carbonate. 
+
+Tasks:
+
+write the ``query_for_parts_associated_with_input_class.py``
+
+figure out how to parse the query return data using python to handle and cases (e.g. filter for data about marine snow and calcium carbonate). 
