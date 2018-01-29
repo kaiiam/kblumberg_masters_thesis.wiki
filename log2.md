@@ -703,13 +703,31 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX html: <http://tools.ietf.org/html/>
 SELECT DISTINCT ?v
 WHERE {
-
 <http://purl.obolibrary.org/obo/ENVO_00001998> rdf:type owl:Class ;
    rdfs:subClassOf ?s .
 
-?s owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000051> ;
+?s owl:onProperty ?p ;
    (owl:someValuesFrom) | (owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) ?v
+
+VALUES (?p) {
+(<http://purl.obolibrary.org/obo/BFO_0000051>)
+(<http://purl.obolibrary.org/obo/BFO_0000050>)
 }
+}
+```
+
+returns:
+```
+http://purl.obolibrary.org/obo/ENVO_00002982
+http://purl.obolibrary.org/obo/ENVO_01000016
+http://purl.obolibrary.org/obo/ENVO_01000017
+http://purl.obolibrary.org/obo/ENVO_01000155
+http://purl.obolibrary.org/obo/ENVO_01000256
+nodeID://b3244248
+nodeID://b43827707
+nodeID://b43878915
+nodeID://b3244249
+http://purl.obolibrary.org/obo/CHEBI_24431
 ```
 
 
