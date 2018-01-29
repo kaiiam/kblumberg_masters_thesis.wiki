@@ -760,3 +760,7 @@ http://purl.obolibrary.org/obo/ENVO_01000910
 http://purl.obolibrary.org/obo/ENVO_01000000
 http://purl.obolibrary.org/obo/ENVO_01000001
 ```
+
+Notes form pier: Discuss the design patterns I've come up with discuss the difference in knowledge representation while buiding ontologies of having a detailed phylosiphical description of a class vs having simpler concise and pattern fiting axioms which are better for mobilizing data. I need to discuss if my  model is fit for purpose need  a table of false positives/negatives for queries. because for my  model I have a tailored solution it should be near 100% hits, but I could try some general querying patterns on my model which wouldn't yield much so I could talk about that and how I'd have low hit as such.
+
+Pier wants a list of tables/figures by the end of the week about what all's going in, we'll see if I can do that. 
