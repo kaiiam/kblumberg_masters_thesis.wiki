@@ -808,3 +808,7 @@ I Finished the ``query_for_parts_associated_with_input_class.py`` script located
 TODO later tonight:
 
 extend the ``annotation_of_data_files.py`` script in folder ``/kblumberg_masters_thesis/datastore/competency_questions/data_about_subclasses_of_sea_ice`` to be able to query my datastore like the queries cases in the folder: ``kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/queries/`` to cover the different cases.
+
+I implemented the ``query_annotation_of_data_files_data_or_columns_about_input.rq`` case in ``/kblumberg_masters_thesis/datastore/scripts/annotation_of_data_files``
+
+to deal with the query results object perhaps check out [this post](https://stackoverflow.com/questions/17144088/using-python-rdflib-how-to-include-literals-in-sparql-queries) alternatively I may want to use the tuple data structure. 
