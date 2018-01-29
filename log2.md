@@ -799,3 +799,4 @@ http://purl.obolibrary.org/obo/ENVO_01000195
 
 Pier wants a list of tables/figures by the end of the week about what all's going in, we'll see if I can do that. 
 
+I need to have a narrative to communicate the strengths/ weaknesses of my model address if ontologies are fit for purpose. Try breaking the querying cases, perhaps the min 2 cardinality case. show how that's less intuitive.  
