@@ -745,7 +745,7 @@ WHERE {
 ?s rdf:type owl:Class ;
    rdfs:subClassOf ?subs.
 
-?subs owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00001998>;
+?subs (owl:someValuesFrom) | (owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) <http://purl.obolibrary.org/obo/ENVO_00001998>;
    owl:onProperty ?p . 
 
 VALUES (?p) {
@@ -759,8 +759,43 @@ yields:
 http://purl.obolibrary.org/obo/ENVO_01000910
 http://purl.obolibrary.org/obo/ENVO_01000000
 http://purl.obolibrary.org/obo/ENVO_01000001
+http://purl.obolibrary.org/obo/ENVO_00000043
+http://purl.obolibrary.org/obo/ENVO_01000190
+http://purl.obolibrary.org/obo/ENVO_01000195
 ```
 
 Notes form pier: Discuss the design patterns I've come up with discuss the difference in knowledge representation while buiding ontologies of having a detailed phylosiphical description of a class vs having simpler concise and pattern fiting axioms which are better for mobilizing data. I need to discuss if my  model is fit for purpose need  a table of false positives/negatives for queries. because for my  model I have a tailored solution it should be near 100% hits, but I could try some general querying patterns on my model which wouldn't yield much so I could talk about that and how I'd have low hit as such.
 
+perhaps in order to address this I could use the example from above of querying using the basic ``owl:someValuesFrom`` pattern or more advanced: ``owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first``
+
+The simple case:
+
+```
+?subs owl:someValuesFrom <http://purl.obolibrary.org/obo/ENVO_00001998>;
+   owl:onProperty ?p .
+```
+yields only: 
+```
+http://purl.obolibrary.org/obo/ENVO_01000910
+http://purl.obolibrary.org/obo/ENVO_01000000
+http://purl.obolibrary.org/obo/ENVO_01000001
+```
+
+Whereas the more complex case:
+```
+?subs (owl:someValuesFrom) | (owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) <http://purl.obolibrary.org/obo/ENVO_00001998>;
+   owl:onProperty ?p .
+```
+yields all of:
+```
+http://purl.obolibrary.org/obo/ENVO_01000910
+http://purl.obolibrary.org/obo/ENVO_01000000
+http://purl.obolibrary.org/obo/ENVO_01000001
+http://purl.obolibrary.org/obo/ENVO_00000043
+http://purl.obolibrary.org/obo/ENVO_01000190
+http://purl.obolibrary.org/obo/ENVO_01000195
+```
+
+
 Pier wants a list of tables/figures by the end of the week about what all's going in, we'll see if I can do that. 
+
