@@ -804,3 +804,7 @@ I need to have a narrative to communicate the strengths/ weaknesses of my model 
 email christiane about if it makes sense to have pier reviewing/grading my thesis seeing as he's the primary supervisor. 
 
 I Finished the ``query_for_parts_associated_with_input_class.py`` script located ``kblumberg_masters_thesis/datastore/scripts/query_for_parts_associated_with_input_class/`` It works for soil and ocean classes, it doesn't get all the cases which are present in some of the subclasses of ['environmental zone'](http://purl.obolibrary.org/obo/ENVO_01000408) such as: ``has part some (X1 OR X2 ...)`` maybe this is the kind of thing I could write about to get those fit for purpose question to test the model? I'm not sure yet. 
+
+TODO later tonight:
+
+extend the ``annotation_of_data_files.py`` script in folder ``/kblumberg_masters_thesis/datastore/competency_questions/data_about_subclasses_of_sea_ice`` to be able to query my datastore like the queries cases in the folder: ``kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/queries/`` to cover the different cases.
