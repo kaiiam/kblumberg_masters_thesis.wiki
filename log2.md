@@ -14,13 +14,15 @@
 [19.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#190118),
 [21.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#210118),
 
-**week 15:**
+**week 16:**
 [22.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#220118),
 [23.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#230118),
 [24.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#240118),
 [25.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#250118),
 [26.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#260118),
 
+**week 17:**
+[27.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#270118),
 
 # 08.01.18
 
@@ -666,3 +668,9 @@ object looks like:
 [(rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvIceOrSnowTemperature'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvMaximumIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvTexture'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvSeaIceTypePortion'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvSeaIceType'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvTexture'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csv'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csv'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'snow_height.csv'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvMaximumIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvMinimumIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000071')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvMinimumIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvSeaIceTypePortion'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_myi.csvIceOrSnowDepth'), rdflib.term.Literal(u'ENVO_03000073')), (rdflib.term.URIRef(u'ice_algal_chlorophyll_fyi.csvSeaIceType'), rdflib.term.Literal(u'ENVO_03000071'))]
 ```
 I could also try to parse it using the rdf specs (probably better) example [here](https://stackoverflow.com/questions/16829351/is-there-a-hello-world-example-for-sparql-with-rdflib#16846574)
+
+# 27.01.18
+
+Paper from pier: [Introducing the Global Register of Introduced and Invasive Species](https://www.nature.com/articles/sdata2017202) maybe I could use it, but I'm leaning more toward no. 
+
+[ESR Project 15: Semantic publication, dissemination, visualization and re-use of biodiversity-related genomic and metagenomic data](http://www.itn-ignite.eu/projects/11569_esr-project-15-semantic-publication-dissemination-visualization-and-re-use-of-biodiversity-related-genomic-and-metagenomic-data/) Send from Stephano this is the kind of thing I would be qualified for after this masters. 
