@@ -824,3 +824,20 @@ Was able to filter the column data on a list of go terms.
 
 Changed the script to send out a second query to get the row and column data associated with the GO results from the first query. 
 currently running as ``./annotation_of_data_files.py test_list.txt go_list.txt`` where the test_list has envo classes of interest, to search for data about, and the go_list is a list of go terms which we are interested in. Next I will pass a more extensive GO list, which I'll generate from the subclass script to get all the subclasses of some molecular function of interest. renamed the folder: ``query_GO_annotation_of_data_files_csv_annotations_columns``
+
+I'm going to do a test run to look for data about subclasses of ['transition metal ion binding'](http://purl.obolibrary.org/obo/GO_0046914) in bathyl samples. 
+
+run with:
+
+```
+./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/GO_0046914
+./annotation_of_data_files.py test_list.txt subclasses_of_GO_0046914.txt
+```
+
+this returns:
+
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample2MolecularFunctionCount | 169, 394, 9805, 526, 3165, 763, 1871, 503, 10100
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0005506
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample1MolecularFunctionCount | 113, 286, 7776, 459, 2340, 521, 1569, 399, 8944
+```
