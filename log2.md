@@ -23,6 +23,7 @@
 
 **week 17:**
 [29.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#290118),
+[30.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#300118),
 
 # 08.01.18
 
@@ -812,3 +813,9 @@ extend the ``annotation_of_data_files.py`` script in folder ``/kblumberg_masters
 I implemented the ``query_annotation_of_data_files_data_or_columns_about_input.rq`` case in ``/kblumberg_masters_thesis/datastore/scripts/annotation_of_data_files``
 
 to deal with the query results object perhaps check out [this post](https://stackoverflow.com/questions/17144088/using-python-rdflib-how-to-include-literals-in-sparql-queries) alternatively I may want to use the tuple data structure. 
+
+# 30.01.18
+
+moved the script of the same name that I was working on yesterday to the folder ``query_annotation_of_data_files_data_or_columns_about_input``
+
+working on the ``query_annotation_of_data_files_csv_annotations_columns`` case currently in the ``annotation_of_data_files`` folder. 
