@@ -862,5 +862,21 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample1MolecularFunctionCount | 2389, 285, 135, 7161, 362, 7638, 548, 1355, 419
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample2MolecularFunctionCount | 2702, 256, 141, 8522, 343, 8363, 603, 1488, 507
 ```
-Which from just a preliminary examination are a bit different than the counts from the bathy zone. Notably the 
+In this preliminary examination the two samples don't seem any different.
 
+I've extended to script to take a proper list of multiple envo term in the first argument position. Now I can aks for any subclass of a ['marine biome'](http://purl.obolibrary.org/obo/ENVO_00000447)
+
+```
+./query_for_subclasses_of_input_purl.py http://purl.obolibrary.org/obo/ENVO_00000447
+./annotation_of_data_files.py subclasses_of_ENVO_00000447.txt subclasses_of_GO_0046914.txt
+```
+
+returns:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample1MolecularFunctionCount | 521, 7776, 399, 2340, 8944, 1569, 459, 113, 286
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample2MolecularFunctionCount | 763, 9805, 503, 3165, 10100, 1871, 526, 169, 394
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample1MolecularFunctionCount | 419, 135, 2389, 548, 7161, 1355, 285, 362, 7638
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample2MolecularFunctionCount | 507, 141, 2702, 603, 8522, 1488, 256, 343, 8363
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0008270
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0008198
+```
