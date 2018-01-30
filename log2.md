@@ -841,3 +841,9 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0005506
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample1MolecularFunctionCount | 113, 286, 7776, 459, 2340, 521, 1569, 399, 8944
 ```
+
+interpreting these results we have in our bathyl sediments the go terms for:
+
+cobalt ion binding, ferrous iron binding, zinc ion binding, manganese ion binding, copper ion binding, ferric iron binding, molybdenum ion binding, nickel cation binding, and iron ion binding
+
+where ['zinc ion binding'](http://purl.obolibrary.org/obo/GO_0008270), and ['iron ion binding'](http://purl.obolibrary.org/obo/GO_0005506) are much more prevalent than the other transition metal ion binding molecular functions. 
