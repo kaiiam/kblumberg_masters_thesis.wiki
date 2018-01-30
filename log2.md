@@ -823,4 +823,4 @@ working on the ``query_annotation_of_data_files_csv_annotations_columns`` case c
 Was able to filter the column data on a list of go terms. 
 
 Changed the script to send out a second query to get the row and column data associated with the GO results from the first query. 
-currently running as ``./annotation_of_data_files.py test_list.txt go_list.txt`` where the test_list has envo classes of interest, to search for data about, and the go_list is a list of go terms which we are interested in. Next I will pass a more extensive GO list, which I'll generate from the subclass script to get all the subclasses of some molecular function of interest. 
+currently running as ``./annotation_of_data_files.py test_list.txt go_list.txt`` where the test_list has envo classes of interest, to search for data about, and the go_list is a list of go terms which we are interested in. Next I will pass a more extensive GO list, which I'll generate from the subclass script to get all the subclasses of some molecular function of interest. renamed the folder: ``query_GO_annotation_of_data_files_csv_annotations_columns``
