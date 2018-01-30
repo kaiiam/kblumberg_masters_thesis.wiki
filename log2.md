@@ -848,12 +848,19 @@ cobalt ion binding, ferrous iron binding, zinc ion binding, manganese ion bindin
 
 where ['zinc ion binding'](http://purl.obolibrary.org/obo/GO_0008270), and ['iron ion binding'](http://purl.obolibrary.org/obo/GO_0005506) are much more prevalent than the other transition metal ion binding molecular functions. 
 
-Unfortunately the script doesn't (yet) work to search with multiple envo terms in the test_list.txt, but I can still run it separately with ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027) and I get these results:
+******************************************************************************************************
+Unfortunately the script doesn't (yet) work to search with multiple envo terms in the test_list.txt, but I can still run it separately with ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026) and I get these results:
 
 ```
-file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0008199
-file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample1MolecularFunctionCount | 7638, 135, 2389, 419, 1355, 285, 7161, 362, 548
-file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample2MolecularFunctionCount | 8363, 141, 2702, 507, 1488, 256, 8522, 343, 603
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample2MolecularFunctionCount | 3165, 9805, 394, 10100, 503, 169, 526, 1871, 763
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0008199
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample1MolecularFunctionCount | 2340, 7776, 286, 8944, 399, 113, 459, 1569, 521
 ```
+run with ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027):
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0030145
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample1MolecularFunctionCount | 2389, 285, 135, 7161, 362, 7638, 548, 1355, 419
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample2MolecularFunctionCount | 2702, 256, 141, 8522, 343, 8363, 603, 1488, 507
+```
+Which from just a preliminary examination are a bit different than the counts from the bathy zone. Notably the 
 
-Which from just a preliminary examination are a bit different than the counts from the bathy zone. Notably the ['zinc ion binding'](http://purl.obolibrary.org/obo/GO_0008270) and ['iron ion binding'](http://purl.obolibrary.org/obo/GO_0005506) which are much lower in these abyssal samples than the are in the bathyl. 
