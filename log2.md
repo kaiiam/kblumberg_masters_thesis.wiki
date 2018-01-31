@@ -907,3 +907,31 @@ see
 ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/scripts/query_for_data_about_exclusive_and`` README
 
 Now I'll make all the data fetching scripts write out to csv, so that the outputs are standardized to make my life easier. 
+
+## prep for discussion with Anya:
+
+Discuss how I've used ontology semantics (some of which I created in my lab rotation) to annotate data in a what that make the data machine search-able.
+
+**Questions:**
+
+> "Do we have any data about sea ice and if so can we use semantic annotations to retrieve such data?"
+
+Can semantics be used to refine such a search to questions such as:
+
+> "Do we have any data about the depth of any type of sea ice?" "About the temperature of sea ice.?"
+
+> Can a semantic knowledge graph guide scientists toward data which is relevant to a natural process they are studying?
+
+example: use the ``query_for_classes_linked_by_input_classes_and_input_properties.py`` script to get any classes which participate in a 'water ice formation process' and script ``annotation_of_data_files.py`` to query for them. 
+
+My workflow assembles useful and expected data such as: minimum and maximum sea ice depth, sea ice temperature, the degree of illumination of sea ice, sea ice texture, and thickness of snow on sea ice,
+
+Also retrieved are some unexpected but potentially useful data such as: sea water salinity, sea water chlorophyll and areal chlorophyll a concentration, sea water phosphate and nitrate concentrations. When assessing the potential of some seawater to freeze, data about the water's salinity valuable as per the relationship between salinity and the freezing point of water. Also potentially valuable to asses such sea water for it's potential to freeze are data about nitrate, phosphate and chlorophyll, as they are indicators of the biotic activities in such seawater which are most likely linked to the extent to which the ice is freezing. This leads to the generation of more hypothesis about relationships between for example sea ice and nutrient concentrations or chlorophyll which can be harvested into the knowledge graph. Examples of which include the occurrence of blooms associated with the melting of sea ice, or the effects of sea ice melting on on water body stratification, which could potentially inhere in the nutrient data. Codifying such relationships into the semantic layer and using that layer to annotate and mobilize data provides a way illuminate the connections between otherwise disparate data sets, for example using nitrate and phosphate data in combination with other data such as temperature, to help report on the potential freezing or melting processes. 
+
+> "Return all genomic annotation data about a given set of molecular functions in any type of X environment." 
+
+
+
+
+
+
