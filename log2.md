@@ -901,3 +901,7 @@ I think the regex filtering is working however my strings are a list of substrin
 So I'll have to figure out how to seperate the string into individual strings. 
 
 I've  managed to separate them out and filter the non obo purls strings. Next I need to be able to search over the each of these lists of strings and only keep the ones which satisfy an and condition. 
+Finished the script.
+
+see
+``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/scripts/query_for_data_about_exclusive_and`` README
