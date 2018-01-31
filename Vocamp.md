@@ -4,3 +4,8 @@ starts 9am CET. - 3pm (I assume we'll work longer).
 
 Join from PC, Mac, Linux, iOS or Android: 
 https://cuboulder.zoom.us/j/145780131
+
+Charles Vardeman II is inviting you to a scheduled Zoom meeting. 
+
+Join from PC, Mac, Linux, iOS or Android: https://notredame.zoom.us/j/346182858
+ 
