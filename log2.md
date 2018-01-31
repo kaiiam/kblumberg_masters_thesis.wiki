@@ -24,6 +24,7 @@
 **week 17:**
 [29.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#290118),
 [30.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#300118),
+[31.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#310118),
 
 # 08.01.18
 
@@ -880,3 +881,23 @@ file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0008198, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0008270
 file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction | http://purl.obolibrary.org/obo/GO_0008199, http://purl.obolibrary.org/obo/GO_0008270, http://purl.obolibrary.org/obo/GO_0016151, http://purl.obolibrary.org/obo/GO_0005507, http://purl.obolibrary.org/obo/GO_0005506, http://purl.obolibrary.org/obo/GO_0030151, http://purl.obolibrary.org/obo/GO_0030145, http://purl.obolibrary.org/obo/GO_0050897, http://purl.obolibrary.org/obo/GO_0008198
 ```
+
+# 31.01.18
+
+created in folder ``query_for_data_about_exclusive_and``the script ``annotation_of_data_files.py``
+
+EXTEND the script which currently queries for anything column or csv about an input list (inclusive OR) and does a python filtering step to make it an exclusive AND. For example seach for DEPTH and any subclass of sea ice. 
+
+I'll probably have to make the AND term in a second argument. 
+
+Won't quite work as I first described, I need to instead: do two queries the first one uses a values filtering block on ?value, to get columns/csvs of the desired input annotations, the second time retrieves all the annotations (values of ?value)
+
+I may be able to instead do it in one query if I call the query_property_path_func() twice, the first time as I've been doing to filter ?value in a VALUES block, the second time to just get all the annotation values of ?c. 
+
+try this with a different variable call it ?annotations and return that instead of ?value in the select block. That actually worked. Now I'll need to figure out how to filter the ?annotation column for blank nodes such as 'ub2bL21986C52' and keep only the strings which are purls. I can use the ``column.append(unicodedata.normalize('NFKD', pred.toPython()).encode('ascii','ignore'))`` parsing I figured out in the query_GO script. 
+
+I think the regex filtering is working however my strings are a list of substrings: such as: 'ub2bL21526C72, ub2bL21524C79, http://purl.obolibrary.org/obo/PATO_0001595, http://purl.obolibrary.org/obo/ENVO_01000406, http://purl.obolibrary.org/obo/ENVO_03000071, ub2bL21523C52'
+
+So I'll have to figure out how to seperate the string into individual strings. 
+
+I've  managed to separate them out and filter the non obo purls strings. Next I need to be able to search over the each of these lists of strings and only keep the ones which satisfy an and condition. 
