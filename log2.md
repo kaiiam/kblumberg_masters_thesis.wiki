@@ -905,3 +905,5 @@ Finished the script.
 
 see
 ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/scripts/query_for_data_about_exclusive_and`` README
+
+Now I'll make all the data fetching scripts write out to csv, so that the outputs are standardized to make my life easier. 
