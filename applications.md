@@ -11,3 +11,9 @@ example publication of his relating to ontology: [simDEF: definition-based seman
 deadlines: June 1 (For preferred consideration for financial aid: November 30) 	October 31 	February 28
 
 Maybe I could still make that Feb 28th deadline. 
+
+## ignite
+
+in Munich
+
+[ESR Project 15: Semantic publication, dissemination, visualization and re-use of biodiversity-related genomic and metagenomic data](http://www.itn-ignite.eu/projects/11569_esr-project-15-semantic-publication-dissemination-visualization-and-re-use-of-biodiversity-related-genomic-and-metagenomic-data/)
