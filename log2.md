@@ -985,3 +985,5 @@ We could help with the organization of data to such effect.
 # 02.02.18
 
 Working on [Vocamp hackathon](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Vocamp)
+
+can add a competency question about if the glacial semantics created in an ontology are satisfy domian experts. Example with vocamp hackathon (have contributors in supplement) Say yes overall it does satisfy them and the following knowledge was used...
