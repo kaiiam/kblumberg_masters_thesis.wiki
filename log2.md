@@ -26,6 +26,7 @@
 [30.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#300118),
 [31.01.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#310118),
 [01.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#010218),
+[02.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#020218),
 
 # 08.01.18
 
@@ -980,3 +981,7 @@ From the Sea-ice retreat controls timing of summer plankton blooms in the Easter
 >  The challenge remains to generate comprehensive sets of physical, biogeochemical, and higher trophic level observations, which are needed to gain a solid understanding of the present state in order to provide meaningful predictions for Arctic ecosystems under a changing climate.
 
 We could help with the organization of data to such effect. 
+
+# 02.02.18
+
+Working on [Vocamp hackathon](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Vocamp)
