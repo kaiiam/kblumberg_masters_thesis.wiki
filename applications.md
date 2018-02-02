@@ -19,3 +19,18 @@ in Munich
 [ESR Project 15: Semantic publication, dissemination, visualization and re-use of biodiversity-related genomic and metagenomic data](http://www.itn-ignite.eu/projects/11569_esr-project-15-semantic-publication-dissemination-visualization-and-re-use-of-biodiversity-related-genomic-and-metagenomic-data/)
 
 [application portal](https://portal.graduatecenter-lmu.de/ocgc/ignite)
+
+I'm technically ineligible as I've been in germany for > 12 months. But I'll still try, Pier suggests to email: 
+the coordinator Gert Wörheide [contact page here](http://www.itn-ignite.eu/showpage.php?storyid=11578) with a basic email like:
+
+
+Hello Prof. Wörheide,
+
+I am a Canadian masters student at the Max Plank Institute for Marine Microbiology writing my thesis on using ontologies and polar semantics to mobilize Arctic observatory data. 
+
+I am interested in the ESR Project 15 on semantics and open linked genomic data, and feel I would be a good candidate based on my masters research. I'm curious however, if I'd still be eligible to apply for this position as I've completed my Master's degree in Germany. Would there be a possibility for me to submit an application by partnering with non-German institution?
+
+Much appreciated,
+Kai Blumberg
+MSc candidate HGF-MPG Group for Deep Sea Ecology and Technology
+
