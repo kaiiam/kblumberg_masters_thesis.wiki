@@ -1,3 +1,5 @@
+[shared google doc with Ashley](https://docs.google.com/document/d/1BsFu4ntJ5MjFY5_XE2pqcYoNMAPvIdF8TmGE37jM474/edit?ts=5a75b02c)
+
 ## Stan Matwin
 
 @dalhousie University Halifax Nova Scotia
@@ -14,7 +16,7 @@ Maybe I could still make that Feb 28th deadline.
 
 ## ignite
 
-in Munich
+in Sofia Bulgaria
 
 [ESR Project 15: Semantic publication, dissemination, visualization and re-use of biodiversity-related genomic and metagenomic data](http://www.itn-ignite.eu/projects/11569_esr-project-15-semantic-publication-dissemination-visualization-and-re-use-of-biodiversity-related-genomic-and-metagenomic-data/)
 
