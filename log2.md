@@ -28,6 +28,9 @@
 [01.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#010218),
 [02.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#020218),
 
+**week 18:**
+[05.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#050218),
+
 # 08.01.18
 
 Email from Beth Huffer
@@ -987,3 +990,11 @@ We could help with the organization of data to such effect.
 Working on [Vocamp hackathon](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/Vocamp)
 
 can add a competency question about if the glacial semantics created in an ontology are satisfy domian experts. Example with vocamp hackathon (have contributors in supplement) Say yes overall it does satisfy them and the following knowledge was used...
+
+
+
+# 05.02.18
+
+Fill in the gap between rigorous ontology and practical system at pensoft. Pier met them through [Biodiversity Information Standards (TDWG)](https://en.wikipedia.org/wiki/Biodiversity_Information_Standards) collaborative standards. Pier would be will collaborate to bridge their services with OBO. I'd be the bridge knowing both systems. 
+
+[Lyubomir Penev](https://pensoft.net/lyubomir_penev)
