@@ -30,6 +30,7 @@
 
 **week 18:**
 [05.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#050218),
+[06.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#060218),
 
 # 08.01.18
 
@@ -998,3 +999,8 @@ can add a competency question about if the glacial semantics created in an ontol
 Fill in the gap between rigorous ontology and practical system at pensoft. Pier met them through [Biodiversity Information Standards (TDWG)](https://en.wikipedia.org/wiki/Biodiversity_Information_Standards) collaborative standards. Pier would be will collaborate to bridge their services with OBO. I'd be the bridge knowing both systems. 
 
 [Lyubomir Penev](https://pensoft.net/lyubomir_penev)
+
+
+# 06.02.18
+
+worked on pensoft/IGNITE application and letter to Prof. Matwin. 
