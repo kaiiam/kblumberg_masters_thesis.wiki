@@ -31,6 +31,7 @@
 **week 18:**
 [05.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#050218),
 [06.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#060218),
+[07.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#070218),
 
 # 08.01.18
 
@@ -1004,3 +1005,7 @@ Fill in the gap between rigorous ontology and practical system at pensoft. Pier 
 # 06.02.18
 
 worked on pensoft/IGNITE application and letter to Prof. Matwin. 
+
+# 07.02.18
+
+finished First draft of email to Prof. Matwin. Working on thesis writing. 
