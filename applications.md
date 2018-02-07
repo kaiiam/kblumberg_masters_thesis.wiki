@@ -14,6 +14,16 @@ deadlines: June 1 (For preferred consideration for financial aid: November 30) 	
 
 Maybe I could still make that Feb 28th deadline. 
 
+
+#### Notes from Pier:
+
+Don't limit to arctic data. 
+
+target his specific research interests. 
+
+machiene learning over ontology axioms is a bad example. 
+
+
 ## ignite
 
 in Sofia Bulgaria
