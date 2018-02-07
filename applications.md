@@ -23,6 +23,8 @@ target his specific research interests.
 
 machiene learning over ontology axioms is a bad example. 
 
+developing my skills (mehn who cares). 
+
 
 ## ignite
 
@@ -32,8 +34,13 @@ in Sofia Bulgaria
 
 [application portal](https://portal.graduatecenter-lmu.de/ocgc/ignite)
 
-I'm technically ineligible as I've been in germany for > 12 months. But I'll still try, Pier suggests to email: 
-the coordinator Gert Wörheide [contact page here](http://www.itn-ignite.eu/showpage.php?storyid=11578) with a basic email like:
+[contact page here](http://www.itn-ignite.eu/showpage.php?storyid=11578)
+
+
+#### notes from Pier:
+
+refine the question. either some specific invertabrate genomics questions. Or competency question about fitness for purpose of the system (like with my masters).
+
 
 
 
