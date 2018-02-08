@@ -1061,3 +1061,5 @@ Remove cases: 2, 4, 5 , 8 , remove 9-end
 keep:1, 3, 6, 7 
 
 This is a pretty extreme trimming but I'm hoping it will illustrate the point about needing consistent annotation patterns. If too extreme I'll add cases 5 and 9 back in. 
+
+I notice I have the issue in the ``/kblumberg_masters_thesis/datastore/scripts/query_for_data_about_exclusive_and/query_for_data_about_exclusive_and.py`` script that the way I'm using group_concat and select distinct it returns the same data multiple times. I need to fix this and maybe check the parts script as well. 
