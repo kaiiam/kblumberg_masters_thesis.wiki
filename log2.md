@@ -32,6 +32,7 @@
 [05.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#050218),
 [06.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#060218),
 [07.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#070218),
+[08.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#080218),
 
 # 08.01.18
 
@@ -1009,3 +1010,54 @@ worked on pensoft/IGNITE application and letter to Prof. Matwin.
 # 07.02.18
 
 finished First draft of email to Prof. Matwin. Working on thesis writing. 
+
+# 08.02.18
+
+for the competency questions of ``Querying exclusive AND annotations`` and ``Querying parts of annotation``
+
+I will making tables of how many results are returned using a full querying vs a partial querying schema, the partial representing a novice or non standard user of the system to simulate how much knowledge you'd retrieve if not acustom or used to the system. 
+
+Here are my notes on how to limit the complete list of querying cases: in ``/kblumberg_masters_thesis/testing/test_annotation_of_data_files/build_datastore_annotations_and_queries/query_annotation_of_data_files_working.rq``
+
+to only a partial set in the ``query_property_path_func_partial(in_var, out_var):`` function in the ``/kblumberg_masters_thesis/datastore/competency_questions/querying_exclusive_AND_annotations/sea_ice/query_for_data_about_exclusive_and.py``
+
+
+```
+   # X in (X)
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom) |
+   # X1-Xn in (X1 or X2 or ...)
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:unionOf/rdf:rest*/rdf:first) | 
+   # X1-Xn in (X1 and X2 and ...)
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) |
+   # X1-Xn in ((X1 or X2 or ...) and ... )
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:first/owl:unionOf/rdf:rest*/rdf:first) |
+   # Y and Z in (X1 and X2 ... and ('any property' some Y and 'any property' some Z))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom) |
+   # Y in (X1 and X2 ... and ('any property' some Y))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom) |
+   # Y1-Yn in (X1 and X2 ... and ('any property' some (Y1 and Y2 and ... )))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) |
+   # Y1-Yn in (X1 and X2 ... and ('any property' some (Y1 or Y2 or ... )))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:unionOf/rdf:rest*/rdf:first) |
+   # Z in (X1 and X2 ... and ('any property' some (Y1 and Y2 and ... and ('any property' some Z))))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom) |
+   #Y in (W and ('any property' some ('any property' some X) and ('any property' some (Y and 'any property' some Z))))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) | 
+   #Z in (W and ('any property' some ('any property' some X) and ('any property' some (Y and 'any property' some Z))))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom) |
+   # X1-n in (W1 and W2 ... and 'any property' min N (X1 and X2 ... and  'any property' some (Y1 and Y2 and ... 'any property' some Z)))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:intersectionOf/rdf:rest*/rdf:first/owl:onClass/owl:intersectionOf/rdf:rest*/rdf:first) |
+   # Y1-n in (W1 and W2 ... and 'any property' min N (X1 and X2 ... and  'any property' some (Y1 and Y2 and ... 'any property' some Z)))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:intersectionOf/rdf:rest*/rdf:first/owl:onClass/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first) |
+   # Z in (W1 and W2 ... and 'any property' min N (X1 and X2 ... and  'any property' some (Y1 and Y2 and ... 'any property' some Z)))
+   (rdf:type/owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:intersectionOf/rdf:rest*/rdf:first/owl:onClass/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom/owl:intersectionOf/rdf:rest*/rdf:first/owl:someValuesFrom)
+```
+
+
+I'm going to remove the or (unionOf) cases.
+
+Remove cases: 2, 4, 5 , 8 , remove 9-end 
+
+keep:1, 3, 6, 7 
+
+This is a pretty extreme trimming but I'm hoping it will illustrate the point about needing consistent annotation patterns. If too extreme I'll add cases 5 and 9 back in. 
