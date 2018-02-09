@@ -1109,3 +1109,5 @@ could remove that query case and add another case:
 centrally registered identifier manufactured product
 
 or an example: bacteria or archaea. 
+
+used this [page for latex figures help](https://www.latex-tutorial.com/tutorials/figures/)
