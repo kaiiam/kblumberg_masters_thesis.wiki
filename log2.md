@@ -1112,4 +1112,4 @@ or an example: bacteria or archaea.
 
 used this [page for latex figures help](https://www.latex-tutorial.com/tutorials/figures/)
 
-also the last answer from [this page](https://stackoverflow.com/questions/9434536/how-do-i-make-a-reference-to-a-figure-in-markdown-using-pandoc#10253949) helped out. 
+also the last answer from [this page](https://stackoverflow.com/questions/9434536/how-do-i-make-a-reference-to-a-figure-in-markdown-using-pandoc#10253949) helped out and [this one for the h t b !](http://www.andy-roberts.net/writing/latex/floats_figures_captions)
