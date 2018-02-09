@@ -1079,3 +1079,28 @@ basic 1,2,3, 6
 intermediate: 1, 2, 3, 6, 7, 9
 
 advanced: all
+
+possible test query cases:
+
+```
+sea ice depth
+
+sea ice temperature 
+
+snow thickness
+
+sea water chlorophyll a
+
+marine current velocity
+
+concentration of chlorophyll a
+
+microbial community species diversity
+
+
+```
+
+
+save marine water body depth for the parts questions. 
+
+
