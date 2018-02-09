@@ -33,6 +33,7 @@
 [06.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#060218),
 [07.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#070218),
 [08.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#080218),
+[09.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090218),
 
 # 08.01.18
 
@@ -1063,3 +1064,18 @@ keep:1, 3, 6, 7
 This is a pretty extreme trimming but I'm hoping it will illustrate the point about needing consistent annotation patterns. If too extreme I'll add cases 5 and 9 back in. 
 
 I notice I have the issue in the ``/kblumberg_masters_thesis/datastore/scripts/query_for_data_about_exclusive_and/query_for_data_about_exclusive_and.py`` script that the way I'm using group_concat and select distinct it returns the same data multiple times. I need to fix this and maybe check the parts script as well. 
+
+
+# 09.02.18
+
+fixed the bug now generating the figure. For same topic as above. 
+
+Make 3 querying cases basic intermediate advanced
+
+querying cases included int the 3 levels:
+
+basic 1, 3
+
+intermediate: 1, 2, 3, 6, 7, 10
+
+advanced: all
