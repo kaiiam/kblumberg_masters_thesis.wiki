@@ -1074,8 +1074,8 @@ Make 3 querying cases basic intermediate advanced
 
 querying cases included int the 3 levels:
 
-basic 1, 3
+basic 1,2,3, 6
 
-intermediate: 1, 2, 3, 6, 7, 10
+intermediate: 1, 2, 3, 6, 7, 9
 
 advanced: all
