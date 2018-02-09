@@ -1113,3 +1113,40 @@ or an example: bacteria or archaea.
 used this [page for latex figures help](https://www.latex-tutorial.com/tutorials/figures/)
 
 also the last answer from [this page](https://stackoverflow.com/questions/9434536/how-do-i-make-a-reference-to-a-figure-in-markdown-using-pandoc#10253949) helped out and [this one for the h t b !](http://www.andy-roberts.net/writing/latex/floats_figures_captions)
+
+change the OR statemnts:
+
+make intermedate become advanced additionally give it the case for sea ice and depth
+
+make basic be intermediate
+
+have basic by only 1,2,3
+
+add the case for bacteria and archaea. to ensure basic gets one. 
+
+```
+basic: 1,2,3
+intermediate: 1,2,3,6
+advanced: 1,2,3,6,7,8,9  
+complete: all
+```
+
+```
+Bacteria and Archaea
+
+concentration of chlorophyll a
+
+marine current velocity
+
+microbial community species diversity
+
+sea ice depth
+
+sea ice temperature 
+
+sea water chlorophyll a
+
+snow thickness
+```
+
+
