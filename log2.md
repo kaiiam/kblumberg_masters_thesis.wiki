@@ -34,6 +34,7 @@
 [07.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#070218),
 [08.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#080218),
 [09.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090218),
+[10.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#100218),
 
 # 08.01.18
 
@@ -1148,5 +1149,22 @@ sea water chlorophyll a
 
 snow thickness
 ```
+
+
+# 10.02.18
+
+for querying_parts_of_annotation evaluation of competency question  ``/kblumberg_masters_thesis/datastore/competency_questions/querying_parts_of_annotation`` I've found 8 options, which have parts or are parts of terms we have data annotated with. I could either use this as before with the subclasses of exclusive and, to calculate how experienced the querying level needs to be to access these things. 
+
+I could maybe come up with a different way to use these, to answer a different competency question relating directly to parts of things. Maybe if I can think of a clever question for this. 
+
+Can use the ``query_for_classes_linked_by_input_classes_and_input_properties`` scripts to do a dummy PCA, addressing a question which is something like: "using ... how feasibly can disperate data be integrated to perform an ecological analysis."
+
+or can phrase it:
+
+"How feasible is the combination of disperate data, which are interconnected via annotation with ontology terms?"
+
+"How feasible is it to combine and mobilze disperate data, interconnected via annotation with ontology terms, to perform an ecological analysis? GO with something like this, and use the data retrieved from the ``classes_related_by_ENVO_01000950_classes_and_RO_0000057_properties.csv``, (stuff which participates in a water ice formation process) example detailed toward the end of the ``Can a semantic knowledge graph guide scientists toward data which is relevant to a natural process they are
+studying?`` section. I could use the outputs of, retrieveing all the data which is about something that participates in a sea ice formation process. Merge the columns together and  break the rows into 2 groups. (like the PCA test example with 2 species and and many factors. Perhaps I can split it on First year ice and second year ice as the 2 things to differentiate using the other columns and do something like a CCA, seeing which parameters have the most influence on splitting it up. Rational is were examining influence of all the different types of data which are sampled in the vicinity of sea ice (were pretending that), and seeing if any of these things linked by the knolwedge graph/particaptes in process script, could correlate with the different ice types. Like for example could nutrient concentrations or cholrophyll or degree of illumination ... explain what kind of ice is there?
+
 
 
