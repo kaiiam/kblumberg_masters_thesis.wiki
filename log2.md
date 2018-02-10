@@ -1188,5 +1188,28 @@ same difficulty levels as before, (basic, intermediate, advanced, complete)
 
 'ocean' http://purl.obolibrary.org/obo/ENVO_00000015
 
+Figure 2 complete!
+
+moving to PCA's from the output of my connecting go and envo function
+
+``/kblumberg_masters_thesis/datastore/competency_questions/connecting_GO_and_ENVO/``
+
+Using this [dplyr/tidyverse tutorial](https://rpubs.com/bradleyboehmke/data_wrangling) for reference. 
+
+the data output by my sparql function is in wide format. for example:
+```
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample1MolecularFunctionCount	132377	26827
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvSample2MolecularFunctionCount	162657	32992
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample1MolecularFunctionCount	24968	121192
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvSample2MolecularFunctionCount	27494	139738
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_abyssal.csvMolecularFunction	 http://purl.obolibrary.org/obo/GO_0016887	 http://purl.obolibrary.org/obo/GO_0005524
+file:/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/datastore/build_datastore/molecular_function_bathyal.csvMolecularFunction	 http://purl.obolibrary.org/obo/GO_0005524	 http://purl.obolibrary.org/obo/GO_0016887
+```
+
+I want to make it long, so I think I need the tidyr gather() function which 
+
+> takes multiple columns, and gathers them into key-value pairs: it makes “wide” data longer
+
+thanks to [this page](https://stackoverflow.com/questions/27528907/how-to-convert-data-frame-column-from-factor-to-numeric#27528953) for dealing with converting between numeric and factors etc. 
 
 
