@@ -1166,5 +1166,25 @@ or can phrase it:
 "How feasible is it to combine and mobilze disperate data, interconnected via annotation with ontology terms, to perform an ecological analysis? GO with something like this, and use the data retrieved from the ``classes_related_by_ENVO_01000950_classes_and_RO_0000057_properties.csv``, (stuff which participates in a water ice formation process) example detailed toward the end of the ``Can a semantic knowledge graph guide scientists toward data which is relevant to a natural process they are
 studying?`` section. I could use the outputs of, retrieveing all the data which is about something that participates in a sea ice formation process. Merge the columns together and  break the rows into 2 groups. (like the PCA test example with 2 species and and many factors. Perhaps I can split it on First year ice and second year ice as the 2 things to differentiate using the other columns and do something like a CCA, seeing which parameters have the most influence on splitting it up. Rational is were examining influence of all the different types of data which are sampled in the vicinity of sea ice (were pretending that), and seeing if any of these things linked by the knolwedge graph/particaptes in process script, could correlate with the different ice types. Like for example could nutrient concentrations or cholrophyll or degree of illumination ... explain what kind of ice is there?
 
+setting up the querying parts of annotation competency question part to address querying expertise. 
+
+same difficulty levels as before, (basic, intermediate, advanced, complete)
+
+parts associated with cases:
+```
+brine channel http://purl.obolibrary.org/obo/ENVO_03000041
+
+carbon atom http://purl.obolibrary.org/obo/CHEBI_27594
+
+centrally registered identifier symbol http://purl.obolibrary.org/obo/IAO_0000577
+
+glacier http://purl.obolibrary.org/obo/ENVO_00000133
+
+marine biome http://purl.obolibrary.org/obo/ENVO_00000447
+
+melt pond http://purl.obolibrary.org/obo/ENVO_03000040
+
+oceans http://purl.obolibrary.org/obo/ENVO_00000015
+```
 
 
