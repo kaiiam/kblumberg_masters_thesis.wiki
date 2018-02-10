@@ -1172,19 +1172,21 @@ same difficulty levels as before, (basic, intermediate, advanced, complete)
 
 ### parts associated with cases:
 
-brine channel http://purl.obolibrary.org/obo/ENVO_03000041
+'brine channel' http://purl.obolibrary.org/obo/ENVO_03000041
 
-carbon atom http://purl.obolibrary.org/obo/CHEBI_27594
+'carbon atom' http://purl.obolibrary.org/obo/CHEBI_27594
 
-centrally registered identifier symbol http://purl.obolibrary.org/obo/IAO_0000577
+'cation' http://purl.obolibrary.org/obo/CHEBI_36916
 
-glacier http://purl.obolibrary.org/obo/ENVO_00000133
+'centrally registered identifier symbol' http://purl.obolibrary.org/obo/IAO_0000577
 
-marine biome http://purl.obolibrary.org/obo/ENVO_00000447
+'glacier' http://purl.obolibrary.org/obo/ENVO_00000133
 
-melt pond http://purl.obolibrary.org/obo/ENVO_03000040
+'marine biome' http://purl.obolibrary.org/obo/ENVO_00000447
 
-oceans http://purl.obolibrary.org/obo/ENVO_00000015
+'melt pond' http://purl.obolibrary.org/obo/ENVO_03000040
+
+'ocean' http://purl.obolibrary.org/obo/ENVO_00000015
 
 
 
