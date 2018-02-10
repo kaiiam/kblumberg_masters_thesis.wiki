@@ -1170,8 +1170,8 @@ setting up the querying parts of annotation competency question part to address 
 
 same difficulty levels as before, (basic, intermediate, advanced, complete)
 
-parts associated with cases:
-```
+### parts associated with cases:
+
 brine channel http://purl.obolibrary.org/obo/ENVO_03000041
 
 carbon atom http://purl.obolibrary.org/obo/CHEBI_27594
@@ -1185,6 +1185,6 @@ marine biome http://purl.obolibrary.org/obo/ENVO_00000447
 melt pond http://purl.obolibrary.org/obo/ENVO_03000040
 
 oceans http://purl.obolibrary.org/obo/ENVO_00000015
-```
+
 
 
