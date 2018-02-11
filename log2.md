@@ -1225,3 +1225,12 @@ subclasses of [periplasmic space](http://purl.obolibrary.org/obo/GO_0042597)
 fetches data about this term plus [outer membrane-bounded periplasmic space](http://purl.obolibrary.org/obo/GO_0030288), which differentiate the abyssal and bathyl samples in the PcoA. 
 
 
+For Biological processes:
+
+transport http://purl.obolibrary.org/obo/GO_0006810
+ion transport http://purl.obolibrary.org/obo/GO_0006811
+response to stress http://purl.obolibrary.org/obo/GO_0006950
+
+I wasn't able to query for subclasses of due to virtuoso memory error. 
+
+
