@@ -1233,4 +1233,10 @@ response to stress http://purl.obolibrary.org/obo/GO_0006950
 
 I wasn't able to query for subclasses of due to virtuoso memory error. 
 
+Starting with a PCoA of subclasses of [transport](http://purl.obolibrary.org/obo/GO_0006810), I examined some of the factors which pulled the data more such as: [exocytosis](http://purl.obolibrary.org/obo/GO_0006887), [retrograde transport, endosome to Golgi](http://purl.obolibrary.org/obo/GO_0042147) and [intra-Golgi vesicle-mediated transport](http://purl.obolibrary.org/obo/GO_0006891)
+
+lead me to try a pcoA on subclasses of [vesicle-mediated transport](http://purl.obolibrary.org/obo/GO_0016192)
+
+[ER to Golgi vesicle-mediated transport](http://purl.obolibrary.org/obo/GO_0006888) leading me to try subclasses of [Golgi vesicle transport](http://purl.obolibrary.org/obo/GO_0048193)
+
 
