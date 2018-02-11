@@ -35,6 +35,7 @@
 [08.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#080218),
 [09.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090218),
 [10.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#100218),
+[11.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#110218),
 
 # 08.01.18
 
@@ -1213,3 +1214,6 @@ I want to make it long, so I think I need the tidyr gather() function which
 thanks to [this page](https://stackoverflow.com/questions/27528907/how-to-convert-data-frame-column-from-factor-to-numeric#27528953) for dealing with converting between numeric and factors etc. 
 
 
+# 11.02.18 
+
+I now have the scripts for doing mf, cc, bp analysis with the go data working and outputing a pcoa. Now try to find if some go terms and their subclasses will differentiate the samples. 
