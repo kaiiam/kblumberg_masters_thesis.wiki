@@ -1240,3 +1240,4 @@ lead me to try a pcoA on subclasses of [vesicle-mediated transport](http://purl.
 [ER to Golgi vesicle-mediated transport](http://purl.obolibrary.org/obo/GO_0006888) leading me to try subclasses of [Golgi vesicle transport](http://purl.obolibrary.org/obo/GO_0048193)
 
 
+Rerun these with a large image size to get better quality images ``transport=GO_0006810`` ``vesicle-mediated transport=GO_0016192`` and ``Golgi vesicle transport=GO_0048193``
