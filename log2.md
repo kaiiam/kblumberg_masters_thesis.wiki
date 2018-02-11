@@ -1217,3 +1217,11 @@ thanks to [this page](https://stackoverflow.com/questions/27528907/how-to-conver
 # 11.02.18 
 
 I now have the scripts for doing mf, cc, bp analysis with the go data working and outputing a pcoa. Now try to find if some go terms and their subclasses will differentiate the samples. 
+
+An example:
+
+subclasses of [periplasmic space](http://purl.obolibrary.org/obo/GO_0042597) 
+
+fetches data about this term plus [outer membrane-bounded periplasmic space](http://purl.obolibrary.org/obo/GO_0030288), which differentiate the abyssal and bathyl samples in the PcoA. 
+
+
