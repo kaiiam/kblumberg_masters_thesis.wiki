@@ -1242,3 +1242,22 @@ lead me to try a pcoA on subclasses of [vesicle-mediated transport](http://purl.
 *note to get subclasses of transport I had to change the query for subclasses of script to have a where clause ``WHERE {' + '?s rdfs:subClassOf{3}`` to avoid the virtuoso memory error
 
 Rerun these with a large image size to get better quality images ``transport=GO_0006810`` ``vesicle-mediated transport=GO_0016192`` and ``Golgi vesicle transport=GO_0048193`` 
+
+
+# today
+
+query for subclasses of [cell part](http://purl.obolibrary.org/obo/GO_0044464) (I had to break up the query into subClassOf{1} and subClassOf{2} to get it to work) I noticed [endoplasmic reticulum membrane](http://purl.obolibrary.org/obo/GO_0005789) was pulling the pcoa quite a lot, so I want to try
+
+
+
+[cytoplasmic part](http://purl.obolibrary.org/obo/GO_0044444) and [endoplasmic reticulum part](http://purl.obolibrary.org/obo/GO_0044432)
+
+### Cleaned version
+Frame like this starting from the knowledge derived from the biological proceses that golgi vesicle transport subclasses were differentiating the samples I tried subclases of [cytoplasmic part](http://purl.obolibrary.org/obo/GO_0044444) as they include golgi related terms like [Golgi apparatus] and [endoplasmic reticulum-Golgi intermediate compartment]
+
+From this 1st plot, we notice classes like [signal recognition particle receptor complex](http://purl.obolibrary.org/obo/GO_0005785) have a lot of pull. It is a sublcass of [endoplasmic reticulum part](http://purl.obolibrary.org/obo/GO_0044432) so make a second plot from this.
+
+From second plot try 3rd plot of [endoplasmic reticulum membrane](http://purl.obolibrary.org/obo/GO_0005789) NOPE
+
+seeing [ERMES complex](http://purl.obolibrary.org/obo/GO_0032865) try [mitochondrial membrane part](http://purl.obolibrary.org/obo/GO_0044455)
+
