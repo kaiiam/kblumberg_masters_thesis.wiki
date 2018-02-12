@@ -1261,3 +1261,4 @@ From second plot try 3rd plot of [endoplasmic reticulum membrane](http://purl.ob
 
 seeing [ERMES complex](http://purl.obolibrary.org/obo/GO_0032865) try [mitochondrial membrane part](http://purl.obolibrary.org/obo/GO_0044455)
 
+latex help site for figure doing thesis in latex [here](https://www.sharelatex.com/blog/2013/08/07/thesis-series-pt3.html)
