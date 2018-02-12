@@ -36,6 +36,7 @@
 [09.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090218),
 [10.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#100218),
 [11.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#110218),
+[12.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#120218),
 
 # 08.01.18
 
@@ -1244,7 +1245,7 @@ lead me to try a pcoA on subclasses of [vesicle-mediated transport](http://purl.
 Rerun these with a large image size to get better quality images ``transport=GO_0006810`` ``vesicle-mediated transport=GO_0016192`` and ``Golgi vesicle transport=GO_0048193`` 
 
 
-# today
+# 12.02.18
 
 query for subclasses of [cell part](http://purl.obolibrary.org/obo/GO_0044464) (I had to break up the query into subClassOf{1} and subClassOf{2} to get it to work) I noticed [endoplasmic reticulum membrane](http://purl.obolibrary.org/obo/GO_0005789) was pulling the pcoa quite a lot, so I want to try
 
