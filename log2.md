@@ -36,7 +36,11 @@
 [09.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#090218),
 [10.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#100218),
 [11.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#110218),
+
+**week 19:**
 [12.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#120218),
+[13.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#130218),
+
 
 # 08.01.18
 
@@ -1266,3 +1270,8 @@ seeing [ERMES complex](http://purl.obolibrary.org/obo/GO_0032865) try [mitochond
 
 another post on [how to make figures with multiple image parts using subfigure](https://tex.stackexchange.com/questions/338017/how-to-make-figure-bigger-in-subfigures-with-width#338018)
 similar post [here](https://tex.stackexchange.com/questions/119984/subfigures-side-by-side-with-captions#119985)
+
+
+# 13.02.18
+
+[heibrids data science research school](https://heibrids.mdc-berlin.de/intern/content_page_for.php?a=0300000000000000000000000000000000000270100002001420500)
