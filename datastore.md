@@ -209,6 +209,7 @@ Relative Distance X |  | | [distance](http://purl.obolibrary.org/obo/PATO_000004
 Relative Distance Y | | | [distance](http://purl.obolibrary.org/obo/PATO_0000040) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
 Sea Ice Thickness | sea ice thickness | yes part of cryoMIxS PR | [thickness](http://purl.obolibrary.org/obo/PATO_0000915) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
 Signal Strength | | | ['degree of illumination'](http://purl.obolibrary.org/obo/PATO_0015013) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ['sea ice'](http://purl.obolibrary.org/obo/ENVO_00002200))
+Database Cross Reference | | | [hasDbXref](http://www.geneontology.org/formats/oboInOwl#hasDbXref)
 
 the signal strength is about under-ice optical measurements, also described as Under-ice solar radiation, downwelling planar under-ice spectral irradiance (320–950 nm). So I'm pretty sure this column is about PATO:[degree of illumination](http://purl.obolibrary.org/obo/PATO_0015013)
 
