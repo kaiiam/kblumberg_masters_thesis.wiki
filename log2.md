@@ -1262,4 +1262,7 @@ From second plot try 3rd plot of [endoplasmic reticulum membrane](http://purl.ob
 
 seeing [ERMES complex](http://purl.obolibrary.org/obo/GO_0032865) try [mitochondrial membrane part](http://purl.obolibrary.org/obo/GO_0044455)
 
-latex help site for figure doing thesis in latex [here](https://www.sharelatex.com/blog/2013/08/07/thesis-series-pt3.html)
+[Really useful post on latex help with figure doing thesis in latex](https://www.sharelatex.com/blog/2013/08/07/thesis-series-pt3.html)
+
+another post on [how to make figures with multiple image parts using subfigure](https://tex.stackexchange.com/questions/338017/how-to-make-figure-bigger-in-subfigures-with-width#338018)
+similar post [here](https://tex.stackexchange.com/questions/119984/subfigures-side-by-side-with-captions#119985)
