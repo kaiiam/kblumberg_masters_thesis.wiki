@@ -1275,3 +1275,5 @@ similar post [here](https://tex.stackexchange.com/questions/119984/subfigures-si
 # 13.02.18
 
 [heibrids data science research school](https://heibrids.mdc-berlin.de/intern/content_page_for.php?a=0300000000000000000000000000000000000270100002001420500)
+
+semantic analysis of content in vue, open calais isn't work at all, try getting a Alchaemy API key to search with, bought out by IBM so it's now Watson, try this post about [getting alchemyapi key](https://stackoverflow.com/questions/37438315/where-to-get-the-alchemyapi-api-key) 2016 so hopefully this still works. [this youtube video on using semantic search in vue](https://www.youtube.com/watch?v=iKuBE-J7JuU)
