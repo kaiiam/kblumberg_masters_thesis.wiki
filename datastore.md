@@ -94,13 +94,7 @@ Oxygen | concentration of oxygen in seawater | | ['concentration of'](http://pur
 
 ### [chlorophyll_a](https://doi.pangaea.de/10.1594/PANGAEA.855799)
 
-```
-any23 rover -t -p -f ntriples -o chlorophyll_a.nt chlorophyll_a.csv
-```
-
-The data [is about](http://purl.obolibrary.org/obo/IAO_0000136) a [marine water body](http://purl.obolibrary.org/obo/ENVO_00001999). 
-
-I could also go with: [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
+The data set [is about](http://purl.obolibrary.org/obo/IAO_0000136): ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine water body'](http://purl.obolibrary.org/obo/ENVO_00001999))
 
 column | post compositional annotation: 
 ---|---|
