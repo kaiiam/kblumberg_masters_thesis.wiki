@@ -1282,3 +1282,5 @@ semantic analysis of content in vue, open calais isn't work at all, try getting 
 # 
 
 potential figure [extended node map of sea ice formation process](https://www.ebi.ac.uk/ols/ontologies/envo/terms/graph?iri=http://purl.obolibrary.org/obo/ENVO_00002200&&ed=http://purl.obolibrary.org/obo/ENVO_00002200&&http://purl.obolibrary.org/obo/ENVO_03000073&&http://purl.obolibrary.org/obo/ENVO_03000062&&http://purl.obolibrary.org/obo/ENVO_03000044&&&&ed=http://purl.obolibrary.org/obo/ENVO_03000073&&http://purl.obolibrary.org/obo/ENVO_03000062&&http://purl.obolibrary.org/obo/ENVO_03000044&&http://purl.obolibrary.org/obo/ENVO_00002200&&)
+
+Dowload cytoscape, it has an app/plugin [RDFscape](https://www.bioinformatics.org/rdfscape/wiki) which can read rdf files. I'll try this with the envo rdf i've exported. 
