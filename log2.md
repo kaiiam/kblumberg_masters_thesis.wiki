@@ -1290,4 +1290,7 @@ I managed to make a csv version of envoPolar. 1) in Protege Export the ontology 
 
 Now that I have an envo polar csv file I can try doing both the cytoscape analysis and the nodes 5 away in VUE (have to do this on my windows partition). 
 
+I modified the query for query_for_classes_linked_by_input_classes_and_input_properties.py script to take all classes and properties in envoPolar, and used that to make a network to feed into cytoscape (and hopefully VUE). 
+work done in ``/kblumberg_masters_thesis/testing/test_sparql_on_owl/subclasses_and_subclasses_queried_directly_from_envo_polar_subset``
 
+[great description of the cytoscape network analyzer results](http://med.bioinf.mpi-inf.mpg.de/netanalyzer/help/2.5.2/index.html#splDist)
