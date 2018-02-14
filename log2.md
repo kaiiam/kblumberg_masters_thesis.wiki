@@ -40,6 +40,7 @@
 **week 19:**
 [12.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#120218),
 [13.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#130218),
+[14.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#140218),
 
 
 # 08.01.18
@@ -1279,8 +1280,14 @@ similar post [here](https://tex.stackexchange.com/questions/119984/subfigures-si
 semantic analysis of content in vue, open calais isn't work at all, try getting a Alchaemy API key to search with, bought out by IBM so it's now Watson, try this post about [getting alchemyapi key](https://stackoverflow.com/questions/37438315/where-to-get-the-alchemyapi-api-key) 2016 so hopefully this still works. [this youtube video on using semantic search in vue](https://www.youtube.com/watch?v=iKuBE-J7JuU)
 
 
-# 
+# 14.02.18
 
 potential figure [extended node map of sea ice formation process](https://www.ebi.ac.uk/ols/ontologies/envo/terms/graph?iri=http://purl.obolibrary.org/obo/ENVO_00002200&&ed=http://purl.obolibrary.org/obo/ENVO_00002200&&http://purl.obolibrary.org/obo/ENVO_03000073&&http://purl.obolibrary.org/obo/ENVO_03000062&&http://purl.obolibrary.org/obo/ENVO_03000044&&&&ed=http://purl.obolibrary.org/obo/ENVO_03000073&&http://purl.obolibrary.org/obo/ENVO_03000062&&http://purl.obolibrary.org/obo/ENVO_03000044&&http://purl.obolibrary.org/obo/ENVO_00002200&&)
 
 Dowload cytoscape, it has an app/plugin [RDFscape](https://www.bioinformatics.org/rdfscape/wiki) which can read rdf files. I'll try this with the envo rdf i've exported. 
+
+I managed to make a csv version of envoPolar. 1) in Protege Export the ontology in ttl format. 2) in ``/home/kai/Desktop/grad_school/marmic/master_thesis/kblumberg_masters_thesis/testing/test_sparql_on_owl`` the test_sparql_on_owl.py script parses the ttl datafile, makes it into ntripple, then queryies to get all triples and exports them as a | delimited file, which can be opened and resaved as a real csv file. 
+
+Now that I have an envo polar csv file I can try doing both the cytoscape analysis and the nodes 5 away in VUE (have to do this on my windows partition). 
+
+
