@@ -1300,3 +1300,7 @@ work done in ``/kblumberg_masters_thesis/testing/test_sparql_on_owl/subclasses_a
 # 15.02.18
 
 Got transcriptomic data from David Provont/Matt from [sandy sediment](http://purl.obolibrary.org/obo/ENVO_01000118) and [marine sub-littoral zone](http://purl.obolibrary.org/obo/ENVO_01000126). 
+
+According to wikipedia: In marine biology, the neritic zone, also called coastal waters, the coastal ocean or the sublittoral zone. Envo has [marine neritic benthic zone biome](http://purl.obolibrary.org/obo/ENVO_01000025) which I'll use for the annotation. 
+
+
