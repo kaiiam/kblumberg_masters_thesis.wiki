@@ -56,4 +56,13 @@ http://www.fu-berlin.de/en/service/stellen/acad/index.html
 
 ### Tuscan 
 
-[hurwitzlab](http://www.hurwitzlab.org/)
+[hurwitzlab](http://www.hurwitzlab.org/) 
+
+Collab with the Planet Microbe project and CyVerse cyberinfrastructure collective Led by Bonnie Hurwitz Just got an NSF grant and wants to up the ontology game. [join link](http://www.hurwitzlab.org/join-us/)
+
+
+
+
+
+
+
