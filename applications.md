@@ -48,3 +48,9 @@ refine the question. either some specific invertabrate genomics questions. Or co
 ### berlin?
 
 http://www.fu-berlin.de/en/service/stellen/acad/index.html
+
+
+### Utrecht University
+
+[PhD position in Computational Semantics (1.0 FTE)](https://www.linkedin.com/jobs/view/550980608/?recommendedFlavor=SCHOOL_RECRUIT&amp;refId=07148b69-8987-4100-94dd-659d3dd84738&amp;trk=d_flagship3_job_details&amp;lipi=urn%3Ali%3Apage%3Ad_flagship3_job_details%3BmYDEHtAGS0qI82GYAxYxJg%3D%3D&amp;licu=urn%3Ali%3Acontrol%3Ad_flagship3_job_details-jobdetails_similarjobs)
+
