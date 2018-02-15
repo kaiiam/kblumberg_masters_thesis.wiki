@@ -273,11 +273,14 @@ Sea Ice Type Portion |  ['fiat object part'](http://purl.obolibrary.org/obo/BFO_
 
 ## genomic_data
 
-Data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
+Abyssal and Bathyal metagenomic data provided by Jose Rapp. Run using the metagenomicNGS assembly and annotation pipeline available from: [here](https://github.com/pbuttigieg/aphros/tree/master/metaNGS) I don't have access to view it, but I have the script saved ``/kblumberg_masters_thesis/working/genomic_workflow``
 
 Samples 1 and 2 collected from depths of 1244m and 2403m which best correspond to ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026)
 
 Samples 3 and 4 collected from depths of 3531m and 5525m which best correspond to ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027)
+
+Neritic transcriptomic data provided by Dr. David Probandt, from from [sandy sediment](http://purl.obolibrary.org/obo/ENVO_01000118) of a [marine neritic benthic zone biome](http://purl.obolibrary.org/obo/ENVO_01000025) of about 8 m depth. Use the first 4 samples: labeled X1, X2, X3, X4. 
+
 
 
 ### molecular_function_bathyal
@@ -289,6 +292,7 @@ column | post compositional annotation:
 Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
 Sample 1 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
 Sample 2 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+
 ### molecular_function_abyssal
 
 data is about some: ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine abyssal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000027))))))
@@ -298,6 +302,20 @@ column | post compositional annotation:
 Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
 Sample 1 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
 Sample 2 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+
+
+### molecular_function_neritic
+
+data is about some: ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['sandy sediment'](http://purl.obolibrary.org/obo/ENVO_01000118) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine neritic benthic zone biome'](http://purl.obolibrary.org/obo/ENVO_01000025))))))
+
+column | post compositional annotation: 
+---|---| 
+Molecular Function | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674)
+Sample 1 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+Sample 2 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+Sample 3 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+Sample 4 Molecular Function Count| ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['molecular_function'](http://purl.obolibrary.org/obo/GO_0003674))))
+
 
 
 
@@ -323,6 +341,22 @@ Sample 1 Cellular Components Count | ['discrete random variable'](http://purl.ob
 Sample 2 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
 
 
+
+### cellular_components_neritic
+
+data is about some: ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['sandy sediment'](http://purl.obolibrary.org/obo/ENVO_01000118) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine neritic benthic zone biome'](http://purl.obolibrary.org/obo/ENVO_01000025))))))
+
+
+
+column | post compositional annotation: 
+---|---| 
+Cellular Components | ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575)
+Sample 1 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+Sample 2 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+Sample 3 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+Sample 4 Cellular Components Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['cellular_component'](http://purl.obolibrary.org/obo/GO_0005575))))
+
+
 ### biological_process_bathyal
 
 data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['deep marine sediment'](http://purl.obolibrary.org/obo/ENVO_00002113) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine bathyal zone biome'](http://purl.obolibrary.org/obo/ENVO_01000026))))))
@@ -344,6 +378,20 @@ column | post compositional annotation:
 Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
 Sample 1 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
 Sample 2 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+
+
+### biological_process_neritic
+
+data is about some: ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['microbial community'](http://purl.obolibrary.org/obo/PCO_1000004) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some (['sandy sediment'](http://purl.obolibrary.org/obo/ENVO_01000118) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['marine neritic benthic zone biome'](http://purl.obolibrary.org/obo/ENVO_01000025))))))
+
+column | post compositional annotation: 
+---|---| 
+Biological Process| ['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and ['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150)
+Sample 1 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+Sample 2 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+Sample 3 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+Sample 4 Biological Process Count | ['discrete random variable'](http://purl.obolibrary.org/obo/OBCS_0000135) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some (['categorical label'](http://purl.obolibrary.org/obo/OBI_0000963) and (['is about'](http://purl.obolibrary.org/obo/IAO_0000136) some ['biological_process'](http://purl.obolibrary.org/obo/GO_0008150))))
+
 
 
 ### microbial_taxonomy_bathyal
