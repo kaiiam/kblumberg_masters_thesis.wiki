@@ -41,6 +41,7 @@
 [12.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#120218),
 [13.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#130218),
 [14.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#140218),
+[15.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#150218),
 
 
 # 08.01.18
@@ -1294,3 +1295,8 @@ I modified the query for query_for_classes_linked_by_input_classes_and_input_pro
 work done in ``/kblumberg_masters_thesis/testing/test_sparql_on_owl/subclasses_and_subclasses_queried_directly_from_envo_polar_subset``
 
 [great description of the cytoscape network analyzer results](http://med.bioinf.mpi-inf.mpg.de/netanalyzer/help/2.5.2/index.html#splDist)
+
+
+# 15.02.18
+
+Got transcriptomic data from David Provont/Matt from [sandy sediment](http://purl.obolibrary.org/obo/ENVO_01000118) and [marine sub-littoral zone](http://purl.obolibrary.org/obo/ENVO_01000126). 
