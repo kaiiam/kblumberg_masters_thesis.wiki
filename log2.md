@@ -42,6 +42,7 @@
 [13.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#130218),
 [14.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#140218),
 [15.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#150218),
+[17.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#170218),
 
 
 # 08.01.18
@@ -1304,3 +1305,6 @@ Got transcriptomic data from David Provont/Matt from [sandy sediment](http://pur
 According to wikipedia: In marine biology, the neritic zone, also called coastal waters, the coastal ocean or the sublittoral zone. Envo has [marine neritic benthic zone biome](http://purl.obolibrary.org/obo/ENVO_01000025) which I'll use for the annotation. 
 
 
+# 17.02.18
+
+implemented the go_envo sparql results filtering using the pandas dataframe in python [see this tutorial on pandas](https://pythonprogramming.net/join-merge-data-analysis-python-pandas-tutorial/) and [this video series](https://www.youtube.com/watch?v=F6kmIpWWEdU)
