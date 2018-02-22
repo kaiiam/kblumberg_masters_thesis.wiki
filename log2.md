@@ -44,6 +44,9 @@
 [15.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#150218),
 [17.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#170218),
 
+**week 20:**
+[22.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#220218),
+
 
 # 08.01.18
 
@@ -1308,3 +1311,8 @@ According to wikipedia: In marine biology, the neritic zone, also called coastal
 # 17.02.18
 
 implemented the go_envo sparql results filtering using the pandas dataframe in python [see this tutorial on pandas](https://pythonprogramming.net/join-merge-data-analysis-python-pandas-tutorial/) and [this video series](https://www.youtube.com/watch?v=F6kmIpWWEdU)
+
+# 22.02.18
+
+pip show pandas | grep Version
+to get python module versions. 
