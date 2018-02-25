@@ -1,4 +1,3 @@
-```
 Thing
      + biological_process 
       + cellular process
@@ -14,4 +13,3 @@ Thing
                 + glycine biosynthetic process from serine
                + cysteine biosynthetic process
                 + cysteine biosynthetic process from serine
-```
