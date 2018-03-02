@@ -47,6 +47,10 @@
 **week 20:**
 [22.02.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#220218),
 
+**week 22:**
+[02.03.18](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2#020318),
+
+
 
 # 08.01.18
 
@@ -1316,3 +1320,8 @@ implemented the go_envo sparql results filtering using the pandas dataframe in p
 
 pip show pandas | grep Version
 to get python module versions. 
+
+
+# 02.03.18
+
+[remove Figure # from tables/figures](https://gist.github.com/rwst/1366514)
