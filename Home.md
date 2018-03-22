@@ -1,12 +1,10 @@
-Welcome to Kai Blumberg's masters thesis entitled:
+Welcome to Kai Blumberg's masters thesis:
 
-## Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose?
-
-Follow my progress via my digital [logbook](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log)
-
-In this work I am researching Arctic and related oceanographic and biological semantics to extend existing OBO Foundry ontologies to enhance connectivity of AWI FRAM observatory data. 
+### Interconnecting Arctic observatory data through machine-actionable knowledge representation: are ontologies fit for purpose?
 
 The final version of my thesis can be found [here](https://github.com/kaiiam/kblumberg_masters_thesis/blob/master/thesis/kai_blumberg_msc_thesis.pdf)
+
+Follow my progress via my digital [logbook1](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log) and [logbook2](https://github.com/kaiiam/kblumberg_masters_thesis/wiki/log2)
 
 My scripts can be found [here](https://github.com/kaiiam/kblumberg_masters_thesis/tree/master/Digital_Supplement_Kai_Blumberg_MSC_Thesis/D.S.2).
 
